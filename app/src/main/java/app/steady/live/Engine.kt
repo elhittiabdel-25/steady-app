@@ -283,7 +283,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
 
 
     internal companion object {
-        const val BODY = 0; const val HULL = 1; const val DEPTH = 2; const val BONES = 120
+        const val BODY = 0; const val HULL = 1; const val DEPTH = 2; const val BONES = 80
         /** thickness of the ink on a screen 1080 dots wide, compared to the film version */
         const val LINE = 1.6f
         val OFF = intArrayOf(G.GL_COLOR_ATTACHMENT0, G.GL_DEPTH_ATTACHMENT)

@@ -7,7 +7,7 @@ layout(location=7) in vec3 rest;
 uniform mat4 VP,SM; uniform vec4 uvs,wuv; uniform vec2 lag;
 out vec3 P; out vec3 N; out vec2 U; out vec2 UW; out vec3 C; out vec4 A; out vec3 S; out vec2 HP;
 #if BONES
-layout(std140) uniform Bones{ vec4 B[360]; };
+layout(std140) uniform Bones{ vec4 B[240]; };
 #else
 uniform vec4 M[3];
 #endif
@@ -109,7 +109,7 @@ void main(){
 //@hull.vert
 layout(location=0) in vec3 p; layout(location=1) in vec4 n; layout(location=3) in vec4 c; layout(location=4) in vec4 a;
 #if BONES
-layout(location=5) in uvec4 bi; layout(location=6) in vec4 bw; layout(std140) uniform Bones{ vec4 B[360]; };
+layout(location=5) in uvec4 bi; layout(location=6) in vec4 bw; layout(std140) uniform Bones{ vec4 B[240]; };
 #else
 layout(location=5) in vec4 hn; uniform vec4 M[3];
 #endif
@@ -134,7 +134,7 @@ precision mediump float; out vec4 o; void main(){ o=vec4(.045,.035,.045,1.); }
 //@depth.vert
 layout(location=0) in vec3 p; layout(location=4) in vec4 a;
 #if BONES
-layout(location=5) in uvec4 bi; layout(location=6) in vec4 bw; layout(std140) uniform Bones{ vec4 B[360]; };
+layout(location=5) in uvec4 bi; layout(location=6) in vec4 bw; layout(std140) uniform Bones{ vec4 B[240]; };
 #else
 uniform vec4 M[3];
 #endif
