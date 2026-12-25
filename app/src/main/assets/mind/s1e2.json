@@ -1,0 +1,3755 @@
+{
+ "id": "s1e2",
+ "season": 1,
+ "number": 2,
+ "topic": "How you decide",
+ "title": "The quarterly review",
+ "intro": "Christian wants you to present the quarterly results to the directors. In French. On Monday. This time the traps are harder to see: every option sounds reasonable, and some of the traps belong to other people.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "team",
+   "name": "Your standing with the team",
+   "start": 5
+  },
+  {
+   "key": "budget",
+   "name": "Budget saved (€k)",
+   "start": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "slides",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 17:40 · your desk",
+     "say": {
+      "who": "christian",
+      "text": "Open with the Dupont family. Four trips booked after our emails. That's the story."
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "screen",
+     "chars": [],
+     "caption": "Your quarter, in numbers",
+     "props": [
+      "slides_numbers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The Duponts are real, and their story is lovely. But across 180,000 customers, the repeat booking rate this quarter is 11.2%, the same as last year. The campaign didn't move it."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you open the presentation?",
+    "options": [
+     {
+      "text": "With the Duponts, as Christian asked. The board will remember a family.",
+      "tag": "fell",
+      "set": {
+       "slides": "anecdote"
+      },
+      "stats": {
+       "trust": 1
+      },
+      "note": "The directors will remember the Duponts.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 10:00 · in French",
+       "say": {
+        "who": "you",
+        "text": "Let me tell you about the Dupont family..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The room loves the story. A director asks: \"So should we double the budget?\" You hesitate. Nothing in your numbers supports that."
+       }
+      ]
+     },
+     {
+      "text": "With the overall rate, then the Duponts as an example of success.",
+      "tag": "resisted",
+      "set": {
+       "slides": "base"
+      },
+      "stats": {
+       "trust": -1,
+       "team": 1
+      },
+      "note": "Christian wasn't pleased. He said so.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "I told you to open with the story."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian is annoyed you changed his order. But on Monday, when a director asks whether to double the budget, your first slide answers it: the rate hasn't moved yet."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "With the numbers only. One family has no place in a quarterly review.",
+      "tag": "mixed",
+      "set": {
+       "slides": "numbers"
+      },
+      "stats": {
+       "trust": -1
+      },
+      "note": "Accurate, but the room drifted.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 10:05",
+       "props": [
+        "slides_numbers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Accurate, but dry. Two directors check their phones on slide three. A good example isn't the problem; letting it replace the numbers is."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "baserate",
+    "title": "Anecdotes beat statistics (and shouldn't)",
+    "body": "A single vivid case feels more convincing than a number describing thousands of people. So we judge by the story and ignore the base rate: how often something happens overall. The story isn't wrong; it's just one data point.",
+    "research": "In a study by Borgida and Nisbett (1977), students choosing courses were influenced more by a few face-to-face comments from other students than by average ratings from dozens of students. Researchers have found the same pull of vivid cases in medicine, hiring and investing.",
+    "better": "Lead with the base rate, then use the story to make it concrete. Ask: \"How typical is this example?\""
+   },
+   "next": "forecast",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "The Dupont story is great. Put it on slide one. People love stories."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Agreed, it's a great story.\"",
+       "answer": "Good. Big photo of them.",
+       "face": "happy"
+      },
+      {
+       "text": "\"It's lovely. But the overall rate didn't move. Can I show both?\"",
+       "answer": "...Show both. But the story first.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"Stories aren't data, Christian.\"",
+       "answer": "Don't lecture me.",
+       "face": "angry",
+       "stats": {
+        "trust": -1
+       },
+       "trust": {
+        "christian": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 17:40",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.68,
+       0.46
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Open with the Dupont family. Four trips booked after our emails. That's the story."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.7,
+       0.63
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The Duponts are real, and their story is lovely."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "nadia",
+        "face": "thinking"
+       },
+       {
+        "who": "marc",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Repeat bookings",
+       "lines": [
+        "Last year|11.2",
+        "This quarter|11.2"
+       ],
+       "max": 15
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 4.86875,
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But across 180,000 customers, the repeat booking rate this quarter is 11.2%, the same as last year."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.5
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The campaign didn't move it."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Monday, 10:00\nin French",
+       "score": "score_light",
+       "secs": 3.0,
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Let me tell you about the Dupont family..."
+        }
+       ],
+       "who": "you",
+       "pan": [
+        0.22,
+        0.29
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The room loves the story."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A director asks: \"So should we double the budget?\""
+        }
+       ],
+       "score": "",
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You hesitate. Nothing in your numbers supports that."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I told you to open with the story."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian is annoyed you changed his order."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Monday",
+       "tr": "fade",
+       "score": "score_light",
+       "secs": 3.0,
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.25,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.72,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But on Monday, when a director asks whether to double the budget, your first slide answers it: the rate hasn't moved yet."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.46
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Monday, 10:05",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Accurate, but dry. Two directors check their phones on slide three."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A good example isn't the problem; letting it replace the numbers is."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "forecast",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.22,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "marc",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.8,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 10:20 · the directors' room",
+     "say": {
+      "who": "christian",
+      "text": "Next quarter's open rate. Give them a number."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "estimate": "optimistic"
+     },
+     "text": "All eyes on you. Over the last eight quarters, the open rate has moved between 18.5% and 24%. Your gut says 22%. Christian is staring at you; he hates hesitation, and he hasn't forgotten your Black Friday estimate."
+    },
+    {
+     "if": {},
+     "text": "All eyes on you. Over the last eight quarters, the open rate has moved between 18.5% and 24%. Your gut says 22%. Christian is staring at you; he hates hesitation."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"22%.\" One clear number. Christian respects people who commit.",
+      "tag": "fell",
+      "set": {
+       "forecast": "point"
+      },
+      "stats": {
+       "trust": 1
+      },
+      "note": "The directors wrote down 22%.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "22. Good. I'll hold you to that."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian likes it. Three months later, the rate comes in at 19.6%. He brings the slide back: \"You said 22.\""
+       }
+      ]
+     },
+     {
+      "text": "\"Between 21 and 23%, and I'm 90% sure of that range.\"",
+      "tag": "fell",
+      "set": {
+       "forecast": "narrow"
+      },
+      "stats": {},
+      "note": "A narrow range feels precise.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "you",
+        "text": "Between 21 and 23. I'm 90% sure."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It sounds careful. But eight quarters of history swing over five points, and your \"90%\" range covers two. The real figure, 19.6%, falls outside it."
+       }
+      ]
+     },
+     {
+      "text": "\"Around 21%, but anywhere from 19 to 24% would be normal for us.\"",
+      "tag": "resisted",
+      "set": {
+       "forecast": "range"
+      },
+      "stats": {
+       "trust": 1,
+       "team": 1
+      },
+      "note": "A director nodded and wrote down the range.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "marc",
+        "text": "That's the first forecast today with an honest range."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian frowns at the width of the range. Three months later, the rate comes in at 19.6%: inside it. Nobody has to explain anything."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "overconfidence",
+    "title": "Overconfidence",
+    "body": "We're more sure of our estimates than our track record justifies. A single number, or a narrow range, feels competent. But the future is usually more variable than our gut allows.",
+    "research": "Since the 1970s (Alpert and Raiffa), studies have asked people for ranges they are \"90% sure\" contain the right answer. The true answer usually falls inside far less often than 90% of the time, often closer to half. Experts are not immune: their ranges are often too narrow as well.",
+    "better": "Base your range on how much the number actually moved in the past, then give a most likely value inside it. A wide, honest range is more competent than a precise wrong number."
+   },
+   "next": "pitch",
+   "talk": [
+    {
+     "who": "marc",
+     "line": [
+      {
+       "if": {},
+       "text": "(before the meeting) You'll be bold, I hope? Directors like confident numbers."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Of course. I'll give a precise figure.\"",
+       "answer": "That's the spirit.",
+       "face": "smug"
+      },
+      {
+       "text": "\"I'll give a range. That's what the data supports.\"",
+       "answer": "Ranges are... less exciting. But honest, I suppose.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"Why do you care?\"",
+       "answer": "Just friendly advice.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "gauge",
+    "title": "Read the past",
+    "intro": "Last eight quarters: 18.5, 21, 19.8, 24, 20.2, 22.6, 19, 21.5.",
+    "q": "How many of those eight were within one point of your gut feeling, 22%?",
+    "min": 0,
+    "max": 8,
+    "answer": 3,
+    "tol": 0,
+    "unit": "of 8",
+    "win": "Only three. A single number would have been wrong most of the time.",
+    "lose": "Three: 21, 22.6 and 21.5. A single number would have been wrong most of the time.",
+    "stat": "trust"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 10:20\nthe directors' room",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.3,
+       0.52
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.2,
+        "look": 1
+       },
+       {
+        "who": "marc",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Next quarter's open rate. Give them a number."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.37,
+       0.44
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "All eyes on you."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Open rate, eight quarters",
+       "lines": [
+        "Lowest|18.5",
+        "Highest|24"
+       ],
+       "max": 26
+      },
+      "secs": 4.55625
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Over the last eight quarters, the open rate has moved between 18.5% and 24%."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your gut says 22%."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "estimate": "optimistic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Christian is staring at you; he hates hesitation, and he hasn't forgotten your Black Friday estimate."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "estimate": "optimistic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your gut says 22%. Christian is staring at you; he hates hesitation."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "estimate": "optimistic"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "22. Good. I'll hold you to that."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian likes it."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Three months later",
+       "tr": "fade",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "insert": {
+        "kind": "number",
+        "lines": [
+         "19.6%"
+        ],
+        "sub": "the real open rate"
+       },
+       "sfx": "hit",
+       "secs": 3.30625
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You said 22."
+        }
+       ],
+       "who": "christian",
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Between 21 and 23. I'm 90% sure."
+        }
+       ],
+       "who": "you",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It sounds careful."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But eight quarters of history swing over five points, and your \"90%\" range covers two."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The real figure, 19.6%, falls outside it."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's the first forecast today with an honest range."
+        }
+       ],
+       "who": "marc",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian frowns at the width of the range."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Three months later",
+       "tr": "fade",
+       "secs": 3.0,
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "insert": {
+        "kind": "number",
+        "lines": [
+         "19.6%"
+        ],
+        "sub": "inside your range"
+       },
+       "secs": 3.30625
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody has to explain anything."
+        }
+       ],
+       "score": "score_light"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pitch",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "marc",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "christian",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 14:00 · the predictive tool",
+     "say": {
+      "who": "marc",
+      "text": "Our AI predicts which customers will book. Elegant, simple, and your directors loved the demo."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "vendor": "own"
+     },
+     "text": "Marc from DataNova is back, this time selling a prediction tool for €60,000 a year. He's brilliant on stage: warm, funny, perfect French. He also hasn't forgotten you. \"Ah, the €18,000 negotiator,\" he said when he arrived. Christian turns to you: \"Well? Is it good?\""
+    },
+    {
+     "if": {},
+     "text": "Marc from DataNova is back, this time selling a prediction tool for €60,000 a year. He's brilliant on stage: warm, funny, perfect French. Christian turns to you: \"Well? Is it good?\""
+    }
+   ],
+   "choice": {
+    "prompt": "What do you answer?",
+    "options": [
+     {
+      "text": "\"He knows the subject and answered everything. I'd say it's good.\"",
+      "tag": "fell",
+      "set": {
+       "pitch": "halo"
+      },
+      "stats": {
+       "budget": -60
+      },
+      "note": "€60,000 signed.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "caption": "Three months later",
+       "props": [
+        "chart_flat"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian signs. Three months later, the tool's predictions are barely better than \"customers who booked last year will book again\"."
+       }
+      ]
+     },
+     {
+      "text": "\"I've seen him sell before, and I don't trust him. Let's pass.\"",
+      "tag": "fell",
+      "set": {
+       "pitch": "horns"
+      },
+      "stats": {},
+      "note": "Said with feeling, not evidence.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "That's not an argument. Next."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian dismisses it: \"That's not an argument.\" You may even be right about the tool, but your reason was the man, not the product."
+       }
+      ]
+     },
+     {
+      "text": "\"Let's run it blind on last year's data and see who it predicted.\"",
+      "tag": "resisted",
+      "set": {
+       "pitch": "test"
+      },
+      "stats": {
+       "trust": 1,
+       "budget": 0
+      },
+      "note": "Karim will run the test.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "A week later",
+       "say": {
+        "who": "karim",
+        "text": "It's barely better than \"booked last year\". Not worth €60k."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Karim runs the test. The tool is barely better than a simple rule you already have. Christian declines, and asks why nobody tested the last one this way."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "halo",
+    "title": "The halo effect",
+    "body": "One strong positive impression, like charm, looks, fluency or confidence, spreads to everything else we judge about a person and what they offer. A negative impression spreads the same way (sometimes called the horns effect). Either way, we stop judging the product on its own merits.",
+    "research": "In a study by Nisbett and Wilson (1977), students watched the same lecturer acting either warm or cold. When he was warm, they rated his appearance, mannerisms and even his accent as more appealing. When asked, they denied that his warmth had influenced those ratings.",
+    "better": "Separate the messenger from the message. Agree on how to judge the product (a test on your own data) before you're charmed or irritated by the person selling it."
+   },
+   "next": "pressure",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "(whispering) He's impressive, isn't he? Charismatic."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Very. I'd trust him.\"",
+       "answer": "Me too.",
+       "face": "happy"
+      },
+      {
+       "text": "\"Very. That's why I want to see the numbers without the show.\"",
+       "answer": "Hm. Fair.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"Too charismatic. I don't trust charming people.\"",
+       "answer": "That's also a bias, you know.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "catch",
+    "title": "Listen to Marc",
+    "intro": "He's good. One sentence doesn't fit what you know.",
+    "who": "marc",
+    "face": "happy",
+    "fact": "Your old notes: DataNova launched this tool eight months ago.",
+    "lines": [
+     "It reads your booking history, night after night.",
+     "Our clients have used it for five years, and they never leave.",
+     "You'd see the first results within a month.",
+     "I'd be happy to train your team myself."
+    ],
+    "wrong": 1,
+    "win": "Five years of clients, for a tool that's eight months old.",
+    "lose": "The tool is eight months old. Nobody has used it for five years.",
+    "stat": "trust"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 14:00\nthe predictive tool",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Our AI predicts which customers will book. Elegant, simple, and your directors loved the demo."
+       }
+      ],
+      "who": "marc"
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "christian",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's brilliant on stage: warm, funny, perfect French."
+       }
+      ],
+      "pan": [
+       0.14,
+       0.21
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He also hasn't forgotten you."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "text": [
+       {
+        "if": {},
+        "text": "Ah. The €18,000 negotiator."
+       }
+      ],
+      "who": "marc",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€60,000"
+       ],
+       "sub": "a year"
+      },
+      "sfx": "hit",
+      "secs": 3.36875,
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Well? Is it good?"
+       }
+      ],
+      "who": "christian",
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€60,000"
+       ],
+       "sub": "a year"
+      },
+      "sfx": "hit",
+      "secs": 3.36875,
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Well? Is it good?"
+       }
+      ],
+      "who": "christian",
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian signs.",
+         "fx": [
+          [
+           "pen",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months later, the tool's predictions are barely better than \"customers who booked last year will book again\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's not an argument. Next."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian dismisses it: \"That's not an argument.\""
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You may even be right about the tool, but your reason was the man, not the product."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's barely better than \"booked last year\". Not worth €60k."
+        }
+       ],
+       "who": "karim"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Karim runs the test."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The tool is barely better than a simple rule you already have."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian declines, and asks why nobody tested the last one this way."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pressure",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "ines",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday, 9:00",
+     "say": {
+      "who": "christian",
+      "text": "Last month: worst open rate in two years. I shouted at the team. This month: back up. Pressure works."
+     },
+     "props": [
+      "chart_up"
+     ]
+    },
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "say": {
+      "who": "christian",
+      "text": "So: a pressure meeting every Monday. Starting next week."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Inès looks at the floor. You look at the chart: last month was unusually bad, and this month is simply back to normal. You've seen this pattern before, every time a month is unusually bad or good."
+    }
+   ],
+   "choice": {
+    "prompt": "Christian looks at you. \"Agreed?\"",
+    "options": [
+     {
+      "text": "\"Agreed. The numbers went up right after, so something worked.\"",
+      "tag": "fell",
+      "set": {
+       "pressure": "agreed"
+      },
+      "stats": {
+       "trust": 1,
+       "team": -2
+      },
+      "note": "Inès heard you.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Every Monday, from now on"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The Monday pressure meetings start. The open rate goes up and down as it always did. The team now dreads Mondays, and Inès stops sharing ideas in them."
+       }
+      ]
+     },
+     {
+      "text": "Keep quiet. Correcting him in front of everyone helps nobody.",
+      "tag": "mixed",
+      "set": {
+       "pressure": "silent"
+      },
+      "stats": {
+       "team": -1
+      },
+      "note": "Silence counts too.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The meetings start. Later, Inès asks you quietly: \"You saw it too, didn't you?\""
+       }
+      ]
+     },
+     {
+      "text": "\"Can we look at past bad months? They may bounce back on their own.\"",
+      "tag": "resisted",
+      "set": {
+       "pressure": "checked"
+      },
+      "stats": {
+       "team": 2,
+       "trust": 0
+      },
+      "note": "Christian will check. He checks everything.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "That afternoon",
+       "say": {
+        "who": "christian",
+        "text": "...Six bad months. Five bounced back on their own. Fine. No Monday meetings."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian checks the history himself, of course. Five of the last six bad months bounced back with no shouting at all. He drops the idea, without thanking you. Inès does."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "regression",
+    "title": "Regression to the mean",
+    "body": "An unusually bad (or good) result is partly bad luck (or good luck). The next result is usually closer to average, whatever you do. If you act after an extreme result, you'll wrongly credit your action for a change that would have happened anyway. This time the trap was Christian's: learning to spot it in others is the next step.",
+    "research": "Daniel Kahneman described flight instructors in the Israeli Air Force who believed that praise made cadets worse and criticism made them better. In fact, cadets were praised after unusually good landings and criticised after unusually bad ones; the next landing simply tended to be closer to average either way.",
+    "better": "Before crediting an action, ask: \"What usually happens after a month this extreme, with no action at all?\" Compare with the past, or with a group that didn't get the action."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "(quietly, after) I know last month was bad. I'm really trying."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Christian's right, you need to step up.\"",
+       "answer": "...Okay.",
+       "face": "sad",
+       "stats": {
+        "trust": 0
+       }
+      },
+      {
+       "text": "\"Last month was unusually bad. This month looks normal. That's not on you.\"",
+       "answer": "Thank you. Really.",
+       "face": "happy"
+      },
+      {
+       "text": "\"Don't worry about it.\"",
+       "answer": "Easy to say.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 9:00",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.38,
+       0.6
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "smug",
+        "x": 0.3,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Last month: worst open rate in two years. I shouted at the team. This month: back up. Pressure works."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.31,
+       0.38
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Inès looks at the floor."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So: a pressure meeting every Monday. Starting next week."
+       }
+      ],
+      "who": "christian",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Open rate",
+       "lines": [
+        "Usual|21",
+        "Last month|17",
+        "This month|21"
+       ],
+       "max": 26
+      },
+      "secs": 5.7125
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You look at the chart: last month was unusually bad, and this month is simply back to normal."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've seen this pattern before, every time a month is unusually bad or good."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Every Monday, from now on",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The Monday pressure meetings start."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The open rate goes up and down as it always did."
+        }
+       ],
+       "pan": [
+        0.79,
+        0.57
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The team now dreads Mondays, and Inès stops sharing ideas in them."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The meetings start."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, Inès asks you quietly: \"You saw it too, didn't you?\""
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "That afternoon",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...Six bad months. Five bounced back on their own. Fine. No Monday meetings."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian checks the history himself, of course."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Five of the last six bad months bounced back with no shouting at all."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He drops the idea, without thanking you. Inès does."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The presentation",
+   "text": [
+    {
+     "if": {
+      "slides": "anecdote"
+     },
+     "text": "The directors remember \"the Dupont family\". The budget is doubled, for a campaign whose numbers haven't moved yet. You'll have to explain that next quarter."
+    },
+    {
+     "if": {
+      "slides": "numbers"
+     },
+     "text": "The directors remember the numbers, but not much else. \"Solid but forgettable,\" Christian says."
+    },
+    {
+     "if": {},
+     "text": "The directors remember both the number and the Duponts. They keep the budget and ask for a test before increasing it. Christian takes credit for the structure. Of course."
+    }
+   ]
+  },
+  {
+   "title": "Your forecast",
+   "text": [
+    {
+     "if": {
+      "forecast": "point"
+     },
+     "text": "19.6%. Christian has a printout of your \"22%\" slide on his desk. He mentions it in your review."
+    },
+    {
+     "if": {
+      "forecast": "narrow"
+     },
+     "text": "19.6%, outside your \"90% sure\" range. A director asks, politely, how sure \"90% sure\" really is."
+    },
+    {
+     "if": {},
+     "text": "19.6%, inside your range. The directors ask you to forecast for other teams next quarter."
+    }
+   ]
+  },
+  {
+   "title": "The prediction tool",
+   "text": [
+    {
+     "if": {
+      "pitch": "halo"
+     },
+     "text": "€60,000 a year for predictions you could almost do yourself. Marc sends you a Christmas card."
+    },
+    {
+     "if": {
+      "pitch": "horns"
+     },
+     "text": "No tool. You avoided a weak product, but for the wrong reason, and Christian noticed."
+    },
+    {
+     "if": {},
+     "text": "No tool, and a new habit: every vendor now gets a blind test on your data. Karim calls it \"the AEL test\"."
+    }
+   ]
+  },
+  {
+   "title": "Mondays",
+   "text": [
+    {
+     "if": {
+      "pressure": "agreed"
+     },
+     "text": "Monday pressure meetings, every week. The open rate moves exactly as before."
+    },
+    {
+     "if": {
+      "pressure": "silent"
+     },
+     "text": "Monday pressure meetings, every week. Inès doesn't mention it again, but she noticed you said nothing."
+    },
+    {
+     "if": {},
+     "text": "No Monday meetings. Inès brings you a coffee on Tuesday. Christian doesn't, but he cites \"the history\" in the next meeting."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next episode: your old car finally dies. Yassine knows a dealer. \"Trust me, it's a great deal.\"",
+ "cards": [
+  {
+   "id": 1006,
+   "title": "One story isn't the whole picture",
+   "ev": "Moderate",
+   "idea": "A vivid example moves us more than a statistic about thousands of people. Start from the base rate: how often does this happen overall? Then use the story to illustrate it.",
+   "more": [
+    [
+     "Why it happens",
+     "Stories are concrete, emotional and easy to picture; base rates are abstract. The mind gives more weight to what it can easily imagine."
+    ],
+    [
+     "The evidence",
+     "Borgida and Nisbett (1977) found students' course choices were swayed more by a few personal comments than by average ratings from many students. Related research on \"base rate neglect\" (Kahneman and Tversky) shows people often ignore how common something is when given a vivid description. The size of the effect varies by setting, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "When someone tells a striking example, ask: \"How typical is that?\" When you present, give the number first, then one example. In your own life, a friend's bad experience with a brand is one case, not the base rate."
+    ]
+   ],
+   "keep": "Ask how typical the story is.",
+   "src": "Borgida and Nisbett, 1977; Kahneman and Tversky, 1973",
+   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+  },
+  {
+   "id": 1007,
+   "title": "Your ranges are too narrow",
+   "ev": "Strong",
+   "idea": "When we say we're \"90% sure\", we're right far less often than that. Honest forecasts use wider ranges, based on how much things varied in the past.",
+   "more": [
+    [
+     "Why it happens",
+     "We picture one likely future in detail and underweight all the ways it could differ. Precision also feels competent, and others often reward confident numbers."
+    ],
+    [
+     "The evidence",
+     "In calibration studies since Alpert and Raiffa, \"90% confidence\" ranges typically contain the true answer much less than 90% of the time. Soll and Klayman (2004) found the problem is especially strong when people give ranges directly."
+    ],
+    [
+     "How to use it",
+     "Look at how much the number moved over the last few periods and make your range at least that wide. Then name your most likely value. Ask yourself: \"What would have to happen for the answer to be outside my range?\" If that's easy to imagine, widen it."
+    ]
+   ],
+   "keep": "A wide honest range beats a precise wrong number.",
+   "src": "Alpert and Raiffa, 1982; Soll and Klayman, 2004",
+   "url": "https://doi.org/10.1037/0278-7393.30.2.299"
+  },
+  {
+   "id": 1008,
+   "title": "Charm spills over",
+   "ev": "Strong",
+   "idea": "One strong impression of a person colours everything else we judge about them, and about what they're selling. Judge the product, not the presenter.",
+   "more": [
+    [
+     "Why it happens",
+     "The mind likes consistency: if someone is warm and articulate, it feels natural that their product is good too. Judging each quality separately takes more effort."
+    ],
+    [
+     "The evidence",
+     "Nisbett and Wilson (1977) showed students rated the same lecturer's appearance and accent as more attractive when he behaved warmly, and the students denied any influence. The halo effect has been documented in job interviews, school grading and performance reviews."
+    ],
+    [
+     "How to use it",
+     "Decide how you'll judge something (a test, criteria, numbers) before meeting the person. In interviews, score answers separately, question by question. Watch for the reverse too: disliking someone is not evidence their idea is bad."
+    ]
+   ],
+   "keep": "Separate the messenger from the message.",
+   "src": "Thorndike, 1920; Nisbett and Wilson, 1977",
+   "url": "https://doi.org/10.1037/0022-3514.35.4.250"
+  },
+  {
+   "id": 1009,
+   "title": "Extreme results come back to normal",
+   "ev": "Strong",
+   "idea": "After an unusually bad or good result, the next one is usually closer to average, whatever you do. Don't credit your action for a change that would have happened anyway.",
+   "more": [
+    [
+     "Why it happens",
+     "Any result mixes skill and luck. Extreme results usually contain extra luck, which doesn't repeat. We look for a cause, and the most visible one is whatever we just did."
+    ],
+    [
+     "The evidence",
+     "Regression to the mean is a statistical certainty, described by Francis Galton in the 1880s. Kahneman's story of the flight instructors shows how it fools people into thinking criticism works better than praise."
+    ],
+    [
+     "How to use it",
+     "After an extreme result, wait for more data before acting, or compare with what happened after similar extremes in the past. When someone claims their action fixed a bad month, ask what happened after other bad months."
+    ]
+   ],
+   "keep": "After an extreme result, expect a return to normal.",
+   "src": "Galton, 1886; Kahneman, 2011",
+   "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A friend's new phone broke after a week. Thousands of reviews say the model is reliable. What should weigh more?",
+   "options": [
+    "Your friend's experience",
+    "The thousands of reviews",
+    "They count equally"
+   ],
+   "answer": 1,
+   "why": "One vivid case is one data point. The base rate comes from the many."
+  },
+  {
+   "q": "Your numbers moved between 18% and 24% over two years. Which forecast is best calibrated?",
+   "options": [
+    "Exactly 22%",
+    "21 to 23%, 90% sure",
+    "Around 21%, realistically 19 to 24%"
+   ],
+   "answer": 2,
+   "why": "A range based on past variation, with a most likely value."
+  },
+  {
+   "q": "A charming, eloquent salesperson presents a tool. What's the best way to judge it?",
+   "options": [
+    "Trust your impression of the person",
+    "Test it on your own data with criteria set in advance",
+    "Reject it if you dislike them"
+   ],
+   "answer": 1,
+   "why": "Separating the messenger from the message avoids the halo (and horns) effect."
+  },
+  {
+   "q": "After the worst month in two years, a new rule was introduced, and the next month improved. What's the most likely explanation?",
+   "options": [
+    "The rule worked",
+    "An extreme month was followed by a more normal one",
+    "Both are equally likely"
+   ],
+   "answer": 1,
+   "why": "Regression to the mean. Check what happened after other extreme months."
+  },
+  {
+   "q": "Which question helps most against overconfidence?",
+   "options": [
+    "How sure do I feel?",
+    "What would have to happen for the result to fall outside my range?",
+    "What does my manager expect?"
+   ],
+   "answer": 1,
+   "why": "Imagining how you could be wrong widens ranges to more honest sizes."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "card": "Three months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.56,
+     0.34
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The directors remember \"the Dupont family\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The budget is doubled, for a campaign whose numbers haven't moved yet."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.57,
+     0.35
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You'll have to explain that next quarter."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.57,
+     0.5
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The directors remember the numbers, but not much else."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Solid but forgettable."
+     }
+    ],
+    "who": "christian",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The directors remember both the number and the Duponts."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "They keep the budget and ask for a test before increasing it."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.57,
+     0.35
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Christian takes credit for the structure. Of course."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "19.6%. Christian has a printout of your \"22%\" slide on his desk."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He mentions it in your review."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "19.6%, outside your \"90% sure\" range."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "A director asks, politely, how sure \"90% sure\" really is."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.25,
+     0.47
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "19.6%, inside your range."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The directors ask you to forecast for other teams next quarter."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "€60,000 a year for predictions you could almost do yourself."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "marc",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Marc sends you a Christmas card."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No tool."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You avoided a weak product, but for the wrong reason, and Christian noticed."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No tool, and a new habit: every vendor now gets a blind test on your data."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Karim calls it \"the AEL test\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Monday pressure meetings, every week."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The open rate moves exactly as before."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Monday pressure meetings, every week."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Inès doesn't mention it again, but she noticed you said nothing."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.28,
+     0.5
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No Monday meetings. Inès brings you a coffee on Tuesday.",
+      "fx": [
+       [
+        "cup2",
+        25
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Christian doesn't, but he cites \"the history\" in the next meeting."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.28,
+     0.5
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

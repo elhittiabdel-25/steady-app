@@ -1,0 +1,3825 @@
+{
+ "id": "s6e2",
+ "season": 6,
+ "number": 2,
+ "topic": "Your money",
+ "title": "The spreadsheet",
+ "intro": "Last month you were happy with your salary. Then you saw a number. This episode is about how much of what we feel about money depends not on what we have, but on what the people around us have.",
+ "stats": [
+  {
+   "key": "money",
+   "name": "Your money",
+   "start": 5
+  },
+  {
+   "key": "values",
+   "name": "What matters",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "salaries",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "karim",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 9:40",
+     "say": {
+      "who": "karim",
+      "text": "Did you see the file on the shared drive? HR uploaded the wrong one. It's everyone's salary."
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_salaries"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "HR removed it within an hour, but people saw it. Julien in Paris, same title, hired the same year as you, earns €4,000 a year more. On Friday you were content. Nothing about your own salary has changed since Friday."
+    }
+   ],
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "Honestly I wish I hadn't looked. I'm below the middle. I was fine before."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Same. I feel like an idiot now.\"",
+       "answer": "Right? Like we've been fooled.",
+       "face": "angry",
+       "stats": {
+        "values": -0.5
+       }
+      },
+      {
+       "text": "\"It's useful, though. Now we know what's possible.\"",
+       "answer": "Hm. I hadn't thought of it like that.",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"Let's not talk about it.\"",
+       "answer": "Okay. But it's all anyone's talking about.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you deal with it?",
+    "options": [
+     {
+      "text": "Update your CV tonight, and send it to three recruiters while you're hot.",
+      "tag": "fell",
+      "set": {
+       "salaries": "angry"
+      },
+      "stats": {
+       "values": -1
+      },
+      "note": "Three applications to jobs you didn't really want.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 23:30",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You apply to three jobs at midnight, none of them better, one of them in a city you don't want to live in. Your real question, whether you're fairly paid, hasn't been asked to anyone who could answer it."
+       }
+      ]
+     },
+     {
+      "text": "Note what Julien does differently, check the market, and prepare to ask.",
+      "tag": "resisted",
+      "set": {
+       "salaries": "data"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "A page of facts instead of a night of anger.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "Monday evening",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You find that Julien manages two clients you don't, and that the market range for your role starts just above your salary. The anger turns into a plan, and a number to ask for."
+       }
+      ]
+     },
+     {
+      "text": "Say nothing. It's bad luck you saw it, and it changes nothing for you.",
+      "tag": "mixed",
+      "set": {
+       "salaries": "silent"
+      },
+      "stats": {
+       "values": -1
+      },
+      "note": "You didn't act, and you didn't let go.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "A week later",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't act, but you can't un-see it. Every time Julien's name comes up, you feel a small sting. Your satisfaction dropped without anything changing."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "relative_pay",
+    "title": "We judge our pay by comparison",
+    "body": "How satisfied we are with our pay depends a lot on how it compares with people around us, not only on the amount. Learning you're below others hurts more than learning you're above them helps. The comparison can be useful information, or a source of pure resentment, depending on what you do with it.",
+    "research": "Card, Mas, Moretti and Saez (2012) told a random group of University of California employees about a website listing everyone's salary. Those who then found they earned less than the median in their unit reported lower job satisfaction and were more likely to say they were looking for a new job. Those above the median were not more satisfied.",
+    "better": "When you learn what others earn, turn it into questions you can act on: what's different about their role, what's the market range, what would it take to get there? Then ask the person who decides."
+   },
+   "next": "car",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 9:40",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Did you see the file on the shared drive? HR uploaded the wrong one. It's everyone's salary."
+       }
+      ],
+      "who": "karim"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Shared drive",
+       "lines": [
+        "salaries_2026_FINAL.xlsx",
+        "Julien M. · Paris · €46,000",
+        "You · Montpellier · €42,000",
+        "File removed by HR"
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 8.15,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       },
+       {
+        "who": "hamza",
+        "face": "smug"
+       },
+       {
+        "who": "christian",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "HR removed it within an hour, but people saw it."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Same title, same year",
+       "lines": [
+        "Julien, Paris|€46000",
+        "You, Montpellier|€42000"
+       ],
+       "max": 50000
+      },
+      "secs": 4.99375
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Julien in Paris, same title, hired the same year as you, earns €4,000 a year more."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On Friday you were content. Nothing about your own salary has changed since Friday."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Monday, 23:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You apply to three jobs at midnight, none of them better, one of them in a city you don't want to live in."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your real question, whether you're fairly paid, hasn't been asked to anyone who could answer it."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.54,
+        0.47
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Monday evening",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You find that Julien manages two clients you don't, and that the market range for your role starts just above your salary."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The anger turns into a plan, and a number to ask for."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't act, but you can't un-see it."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Every time Julien's name comes up, you feel a small sting."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your satisfaction dropped without anything changing."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "car",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday · outside Mum's",
+     "say": {
+      "who": "hamza",
+      "text": "Leather seats, the screen, everything. Five-year loan, it's nothing per month. You still driving the old one?"
+     },
+     "props": [
+      "car"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza's new SUV is shining in front of Mum's building. Then your cousin mentions he's getting one too. Your car is eight years old, works perfectly, and you've never once thought about it. Now, parked next to Hamza's, it looks tired."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Come to the dealer with me next week, they've got offers. You deserve it, with your bonus."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Maybe it's time, yeah.\"",
+       "answer": "That's what I'm saying! New year, new car.",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"Mine still does everything I need.\"",
+       "answer": "Pff. You'll see when it breaks.",
+       "face": "smug",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"How much is it in total, not per month?\"",
+       "answer": "...I'd have to check. Why does that matter?",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Bruno at the dealership calls with an offer. What do you do?",
+    "options": [
+     {
+      "text": "Sign. €320 a month is nothing over five years, and yours is getting old.",
+      "tag": "fell",
+      "set": {
+       "car": "bought"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "€19,200 over five years, for the feeling of keeping up.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "Excellent choice, my friend! Sign here."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The new-car smell lasts about three weeks. The €320 a month lasts five years. Hamza barely notices: he's already looking at a bigger screen for his living room."
+       }
+      ]
+     },
+     {
+      "text": "Ask what you'd buy if nobody could see it. Keep yours, and service it.",
+      "tag": "resisted",
+      "set": {
+       "car": "kept"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "€380 for a service. The car is fine.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later",
+       "props": [
+        "car"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nobody would notice a new car if you were alone on a desert island, and you'd still need to get to work. A €380 service and new tyres later, your old car drives like it did before Hamza parked next to it."
+       }
+      ]
+     },
+     {
+      "text": "Just a test drive. Looking has never cost anyone anything.",
+      "tag": "mixed",
+      "set": {
+       "car": "testdrive"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "You didn't sign. You did spend a week wanting it.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.3,
+         "face": "smug",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "Take it home for the weekend, no obligation!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You resist signing, barely. But for a week your own car feels like a punishment. You walked into a comparison you didn't need."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "keeping_up",
+    "title": "What the neighbours buy, we buy",
+    "body": "Visible spending is contagious. When people around us buy cars, renovate their houses or upgrade their phones, we're more likely to do the same, even when nothing about our own needs has changed. Part of what we buy is position, and the position moves as soon as everyone has caught up.",
+    "research": "Kuhn, Kooreman, Soetevent and Kapteyn (2011) studied the Dutch Postcode Lottery, which gives cash and a new BMW to winners in a randomly chosen postcode. Next-door neighbours of winners who hadn't played or won were significantly more likely to buy a car themselves in the following months, and to spend on the outside of their homes, the parts other people see.",
+    "better": "Before a visible purchase, ask: would I want this if nobody could see it? And look at the total cost, not the monthly payment."
+   },
+   "next": "x_doubts",
+   "game": {
+    "type": "sort",
+    "title": "If nobody could see it",
+    "intro": "Your own reasons for the new car. Is it for you, or for the people watching?",
+    "left": "For the others",
+    "right": "For me",
+    "items": [
+     {
+      "text": "My cousin has one",
+      "side": 0
+     },
+     {
+      "text": "My knees hurt in the old one",
+      "side": 1
+     },
+     {
+      "text": "They'd see it at the wedding",
+      "side": 0
+     },
+     {
+      "text": "Hamza's is newer",
+      "side": 0
+     },
+     {
+      "text": "It has to start in the morning",
+      "side": 1
+     },
+     {
+      "text": "Bruno says that it suits me",
+      "side": 0
+     }
+    ],
+    "win": "Two reasons are yours, and your old car already covers one of them.",
+    "lose": "Take the audience away, and only two reasons are left.",
+    "seconds": 20,
+    "stat": "money"
+   },
+   "film": {
+    "bg": "street",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday\noutside Mum's",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.22,
+       0.44
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_street2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Leather seats, the screen, everything. Five-year loan, it's nothing per month. You still driving the old one?"
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza's new SUV is shining in front of Mum's building. Then your cousin mentions he's getting one too."
+       }
+      ],
+      "pan": [
+       0.18,
+       0.25
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your car is eight years old, works perfectly, and you've never once thought about it."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now, parked next to Hamza's, it looks tired."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Excellent choice, my friend! Sign here.",
+         "fx": [
+          [
+           "pen",
+           29
+          ]
+         ]
+        }
+       ],
+       "who": "bruno",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The new-car smell lasts about three weeks."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.46
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The €320 a month lasts five years."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza barely notices: he's already looking at a bigger screen for his living room."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody would notice a new car if you were alone on a desert island, and you'd still need to get to work."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A €380 service and new tyres later, your old car drives like it did before Hamza parked next to it.",
+         "fx": [
+          [
+           "car_door",
+           75
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Take it home for the weekend, no obligation!"
+        }
+       ],
+       "who": "bruno",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "smug",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You resist signing, barely."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.46
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But for a week your own car feels like a punishment."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "smug",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walked into a comparison you didn't need."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_doubts",
+   "echo": true,
+   "needs": {
+    "s5e4/flop": "0"
+   },
+   "because": "You said you'd had doubts \"from the start\".",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday, 12:40",
+     "say": {
+      "who": "lina",
+      "text": "We've started keeping notes in meetings. Who thought what. So that nobody has doubts afterwards."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "She says it lightly. There's a shared document, and your name has its own column. It takes you a moment to understand that the rule was made for you."
+    }
+   ],
+   "choice": {
+    "prompt": "She's looking at your face. What do you say?",
+    "options": [
+     {
+      "text": "\"That's fair. I didn't have any doubts back then.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She laughs, surprised. She shows you the page. Under your name, for today, she's already typed: \"admitted it\"."
+       }
+      ],
+      "note": "Under your name: \"admitted it\"."
+     },
+     {
+      "text": "\"Good idea.\" And fill in your column carefully.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your column is the most precise one on the page. Everyone notices how precise it is."
+       }
+      ],
+      "note": "It's a very precise column."
+     },
+     {
+      "text": "\"I did have doubts. I should have written them down.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"Of course,\" says Lina. She goes back to her salad."
+       }
+      ],
+      "note": "\"Of course,\" said Lina."
+     }
+    ]
+   },
+   "next": "time",
+   "film": {
+    "bg": "office",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Tuesday, 12:40",
+      "secs": 5.2875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You said you'd had doubts \"from the start\".",
+      "pan": [
+       0.54,
+       0.32
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "We've started keeping notes in meetings. Who thought what. So that nobody has doubts afterwards."
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.48,
+       0.55
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She says it lightly."
+       }
+      ],
+      "pan": [
+       0.58,
+       0.51
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "There's a shared document, and your name has its own column."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It takes you a moment to understand that the rule was made for you."
+       }
+      ],
+      "pan": [
+       0.82,
+       0.75
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She laughs, surprised. She shows you the page.",
+         "fx": [
+          [
+           "laugh_f1",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Under your name, for today, she's already typed: \"admitted it\"."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your column is the most precise one on the page."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone notices how precise it is."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Of course,\" says Lina. She goes back to her salad."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "time",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday, 18:00",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your whole weekend went on errands: laundry, a big shop, cleaning, an hour on hold with the internet company. You're exhausted and Monday starts tomorrow. You have about €200 to spare this month. The TV you've wanted is on sale for €199."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) Come for dinner? Oh wait, you said you have to clean. Again."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes, sorry. Next week.\"",
+       "answer": "You always say that.",
+       "face": "sad",
+       "stats": {
+        "values": -0.5
+       },
+       "trust": {
+        "salma": -1
+       }
+      },
+      {
+       "text": "\"You know what, the cleaning can wait. I'm coming.\"",
+       "answer": "Yay! Bring bread.",
+       "face": "happy",
+       "stats": {
+        "values": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      },
+      {
+       "text": "\"I'm so tired, Salma.\"",
+       "answer": "I know. Look after yourself, okay?",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the €200?",
+    "options": [
+     {
+      "text": "The TV. After a weekend like that, you deserve something nice.",
+      "tag": "fell",
+      "set": {
+       "time": "tv"
+      },
+      "stats": {
+       "values": -1
+      },
+      "note": "A bigger screen for the two hours you have left.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Next Sunday"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The picture is gorgeous. You watch it for an hour on Sunday night, after another weekend of chores. You're just as tired; you have a better screen to be tired in front of."
+       }
+      ]
+     },
+     {
+      "text": "A cleaner twice a month, and the free Saturday with Salma.",
+      "tag": "resisted",
+      "set": {
+       "time": "bought"
+      },
+      "stats": {
+       "values": 2,
+       "money": 0
+      },
+      "note": "Six hours back every fortnight.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday afternoon",
+       "say": {
+        "who": "salma",
+        "text": "You look human again!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The next Saturday morning is free. You have coffee with Salma, go for a long walk, and actually rest. It cost about the same as the TV, and it changed the whole weekend."
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "Take freelance work on Saturdays. More money solves most of this.",
+      "tag": "mixed",
+      "set": {
+       "time": "work"
+      },
+      "stats": {
+       "money": 1,
+       "values": -1
+      },
+      "note": "More money, no weekend at all.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 10:00",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The savings grow, which is real. But now the chores move to Sunday and you have no time off at all. You're trading the thing you're shortest of for the thing you have enough of."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "buying_time",
+    "title": "Buying time can beat buying things",
+    "body": "We rarely think of money as a way to buy time, but paying to avoid chores you dislike frees hours for rest, people and things you enjoy. Research suggests this makes people happier than spending the same money on objects, and that few people do it even when they could.",
+    "research": "Whillans, Dunn, Smeets, Bekkers and Norton (2017) surveyed over 6,000 adults in the US, Canada, Denmark and the Netherlands: those who spent money on time-saving services reported greater life satisfaction, across income levels. In a field experiment, 60 working adults spent $40 on a time-saving purchase one weekend and $40 on a material purchase another weekend, and reported more positive feelings after buying time.",
+    "better": "Look at the chores you dread most, and price them. If you can afford it, buy back a few hours, then protect them for what matters."
+   },
+   "next": "x_moved",
+   "film": {
+    "bg": "home",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Sunday, 18:00",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.42,
+       0.64
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.44,
+       0.51
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your whole weekend went on errands: laundry, a big shop, cleaning, an hour on hold with the internet company."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You're exhausted and Monday starts tomorrow."
+       }
+      ],
+      "pan": [
+       0.32,
+       0.54
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have about €200 to spare this month."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The TV you've wanted is on sale for €199."
+       }
+      ],
+      "pan": [
+       0.17,
+       0.24
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "card": "Next Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The picture is gorgeous."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You watch it for an hour on Sunday night, after another weekend of chores."
+        }
+       ],
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're just as tired; you have a better screen to be tired in front of."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "card": "Saturday afternoon",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You look human again!"
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next Saturday morning is free."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You have coffee with Salma, go for a long walk, and actually rest."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It cost about the same as the TV, and it changed the whole weekend."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Saturday, 10:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The savings grow, which is real."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But now the chores move to Sunday and you have no time off at all."
+        }
+       ],
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're trading the thing you're shortest of for the thing you have enough of."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_moved",
+   "echo": true,
+   "needs": {
+    "trust:christian": "<=-2"
+   },
+   "because": "Christian doesn't rely on you any more.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 15:55",
+     "say": {
+      "who": "christian",
+      "text": "I'll do your review by email this year. It's simpler."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Everybody else had half an hour with him, with the door closed. You'd prepared a number, and three reasons. He's already putting on his coat, and the lift is on its way."
+    }
+   ],
+   "choice": {
+    "prompt": "You have until the lift comes.",
+    "options": [
+     {
+      "text": "\"I'd like ten minutes. I know this hasn't been a good year.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He looks at the lift, and takes off one sleeve. You get twelve minutes. You don't get the raise. You get a list, in his handwriting, of the four things that would change his mind."
+       }
+      ],
+      "note": "A list, in his handwriting.",
+      "trust": {
+       "christian": 3
+      }
+     },
+     {
+      "text": "Put your number and your reasons in the email.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He answers in one line: \"Noted. We'll see next year.\" At least it's written down somewhere."
+       }
+      ],
+      "note": "\"Noted.\""
+     },
+     {
+      "text": "Let him go, and update your CV this evening.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two companies answer. One of them asks for a reference from your current manager."
+       }
+      ],
+      "note": "They'd like a reference.",
+      "trust": {
+       "christian": -1
+      }
+     }
+    ]
+   },
+   "next": "ask",
+   "film": {
+    "bg": "office",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Thursday, 15:55",
+      "secs": 5.0375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "Christian doesn't rely on you any more.",
+      "pan": [
+       0.54,
+       0.32
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'll do your review by email this year. It's simpler."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.48,
+       0.55
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everybody else had half an hour with him, with the door closed."
+       }
+      ],
+      "pan": [
+       0.58,
+       0.51
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd prepared a number, and three reasons."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's already putting on his coat, and the lift is on its way.",
+        "fx": [
+         [
+          "lift",
+          38
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.82,
+       0.75
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He looks at the lift, and takes off one sleeve. You get twelve minutes.",
+         "fx": [
+          [
+           "cloth",
+           26
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't get the raise."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You get a list, in his handwriting, of the four things that would change his mind."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He answers in one line: \"Noted. We'll see next year.\""
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "At least it's written down somewhere."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two companies answer."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "One of them asks for a reference from your current manager."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ask",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 16:00 · your review",
+     "say": {
+      "who": "christian",
+      "text": "Good year. Anything you want to discuss before we finish?"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "salaries": "data"
+     },
+     "text": "Your page of facts is in your folder: what you've delivered, the market range, the two clients you'd like to take on. Your heart is pounding. You're sure he'll say no, and maybe think less of you for asking."
+    },
+    {
+     "if": {},
+     "text": "You haven't prepared much, but the number from the spreadsheet is burning in your head. Your heart is pounding. You're sure he'll say no, and maybe think less of you for asking."
+    }
+   ],
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "You look like you have something on your mind."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, no, all good.\"",
+       "answer": "Okay. Then we're done.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Yes. I'd like to talk about my salary.\"",
+       "answer": "Go on.",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"It's nothing, just tired.\"",
+       "answer": "Get some rest this weekend.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Do you ask?",
+    "options": [
+     {
+      "text": "Say nothing. If you deserved it, he would have offered by now.",
+      "tag": "fell",
+      "set": {
+       "ask": "silent"
+      },
+      "stats": {
+       "money": -1,
+       "values": -1
+      },
+      "note": "He didn't offer. He hadn't thought about it.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Friday"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nothing changes. Months later, you learn Karim asked and got a raise. Christian simply hadn't thought about your salary; he wasn't refusing anything."
+       }
+      ]
+     },
+     {
+      "text": "\"Based on my results and the market, I'd like €3,500 more.\"",
+      "tag": "resisted",
+      "set": {
+       "ask": "asked"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "He said \"let me see what I can do\". You got €3,000.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "That's well prepared. Let me see what I can do, I'll come back to you next week."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He doesn't laugh, doesn't frown. He asks two questions, and a week later he offers €3,000 more and the two clients. The conversation you'd dreaded for a month lasted nine minutes."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "\"People talk about salaries a lot these days...\" Let him pick it up.",
+      "tag": "mixed",
+      "set": {
+       "ask": "hinted"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "He nodded. Nothing happened.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Yes, that file was unfortunate. Anything else?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He understands it as a comment about the leak, not a request. A hint lets you feel you tried, without giving him anything to say yes to."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "asking",
+    "title": "People say yes more often than we think",
+    "body": "Before asking for something, we imagine the refusal, the awkwardness, the judgement. We underestimate how hard it is for others to say no, and how often they simply haven't thought about our situation. As a result, many reasonable requests are never made.",
+    "research": "Flynn and Lake (2008) asked participants to request favours from strangers, like filling out a questionnaire. Participants predicted they'd need to ask about twice as many people as they actually did: others agreed far more often than expected. Later studies by Bohns and colleagues found the same underestimation across many kinds of requests.",
+    "better": "If a request is reasonable, make it clearly, with reasons and a specific number or action. A clear question is easier to say yes to than a hint, and a \"no\" usually costs much less than you fear."
+   },
+   "next": null,
+   "needs": {
+    "trust:christian": ">=-1"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Thursday, 16:00\nyour review",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.27,
+       0.49
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Good year. Anything you want to discuss before we finish?"
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your page of facts is in your folder: what you've delivered, the market range, the two clients you'd like to take on."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "salaries": "data"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart is pounding."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "salaries": "data"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're sure he'll say no, and maybe think less of you for asking."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "salaries": "data"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You haven't prepared much, but the number from the spreadsheet is burning in your head."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "salaries": "data"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart is pounding."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "salaries": "data"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're sure he'll say no, and maybe think less of you for asking."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "salaries": "data"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nothing changes. Months later, you learn Karim asked and got a raise."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian simply hadn't thought about your salary; he wasn't refusing anything."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's well prepared. Let me see what I can do, I'll come back to you next week."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He doesn't laugh, doesn't frown."
+        }
+       ],
+       "pan": [
+        0.23,
+        0.3
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He asks two questions, and a week later he offers €3,000 more and the two clients."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The conversation you'd dreaded for a month lasted nine minutes."
+        }
+       ],
+       "pan": [
+        0.18,
+        0.25
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yes, that file was unfortunate. Anything else?"
+        }
+       ],
+       "who": "christian",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He understands it as a comment about the leak, not a request."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A hint lets you feel you tried, without giving him anything to say yes to."
+        }
+       ],
+       "pan": [
+        0.52,
+        0.45
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The spreadsheet",
+   "text": [
+    {
+     "if": {
+      "salaries": "data",
+      "ask": "asked"
+     },
+     "text": "You turned a painful comparison into a plan and a clear request, and got a raise."
+    },
+    {
+     "if": {
+      "ask": "asked"
+     },
+     "text": "You asked, even without much preparation. It worked better than you feared."
+    },
+    {
+     "if": {},
+     "text": "The number from the spreadsheet still stings, and nobody who could change it knows."
+    }
+   ]
+  },
+  {
+   "title": "Hamza's car",
+   "text": [
+    {
+     "if": {
+      "car": "kept"
+     },
+     "text": "Your old car, freshly serviced, and €19,200 you didn't spend on keeping up."
+    },
+    {
+     "if": {
+      "car": "bought"
+     },
+     "text": "A new car, five years of payments, and a feeling that lasted three weeks."
+    },
+    {
+     "if": {},
+     "text": "No new car, but a week of wanting one."
+    }
+   ]
+  },
+  {
+   "title": "Your weekends",
+   "text": [
+    {
+     "if": {
+      "time": "bought"
+     },
+     "text": "You bought back your Saturdays, and spent them with people."
+    },
+    {
+     "if": {
+      "time": "tv"
+     },
+     "text": "A beautiful TV, and the same exhausted Sundays."
+    },
+    {
+     "if": {},
+     "text": "More savings, and no weekend at all."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Salma loses her job, a quick loan app promises €1,000 in ten minutes, and you find out what worrying about money does to the rest of your brain.",
+ "cards": [
+  {
+   "id": 1106,
+   "title": "Turn comparison into a question",
+   "ev": "Strong",
+   "idea": "Learning you earn less than peers lowers satisfaction, even if nothing changed. Use it as information, then ask.",
+   "more": [
+    [
+     "Why it happens",
+     "We judge pay by reference points, and falling below a reference hurts more than rising above one helps."
+    ],
+    [
+     "The evidence",
+     "Card, Mas, Moretti and Saez (2012): University of California staff who learned they were below their unit's median reported lower job satisfaction and more job search; those above weren't more satisfied."
+    ],
+    [
+     "How to use it",
+     "Ask what's different about the other role, check market ranges, and bring a clear request to the person who decides."
+    ]
+   ],
+   "keep": "A comparison is data, not a verdict.",
+   "src": "Card, Mas, Moretti and Saez, 2012",
+   "url": "https://doi.org/10.1257/aer.102.6.2981"
+  },
+  {
+   "id": 1107,
+   "title": "Would you buy it if nobody could see?",
+   "ev": "Strong",
+   "idea": "When neighbours buy visible things, we tend to follow. Check whether the need is yours or theirs.",
+   "more": [
+    [
+     "Why it happens",
+     "Visible goods signal position, and the reference point moves as soon as the people around us upgrade."
+    ],
+    [
+     "The evidence",
+     "Kuhn et al. (2011): neighbours of Dutch Postcode Lottery winners were more likely to buy cars and spend on their homes' exteriors in the following months."
+    ],
+    [
+     "How to use it",
+     "Before a visible purchase: would I want it alone on an island? And always look at the total, not the monthly payment."
+    ]
+   ],
+   "keep": "Keeping up has no finish line.",
+   "src": "Kuhn, Kooreman, Soetevent and Kapteyn, 2011",
+   "url": "https://doi.org/10.1257/aer.101.5.2226"
+  },
+  {
+   "id": 1108,
+   "title": "Buy back your time",
+   "ev": "Moderate",
+   "idea": "Spending on time-saving services is linked to greater life satisfaction, and felt better than a material purchase in an experiment.",
+   "more": [
+    [
+     "Why it happens",
+     "Time pressure drains wellbeing. Buying out of disliked chores frees hours for rest and people."
+    ],
+    [
+     "The evidence",
+     "Whillans et al. (2017): across 6,000+ adults in four countries, buying time predicted greater life satisfaction; in a field experiment, $40 of time-saving felt better than $40 of things."
+    ],
+    [
+     "How to use it",
+     "Price the chores you dread most. If you can afford it, buy back a few hours, and protect them."
+    ]
+   ],
+   "keep": "Time is something money can buy.",
+   "src": "Whillans et al., 2017",
+   "url": "https://doi.org/10.1073/pnas.1706541114"
+  },
+  {
+   "id": 1109,
+   "title": "Ask clearly; yes is likelier than you think",
+   "ev": "Strong",
+   "idea": "We underestimate how often people say yes to direct requests. A clear question beats a hint.",
+   "more": [
+    [
+     "Why it happens",
+     "We focus on the cost of a refusal and forget how awkward it is for others to say no."
+    ],
+    [
+     "The evidence",
+     "Flynn and Lake (2008): people predicted they'd need to ask about twice as many strangers for help as they actually did. Bohns and colleagues replicated this underestimation across many requests."
+    ],
+    [
+     "How to use it",
+     "State the request, the reasons and a specific number. Hints feel safer but give the other person nothing to agree to."
+    ]
+   ],
+   "keep": "A hint isn't a question.",
+   "src": "Flynn and Lake, 2008",
+   "url": "https://doi.org/10.1037/0022-3514.95.1.128"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "University of California staff learned their colleagues' salaries. Who was affected?",
+   "options": [
+    "Everyone became happier",
+    "Those below the median became less satisfied; those above didn't become more satisfied",
+    "Nobody"
+   ],
+   "answer": 1,
+   "why": "The effect was asymmetric (Card et al., 2012)."
+  },
+  {
+   "q": "What happened to neighbours of Dutch Postcode Lottery winners?",
+   "options": [
+    "They moved away",
+    "They became more likely to buy cars themselves",
+    "Nothing measurable"
+   ],
+   "answer": 1,
+   "why": "Visible consumption spread to neighbours who didn't win (Kuhn et al., 2011)."
+  },
+  {
+   "q": "A dealer quotes \"only €320 a month\". What should you check first?",
+   "options": [
+    "The colour options",
+    "The total cost over the whole loan",
+    "What your brother pays"
+   ],
+   "answer": 1,
+   "why": "Monthly payments hide the total; €320 over five years is €19,200."
+  },
+  {
+   "q": "In Whillans' experiment, which $40 purchase made people feel better?",
+   "options": [
+    "A material purchase",
+    "A time-saving purchase",
+    "Neither"
+   ],
+   "answer": 1,
+   "why": "People reported more positive feelings after buying time."
+  },
+  {
+   "q": "When asking strangers for a favour, people usually...",
+   "options": [
+    "Overestimate how many will agree",
+    "Underestimate how many will agree",
+    "Predict accurately"
+   ],
+   "answer": 1,
+   "why": "Flynn and Lake (2008): they expected to need about twice as many asks."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "A few months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.18,
+     0.4
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You turned a painful comparison into a plan and a clear request, and got a raise."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "salaries": "data",
+       "ask": "asked"
+      },
+      {
+       "ask": "asked"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You asked, even without much preparation."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "salaries": "data",
+       "ask": "asked"
+      },
+      {
+       "ask": "asked"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It worked better than you feared."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "salaries": "data",
+       "ask": "asked"
+      },
+      {
+       "ask": "asked"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.18,
+     0.4
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The number from the spreadsheet still stings, and nobody who could change it knows."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "salaries": "data",
+       "ask": "asked"
+      },
+      {
+       "ask": "asked"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your old car, freshly serviced, and €19,200 you didn't spend on keeping up."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "car": "kept"
+      },
+      {
+       "car": "bought"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A new car, five years of payments, and a feeling that lasted three weeks."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "car": "kept"
+      },
+      {
+       "car": "bought"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No new car, but a week of wanting one."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "car": "kept"
+      },
+      {
+       "car": "bought"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You bought back your Saturdays, and spent them with people."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "time": "bought"
+      },
+      {
+       "time": "tv"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A beautiful TV, and the same exhausted Sundays."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "time": "bought"
+      },
+      {
+       "time": "tv"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "More savings, and no weekend at all."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "time": "bought"
+      },
+      {
+       "time": "tv"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.23,
+     0.45
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

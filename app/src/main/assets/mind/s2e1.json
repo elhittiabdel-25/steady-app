@@ -1,0 +1,3634 @@
+{
+ "id": "s2e1",
+ "season": 2,
+ "number": 1,
+ "topic": "Your emotions",
+ "title": "The call",
+ "intro": "Your brother Hamza calls on a Tuesday night, and within a minute you're both shouting. This season is about what emotions do to your choices, and what you can do with them. Expect a timed choice in the first scene: anger doesn't wait for you to think.",
+ "stats": [
+  {
+   "key": "hamza",
+   "name": "You and Hamza",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "call",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "surprised",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 22:40 · your flat in Montpellier",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.5,
+       "face": "angry",
+       "look": 0
+      }
+     ],
+     "caption": "Hamza, on speaker",
+     "say": {
+      "who": "hamza",
+      "text": "Mum told me everything. You decide things for her and you're never even there! Who do you think you are?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "bank": "compared"
+     },
+     "text": "He's talking about Mum's savings. You helped her compare the plans this summer and she moved to one without fees. Now Hamza thinks you went over his head. Your face is hot, your heart is pounding, and a sharp answer is already on your tongue."
+    },
+    {
+     "if": {
+      "bank": "signed"
+     },
+     "text": "He's talking about Mum's savings plan, the one with the 1,000 dirham gift. You told her to sign it. Now Hamza has seen the fees, and he's furious. Your face is hot, your heart is pounding, and a sharp answer is already on your tongue."
+    },
+    {
+     "if": {},
+     "text": "He's talking about Mum's savings. Nothing has been decided for months, and Hamza thinks you're blocking it. Your face is hot, your heart is pounding, and a sharp answer is already on your tongue."
+    }
+   ],
+   "choice": {
+    "prompt": "Hamza is waiting. What do you say?",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "You didn't choose. Your anger chose for you."
+    },
+    "options": [
+     {
+      "text": "\"Where were YOU when she needed help? You call twice a year!\"",
+      "tag": "fell",
+      "set": {
+       "call": "fired"
+      },
+      "stats": {
+       "hamza": -2,
+       "calm": -2
+      },
+      "note": "Hamza will remember that line.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Twice a year? Wow. Okay. I'm done."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It lands exactly where you aimed it. Hamza hangs up. For about ten seconds you feel strong, then you feel sick."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     },
+     {
+      "text": "\"Wait. I'm angry right now, and I don't want to say something stupid.\"",
+      "tag": "resisted",
+      "set": {
+       "call": "named"
+      },
+      "stats": {
+       "hamza": 1,
+       "calm": 2
+      },
+      "note": "Hamza went quiet for a second.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "...Yeah. I am angry. I'm worried about her, that's all."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Saying it out loud takes the edge off, for both of you. Hamza is still upset, but now he's telling you why: he's worried about Mum, and he feels left out."
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "End the call without a word. Nothing good can come out of this now.",
+      "tag": "mixed",
+      "set": {
+       "call": "hungup"
+      },
+      "stats": {
+       "hamza": -1,
+       "calm": -1
+      },
+      "note": "The silence is loud.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoided saying something cruel. But Hamza is left with a dead line, and you're left with all the anger, unspoken and still boiling."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "labeling",
+    "title": "Name it to tame it",
+    "body": "Putting a feeling into words, even just \"I'm angry\", lowers its intensity. Naming the emotion moves you from being inside it to looking at it, which gives the thinking part of your brain a moment to catch up.",
+    "research": "In a brain imaging study, Lieberman and colleagues (2007) showed people angry or frightened faces. Choosing a word for the emotion (\"angry\") reduced activity in the amygdala, the brain's alarm, more than choosing a name for the person. Kircanski and colleagues (2012) found that people afraid of spiders who described their fear out loud were less physically aroused near a spider a week later.",
+    "better": "When you feel the heat rising, say what you feel, in a plain word: \"I'm angry\", \"I'm hurt\", \"I need a minute\". It isn't weakness. It's the fastest brake you have."
+   },
+   "next": "vent",
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Are you even listening to me?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes. Go on.\"",
+       "answer": "Then answer me!",
+       "face": "angry"
+      },
+      {
+       "text": "\"I'm listening. I'm also getting angry, so give me a second.\"",
+       "answer": "...Okay. A second.",
+       "face": "worried",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"Barely.\"",
+       "answer": "Wow. Great brother.",
+       "face": "angry",
+       "stats": {
+        "hamza": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "Hold it",
+    "intro": "Your heart is at 124. Hamza is still shouting. Breathe before you answer.",
+    "rounds": 4,
+    "win": "Your voice will come out lower than you'd feared.",
+    "lose": "Still racing. Whatever you say now will come out sharp.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Tuesday, 22:40\nyour flat in Montpellier",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.8,
+       0.58
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ],
+       [
+        "ring",
+        1.1
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.8,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum told me everything."
+       }
+      ],
+      "who": "hamza",
+      "score": "score_tense"
+     },
+     {
+      "shot": "title",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       },
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "yassine",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You decide things for her, and you're never even there!"
+       }
+      ],
+      "who": "hamza",
+      "tr": "hold",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Who do you think you are?"
+       }
+      ],
+      "who": "hamza",
+      "tr": "hold",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.4
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum's savings. You helped her compare the plans this summer. She moved to one without fees."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now Hamza thinks you went over his head."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your face is hot, your heart is pounding, and a sharp answer is already on your tongue."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's talking about Mum's savings plan, the one with the 1,000 dirham gift."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You told her to sign it. Now Hamza has seen the fees, and he's furious."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your face is hot, your heart is pounding, and a sharp answer is already on your tongue."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's talking about Mum's savings."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nothing has been decided for months, and Hamza thinks you're blocking it."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your face is hot, your heart is pounding, and a sharp answer is already on your tongue."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "bank": "compared"
+        },
+        {
+         "bank": "signed"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.7,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.6,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twice a year? Wow."
+        }
+       ],
+       "who": "hamza"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. I'm done."
+        }
+       ],
+       "who": "hamza",
+       "tr": "hold",
+       "sfx": "hit"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It lands exactly where you aimed it. Hamza hangs up.",
+         "fx": [
+          [
+           "hangup",
+           43
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For about ten seconds you feel strong, then you feel sick."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...Yeah. I am angry. I'm worried about her, that's all."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Saying it out loud takes the edge off, for both of you."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza is still upset, but now he's telling you why: he's worried about Mum, and he feels left out."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.4,
+       "score": "",
+       "sfx": "hit"
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "secs": 2.0,
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoided saying something cruel."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But Hamza is left with a dead line, and you're left with all the anger, unspoken and still boiling."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vent",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "angry",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday, 12:30 · lunch with Yassine",
+     "say": {
+      "who": "yassine",
+      "text": "Bro, you need to let it out. Come to boxing tonight, imagine his face on the bag!"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "call": "fired"
+     },
+     "text": "You've told Yassine about the call. You're still angry, a day later. Yassine swears by it: \"Hit something, get it out of your system.\" You've heard that everywhere, and it sounds right."
+    },
+    {
+     "if": {},
+     "text": "You've told Yassine about the call. It went better than it could have, but it still stings. Yassine swears by it: \"Hit something, get it out of your system.\" You've heard that everywhere, and it sounds right."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the anger?",
+    "options": [
+     {
+      "text": "Go boxing and picture Hamza on the bag, until it's all out.",
+      "tag": "fell",
+      "set": {
+       "vent": "bag"
+      },
+      "stats": {
+       "calm": -1,
+       "hamza": -1
+      },
+      "note": "You came home angrier than you left.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday, 21:00 · after boxing"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "An hour of hitting \"Hamza\". You're exhausted, but on the way home you find yourself rehearsing new arguments. The anger didn't leave. It practised."
+       }
+      ]
+     },
+     {
+      "text": "Go boxing for the workout, and think about technique, not about him.",
+      "tag": "resisted",
+      "set": {
+       "vent": "exercise"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "Tired legs, quieter head.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday, 21:00 · after boxing"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You focus on footwork and breathing. Your body burns off the stress, and for an hour you don't think about Hamza at all. You come home tired and calm."
+       }
+      ]
+     },
+     {
+      "text": "Tell the whole story to three friends. Talking about it always helps.",
+      "tag": "mixed",
+      "set": {
+       "vent": "chat"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Three friends agree Hamza is wrong. You feel worse.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday, 23:30",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Everyone takes your side, which feels good for a minute. But each retelling makes the story sharper and Hamza worse. At midnight you're more wound up than at lunch."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "venting",
+    "title": "Venting feeds the fire",
+    "body": "The idea that anger builds up like steam and has to be \"let out\" is popular, but it's wrong. Rehearsing anger, by hitting something while thinking of the person or retelling the story again and again, keeps it alive and makes the next outburst more likely.",
+    "research": "Bushman (2002) made students angry, then had some hit a punching bag while thinking about the person who'd insulted them, some hit it while thinking about fitness, and some sit quietly. The ones who vented at the \"person\" were the angriest and the most aggressive afterwards. Sitting quietly did best. Exercise for its own sake doesn't have this problem; it's thinking about the person while you hit that does.",
+    "better": "Calm the body without feeding the story: exercise focused on itself, a walk, slow breathing, or simply waiting. Talk it through once to understand it, not ten times to relive it."
+   },
+   "next": "night",
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "So what did he actually say that hurt so much?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Everything. He's impossible.\"",
+       "answer": "Ha. Brothers.",
+       "face": "smug"
+      },
+      {
+       "text": "\"That I'm never there for Mum. Which isn't true. Mostly.\"",
+       "answer": "Mostly. Okay. That's the bit that stings, huh.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "yassine": 1
+       }
+      },
+      {
+       "text": "\"I don't want to talk about it.\"",
+       "answer": "Fair enough. Boxing then?",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Wednesday, 12:30\nlunch with Yassine",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.52,
+       0.3
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Bro, you need to let it out. Come to boxing tonight, imagine his face on the bag!"
+       }
+      ],
+      "who": "yassine",
+      "pan": [
+       0.5,
+       0.43
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've told Yassine about the call. You're still angry, a day later."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.56,
+       0.49
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine swears by it: \"Hit something, get it out of your system.\""
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've heard that everywhere, and it sounds right."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've told Yassine about the call."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.77,
+       0.7
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It went better than it could have, but it still stings."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine swears by it: \"Hit something, get it out of your system.\""
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've heard that everywhere, and it sounds right."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "card": "Wednesday, 21:00\nafter boxing",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "An hour of hitting \"Hamza\".",
+         "fx": [
+          [
+           "punch",
+           11
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You're exhausted, but on the way home you find yourself rehearsing new arguments."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The anger didn't leave. It practised."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "card": "Wednesday, 21:00\nafter boxing",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You focus on footwork and breathing.",
+         "fx": [
+          [
+           "punch",
+           13
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your body burns off the stress, and for an hour you don't think about Hamza at all."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You come home tired and calm."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Wednesday, 23:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone takes your side, which feels good for a minute."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But each retelling makes the story sharper and Hamza worse."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At midnight you're more wound up than at lunch."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "night",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Thursday, 02:10 · still awake"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've replayed the call forty times. Every replay, Hamza says it a little worse and you answer a little better. Your mind keeps asking: why does he always do this? Why do I always end up the bad guy?"
+    }
+   ],
+   "choice": {
+    "prompt": "How do you think about it?",
+    "options": [
+     {
+      "text": "Go through it once more. If you understand why he said it, it'll stop.",
+      "tag": "fell",
+      "set": {
+       "night": "ruminate"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "03:40. No answers, no sleep.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "03:40"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You dig and dig. Every \"why\" brings back the hot feeling, and the answers go round in circles. At 03:40 you're exhausted and no wiser."
+       }
+      ]
+     },
+     {
+      "text": "Ask why Samir is so upset, as if you were advising a friend.",
+      "tag": "resisted",
+      "set": {
+       "night": "distanced"
+      },
+      "stats": {
+       "calm": 2,
+       "hamza": 1
+      },
+      "note": "You saw it from the outside, and fell asleep.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels odd at first. But from the outside, the story changes: two brothers who both love their mum, both feeling unappreciated. The anger turns into something closer to sadness. You sleep."
+       }
+      ]
+     },
+     {
+      "text": "Put on videos until you fall asleep. Tomorrow it'll feel smaller.",
+      "tag": "mixed",
+      "set": {
+       "night": "avoid"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "It came back at breakfast.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It works for tonight, mostly. But the thought you pushed away is waiting for you at breakfast, exactly as sharp as before."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "distance",
+    "title": "Step back to see clearly",
+    "body": "Going over a painful event from the inside (\"why did he do this to me?\") tends to relive it rather than understand it. Looking at it from a distance, like a fly on the wall, or talking to yourself with your own name, lets you think about it without being flooded.",
+    "research": "Kross, Ayduk and Mischel (2005) asked people to think about a painful memory either from their own eyes or from a distance. The distanced group were less upset and made more sense of what happened. Kross and colleagues (2014) found that using your own name or \"you\" in your head, instead of \"I\", reduced anxiety before a stressful speech and helped people think more clearly.",
+    "better": "When you're stuck replaying something, switch to your name: \"Why is Samir feeling this?\" or ask what you'd tell a friend in the same situation. Then decide one next step, and let the rest wait until morning."
+   },
+   "next": "callback",
+   "talk": [
+    {
+     "who": "you",
+     "line": [
+      {
+       "if": {},
+       "text": "(the voice in your head) He started it. You should text him right now and tell him exactly what you think."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes. He deserves it.\"",
+       "answer": "(Your thumb hovers over his name.)",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"Not at 2 a.m. Not like this.\"",
+       "answer": "(The voice goes a little quieter.)",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"I'll think about it tomorrow.\"",
+       "answer": "(Tomorrow sounds far away.)"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Thursday, 02:10",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've replayed the call forty times."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.1,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.0
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.1,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Every replay, Hamza says it a little worse and you answer a little better."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Why does he always do this?"
+       }
+      ],
+      "who": "you",
+      "thought": true
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Why do I always end up the bad guy?"
+       }
+      ],
+      "who": "you",
+      "score": "",
+      "thought": true
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "03:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You dig and dig."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Every \"why\" brings back the hot feeling, and the answers go round in circles."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At 03:40 you're exhausted and no wiser."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels odd at first."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But from the outside, the story changes: two brothers who both love their mum, both feeling unappreciated."
+        }
+       ],
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The anger turns into something closer to sadness. You sleep."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It works for tonight, mostly."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the thought you pushed away is waiting for you at breakfast, exactly as sharp as before."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "callback",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "hamza",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday · video call",
+     "say": {
+      "who": "hamza",
+      "text": "So. Mum says we should talk."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "call": "fired"
+     },
+     "text": "Mum insisted. Hamza looks as tired as you feel. You're still angry about \"twice a year\"; he's surely still angry about it too."
+    },
+    {
+     "if": {},
+     "text": "Mum insisted. Hamza looks tired. You haven't spoken since you hung up on him."
+    },
+    {
+     "if": {},
+     "text": "Mum insisted. Hamza looks tired but softer than on Tuesday. There's still a knot in your stomach."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you handle your feelings in this call?",
+    "options": [
+     {
+      "text": "Keep a straight face and say it's fine. Mum deserves a calm evening.",
+      "tag": "fell",
+      "set": {
+       "callback": "suppressed"
+      },
+      "stats": {
+       "hamza": -1,
+       "calm": -1
+      },
+      "note": "Hamza said you seemed cold.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "You're saying it's fine, but you look like a wall."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You hold it together. But hiding it takes all your attention, your answers come out flat, and Hamza feels you're shutting him out. The call ends politely and nothing is solved."
+       }
+      ]
+     },
+     {
+      "text": "Before he speaks, remind yourself he's scared for Mum, and start there.",
+      "tag": "resisted",
+      "set": {
+       "callback": "reframed"
+      },
+      "stats": {
+       "hamza": 2,
+       "calm": 1
+      },
+      "note": "Hamza: \"I'll call Mum more. And you'll tell me before deciding.\"",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Okay. Deal. I'll call her more. And you tell me before deciding."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Seeing his fear behind the anger changes how you feel, not just how you look. You don't have to hide anything, because there's less to hide. You agree on a simple rule: talk to each other before deciding anything for Mum."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Tell him everything you've felt since Tuesday. Honesty clears the air.",
+      "tag": "mixed",
+      "set": {
+       "callback": "dumped"
+      },
+      "stats": {
+       "hamza": 0,
+       "calm": -1
+      },
+      "note": "Honest, but it turned into round two.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "And now I'm the bad guy again?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's honest, and some of it needed saying. But all at once and still hot, it sounds like an attack. Hamza defends himself, and you're back in Tuesday's argument."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reappraisal",
+    "title": "Rethink it, don't hide it",
+    "body": "There are two common ways to manage a strong feeling. Suppression hides it: you keep a straight face while it rages inside. Reappraisal changes how you interpret the situation, so the feeling itself changes. Reappraisal works far better, for you and for the people you're talking to.",
+    "research": "Gross and John (2003) found that people who usually reappraise feel more positive emotion, have closer relationships and better well-being; people who usually suppress show the opposite. In a study by Butler and colleagues (2003), pairs of women discussed an upsetting film. When one was secretly told to hide her feelings, her partner's blood pressure rose and she found her less likable.",
+    "better": "Before a hard conversation, ask: \"What else could explain how they're acting?\" Look for the fear or hurt behind the anger. Say what you feel, calmly, once it has cooled enough to say it kindly."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Mum made me call. Just so you know."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Same. Let's get it over with.\"",
+       "answer": "Great start.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"I'm glad she did, actually.\"",
+       "answer": "...Yeah. Me too, kind of.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"So you didn't want to?\"",
+       "answer": "Did you?",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "home",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday\nvideo call",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.75,
+       0.53
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So. Mum says we should talk."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.82,
+       0.75
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum insisted. Hamza looks as tired as you feel."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {},
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.7,
+       0.63
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're still angry about \"twice a year\"; he's surely still angry about it too."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {},
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum insisted. Hamza looks tired."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {},
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.48,
+       0.55
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You haven't spoken since you hung up on him."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {},
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum insisted. Hamza looks tired but softer than on Tuesday."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {},
+        {}
+       ],
+       "is": 2
+      },
+      "pan": [
+       0.61,
+       0.54
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "There's still a knot in your stomach."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "call": "fired"
+        },
+        {},
+        {}
+       ],
+       "is": 2
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're saying it's fine, but you look like a wall."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You hold it together."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But hiding it takes all your attention, your answers come out flat, and Hamza feels you're shutting him out."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The call ends politely and nothing is solved."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. Deal. I'll call her more. And you tell me before deciding."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Seeing his fear behind the anger changes how you feel, not just how you look."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't have to hide anything, because there's less to hide."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You agree on a simple rule: talk to each other before deciding anything for Mum."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "And now I'm the bad guy again?"
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's honest, and some of it needed saying."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But all at once and still hot, it sounds like an attack."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza defends himself, and you're back in Tuesday's argument."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Tuesday's call",
+   "text": [
+    {
+     "if": {
+      "call": "fired"
+     },
+     "text": "\"Twice a year.\" It was true-ish, and it hurt him more than anything else you've ever said."
+    },
+    {
+     "if": {
+      "call": "hungup"
+     },
+     "text": "You hung up. Nothing cruel was said, but nothing kind either."
+    },
+    {
+     "if": {},
+     "text": "\"I'm angry, and so are you.\" Seven words that turned a fight into a conversation."
+    }
+   ]
+  },
+  {
+   "title": "The anger",
+   "text": [
+    {
+     "if": {
+      "vent": "bag",
+      "night": "ruminate"
+     },
+     "text": "You fed it for days: the bag, the late nights. It's still there."
+    },
+    {
+     "if": {
+      "vent": "exercise",
+      "night": "distanced"
+     },
+     "text": "You burned off the stress and slept on it. By the weekend, it had cooled into something you could use."
+    },
+    {
+     "if": {},
+     "text": "Some days better, some worse. You're learning which habits calm you and which ones keep the fire going."
+    }
+   ]
+  },
+  {
+   "title": "You and Hamza",
+   "text": [
+    {
+     "if": {
+      "callback": "reframed"
+     },
+     "text": "You have a deal: you talk before deciding anything for Mum. He's already called her twice this week."
+    },
+    {
+     "if": {
+      "callback": "suppressed"
+     },
+     "text": "Polite, careful, distant. You're talking, technically."
+    },
+    {
+     "if": {},
+     "text": "Round two ended in a draw. Mum says you're both as stubborn as your father."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a grey Sunday, a lost flat, and a buyer for your old bike. Your mood is about to make decisions it has no business making.",
+ "cards": [
+  {
+   "id": 1022,
+   "title": "Name it to tame it",
+   "ev": "Moderate",
+   "idea": "Putting a feeling into a plain word (\"I'm angry\") lowers its intensity and gives you a moment to think before you act.",
+   "more": [
+    [
+     "Why it happens",
+     "Naming an emotion shifts you from experiencing it to describing it. Language engages the brain's regulation areas, which can calm the alarm response."
+    ],
+    [
+     "The evidence",
+     "Lieberman and colleagues (2007) found that labeling the emotion in a face reduced amygdala activity. Kircanski and colleagues (2012) found spider-fearful people who described their fear were less aroused a week later. The brain findings are smaller and less certain than the behavioural ones, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "In a heated moment, say it out loud or in your head: \"I'm angry\", \"I'm hurt\", \"I need a minute\". In a meeting, \"I'm a bit nervous about this\" can lower the pressure too."
+    ]
+   ],
+   "keep": "Say the feeling in one plain word.",
+   "src": "Lieberman et al., 2007; Kircanski et al., 2012",
+   "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x"
+  },
+  {
+   "id": 1023,
+   "title": "Venting feeds the fire",
+   "ev": "Strong",
+   "idea": "Letting anger out by hitting something or retelling the story keeps it alive. Calm the body and let the story rest.",
+   "more": [
+    [
+     "Why it happens",
+     "Each time you rehearse anger, you strengthen the thoughts and arousal that go with it. The \"steam pressure\" idea of emotions isn't how the brain works."
+    ],
+    [
+     "The evidence",
+     "Bushman (2002) found that hitting a punching bag while thinking about the person who angered you increased anger and aggression compared with doing nothing. A review by Kjærvik and Bushman (2024) of over 150 studies found that arousal-raising venting didn't reduce anger, while calming activities did."
+    ],
+    [
+     "How to use it",
+     "Choose activities that lower arousal (slow breathing, a walk, waiting) or exercise focused on itself. Talk it through to understand, not to relive."
+    ]
+   ],
+   "keep": "Calm the body; don't rehearse the anger.",
+   "src": "Bushman, 2002; Kjærvik and Bushman, 2024",
+   "url": "https://doi.org/10.1177/0146167202289002"
+  },
+  {
+   "id": 1024,
+   "title": "Step back to see clearly",
+   "ev": "Moderate",
+   "idea": "Replaying a painful moment from the inside relives it. Looking at it from a distance, or using your own name, helps you understand it.",
+   "more": [
+    [
+     "Why it happens",
+     "From the inside, your mind replays the details that hurt. From a distance, you see the bigger picture: the context, the other person's view, what comes next."
+    ],
+    [
+     "The evidence",
+     "Kross, Ayduk and Mischel (2005) found a distanced view reduced distress when recalling painful memories. Kross and colleagues (2014) found self-talk using your own name reduced anxiety before a speech."
+    ],
+    [
+     "How to use it",
+     "Ask: \"Why is [your name] feeling this?\" or \"What would I tell a friend?\" Then pick one next step and stop replaying."
+    ]
+   ],
+   "keep": "Talk to yourself like you'd talk to a friend.",
+   "src": "Kross, Ayduk and Mischel, 2005; Kross et al., 2014",
+   "url": "https://doi.org/10.1037/a0035173"
+  },
+  {
+   "id": 1025,
+   "title": "Rethink it, don't hide it",
+   "ev": "Strong",
+   "idea": "Hiding a feeling keeps it inside and makes you seem cold. Reinterpreting the situation changes the feeling itself.",
+   "more": [
+    [
+     "Why it happens",
+     "Suppression only blocks the expression, so the feeling and its stress continue, and you're busy hiding it. Reappraisal acts earlier, on the meaning, so there's less to manage."
+    ],
+    [
+     "The evidence",
+     "Gross and John (2003) linked habitual reappraisal to better well-being and relationships, and suppression to worse. Butler and colleagues (2003) found that when one person suppressed during a conversation, the other's blood pressure rose and rapport dropped."
+    ],
+    [
+     "How to use it",
+     "Before a hard conversation, ask what else could explain the other person's behaviour, often fear or hurt. Let that new view change how you feel, then speak."
+    ]
+   ],
+   "keep": "Change the meaning, not just the face.",
+   "src": "Gross and John, 2003; Butler et al., 2003",
+   "url": "https://doi.org/10.1037/0022-3514.85.2.348"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In a heated moment, which of these lowers the intensity of anger fastest?",
+   "options": [
+    "Saying what you feel in a plain word",
+    "Answering quickly before you forget",
+    "Thinking of a better comeback"
+   ],
+   "answer": 0,
+   "why": "Affect labeling: naming the emotion engages regulation and buys you time."
+  },
+  {
+   "q": "What did Bushman (2002) find about hitting a punching bag while thinking of the person who angered you?",
+   "options": [
+    "It released the anger",
+    "It increased anger and aggression",
+    "It had no effect at all"
+   ],
+   "answer": 1,
+   "why": "Venting rehearses anger. Sitting quietly did better."
+  },
+  {
+   "q": "You're replaying an argument at 2 a.m. What helps most?",
+   "options": [
+    "Keep asking why until you understand",
+    "Ask \"Why is [your name] upset?\" as if advising a friend",
+    "Scroll until you're tired"
+   ],
+   "answer": 1,
+   "why": "Self-distancing lets you reflect without reliving."
+  },
+  {
+   "q": "Why does hiding your feelings in a conversation backfire?",
+   "options": [
+    "It makes you look weak",
+    "The feeling stays, and the other person feels shut out",
+    "It makes you say too much"
+   ],
+   "answer": 1,
+   "why": "Suppression keeps the stress and lowers rapport. Reappraisal changes the feeling itself."
+  },
+  {
+   "q": "What's the best first step before calling back someone who attacked you?",
+   "options": [
+    "Plan your arguments",
+    "Ask what fear or hurt might be behind their anger",
+    "Wait until they apologise"
+   ],
+   "answer": 1,
+   "why": "Reappraisal: a new interpretation changes how you feel, and how the call goes."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "Two weeks later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.32,
+     0.54
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Twice a year.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "call": "fired"
+      },
+      {
+       "call": "hungup"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It was true-ish, and it hurt him more than anything else you've ever said."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "call": "fired"
+      },
+      {
+       "call": "hungup"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.32,
+     0.54
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You hung up. Nothing cruel was said, but nothing kind either."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "call": "fired"
+      },
+      {
+       "call": "hungup"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"I'm angry, and so are you.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "call": "fired"
+      },
+      {
+       "call": "hungup"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Seven words that turned a fight into a conversation."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "call": "fired"
+      },
+      {
+       "call": "hungup"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.34,
+     0.56
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You fed it for days: the bag, the late nights. It's still there.",
+      "fx": [
+       [
+        "punch",
+        21
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vent": "bag",
+       "night": "ruminate"
+      },
+      {
+       "vent": "exercise",
+       "night": "distanced"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You burned off the stress and slept on it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vent": "bag",
+       "night": "ruminate"
+      },
+      {
+       "vent": "exercise",
+       "night": "distanced"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "By the weekend, it had cooled into something you could use."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "vent": "bag",
+       "night": "ruminate"
+      },
+      {
+       "vent": "exercise",
+       "night": "distanced"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.44,
+     0.66
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some days better, some worse."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vent": "bag",
+       "night": "ruminate"
+      },
+      {
+       "vent": "exercise",
+       "night": "distanced"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You're learning which habits calm you and which ones keep the fire going."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "vent": "bag",
+       "night": "ruminate"
+      },
+      {
+       "vent": "exercise",
+       "night": "distanced"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.64,
+     0.42
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You have a deal: you talk before deciding anything for Mum."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "callback": "reframed"
+      },
+      {
+       "callback": "suppressed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He's already called her twice this week."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "callback": "reframed"
+      },
+      {
+       "callback": "suppressed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.72,
+     0.5
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Polite, careful, distant. You're talking, technically."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "callback": "reframed"
+      },
+      {
+       "callback": "suppressed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Round two ended in a draw."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "callback": "reframed"
+      },
+      {
+       "callback": "suppressed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum says you're both as stubborn as your father."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "callback": "reframed"
+      },
+      {
+       "callback": "suppressed"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.2,
+     0.42
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.21,
+     0.43
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

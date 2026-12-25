@@ -1,0 +1,3031 @@
+{
+ "id": "s6e4",
+ "season": 6,
+ "number": 4,
+ "topic": "Your money",
+ "title": "The tip",
+ "intro": "Things are calmer. Salma has a new job, and you've started putting €100 a month into a simple index fund. Then Mehdi calls. Yes, that Mehdi. He's given up on crypto algorithms. Now he trades shares, every day, and he wants to show you his month.",
+ "stats": [
+  {
+   "key": "money",
+   "name": "Your money",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "trading",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "mehdi",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 11:00",
+     "say": {
+      "who": "mehdi",
+      "text": "Plus eighteen percent this month. Your boring fund? Plus one. You're leaving money on the table, my friend."
+     },
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "He shows you his trading app: green numbers, dozens of trades this month, buying in the morning, selling at lunch. He's clearly good at the screens, and clearly enjoying himself. Your index fund just sits there, buying the whole market, doing nothing exciting."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mehdi",
+     "line": [
+      {
+       "if": {},
+       "text": "I study the charts every night. It's a skill. You're smart, you could learn."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Eighteen percent in a month is impressive.\"",
+       "answer": "Right? And that's a slow month.",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"And over the last two years, in total?\"",
+       "answer": "...Well, there were some bad months. But now I've got the method.",
+       "face": "worried",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"I'm not really a charts person.\"",
+       "answer": "Everyone says that before they start.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with your savings?",
+    "options": [
+     {
+      "text": "Move the €2,000 to a trading account. If he can do it, so can you.",
+      "tag": "fell",
+      "set": {
+       "trading": "active"
+      },
+      "stats": {
+       "money": -2,
+       "calm": -1
+      },
+      "note": "Six months: 74 trades, −9% after fees.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        }
+       ],
+       "caption": "Six months later, 1:00",
+       "props": [
+        "chart_down"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's exciting at first. Six months later: 74 trades, many small fees, a few great days you remember and many small losses you don't. Your account is down 9%. Your old fund is up 6%."
+       }
+      ]
+     },
+     {
+      "text": "Keep the fund, and ask to see his last two years, not his last month.",
+      "tag": "resisted",
+      "set": {
+       "trading": "index"
+      },
+      "stats": {
+       "money": 2,
+       "calm": 1
+      },
+      "note": "Boring, cheap, and ahead of Mehdi by the end of the year.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "mehdi",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mehdi",
+        "text": "Two years... Okay, overall I'm a bit down. But the method is new!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He goes quiet for a moment. Overall, after two years and hundreds of trades, he's slightly down. You keep doing nothing exciting, which turns out to be the point."
+       }
+      ]
+     },
+     {
+      "text": "Keep the fund, and put €300 in a trading account, only for fun.",
+      "tag": "mixed",
+      "set": {
+       "trading": "fun"
+      },
+      "stats": {
+       "money": 0,
+       "calm": -1
+      },
+      "note": "A small, contained experiment. It ate a lot of evenings.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "Weeknights",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A reasonable compromise: the money that matters stays safe. The €300 ends slightly down, and the bigger cost is the hours of evenings spent watching it."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "overtrading",
+    "title": "More trading, worse results",
+    "body": "Trading often feels like being in control: you study, you act, you see results quickly. But every trade has costs, and short-term price moves are mostly noise. Overconfident traders mistake luck for skill, and those who trade most tend to earn least.",
+    "research": "Barber and Odean (2000) analysed 66,465 US household brokerage accounts from 1991 to 1996. The households that traded most earned an average net return of 11.4% a year, while the market returned 17.9%. Trading costs and poorly timed moves explained much of the gap. They titled the paper \"Trading Is Hazardous to Your Wealth\".",
+    "bar": {
+     "a": "most active traders, yearly return (%)",
+     "av": 11.4,
+     "b": "the market, yearly return (%)",
+     "bv": 17.9,
+     "max": 20
+    },
+    "better": "Judge any strategy, yours or a friend's, over years, not over a good month. For most people, a low-cost diversified fund with regular contributions beats active trading. This is general information, not personal financial advice."
+   },
+   "next": "drop",
+   "game": {
+    "type": "catch",
+    "title": "Mehdi's month",
+    "intro": "He's proud of it, and it's a great month. One thing doesn't add up.",
+    "who": "mehdi",
+    "face": "happy",
+    "fact": "His own screenshot, at the bottom: \"Account opened in January. Deposits: €4,000. Value today: €3,350.\"",
+    "lines": [
+     "Eleven winning trades in a row, look!",
+     "I buy in the morning and sell at lunch.",
+     "I've been making money ever since I started.",
+     "The trick is not to be afraid."
+    ],
+    "wrong": 2,
+    "win": "He's put in €4,000 and has €3,350 left. It was a good month in a bad year.",
+    "lose": "€4,000 in, €3,350 left. He's showing you the good month.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday, 11:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.45,
+       0.67
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Plus eighteen percent this month. Your boring fund? Plus one. You're leaving money on the table, my friend."
+       }
+      ],
+      "who": "mehdi"
+     },
+     {
+      "shot": "insert",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "This month",
+       "lines": [
+        "Mehdi|18",
+        "Your fund|1"
+       ],
+       "max": 20
+      },
+      "secs": 4.49375
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       },
+       {
+        "who": "salma",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He shows you his trading app: green numbers, dozens of trades this month, buying in the morning, selling at lunch."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's clearly good at the screens, and clearly enjoying himself."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your index fund just sits there, buying the whole market, doing nothing exciting."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Six months later, 1:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.78,
+        0.56
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's exciting at first."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Six months later: 74 trades, many small fees, a few great days you remember and many small losses you don't."
+        }
+       ],
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your account is down 9%. Your old fund is up 6%."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two years... Okay, overall I'm a bit down. But the method is new!"
+        }
+       ],
+       "who": "mehdi",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He goes quiet for a moment."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Overall, after two years and hundreds of trades, he's slightly down."
+        }
+       ],
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You keep doing nothing exciting, which turns out to be the point."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Weeknights",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A reasonable compromise: the money that matters stays safe."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The €300 ends slightly down, and the bigger cost is the hours of evenings spent watching it."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.45
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "drop",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 10:12",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_market_drop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trading": "active"
+     },
+     "text": "A notification: markets down 8% this week. Your trading account is red everywhere, and Mehdi is messaging in capital letters. Your finger is above the SELL ALL button."
+    },
+    {
+     "if": {},
+     "text": "A notification: markets down 8% this week. Your fund is showing −€230 since last month, the first time it's been red. Mehdi is messaging in capital letters: SELL BEFORE IT GOES TO ZERO."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mehdi",
+     "line": [
+      {
+       "if": {},
+       "text": "SELL NOW. I'm telling you, this is the big one."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Okay, okay, selling.\"",
+       "answer": "Good. Cash is king.",
+       "face": "worried",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"I'm not deciding anything in a panic.\"",
+       "answer": "Your funeral, bro.",
+       "face": "angry",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Decide. Quickly.",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "You panicked and hit sell."
+    },
+    "options": [
+     {
+      "text": "Sell now. You can always buy back when things have calmed down.",
+      "tag": "fell",
+      "set": {
+       "drop": "sold"
+      },
+      "stats": {
+       "money": -2,
+       "calm": -1
+      },
+      "note": "Sold at the bottom. The market recovered in five weeks.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        }
+       ],
+       "caption": "Five weeks later",
+       "props": [
+        "chart_up"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Relief, for a day. Then the market recovers over the next five weeks, and you're out, waiting for a \"safe\" moment to get back in that never feels safe. You turned a temporary drop into a permanent loss."
+       }
+      ]
+     },
+     {
+      "text": "Close the app, switch off the alerts, and look again next quarter.",
+      "tag": "resisted",
+      "set": {
+       "drop": "held"
+      },
+      "stats": {
+       "money": 2,
+       "calm": 2
+      },
+      "note": "You didn't look for six weeks. It had recovered.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Tuesday, 10:14",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You go back to your work. The money was meant for years from now; nothing about this week changes that. When you next look, at the end of the quarter, the drop has mostly recovered."
+       }
+      ]
+     },
+     {
+      "text": "Sell half. Whatever happens next, you'll be half right.",
+      "tag": "mixed",
+      "set": {
+       "drop": "half"
+      },
+      "stats": {
+       "money": -1,
+       "calm": 0
+      },
+      "note": "Half the loss locked in, and still anxious.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        }
+       ],
+       "props": [
+        "chart_up"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It calms you for an afternoon. When prices recover, you've locked in half the loss and you still check the app ten times a day."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "myopic_loss",
+    "title": "Looking too often makes losses louder",
+    "body": "Losses hurt roughly twice as much as equal gains please. Investments that go up over years still go down on many days, so the more often you look, the more losses you see, and the more painful investing feels. People who check constantly take less risk and sell at bad moments.",
+    "research": "Benartzi and Thaler (1995) called this \"myopic loss aversion\". Gneezy and Potters (1997) tested it: participants who received feedback on their investments frequently bet less on a profitable risky option than those who got feedback rarely. Frequent looking made a good investment feel bad.",
+    "better": "For long-term money, look rarely: once a quarter or less. Turn off price notifications. Decide in advance what you'll do in a drop, so the decision isn't made in panic."
+   },
+   "next": "winners",
+   "game": {
+    "type": "steady",
+    "title": "SELL!!!",
+    "intro": "The screen is red, Mehdi writes in capitals, and your thumb is shaking. Put it down for a minute.",
+    "rounds": 4,
+    "win": "The number is still red. It just isn't shouting any more.",
+    "lose": "Everything in you wants to press something. That's exactly when it gets expensive.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 10:12",
+      "score": "score_light",
+      "sfx": "tick",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.53,
+       0.31
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Markets",
+       "lines": [
+        "📉 Stocks down 8% this week",
+        "Mehdi: SELL EVERYTHING",
+        "Mehdi: THIS IS THE BIG ONE"
+       ]
+      },
+      "score": "",
+      "sfx": "hit",
+      "secs": 6.9625,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A notification: markets down 8% this week.",
+        "fx": [
+         [
+          "msg8",
+          0
+         ]
+        ]
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your trading account is red everywhere, and Mehdi is messaging in capital letters."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your finger is above the SELL ALL button."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your fund is showing −€230 since last month, the first time it's been red."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mehdi is messaging in capital letters: SELL BEFORE IT GOES TO ZERO."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.8,
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Five weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.74,
+        0.52
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Relief, for a day."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then the market recovers over the next five weeks, and you're out, waiting for a \"safe\" moment to get back in that never feels safe."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You turned a temporary drop into a permanent loss."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Tuesday, 10:14",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You go back to your work."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The money was meant for years from now; nothing about this week changes that."
+        }
+       ],
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "When you next look, at the end of the quarter, the drop has mostly recovered."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It calms you for an afternoon."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "When prices recover, you've locked in half the loss and you still check the app ten times a day."
+        }
+       ],
+       "pan": [
+        0.17,
+        0.24
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "winners",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "A month later",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_two_stocks"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You took two of Mehdi's tips with the €300 \"fun\" money: one is up 25%, the other is down 35%. You need €150 for Salma's birthday trip. Selling the winner feels great: a profit! Selling the loser means admitting it was a mistake."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mehdi",
+     "line": [
+      {
+       "if": {},
+       "text": "Never sell a loser, bro. It's only a loss if you sell. It'll come back."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True, it's not a real loss until I sell.\"",
+       "answer": "Exactly. Patience.",
+       "face": "smug",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"Would I buy it today, at this price?\"",
+       "answer": "...Why would you ask that?",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"Your tip, your fault.\"",
+       "answer": "Hey! The market's the problem, not me.",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Which do you sell?",
+    "options": [
+     {
+      "text": "Sell the winner while it's up, and give the other time to recover.",
+      "tag": "fell",
+      "set": {
+       "winners": "kept_loser"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "The winner kept rising. The loser kept falling.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Three months later",
+       "props": [
+        "msg_two_stocks_later"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels great to \"win\". Three months later the company you sold is up another 20%, and the one you kept is down another 20%. You kept the weaker one because selling it would hurt."
+       }
+      ]
+     },
+     {
+      "text": "Forget what you paid. Which one would you still buy today? Keep that.",
+      "tag": "resisted",
+      "set": {
+       "winners": "fresh"
+      },
+      "stats": {
+       "money": 2,
+       "calm": 1
+      },
+      "note": "You sold the loser. No more single-stock tips.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You wouldn't buy the losing company today: its problems are real. You sell it, take the small loss, and decide single-stock tips aren't for you. The price you paid was history, not information."
+       }
+      ]
+     },
+     {
+      "text": "Sell neither, and take the money for the trip from your savings.",
+      "tag": "mixed",
+      "set": {
+       "winners": "neither"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "No decision is still a decision.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoid the painful choice, but you've kept your money in two random tips instead of the fund you trust."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "disposition",
+    "title": "Selling winners, keeping losers",
+    "body": "Selling at a profit feels like a win; selling at a loss feels like admitting a mistake. So investors tend to sell winners too early and hold losers too long, waiting to \"get back to even\". But the price you paid doesn't affect what the investment does next.",
+    "research": "Odean (1998) analysed 10,000 accounts at a US discount broker. Investors realised gains about 1.5 times more readily than losses. And the winners they sold went on to outperform the losers they kept, so the habit cost them money.",
+    "better": "Ignore the purchase price. For each investment, ask: if I had cash instead, would I buy this today? Keep what you'd buy, sell what you wouldn't."
+   },
+   "next": "house",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "A month later",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.45,
+       0.67
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.39,
+       0.46
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Portfolio",
+       "lines": [
+        "> NovaTech · +25%",
+        "GreenCell · −35%",
+        "Need: €150 for Salma's trip"
+       ]
+      },
+      "secs": 6.525,
+      "tr": "whip",
+      "sfx": "whoosh",
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You took two of Mehdi's tips with the €300 \"fun\" money: one is up 25%, the other is down 35%."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You need €150 for Salma's birthday trip."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Selling the winner feels great: a profit!"
+       }
+      ],
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Selling the loser means admitting it was a mistake."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.53,
+        0.31
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Portfolio · 3 months",
+        "lines": [
+         "NovaTech (sold) · +20% since",
+         "GreenCell (kept) · −20% more"
+        ]
+       },
+       "secs": 5.65,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels great to \"win\"."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months later the company you sold is up another 20%, and the one you kept is down another 20%."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You kept the weaker one because selling it would hurt."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You wouldn't buy the losing company today: its problems are real."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You sell it, take the small loss, and decide single-stock tips aren't for you."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.62
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The price you paid was history, not information."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoid the painful choice, but you've kept your money in two random tips instead of the fund you trust."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "house",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "mehdi",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 19:00",
+     "say": {
+      "who": "mehdi",
+      "text": "You won €400 on that last tip? Then it's the casino's money, not yours! Put it on this new coin. Nothing to lose!"
+     },
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trading": "active"
+     },
+     "text": "One of Mehdi's tips did pay off before you stopped: €400 in profit, sitting in the account. It feels like it was never really yours. Mehdi has a new coin, \"guaranteed\" to triple."
+    },
+    {
+     "if": {},
+     "text": "Before you sold, the winning tip had made €400. It's in your account and it doesn't feel like your money; it feels like a prize. Mehdi has a new coin, \"guaranteed\" to triple."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mehdi",
+     "line": [
+      {
+       "if": {},
+       "text": "Worst case, you're back where you started. That's not losing!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True, I'm playing with winnings.\"",
+       "answer": "Now you're thinking like a trader!",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"€400 is €400. It'd take me two days of work to earn.\"",
+       "answer": "Pff. You're too serious.",
+       "face": "angry",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"Guaranteed? Nothing is guaranteed.\"",
+       "answer": "This one is. Trust me.",
+       "face": "smug",
+       "stats": {
+        "money": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the €400?",
+    "options": [
+     {
+      "text": "Put it all on the coin. It's won money: at worst, you're back to zero.",
+      "tag": "fell",
+      "set": {
+       "house": "gambled"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "The coin lost 80% in three weeks.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        }
+       ],
+       "caption": "Three weeks later",
+       "props": [
+        "chart_down"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three weeks later, the coin is down 80%. €320 of real money, the same as two days of your work, gone. It only felt like a prize."
+       }
+      ]
+     },
+     {
+      "text": "Treat it as yours: half to the fund, half to Salma's birthday.",
+      "tag": "resisted",
+      "set": {
+       "house": "real"
+      },
+      "stats": {
+       "money": 2,
+       "calm": 1
+      },
+      "note": "€200 invested, €200 for a weekend with your sister.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Salma's birthday · Essaouira",
+       "say": {
+        "who": "salma",
+        "text": "Best birthday ever. Thank you!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Half quietly invested, half spent on a weekend by the sea with Salma for her birthday. Mehdi calls you boring. You don't mind at all."
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "€100 on the coin and €300 safe. A little fun never hurt anyone.",
+      "tag": "mixed",
+      "set": {
+       "house": "part"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "A small bet you could afford to lose. You lost it.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        }
+       ],
+       "props": [
+        "chart_down"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A limited bet you could afford. It goes to almost zero. A cheap lesson, but you only made it because the money felt like it didn't count."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "house_money",
+    "title": "Winnings feel like someone else's money",
+    "body": "After a gain, people tend to take bigger risks with the winnings, as if they were playing with \"the house's money\". But money you've won is exactly as real as money you've earned: it buys the same things and can be lost the same way.",
+    "research": "Thaler and Johnson (1990) found that after a prior gain, people were more willing to accept risky gambles than after no gain or a loss, a pattern they called the \"house money effect\". Later studies of real traders and game show contestants found similar shifts in risk-taking after gains.",
+    "better": "When you win, convert it in your head into something concrete: hours of work, a trip, a bill. Then decide as you would with your salary, ideally by moving it out of the place where you won it."
+   },
+   "next": null,
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 19:00",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You won €400 on that last tip? Then it's the casino's money, not yours! Put it on this new coin. Nothing to lose!"
+       }
+      ],
+      "who": "mehdi",
+      "pan": [
+       0.79,
+       0.72
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "One of Mehdi's tips did pay off before you stopped: €400 in profit, sitting in the account."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.71,
+       0.64
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like it was never really yours."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mehdi has a new coin, \"guaranteed\" to triple."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Before you sold, the winning tip had made €400."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.53,
+       0.46
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's in your account and it doesn't feel like your money; it feels like a prize."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mehdi has a new coin, \"guaranteed\" to triple."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trading": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Three weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.74,
+        0.52
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three weeks later, the coin is down 80%."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "€320 of real money, the same as two days of your work, gone."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It only felt like a prize."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Salma's birthday\nEssaouira",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Best birthday ever. Thank you!"
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Half quietly invested, half spent on a weekend by the sea with Salma for her birthday."
+        }
+       ],
+       "pan": [
+        0.17,
+        0.24
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mehdi calls you boring. You don't mind at all."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A limited bet you could afford. It goes to almost zero."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A cheap lesson, but you only made it because the money felt like it didn't count."
+        }
+       ],
+       "pan": [
+        0.17,
+        0.24
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your investments",
+   "text": [
+    {
+     "if": {
+      "trading": "index",
+      "drop": "held"
+     },
+     "text": "A boring fund, €100 a month, rarely checked. Calm, and ahead of almost everyone in Mehdi's group chat."
+    },
+    {
+     "if": {
+      "trading": "active",
+      "drop": "sold"
+     },
+     "text": "Lots of trades, a panic sale, and less money than when you started."
+    },
+    {
+     "if": {},
+     "text": "Some good instincts, some expensive lessons."
+    }
+   ]
+  },
+  {
+   "title": "Mehdi's tips",
+   "text": [
+    {
+     "if": {
+      "winners": "fresh"
+     },
+     "text": "You sold the one you wouldn't buy again, and stopped taking tips."
+    },
+    {
+     "if": {
+      "winners": "kept_loser"
+     },
+     "text": "You kept the loser to avoid admitting the mistake. It kept losing."
+    },
+    {
+     "if": {},
+     "text": "The tips are still sitting there, undecided."
+    }
+   ]
+  },
+  {
+   "title": "The €400",
+   "text": [
+    {
+     "if": {
+      "house": "real"
+     },
+     "text": "Half invested, half spent by the sea with Salma for her birthday."
+    },
+    {
+     "if": {
+      "house": "gambled"
+     },
+     "text": "Gambled as \"house money\". It was your money."
+    },
+    {
+     "if": {},
+     "text": "A small bet, a small loss."
+    }
+   ]
+  }
+ ],
+ "teaser": "Finale: a meeting with your bank adviser, an app that shows your face at 70, Mum's plans for her retirement, and the question underneath the whole season: how much is enough?",
+ "cards": [
+  {
+   "id": 1114,
+   "title": "Judge strategies over years",
+   "ev": "Strong",
+   "idea": "Frequent traders tend to earn less than the market. A good month proves little; look at long-term results after costs.",
+   "more": [
+    [
+     "Why it happens",
+     "Overconfidence: we mistake luck for skill and short-term noise for signal, and every trade costs something."
+    ],
+    [
+     "The evidence",
+     "Barber and Odean (2000): the most active of 66,465 US households earned 11.4% a year net, versus 17.9% for the market."
+    ],
+    [
+     "How to use it",
+     "Ask for multi-year, after-fee results. For most people, a low-cost diversified fund with regular contributions is hard to beat. General information, not personal advice."
+    ]
+   ],
+   "keep": "Boring is often better.",
+   "src": "Barber and Odean, 2000",
+   "url": "https://doi.org/10.1111/0022-1082.00226"
+  },
+  {
+   "id": 1115,
+   "title": "Look less often",
+   "ev": "Strong",
+   "idea": "Losses hurt more than gains please. Checking long-term investments often makes them feel worse and leads to panic selling.",
+   "more": [
+    [
+     "Why it happens",
+     "Myopic loss aversion: short periods show many losses, and each one hurts about twice as much as an equal gain."
+    ],
+    [
+     "The evidence",
+     "Benartzi and Thaler (1995) proposed it. Gneezy and Potters (1997): people given frequent feedback invested less in a profitable risky option."
+    ],
+    [
+     "How to use it",
+     "Check long-term money quarterly at most, turn off price alerts, and write down now what you'll do in a drop."
+    ]
+   ],
+   "keep": "Long-term money needs short attention.",
+   "src": "Gneezy and Potters, 1997; Benartzi and Thaler, 1995",
+   "url": "https://doi.org/10.1162/003355397555217"
+  },
+  {
+   "id": 1116,
+   "title": "Would you buy it today?",
+   "ev": "Strong",
+   "idea": "We sell winners too early and keep losers too long. The price you paid is history; ask whether you'd buy it now.",
+   "more": [
+    [
+     "Why it happens",
+     "Selling a loser makes a mistake feel final; selling a winner feels like a victory."
+    ],
+    [
+     "The evidence",
+     "Odean (1998): investors realised gains about 1.5 times more readily than losses, and the winners they sold later beat the losers they kept."
+    ],
+    [
+     "How to use it",
+     "For each holding, imagine you had cash instead. Keep what you'd buy, sell what you wouldn't."
+    ]
+   ],
+   "keep": "The market doesn't know what you paid.",
+   "src": "Odean, 1998",
+   "url": "https://doi.org/10.1111/0022-1082.00072"
+  },
+  {
+   "id": 1117,
+   "title": "Winnings are real money",
+   "ev": "Moderate",
+   "idea": "After a gain, we gamble more freely with the \"house's money\". Convert winnings into hours of work before deciding.",
+   "more": [
+    [
+     "Why it happens",
+     "Gains go into a separate mental account that feels less painful to lose."
+    ],
+    [
+     "The evidence",
+     "Thaler and Johnson (1990): people accepted more risk after prior gains. Similar shifts appear in studies of traders and game shows."
+    ],
+    [
+     "How to use it",
+     "Translate a win into something concrete (days of work, a trip), and move it out of the place you won it before deciding."
+    ]
+   ],
+   "keep": "There's no such thing as free money.",
+   "src": "Thaler and Johnson, 1990",
+   "url": "https://doi.org/10.1287/mnsc.36.6.643"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Barber and Odean's study, how did the most active traders do?",
+   "options": [
+    "Better than the market",
+    "About 11.4% a year versus 17.9% for the market",
+    "Exactly like the market"
+   ],
+   "answer": 1,
+   "why": "Trading more meant earning less, mostly due to costs and poor timing."
+  },
+  {
+   "q": "Why does checking investments often make people sell at bad times?",
+   "options": [
+    "They see more losses, and losses hurt about twice as much as gains please",
+    "Apps are slow",
+    "Markets fall when you look"
+   ],
+   "answer": 0,
+   "why": "Myopic loss aversion: frequent looking makes a good investment feel bad."
+  },
+  {
+   "q": "What's the \"disposition effect\"?",
+   "options": [
+    "Selling losers quickly",
+    "Selling winners too early and holding losers too long",
+    "Never selling anything"
+   ],
+   "answer": 1,
+   "why": "Odean (1998): gains were realised about 1.5 times more readily than losses."
+  },
+  {
+   "q": "You won €400 on a bet. How should you think about it?",
+   "options": [
+    "As the house's money, free to risk",
+    "As real money, equal to €400 of salary",
+    "As money you'll lose anyway"
+   ],
+   "answer": 1,
+   "why": "The house money effect makes winnings feel less real than they are."
+  },
+  {
+   "q": "A friend shows you +18% this month. What's the most useful question?",
+   "options": [
+    "\"How do I start?\"",
+    "\"What are your results over several years, after fees?\"",
+    "\"Which app?\""
+   ],
+   "answer": 1,
+   "why": "One good month says little; long-term, after-cost results matter."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "A year later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.45,
+     0.67
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A boring fund, €100 a month, rarely checked."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trading": "index",
+       "drop": "held"
+      },
+      {
+       "trading": "active",
+       "drop": "sold"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mehdi",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Calm, and ahead of almost everyone in Mehdi's group chat."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "trading": "index",
+       "drop": "held"
+      },
+      {
+       "trading": "active",
+       "drop": "sold"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Lots of trades, a panic sale, and less money than when you started."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trading": "index",
+       "drop": "held"
+      },
+      {
+       "trading": "active",
+       "drop": "sold"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some good instincts, some expensive lessons."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trading": "index",
+       "drop": "held"
+      },
+      {
+       "trading": "active",
+       "drop": "sold"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You sold the one you wouldn't buy again, and stopped taking tips."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "winners": "fresh"
+      },
+      {
+       "winners": "kept_loser"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You kept the loser to avoid admitting the mistake. It kept losing."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "winners": "fresh"
+      },
+      {
+       "winners": "kept_loser"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The tips are still sitting there, undecided."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "winners": "fresh"
+      },
+      {
+       "winners": "kept_loser"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "park",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Half invested, half spent by the sea with Salma for her birthday."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "house": "real"
+      },
+      {
+       "house": "gambled"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Gambled as \"house money\". It was your money."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "house": "real"
+      },
+      {
+       "house": "gambled"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A small bet, a small loss."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "house": "real"
+      },
+      {
+       "house": "gambled"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.35,
+     0.57
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

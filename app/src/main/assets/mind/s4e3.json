@@ -1,0 +1,3459 @@
+{
+ "id": "s4e3",
+ "season": 4,
+ "number": 3,
+ "topic": "Your habits",
+ "title": "Who's in charge",
+ "intro": "You check your phone dozens of times a day, and you only really decide to a few of those times. This episode follows one Tuesday, from the first scroll at 07:00 to the last one at 01:00, and asks a simple question: who is making these choices?",
+ "stats": [
+  {
+   "key": "habits",
+   "name": "Your habits",
+   "start": 4
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "desk",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 09:30 · deep work on the campaign rules",
+     "props": [
+      "laptop",
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You need two hours of real concentration to fix the segmentation rules before Thursday. Your phone is on the desk, face up. You're not using it. It's just there."
+    }
+   ],
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "(passing by) Hey, I'm doing a no-phone focus block, two hours. Want to join? Phones in the drawer."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I don't need that. I just ignore it.\"",
+       "answer": "Sure. That's what I said too.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Okay, let's try. Two hours.\"",
+       "answer": "Deal. See you at 11:30.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       },
+       "set": {
+        "focus": "karim"
+       }
+      },
+      {
+       "text": "\"Maybe later, I'm waiting for a message.\"",
+       "answer": "There's always a message.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Where does the phone go?",
+    "options": [
+     {
+      "text": "Face down, right here. You haven't touched it all morning anyway.",
+      "tag": "fell",
+      "set": {
+       "desk": "facedown"
+      },
+      "stats": {
+       "habits": -1
+      },
+      "note": "You flipped it over eleven times.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "11:30",
+       "props": [
+        "laptop",
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You flip it over eleven times \"just to check the time\". The rules are half done, and you've reread the same paragraph four times."
+       }
+      ]
+     },
+     {
+      "text": "In a drawer in the other room, for the next two hours.",
+      "tag": "resisted",
+      "set": {
+       "desk": "away"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "The rules were done by 11:15.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "11:15",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {
+         "focus": "karim"
+        },
+        "text": "Karim gives you a thumbs up across the room at 11:15. You've finished the rules, and you only thought about the phone twice."
+       },
+       {
+        "if": {},
+        "text": "For the first fifteen minutes your hand keeps reaching for it. Then it stops. By 11:15 the rules are done."
+       }
+      ]
+     },
+     {
+      "text": "On the desk but on silent, so that nothing can interrupt you.",
+      "tag": "mixed",
+      "set": {
+       "desk": "silent"
+      },
+      "stats": {
+       "habits": 0
+      },
+      "note": "No sounds. Lots of glances.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "11:30",
+       "props": [
+        "laptop",
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No buzzing, which helps. But the screen lights up silently every few minutes, and your eyes follow it every time."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "brainDrain",
+    "title": "Out of sight, out of mind",
+    "body": "A phone doesn't have to ring to pull at your attention. Part of the mind is busy not checking it. Putting it face down or on silent helps less than putting it out of sight and out of reach, which removes the temptation altogether.",
+    "research": "Ward and colleagues (2017) found that students whose phones were in another room performed better on tests of working memory and reasoning than those whose phones were on the desk, even face down and silent. Later replications have been mixed, with some finding smaller or no effects, so treat the size of the effect with caution. Removing distractions from view, though, is a consistent finding in attention research.",
+    "better": "For focused work, put the phone in another room or a closed drawer for a fixed block of time. Make checking it take effort."
+   },
+   "next": "notifs",
+   "game": {
+    "type": "gauge",
+    "title": "Count",
+    "intro": "You've been \"working\" for an hour with the phone next to you, face up.",
+    "q": "Without checking: how many times did you look at it?",
+    "min": 0,
+    "max": 20,
+    "answer": 11,
+    "tol": 2,
+    "unit": "times",
+    "win": "Eleven. You knew, more or less. And that's with nobody writing to you.",
+    "lose": "Eleven times. You'd never have noticed most of them.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 09:30\ndeep work on the campaign rules",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.7,
+       0.48
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.68,
+       0.61
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You need two hours of real concentration to fix the segmentation rules before Thursday."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "neutral"
+       },
+       {
+        "who": "theo",
+        "face": "smug"
+       },
+       {
+        "who": "salma",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your phone is on the desk, face up. You're not using it. It's just there."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.61,
+       0.54
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "11:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You flip it over eleven times \"just to check the time\"."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The rules are half done, and you've reread the same paragraph four times."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "11:15",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Karim gives you a thumbs up across the room at 11:15."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "focus": "karim"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've finished the rules, and you only thought about the phone twice."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "focus": "karim"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For the first fifteen minutes your hand keeps reaching for it."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "focus": "karim"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then it stops. By 11:15 the rules are done."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "focus": "karim"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "11:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No buzzing, which helps."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the screen lights up silently every few minutes, and your eyes follow it every time."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "notifs",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Tuesday, 14:00 · notifications since lunch",
+     "props": [
+      "msg_notifs"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Since lunch: 34 notifications. Group chats, news, a sale, a game, two apps you don't remember installing. Each one takes a second; getting back into your work takes much longer. In settings, you could change how they arrive."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(message) Did you see my message from this morning?? 😅"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Sorry! I get so many notifications I miss the important ones.\"",
+       "answer": "Same! I turned most of mine off. Life-changing, honestly.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       }
+      },
+      {
+       "text": "\"Yes yes, I'm on it.\" (You haven't seen it.)",
+       "answer": "Okay... 🤨",
+       "face": "worried",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "salma": -1
+       }
+      },
+      {
+       "text": "\"Phone's been crazy today.\"",
+       "answer": "Tell me about it.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with your notifications?",
+    "options": [
+     {
+      "text": "Leave them on. One of them could be Mum, or something urgent at work.",
+      "tag": "fell",
+      "set": {
+       "notifs": "all"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "34 interruptions this afternoon too.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "17:00",
+       "props": [
+        "laptop",
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't miss anything. You also don't finish anything. By five you feel like you've been busy all day without doing much."
+       }
+      ]
+     },
+     {
+      "text": "Family and Christian come through. The rest arrives three times a day.",
+      "tag": "resisted",
+      "set": {
+       "notifs": "batched"
+      },
+      "stats": {
+       "calm": 2,
+       "habits": 1
+      },
+      "note": "Calmer afternoons. Nothing important missed.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "A week later",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "For a day you feel strangely out of the loop. Then you notice your afternoons are calmer, and nothing important was missed: the important people still get through."
+       }
+      ],
+      "trust": {
+       "salma": 1,
+       "mum": 1
+      }
+     },
+     {
+      "text": "Turn off everything, calls included. Total silence, finally.",
+      "tag": "mixed",
+      "set": {
+       "notifs": "off"
+      },
+      "stats": {
+       "calm": 1,
+       "family": -1
+      },
+      "note": "Peace, and a missed call from Mum.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Thursday",
+       "say": {
+        "who": "mum",
+        "text": "I called you three times! I was worried!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Total silence is wonderful, until Mum calls three times and starts to worry. All or nothing rarely works."
+       }
+      ],
+      "trust": {
+       "salma": -1,
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "batching",
+    "title": "Batch the interruptions",
+    "body": "Every notification pulls attention away, and getting back into focused work takes time. Most notifications aren't urgent, but arriving one by one makes each feel like it is. Receiving non-urgent ones in batches a few times a day keeps you reachable for what matters and gives your attention back.",
+    "research": "Fitz and colleagues (2019) randomly assigned people to receive their phone notifications as usual, in batches three times a day, or not at all. The batching group reported less stress, more attention and more productivity. Those with no notifications at all reported more anxiety about missing out, so the middle option worked best.",
+    "better": "Let a few people and apps through immediately. Batch everything else into a few scheduled summaries."
+   },
+   "next": "x_list",
+   "game": {
+    "type": "sort",
+    "title": "34 notifications",
+    "intro": "Which ones really needed you, today, at that minute?",
+    "left": "Could wait",
+    "right": "Needed you",
+    "items": [
+     {
+      "text": "SALE! Trainers -40%",
+      "side": 0
+     },
+     {
+      "text": "Mum: call me when you can, the doctor called",
+      "side": 1
+     },
+     {
+      "text": "Your farm is ready to harvest!",
+      "side": 0
+     },
+     {
+      "text": "Christian: the client is here, where are you?",
+      "side": 1
+     },
+     {
+      "text": "Someone you may know is on this app",
+      "side": 0
+     },
+     {
+      "text": "23 new messages in \"Padel??\"",
+      "side": 0
+     }
+    ],
+    "win": "Two out of six. The rest was somebody else's urgency.",
+    "lose": "Only Mum and Christian needed you. The rest could have come at six o'clock.",
+    "seconds": 20,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Tuesday, 14:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.33,
+       0.55
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "34 notifications",
+       "lines": [
+        "Group \"Foot du jeudi\" · 12 messages",
+        "Flash sale: -40% today only!",
+        "Breaking: ...",
+        "Your plants need water 🌱",
+        "Salma: did you see my message?"
+       ]
+      },
+      "sfx": "tick",
+      "secs": 10.2125,
+      "fx": [
+       [
+        "msgs",
+        0.3
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "34"
+       ],
+       "sub": "notifications since lunch"
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 3.2125
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Since lunch: 34 notifications. Group chats, news, a sale, a game, two apps you don't remember installing."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Each one takes a second; getting back into your work takes much longer."
+       }
+      ],
+      "score": "score_think"
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In settings, you could change how they arrive."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [],
+       "card": "17:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't miss anything. You also don't finish anything."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By five you feel like you've been busy all day without doing much."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For a day you feel strangely out of the loop."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you notice your afternoons are calmer, and nothing important was missed: the important people still get through."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [],
+       "card": "Thursday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_riad",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I called you three times! I was worried!"
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Total silence is wonderful, until Mum calls three times and starts to worry.",
+         "fx": [
+          [
+           "ring",
+           38
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "All or nothing rarely works."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_list",
+   "echo": true,
+   "needs": {
+    "s4e1/resolutions": "0"
+   },
+   "because": "You started six resolutions on the same day.",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Wednesday, 21:00 · the fridge",
+     "props": [
+      "calendar_crosses"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The list is still on the fridge. Six lines, in your best handwriting. Gym, Spanish, no phone, bed by 23:00, twelve books, cooking. The last cross on any of them is eleven days old, and you've started opening the fridge without looking at the door."
+    }
+   ],
+   "choice": {
+    "prompt": "What happens to the list?",
+    "options": [
+     {
+      "text": "Take it down.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "There's a pale square on the door where it was. You feel relieved for about a day, and then a little lost."
+       }
+      ],
+      "note": "A pale square on the door."
+     },
+     {
+      "text": "Cut out one line, and throw away five.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You keep the gym. The strip of paper is so thin that it needs only half a magnet. You mind losing the books more than you'd expected."
+       }
+      ],
+      "note": "Five lines in the bin."
+     },
+     {
+      "text": "Leave it. Looking at it hurts, but it's honest.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You see it every morning. Some mornings it works. Most mornings you have breakfast somewhere else."
+       }
+      ],
+      "note": "Some mornings, it works."
+     }
+    ]
+   },
+   "next": "slot",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Wednesday, 21:00\nthe fridge",
+      "secs": 5.35,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You started six resolutions on the same day.",
+      "pan": [
+       0.46,
+       0.68
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.4,
+       0.47
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The list is still on the fridge. Six lines, in your best handwriting."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Gym, Spanish, no phone, bed by 23:00, twelve books, cooking."
+       }
+      ],
+      "pan": [
+       0.36,
+       0.58
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The last cross on any of them is eleven days old, and you've started opening the fridge without looking at the door.",
+        "fx": [
+         [
+          "fridge",
+          69
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "There's a pale square on the door where it was."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You feel relieved for about a day, and then a little lost."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You keep the gym."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The strip of paper is so thin that it needs only half a magnet."
+        }
+       ],
+       "pan": [
+        0.51,
+        0.29
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You mind losing the books more than you'd expected."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You see it every morning. Some mornings it works."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Most mornings you have breakfast somewhere else."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "slot",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 20:00",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Pull to refresh",
+     "props": [
+      "feed_refresh"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You open the short-video app \"for five minutes\". Swipe: boring. Swipe: boring. Swipe: hilarious. Swipe: boring. Swipe: amazing. You never know when the next good one is coming, which is exactly why you can't stop. Forty minutes later, you're still swiping."
+    }
+   ],
+   "talk": [
+    {
+     "who": "theo",
+     "line": [
+      {
+       "if": {},
+       "text": "(on the stairs, earlier) The app knows me better than my mum. I lost four hours yesterday. Four hours!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Ha, I'd never lose four hours.\"",
+       "answer": "That's what my dad says. He's on Facebook all evening.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Same. How do you stop?\"",
+       "answer": "I moved it off my home screen. Now I have to search for it, and half the time I don't bother.",
+       "face": "thinking",
+       "stats": {
+        "habits": 0.5
+       },
+       "set": {
+        "theotip": "yes"
+       }
+      },
+      {
+       "text": "\"Four hours is crazy, man.\"",
+       "answer": "I know. It's built like a slot machine, my teacher says.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you change?",
+    "options": [
+     {
+      "text": "Nothing. Now that you've noticed it, you'll just be more disciplined.",
+      "tag": "fell",
+      "set": {
+       "slot": "discipline"
+      },
+      "stats": {
+       "habits": -1,
+       "calm": -1
+      },
+      "note": "Discipline lasted two evenings.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Thursday, 23:30",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two good evenings. On the third, a tired \"just five minutes\" turns into an hour again. The app was designed by hundreds of engineers; your discipline is one tired person."
+       }
+      ]
+     },
+     {
+      "text": "Log out, bury it in a folder, and set a limit of thirty minutes.",
+      "tag": "resisted",
+      "set": {
+       "slot": "friction"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "From 90 minutes a day to about 25.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "A week later",
+       "props": [
+        "book"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {
+         "theotip": "yes"
+        },
+        "text": "Théo's trick works on you too. Having to search for it and log in is enough to make you ask \"do I actually want this?\", and the answer is often no."
+       },
+       {
+        "if": {},
+        "text": "Logging in each time is just annoying enough to make you ask: \"do I actually want this?\" The answer, more often than you'd think, is no."
+       }
+      ]
+     },
+     {
+      "text": "Delete it, right now, forever. It's the only thing that works.",
+      "tag": "mixed",
+      "set": {
+       "slot": "deleted"
+      },
+      "stats": {
+       "habits": 1
+      },
+      "note": "Gone. You reinstalled it ten days later.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Ten days later",
+       "props": [
+        "feed_refresh"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ten wonderful days. Then a friend sends you a link, you reinstall it \"just to see\", and you're back to the start, with a sense of failure on top."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "variable",
+    "title": "Unpredictable rewards are the hardest to stop",
+    "body": "Rewards that come at unpredictable moments (sometimes a great video, usually not) create the most persistent behaviour. It's the same principle as slot machines. Willpower against something designed this way tends to lose. Adding small barriers works better than relying on self-control.",
+    "research": "Ferster and Skinner (1957) showed that animals rewarded on variable, unpredictable schedules responded at high, steady rates and kept going long after rewards stopped, more than with predictable rewards. Research on habits (Wood and Neal, 2007) suggests that changing the environment, adding friction to unwanted habits and removing it from wanted ones, is more effective than relying on intentions.",
+    "better": "Don't fight a slot machine with willpower. Add friction: log out, move the app, set limits, keep it out of the bedroom."
+   },
+   "next": "bedtime",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Tuesday, 20:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Five minutes."
+       }
+      ],
+      "who": "you",
+      "thought": true
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "For you",
+       "lines": [
+        "↻ Pull to refresh",
+        "😂 (boring)",
+        "🐱 (boring)",
+        "🤯 (amazing!)",
+        "(boring)"
+       ]
+      },
+      "sfx": "tick",
+      "secs": 7.93125,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.0,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.0,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.0,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Swipe: boring. Swipe: hilarious. Swipe: boring. Swipe: amazing."
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You never know when the next good one is coming, which is exactly why you can't stop."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Forty minutes later, you're still swiping."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "theo",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Thursday, 23:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two good evenings."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On the third, a tired \"just five minutes\" turns into an hour again."
+        }
+       ],
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The app was designed by hundreds of engineers; your discipline is one tired person."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.46,
+        0.68
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "theo",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Théo's trick works on you too."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "theotip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Having to search for it and log in is enough to make you ask \"do I actually want this?\", and the answer is often no."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "theotip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Logging in each time is just annoying enough to make you ask: \"do I actually want this?\""
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "theotip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The answer, more often than you'd think, is no."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "theotip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.19,
+        0.26
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Ten days later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.15,
+        0.37
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "For you",
+        "lines": [
+         "↻ Pull to refresh",
+         "😂 (boring)",
+         "🐱 (boring)",
+         "🤯 (amazing!)",
+         "(boring)"
+        ]
+       },
+       "secs": 7.93125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten wonderful days."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then a friend sends you a link, you reinstall it \"just to see\", and you're back to the start, with a sense of failure on top.",
+         "fx": [
+          [
+           "msg7",
+           14
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bedtime",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 23:30 · in bed",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You're tired. You have a meeting at nine. But this is the first time today that's truly yours, and putting the phone down feels like ending it. \"One more video.\" It's 23:30."
+    }
+   ],
+   "talk": [
+    {
+     "who": "you",
+     "line": [
+      {
+       "if": {},
+       "text": "(the voice in your head) You've worked all day. You deserve this. Just ten more minutes."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"You're right. Ten minutes.\"",
+       "answer": "(It's never ten minutes.)",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"I do deserve something. But I deserve sleep more.\"",
+       "answer": "(The voice is quiet for a moment.)",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"Let's see how I feel at midnight.\"",
+       "answer": "(At midnight, you'll feel exactly the same.)"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What happens tonight, and after?",
+    "options": [
+     {
+      "text": "Keep going until you feel sleepy. You've earned some time for yourself.",
+      "tag": "fell",
+      "set": {
+       "bedtime": "scrolled"
+      },
+      "stats": {
+       "calm": -2,
+       "habits": -1
+      },
+      "note": "Asleep at 01:20. Grumpy at nine.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ],
+       "caption": "Wednesday, 09:10",
+       "say": {
+        "who": "christian",
+        "text": "You look like you didn't sleep. Focus, please."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "01:20. Five and a half hours of sleep. In the morning meeting you're slow and irritable, and you snap at Lina for nothing."
+       }
+      ]
+     },
+     {
+      "text": "The phone sleeps in the kitchen from 22:30. Your hour comes before that.",
+      "tag": "resisted",
+      "set": {
+       "bedtime": "kitchen"
+      },
+      "stats": {
+       "calm": 2,
+       "habits": 2
+      },
+      "note": "Asleep by 23:15 most nights. Mornings feel different.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later, 23:00",
+       "props": [
+        "book"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The first three nights you miss it. By the second week, the book makes you sleepy in twenty pages, and your mornings feel like they belong to a calmer person."
+       }
+      ]
+     },
+     {
+      "text": "Switch on night mode, so the light doesn't ruin your sleep.",
+      "tag": "mixed",
+      "set": {
+       "bedtime": "nightmode"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Warmer colours, same 01:00.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "00:50",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The screen turns orange. You still go to sleep at one. The problem wasn't the colour of the light; it was the hours."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "bedtime",
+    "title": "Revenge bedtime procrastination",
+    "body": "When the day doesn't feel like our own, we take time back at night by staying up, even when we're tired and know we'll regret it. The phone makes it effortless and endless. Sleep loss then makes the next day's emotions harder to handle and self-control weaker, which feeds the cycle.",
+    "research": "Kroese and colleagues (2014) described bedtime procrastination, going to bed later than intended without good reason, and found it was linked to lower self-control and less sleep. Studies of sleep deprivation (for example Yoo and colleagues, 2007) show that losing sleep makes the brain's emotional alarm react much more strongly to negative images. Evidence that night-mode filters improve sleep is weak; total screen time before bed seems to matter more.",
+    "better": "Give yourself your own time earlier in the evening, on purpose. Then make the bedroom phone-free: charge it outside, use a real alarm clock, keep a book by the bed."
+   },
+   "next": null,
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Tuesday, 23:30",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.81,
+       0.59
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're tired. You have a meeting at nine."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But this is the first time today that's truly yours, and putting the phone down feels like ending it.",
+        "fx": [
+         [
+          "phonedown",
+          69
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "One more video."
+       }
+      ],
+      "who": "you",
+      "score": "",
+      "thought": true
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Wednesday, 09:10",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.56,
+        0.34
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You look like you didn't sleep. Focus, please."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "01:20. Five and a half hours of sleep."
+        }
+       ],
+       "pan": [
+        0.52,
+        0.45
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In the morning meeting you're slow and irritable, and you snap at Lina for nothing."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Two weeks later, 23:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first three nights you miss it."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the second week, the book makes you sleepy in twenty pages, and your mornings feel like they belong to a calmer person.",
+         "fx": [
+          [
+           "page",
+           35
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "00:50",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The screen turns orange. You still go to sleep at one."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The problem wasn't the colour of the light; it was the hours."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The desk",
+   "text": [
+    {
+     "if": {
+      "desk": "away"
+     },
+     "text": "Phone in the drawer for focus blocks. Your Thursday deadlines are calmer."
+    },
+    {
+     "if": {
+      "desk": "facedown"
+     },
+     "text": "Face down, flipped eleven times."
+    },
+    {
+     "if": {},
+     "text": "Silent, but still watched."
+    }
+   ]
+  },
+  {
+   "title": "Notifications",
+   "text": [
+    {
+     "if": {
+      "notifs": "batched"
+     },
+     "text": "Three summaries a day. Family and Christian still get through. Your afternoons are yours again."
+    },
+    {
+     "if": {
+      "notifs": "all"
+     },
+     "text": "34 interruptions per afternoon, every afternoon."
+    },
+    {
+     "if": {},
+     "text": "Silence, then a worried Mum. You turned calls back on."
+    }
+   ]
+  },
+  {
+   "title": "The app",
+   "text": [
+    {
+     "if": {
+      "slot": "friction"
+     },
+     "text": "From 90 minutes to about 25. You still enjoy it; you just choose it now."
+    },
+    {
+     "if": {
+      "slot": "deleted"
+     },
+     "text": "Deleted, reinstalled, back to 90 minutes."
+    },
+    {
+     "if": {},
+     "text": "Discipline lost to the slot machine."
+    }
+   ]
+  },
+  {
+   "title": "Nights",
+   "text": [
+    {
+     "if": {
+      "bedtime": "kitchen"
+     },
+     "text": "Phone in the kitchen, book by the bed. You're reading your third book of the year."
+    },
+    {
+     "if": {
+      "bedtime": "scrolled"
+     },
+     "text": "01:20, five and a half hours, a grumpy Wednesday. Repeat."
+    },
+    {
+     "if": {},
+     "text": "Orange light, same late nights."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: willpower. Is it a battery that runs out? (Spoiler: the famous research said yes, and then fell apart.) Plus a shopping app at midnight and a promise with money on the line.",
+ "cards": [
+  {
+   "id": 1070,
+   "title": "Out of sight, out of mind",
+   "ev": "Moderate",
+   "idea": "A phone within reach pulls at your attention even when silent. For focus, put it in another room.",
+   "more": [
+    [
+     "Why it happens",
+     "Part of your attention is busy resisting the urge to check. Removing the cue removes the urge."
+    ],
+    [
+     "The evidence",
+     "Ward and colleagues (2017) found better working memory with phones in another room. Replications have been mixed, so this card is marked Moderate; removing visible distractions is broadly supported."
+    ],
+    [
+     "How to use it",
+     "Focus blocks with the phone in a drawer or another room. Two hours, then check."
+    ]
+   ],
+   "keep": "Make checking take effort.",
+   "src": "Ward et al., 2017",
+   "url": "https://doi.org/10.1086/691462"
+  },
+  {
+   "id": 1071,
+   "title": "Batch the interruptions",
+   "ev": "Moderate",
+   "idea": "Notifications one by one make everything feel urgent. Let a few people through; batch the rest a few times a day.",
+   "more": [
+    [
+     "Why it happens",
+     "Each interruption costs a refocusing period. Most notifications aren't urgent but feel urgent when they arrive alone."
+    ],
+    [
+     "The evidence",
+     "Fitz and colleagues (2019) found batching notifications three times a day reduced stress and improved attention; turning them all off increased anxiety about missing out."
+    ],
+    [
+     "How to use it",
+     "Use your phone's notification summary. Keep calls and messages from key people immediate."
+    ]
+   ],
+   "keep": "Urgent people now, everything else later.",
+   "src": "Fitz et al., 2019",
+   "url": "https://doi.org/10.1016/j.chb.2019.07.016"
+  },
+  {
+   "id": 1072,
+   "title": "Add friction, don't fight",
+   "ev": "Moderate",
+   "idea": "Unpredictable rewards (feeds, short videos) are designed to keep you going. Small barriers beat willpower.",
+   "more": [
+    [
+     "Why it happens",
+     "Variable rewards produce persistent behaviour, like slot machines. Willpower is tired by evening; friction isn't."
+    ],
+    [
+     "The evidence",
+     "Ferster and Skinner (1957) showed variable reward schedules produce the most persistent responding. Habit research (Wood and Neal, 2007) supports changing environments over relying on intentions."
+    ],
+    [
+     "How to use it",
+     "Log out, move apps off the home screen, set limits, and keep them out of the bedroom."
+    ]
+   ],
+   "keep": "Make the bad habit a little harder.",
+   "src": "Ferster and Skinner, 1957; Wood and Neal, 2007",
+   "url": "https://doi.org/10.1037/0033-295X.114.4.843"
+  },
+  {
+   "id": 1073,
+   "title": "Take your time back earlier",
+   "ev": "Moderate",
+   "idea": "Staying up to reclaim the day costs the next day. Plan your own time in the evening, and keep the phone out of the bedroom.",
+   "more": [
+    [
+     "Why it happens",
+     "When the day feels like it belonged to others, night feels like the only time that's ours. Endless feeds make stopping hard."
+    ],
+    [
+     "The evidence",
+     "Kroese and colleagues (2014) linked bedtime procrastination to lower self-control and less sleep. Sleep deprivation makes emotional reactions stronger (Yoo et al., 2007). Night-mode filters show weak effects on sleep."
+    ],
+    [
+     "How to use it",
+     "An hour of your own time before 22:30, then the phone charges outside the bedroom. A real alarm clock, a book."
+    ]
+   ],
+   "keep": "Your time, yes; at 1 a.m., no.",
+   "src": "Kroese et al., 2014; Yoo et al., 2007",
+   "url": "https://doi.org/10.3389/fpsyg.2014.00611"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "For concentrated work, where should the phone be?",
+   "options": [
+    "Face down on the desk",
+    "On silent, in view",
+    "In another room or a closed drawer"
+   ],
+   "answer": 2,
+   "why": "Out of sight removes the pull, though the size of the effect is debated."
+  },
+  {
+   "q": "In Fitz and colleagues' study, which group felt best?",
+   "options": [
+    "Notifications as usual",
+    "Notifications batched three times a day",
+    "No notifications at all"
+   ],
+   "answer": 1,
+   "why": "Batching reduced stress; turning them all off increased fear of missing out."
+  },
+  {
+   "q": "Why are short-video feeds so hard to stop?",
+   "options": [
+    "The videos are long",
+    "Rewards arrive unpredictably, like a slot machine",
+    "We're lazy"
+   ],
+   "answer": 1,
+   "why": "Variable reward schedules create the most persistent behaviour."
+  },
+  {
+   "q": "What works better than willpower against a habit-forming app?",
+   "options": [
+    "Promising yourself harder",
+    "Adding friction: log out, move it, set limits",
+    "Deleting it in anger"
+   ],
+   "answer": 1,
+   "why": "Changing the environment beats relying on intentions."
+  },
+  {
+   "q": "What is bedtime procrastination?",
+   "options": [
+    "Going to bed later than intended without good reason",
+    "Insomnia",
+    "Waking up too early"
+   ],
+   "answer": 0,
+   "why": "Often a way of reclaiming time. Plan your time earlier instead."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "One month later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.16,
+     0.38
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Phone in the drawer for focus blocks. Your Thursday deadlines are calmer.",
+      "fx": [
+       [
+        "drawer",
+        6
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "desk": "away"
+      },
+      {
+       "desk": "facedown"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Face down, flipped eleven times."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "desk": "away"
+      },
+      {
+       "desk": "facedown"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Silent, but still watched."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "desk": "away"
+      },
+      {
+       "desk": "facedown"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three summaries a day. Family and Christian still get through."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "notifs": "batched"
+      },
+      {
+       "notifs": "all"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your afternoons are yours again."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "notifs": "batched"
+      },
+      {
+       "notifs": "all"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.45,
+     0.67
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "34 interruptions per afternoon, every afternoon."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "notifs": "batched"
+      },
+      {
+       "notifs": "all"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Silence, then a worried Mum. You turned calls back on."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "notifs": "batched"
+      },
+      {
+       "notifs": "all"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "From 90 minutes to about 25. You still enjoy it; you just choose it now."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slot": "friction"
+      },
+      {
+       "slot": "deleted"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Deleted, reinstalled, back to 90 minutes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slot": "friction"
+      },
+      {
+       "slot": "deleted"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Discipline lost to the slot machine."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slot": "friction"
+      },
+      {
+       "slot": "deleted"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Phone in the kitchen, book by the bed.",
+      "fx": [
+       [
+        "page",
+        22
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bedtime": "kitchen"
+      },
+      {
+       "bedtime": "scrolled"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You're reading your third book of the year.",
+      "fx": [
+       [
+        "page",
+        20
+       ]
+      ]
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bedtime": "kitchen"
+      },
+      {
+       "bedtime": "scrolled"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.22,
+     0.44
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "01:20, five and a half hours, a grumpy Wednesday. Repeat."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bedtime": "kitchen"
+      },
+      {
+       "bedtime": "scrolled"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Orange light, same late nights."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bedtime": "kitchen"
+      },
+      {
+       "bedtime": "scrolled"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.22,
+     0.44
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

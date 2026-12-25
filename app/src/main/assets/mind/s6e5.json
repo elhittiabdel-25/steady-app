@@ -1,0 +1,3515 @@
+{
+ "id": "s6e5",
+ "season": 6,
+ "number": 5,
+ "topic": "Your money",
+ "title": "Enough",
+ "intro": "A year since the bonus. You've finally booked the meeting you'd been putting off: retirement, with Madame Bennani at the bank. Meanwhile, Mum is wondering how she'll manage when she stops working. The finale is about the person you'll be in forty years, and about what money is for.",
+ "stats": [
+  {
+   "key": "money",
+   "name": "Your money",
+   "start": 5
+  },
+  {
+   "key": "values",
+   "name": "What matters",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "future",
+   "panels": [
+    {
+     "bg": "bank",
+     "chars": [
+      {
+       "who": "bennani",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday, 17:30 · the bank",
+     "say": {
+      "who": "bennani",
+      "text": "Before we talk numbers, our app does something a bit strange. It ages your photo. Do you want to see yourself at seventy?"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Retirement has always felt like something that happens to a different person. Someone old, far away, not really you. Madame Bennani turns the tablet towards you: grey hair, deeper lines, but unmistakably your face. Your eyes. Your expression when you're worried."
+    }
+   ],
+   "talk": [
+    {
+     "who": "bennani",
+     "line": [
+      {
+       "if": {},
+       "text": "Most people laugh, then go quiet. What do you think he'd want you to do today?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Honestly, he can deal with it himself.\"",
+       "answer": "That's what most people think. Until they're him.",
+       "face": "thinking",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"He'd want me to start now. Even small.\"",
+       "answer": "Small and early is the best kind.",
+       "face": "happy",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"That's creepy. Can we just do the numbers?\"",
+       "answer": "Of course. But keep the photo.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you decide for your retirement savings?",
+    "options": [
+     {
+      "text": "Wait a little. You're young, and you'll earn more in a few years.",
+      "tag": "fell",
+      "set": {
+       "future": "later"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "\"Later\" was what you said last year too.",
+      "panel": {
+       "bg": "bank",
+       "chars": [
+        {
+         "who": "bennani",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "bennani",
+        "text": "I'll be here when you're ready. The earlier, the cheaper."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She doesn't push. But on the way home you realise you said exactly the same thing last year, and the year before. The man in the photo has been waiting a while."
+       }
+      ]
+     },
+     {
+      "text": "€150 a month, automatically, the day after payday, starting now.",
+      "tag": "resisted",
+      "set": {
+       "future": "started"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "Automatic, from next month. He'll thank you.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Wednesday, 18:10",
+       "props": [
+        "msg_retirement"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The transfer is set and you'll never have to decide again. The old face on your lock screen is unsettling for a week, then oddly comforting: someone you're looking after."
+       }
+      ]
+     },
+     {
+      "text": "Start in January. A new year is the right moment for a new habit.",
+      "tag": "mixed",
+      "set": {
+       "future": "january"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "A date is better than nothing. A transfer is better than a date.",
+      "panel": {
+       "bg": "bank",
+       "chars": [
+        {
+         "who": "bennani",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "bennani",
+        "text": "January it is. Shall I put a reminder in?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A date is a real step. But without the transfer actually set up, January will arrive with its own reasons to wait."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "future_self",
+    "title": "Your future self is a stranger",
+    "body": "When people think about themselves in thirty or forty years, their brains respond in some ways as if thinking about another person. It's hard to sacrifice today for a stranger. Making the future self vivid and familiar makes it easier to save for them.",
+    "research": "Hershfield and colleagues (2011) showed young adults either their current face or a digitally aged version of themselves in virtual reality, then asked them to divide a hypothetical $1,000. Those who had seen their aged self put more than twice as much towards retirement. Earlier brain-imaging work by Hershfield and others found that thinking about one's distant future self looked more like thinking about someone else.",
+    "better": "Make your future self concrete: an aged photo, a letter from you at 70, a picture of the life you want then. And make saving automatic, so it doesn't depend on remembering him every month."
+   },
+   "next": "tomorrow",
+   "game": {
+    "type": "gauge",
+    "title": "Slowly",
+    "intro": "€150 a month. Forget interest for now: only the money you put in.",
+    "q": "How much is that after 30 years?",
+    "min": 0,
+    "max": 100,
+    "answer": 54,
+    "tol": 6,
+    "unit": "k€",
+    "win": "€54,000, before a cent of interest.",
+    "lose": "€54,000: 150, times 12, times 30. Before any interest.",
+    "stat": "money"
+   },
+   "film": {
+    "bg": "bank",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [],
+      "card": "Wednesday, 17:30\nthe bank",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.71,
+       0.49
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_bank",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bennani",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Before we talk numbers, our app does something a bit strange. It ages your photo. Do you want to see yourself at seventy?"
+       }
+      ],
+      "who": "bennani"
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Retirement has always felt like something that happens to a different person."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bennani",
+        "face": "neutral"
+       },
+       {
+        "who": "mum",
+        "face": "happy"
+       },
+       {
+        "who": "hamza",
+        "face": "worried"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Someone old, far away, not really you."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bennani",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Madame Bennani turns the tablet towards you: grey hair, deeper lines, but unmistakably your face."
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your eyes. Your expression when you're worried."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bennani",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "bennani",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I'll be here when you're ready. The earlier, the cheaper."
+        }
+       ],
+       "who": "bennani",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't push."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But on the way home you realise you said exactly the same thing last year, and the year before."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The man in the photo has been waiting a while."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Wednesday, 18:10",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank",
+        "lines": [
+         "> Retirement plan · created",
+         "> €150 · monthly · day after payday",
+         "> First transfer · next month"
+        ]
+       },
+       "secs": 7.49375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The transfer is set and you'll never have to decide again."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The old face on your lock screen is unsettling for a week, then oddly comforting: someone you're looking after."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "bennani",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "January it is. Shall I put a reminder in?"
+        }
+       ],
+       "who": "bennani",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A date is a real step."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "bank",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "bennani",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But without the transfer actually set up, January will arrive with its own reasons to wait."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.7
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tomorrow",
+   "panels": [
+    {
+     "bg": "bank",
+     "chars": [
+      {
+       "who": "bennani",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "say": {
+      "who": "bennani",
+      "text": "To retire comfortably, you'd need to save around 10% of your salary. How much can you put aside today?"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "ask": "asked"
+     },
+     "text": "10% feels impossible. Your budget is finally balanced after a hard year, and the raise you got still feels new."
+    },
+    {
+     "if": {},
+     "text": "10% feels impossible. Your budget is finally balanced after a hard year, and there's no raise in sight."
+    }
+   ],
+   "talk": [
+    {
+     "who": "bennani",
+     "line": [
+      {
+       "if": {},
+       "text": "There's a trick, if you want it. You don't have to find 10% today."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I can't. Maybe next year.\"",
+       "answer": "Let me show you the trick anyway.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"I'm listening.\"",
+       "answer": "Good. It uses money you don't have yet.",
+       "face": "happy",
+       "stats": {
+        "money": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you choose?",
+    "options": [
+     {
+      "text": "Force yourself to 10% from next month. If it hurts, it's working.",
+      "tag": "mixed",
+      "set": {
+       "tomorrow": "big"
+      },
+      "stats": {
+       "money": 0,
+       "values": -1
+      },
+      "note": "You stopped after three months.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Three months later",
+       "props": [
+        "budget_note"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Admirable, and painful. Every month is tight, and after a surprise bill in March you stop the transfer completely. Too big a cut today, and it doesn't survive."
+       }
+      ]
+     },
+     {
+      "text": "3% now, and 2% more each time you get a raise. In writing.",
+      "tag": "resisted",
+      "set": {
+       "tomorrow": "escalate"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "3% now, rising with each raise. You barely noticed it.",
+      "panel": {
+       "bg": "bank",
+       "chars": [
+        {
+         "who": "bennani",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bennani",
+        "text": "Perfect. Future raises will do the hard work for you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "3% is manageable. Your take-home pay never goes down; it just rises a little less with each raise. In four years, you'll be near 10% without a single painful month."
+       }
+      ]
+     },
+     {
+      "text": "Save whatever is left at the end of the month. That's realistic.",
+      "tag": "fell",
+      "set": {
+       "tomorrow": "leftovers"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "There was never anything left at the end of the month.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "End of each month",
+       "props": [
+        "msg_drift"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "At the end of the month, there's never anything left. Spending expands to fill whatever is in the account."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "smart",
+    "title": "Save more tomorrow",
+    "body": "Cutting spending today hurts, and present pain beats future benefit. But committing future money, from raises you haven't received yet, hurts much less: you never see your take-home pay go down. Automatic increases turn good intentions into actual savings.",
+    "research": "Thaler and Benartzi (2004) designed \"Save More Tomorrow\": employees committed in advance to raise their retirement saving rate with each future pay rise. In the first company to use it, participants' average saving rate went from 3.5% to 13.6% over 40 months, and most stayed in the plan. Versions of it are now built into many pension schemes.",
+    "bar": {
+     "a": "saving rate after 40 months (%)",
+     "av": 13.6,
+     "b": "saving rate at the start (%)",
+     "bv": 3.5,
+     "max": 15
+    },
+    "better": "Start small enough that you won't stop, make it automatic, and link increases to future raises. Save first, the day after payday, rather than saving what's left."
+   },
+   "next": "x_coin",
+   "film": {
+    "bg": "bank",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "medium",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bennani",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "To retire comfortably, you'd need to save around 10% of your salary. How much can you put aside today?"
+       }
+      ],
+      "who": "bennani",
+      "score": "score_think",
+      "tr": "fade"
+     },
+     {
+      "shot": "insert",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "10%"
+       ],
+       "sub": "of your salary"
+      },
+      "score": "",
+      "secs": 3.24375
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "10% feels impossible."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your budget is finally balanced after a hard year, and the raise you got still feels new."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "ask": "asked"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your budget is finally balanced after a hard year, and there's no raise in sight."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "ask": "asked"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bennani",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "bank",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Admirable, and painful."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Every month is tight, and after a surprise bill in March you stop the transfer completely."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Too big a cut today, and it doesn't survive."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "bank",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bennani",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Perfect. Future raises will do the hard work for you."
+        }
+       ],
+       "who": "bennani",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "bank",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bennani",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "3% is manageable."
+        }
+       ],
+       "pan": [
+        0.36,
+        0.43
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "bank",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your take-home pay never goes down; it just rises a little less with each raise."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "bank",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bennani",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In four years, you'll be near 10% without a single painful month."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "End of each month",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank · this month",
+        "lines": [
+         "Deliveroo · €23",
+         "Zara · €69",
+         "Uber · €14",
+         "App upgrade · €9.99",
+         "...and 41 more"
+        ]
+       },
+       "secs": 8.275,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At the end of the month, there's never anything left."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Spending expands to fill whatever is in the account."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_coin",
+   "echo": true,
+   "needs": {
+    "s6e4/house": "0"
+   },
+   "because": "You put the €400 on Mehdi's coin.",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "mehdi",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 13:00",
+     "say": {
+      "who": "mehdi",
+      "text": "It'll come back. They always do. Listen, could you lend me €200? Just until Thursday."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "He isn't wearing the watch. He's ordered a tap water, and he's checked his phone four times since he sat down. You lost €400 with him. You have no idea how much he has lost."
+    }
+   ],
+   "choice": {
+    "prompt": "He tries to laugh. What do you answer?",
+    "options": [
+     {
+      "text": "\"No. But eat with me. I'm paying.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He orders the cheapest thing, and eats all the bread. Halfway through he tells you the figure. It has five digits. You're the first person he's told."
+       }
+      ],
+      "note": "It had five digits."
+     },
+     {
+      "text": "\"Here's €200. Don't put it on a coin.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He promises. On Thursday he doesn't come, and he stops answering. In March, you see him from across the street, and you both look at your phones."
+       }
+      ],
+      "note": "You both looked at your phones."
+     },
+     {
+      "text": "\"No.\" You've lost enough with him.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He nods quickly, like someone who has heard it several times today. He leaves the tap water full."
+       }
+      ],
+      "note": "He'd heard it several times that day."
+     }
+    ]
+   },
+   "next": "trip",
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Monday, 13:00",
+      "secs": 4.6625,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You put the €400 on Mehdi's coin.",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It'll come back. They always do. Listen, could you lend me €200? Just until Thursday."
+       }
+      ],
+      "who": "mehdi",
+      "pan": [
+       0.24,
+       0.31
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He isn't wearing the watch."
+       }
+      ],
+      "pan": [
+       0.12,
+       0.19
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's ordered a tap water, and he's checked his phone four times since he sat down.",
+        "fx": [
+         [
+          "cup1",
+          13
+         ],
+         [
+          "phonetaps",
+          35
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You lost €400 with him. You have no idea how much he has lost."
+       }
+      ],
+      "pan": [
+       0.36,
+       0.43
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He orders the cheapest thing, and eats all the bread.",
+         "fx": [
+          [
+           "eat",
+           34
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Halfway through he tells you the figure. It has five digits."
+        }
+       ],
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're the first person he's told."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He promises. On Thursday he doesn't come, and he stops answering."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In March, you see him from across the street, and you both look at your phones."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He nods quickly, like someone who has heard it several times today."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He leaves the tap water full."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "trip",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Friday evening · Mum's",
+     "say": {
+      "who": "mum",
+      "text": "I'll stop working in a year, inshallah. Before that, I want to see Chefchaouen. Your father always wanted to take me."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You have €900 put aside for \"something big\". Your sofa is falling apart and you've been looking at a beautiful one for €850. Mum, Salma and Hamza have been talking about a family weekend in Chefchaouen for years. Your share would be about €400."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "Of course, if you need the money for something else, I understand. Don't spend on me."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I do need a new sofa, Mum.\"",
+       "answer": "Yes, yes, of course. Another time.",
+       "face": "sad",
+       "stats": {
+        "values": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      },
+      {
+       "text": "\"Mum, I want to go. Let's do it this spring.\"",
+       "answer": "Really? Your father would be so happy.",
+       "face": "happy",
+       "stats": {
+        "values": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Let me see what Hamza says.\"",
+       "answer": "Hamza will say yes if you do.",
+       "face": "thinking"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the €900?",
+    "options": [
+     {
+      "text": "The sofa. You'll use it every day, and a weekend lasts two days.",
+      "tag": "fell",
+      "set": {
+       "trip": "sofa"
+      },
+      "stats": {
+       "values": -1
+      },
+      "note": "A beautiful sofa. Chefchaouen is still \"one day\".",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Two months later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The sofa is lovely for a few weeks, then it's just your sofa. Chefchaouen stays \"one day\". Mum doesn't mention it again, which is somehow worse."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "Chefchaouen with the family, and a €60 cover for the old sofa.",
+      "tag": "resisted",
+      "set": {
+       "trip": "trip"
+      },
+      "stats": {
+       "values": 2,
+       "money": 1
+      },
+      "note": "A weekend everyone still talks about.",
+      "panel": {
+       "bg": "medina",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Chefchaouen · April",
+       "say": {
+        "who": "mum",
+        "text": "Look at all this blue. He was right, it's beautiful."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three days of blue streets, Hamza getting lost twice, Salma photographing every door, and Mum telling stories about Dad you've never heard. A year later, it's still what the family group chat talks about."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Send Mum €400 so that she can go. You get a cheaper sofa.",
+      "tag": "mixed",
+      "set": {
+       "trip": "sent"
+      },
+      "stats": {
+       "values": 1
+      },
+      "note": "Generous. You heard the stories secondhand.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "April",
+       "props": [
+        "msg_trip_photos"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Kind, and Mum loves the trip. But you see it through photos and voice notes, and the stories are theirs, not yours."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "experiences",
+    "title": "Experiences tend to outlast things",
+    "body": "Objects lose their glow quickly as we get used to them. Experiences, especially shared ones, tend to keep giving: we remember them, retell them, and they become part of who we are and of our relationships. When choosing between similar amounts, experiences often bring more lasting happiness.",
+    "research": "Van Boven and Gilovich (2003) asked a national US sample of over 1,200 adults to think of a material purchase and an experiential purchase they'd made to increase their happiness. Asked which made them happier, 57% chose the experience and 34% the object. Later research found the advantage is larger for shared experiences, and smaller when money is very tight.",
+    "bar": {
+     "a": "said the experience made them happier (%)",
+     "av": 57,
+     "b": "said the object did (%)",
+     "bv": 34,
+     "max": 70
+    },
+    "better": "When choosing between a thing and an experience of similar cost, give the experience extra weight, especially one shared with people you love. Basic needs come first; this is about money beyond them."
+   },
+   "next": "enough",
+   "film": {
+    "bg": "riad",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday evening\nMum's",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'll stop working in a year, inshallah. Before that, I want to see Chefchaouen. Your father always wanted to take me."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "empty",
+      "bg": "medina",
+      "grade": "morning",
+      "chars": [],
+      "secs": 2.4,
+      "tr": "dissolve",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have €900 put aside for \"something big\"."
+       }
+      ],
+      "tr": "fade"
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your sofa is falling apart and you've been looking at a beautiful one for €850."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum, Salma and Hamza have been talking about a family weekend in Chefchaouen for years."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your share would be about €400."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Two months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The sofa is lovely for a few weeks, then it's just your sofa."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Chefchaouen stays \"one day\"."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum doesn't mention it again, which is somehow worse."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [],
+       "card": "Chefchaouen\nApril",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.27,
+        0.49
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_medina",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Look at all this blue. He was right, it's beautiful."
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three days of blue streets, Hamza getting lost twice,"
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma photographing every door, and Mum telling stories about Dad you've never heard.",
+         "fx": [
+          [
+           "camera",
+           6
+          ]
+         ]
+        }
+       ],
+       "tr": "hold",
+       "pan": [
+        0.2,
+        0.27
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A year later, it's still what the family group chat talks about."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "April",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family 💙",
+        "lines": [
+         "Mum: 📷 the blue door",
+         "Salma: Hamza got lost AGAIN",
+         "Hamza: we miss you bro"
+        ]
+       },
+       "secs": 6.80625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Kind, and Mum loves the trip."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But you see it through photos and voice notes, and the stories are theirs, not yours."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "enough",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday night · Mum's terrace",
+     "say": {
+      "who": "hamza",
+      "text": "Real question. Does money make you happy? Because I've got a car I can't afford and I'm not happier."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trip": "trip"
+     },
+     "text": "Hamza is still paying for the SUV. You've got a small retirement account, a raise, and a weekend in Chefchaouen behind you. You've thought about money more this year than in the ten before."
+    },
+    {
+     "if": {},
+     "text": "Hamza is still paying for the SUV. You've thought about money more this year than in the ten before, and you're not sure what you've concluded."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Some people say money doesn't matter. Easy to say when you have it."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Money doesn't matter. Only family.\"",
+       "answer": "Tell that to my bank.",
+       "face": "smug"
+      },
+      {
+       "text": "\"It matters. But for some things more than others.\"",
+       "answer": "Go on, professor.",
+       "face": "thinking",
+       "stats": {
+        "values": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"More money, more happiness. Simple.\"",
+       "answer": "Then why am I not happier?",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell him, and yourself?",
+    "options": [
+     {
+      "text": "\"Money doesn't buy happiness. Sell the car and forget about it.\"",
+      "tag": "mixed",
+      "set": {
+       "enough": "dismiss"
+      },
+      "stats": {
+       "values": 0
+      },
+      "note": "Comforting, and not quite true.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Says the guy with a retirement account."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It sounds wise. But you remember Salma's month with no job, and how much a little money mattered then. Dismissing money doesn't help him pay the car."
+       }
+      ]
+     },
+     {
+      "text": "\"It helps, honestly. But what you spend it on matters just as much.\"",
+      "tag": "resisted",
+      "set": {
+       "enough": "tool"
+      },
+      "stats": {
+       "values": 2,
+       "money": 1
+      },
+      "note": "Hamza's selling the SUV for something cheaper.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "So... I sell the car, keep the difference, and take the kids somewhere. Okay. Okay."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He's quiet for a long time. Then he says he'll sell the SUV, buy something second-hand, and use the difference for a holiday with his kids. Mum, listening from inside, pretends she didn't hear and smiles."
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "\"More is always better. If it's tight, let's find a way to earn more.\"",
+      "tag": "fell",
+      "set": {
+       "enough": "more"
+      },
+      "stats": {
+       "values": -1
+      },
+      "note": "Partly true. It's how Hamza ended up with the car.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "That's what I did. Look where it got me."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He laughs, not happily. More money did help him, a bit. Spending it to keep up didn't."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "enough",
+    "title": "Money helps, and how you use it matters",
+    "body": "For most people, more income goes with more day-to-day happiness, even well above average salaries. But the relationship isn't simple: for the unhappiest people, extra money stops helping beyond a point, and what we spend on (time, other people, experiences, security) matters as much as how much we have.",
+    "research": "Kahneman and Deaton (2010) found that day-to-day happiness seemed to level off above about $75,000 a year, while Killingsworth (2021) found it kept rising. In an \"adversarial collaboration\" (Killingsworth, Kahneman and Mellers, 2023), they reanalysed the data together: for most people, happiness keeps rising with income; only for the unhappiest group does it plateau, around $100,000. Other researchers still debate where and whether any plateau occurs.",
+    "better": "Take money seriously: savings, a buffer, a fair salary all matter. Then spend with intention: on time, on people, on experiences and on safety, rather than on keeping up with anyone."
+   },
+   "next": null,
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "Saturday night\nMum's terrace",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Real question. Does money make you happy? Because I've got a car I can't afford and I'm not happier."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.55,
+       0.48
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza is still paying for the SUV."
+       }
+      ],
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've got a small retirement account, a raise, and a weekend in Chefchaouen behind you."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trip": "trip"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've thought about money more this year than in the ten before."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trip": "trip"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.74,
+       0.67
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've thought about money more this year than in the ten before, and you're not sure what you've concluded."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trip": "trip"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Says the guy with a retirement account."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It sounds wise."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But you remember Salma's month with no job, and how much a little money mattered then."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dismissing money doesn't help him pay the car."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So... I sell the car, keep the difference, and take the kids somewhere. Okay. Okay."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's quiet for a long time."
+        }
+       ],
+       "pan": [
+        0.43,
+        0.5
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then he says he'll sell the SUV, buy something second-hand, and use the difference for a holiday with his kids."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum, listening from inside, pretends she didn't hear and smiles."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's what I did. Look where it got me."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He laughs, not happily. More money did help him, a bit.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Spending it to keep up didn't."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.66,
+        0.59
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The man in the photo",
+   "text": [
+    {
+     "if": {
+      "future": "started",
+      "tomorrow": "escalate"
+     },
+     "text": "Automatic saving, rising with each raise. You've started looking after him."
+    },
+    {
+     "if": {
+      "future": "started"
+     },
+     "text": "You started saving. Whether it lasts depends on how automatic you made it."
+    },
+    {
+     "if": {},
+     "text": "He's still waiting. \"Later\" has become a habit."
+    }
+   ]
+  },
+  {
+   "title": "Chefchaouen",
+   "text": [
+    {
+     "if": {
+      "trip": "trip"
+     },
+     "text": "Blue streets, Dad's stories, and a weekend the family still talks about."
+    },
+    {
+     "if": {
+      "trip": "sofa"
+     },
+     "text": "A beautiful sofa, and a trip that's still \"one day\"."
+    },
+    {
+     "if": {},
+     "text": "They went, and loved it. You saw the photos."
+    }
+   ]
+  },
+  {
+   "title": "The season",
+   "text": [
+    {
+     "if": {
+      "enough": "tool"
+     },
+     "text": "A year ago, a bonus felt like free money. Now you know: money is a tool, the brain has strong opinions about it, and the best uses are usually time, people and peace of mind."
+    },
+    {
+     "if": {},
+     "text": "A year of money lessons, some learned, some still in progress. Money isn't everything, and it isn't nothing."
+    }
+   ]
+  }
+ ],
+ "teaser": "That's the end of Season 6. Your money will keep its strange labels and moods. Now you know what they are.",
+ "cards": [
+  {
+   "id": 1118,
+   "title": "Meet your future self",
+   "ev": "Moderate",
+   "idea": "We treat our far-future self almost like a stranger, so saving for them feels like giving money away. Make them vivid.",
+   "more": [
+    [
+     "Why it happens",
+     "The distant self feels like another person, and sacrifices for strangers are hard."
+    ],
+    [
+     "The evidence",
+     "Hershfield et al. (2011): young adults who saw an aged image of themselves allocated more than twice as much of a hypothetical $1,000 to retirement."
+    ],
+    [
+     "How to use it",
+     "Use an aged photo, write a letter from your 70-year-old self, and make the saving automatic so it doesn't rely on imagination every month."
+    ]
+   ],
+   "keep": "Future you is still you.",
+   "src": "Hershfield et al., 2011",
+   "url": "https://doi.org/10.1509/jmkr.48.SPL.S23"
+  },
+  {
+   "id": 1119,
+   "title": "Save more tomorrow",
+   "ev": "Strong",
+   "idea": "Commit future raises, not today's pay. Start small, automate, and let increases happen with each raise.",
+   "more": [
+    [
+     "Why it happens",
+     "Present cuts hurt; committing future money avoids the feeling of loss because take-home pay never goes down."
+    ],
+    [
+     "The evidence",
+     "Thaler and Benartzi (2004): saving rates rose from 3.5% to 13.6% over 40 months among participants, most of whom stayed in the plan."
+    ],
+    [
+     "How to use it",
+     "Start at a rate you won't stop, automate it the day after payday, and add a percentage with every raise."
+    ]
+   ],
+   "keep": "Small now, bigger with every raise.",
+   "src": "Thaler and Benartzi, 2004",
+   "url": "https://doi.org/10.1086/380085"
+  },
+  {
+   "id": 1120,
+   "title": "Choose experiences, especially shared ones",
+   "ev": "Moderate",
+   "idea": "Experiences tend to bring longer-lasting happiness than objects of similar cost, especially when shared.",
+   "more": [
+    [
+     "Why it happens",
+     "We adapt quickly to objects; experiences become memories, stories and part of our relationships."
+    ],
+    [
+     "The evidence",
+     "Van Boven and Gilovich (2003): 57% of a national US sample said an experiential purchase made them happier, versus 34% for a material one."
+    ],
+    [
+     "How to use it",
+     "Between a thing and an experience of similar cost, give the experience extra weight. Basic needs first."
+    ]
+   ],
+   "keep": "You can't retell a sofa.",
+   "src": "Van Boven and Gilovich, 2003",
+   "url": "https://doi.org/10.1037/0022-3514.85.6.1193"
+  },
+  {
+   "id": 1121,
+   "title": "Money matters; so does how you use it",
+   "ev": "Moderate",
+   "idea": "For most people, more income goes with more happiness. What you spend on matters as much as how much you have.",
+   "more": [
+    [
+     "Why it happens",
+     "Money buys security, time and options, but much consumption is quickly adapted to or driven by comparison."
+    ],
+    [
+     "The evidence",
+     "Killingsworth, Kahneman and Mellers (2023): happiness rises with income for most people; for the unhappiest it plateaus around $100,000. The plateau's location is still debated."
+    ],
+    [
+     "How to use it",
+     "Build security first (buffer, savings, fair pay), then spend on time, people and experiences rather than status."
+    ]
+   ],
+   "keep": "Neither everything nor nothing.",
+   "src": "Killingsworth, Kahneman and Mellers, 2023",
+   "url": "https://doi.org/10.1073/pnas.2208661120"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What happened when people saw an aged image of themselves before dividing $1,000?",
+   "options": [
+    "Nothing changed",
+    "They put more than twice as much towards retirement",
+    "They spent it all"
+   ],
+   "answer": 1,
+   "why": "Hershfield et al. (2011): a vivid future self made saving feel less like giving money away."
+  },
+  {
+   "q": "How does \"Save More Tomorrow\" work?",
+   "options": [
+    "Cut spending sharply today",
+    "Commit to raise your saving rate with each future raise",
+    "Save what's left each month"
+   ],
+   "answer": 1,
+   "why": "Saving rates went from 3.5% to 13.6% over 40 months (Thaler and Benartzi, 2004)."
+  },
+  {
+   "q": "Why is \"save what's left at the end of the month\" a weak plan?",
+   "options": [
+    "Banks don't allow it",
+    "Spending tends to expand to fill what's in the account",
+    "It saves too much"
+   ],
+   "answer": 1,
+   "why": "Save first, automatically, the day after payday."
+  },
+  {
+   "q": "In Van Boven and Gilovich's survey, which purchase did more people say made them happier?",
+   "options": [
+    "Material purchases",
+    "Experiential purchases (57% versus 34%)",
+    "Both equally"
+   ],
+   "answer": 1,
+   "why": "Experiences, especially shared ones, tend to last longer in memory and relationships."
+  },
+  {
+   "q": "What did the 2023 adversarial collaboration conclude about income and happiness?",
+   "options": [
+    "Money never affects happiness",
+    "For most people happiness keeps rising with income; for the unhappiest it plateaus",
+    "Happiness stops rising for everyone at $75,000"
+   ],
+   "answer": 1,
+   "why": "Killingsworth, Kahneman and Mellers (2023) reconciled the earlier conflicting findings."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "bank",
+    "grade": "evening",
+    "chars": [],
+    "card": "A year of money",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.39,
+     0.61
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "bank",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Automatic saving, rising with each raise."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "future": "started",
+       "tomorrow": "escalate"
+      },
+      {
+       "future": "started"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "bank",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You've started looking after him."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "future": "started",
+       "tomorrow": "escalate"
+      },
+      {
+       "future": "started"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.4,
+     0.62
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "bank",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You started saving. Whether it lasts depends on how automatic you made it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "future": "started",
+       "tomorrow": "escalate"
+      },
+      {
+       "future": "started"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "bank",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He's still waiting."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "future": "started",
+       "tomorrow": "escalate"
+      },
+      {
+       "future": "started"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "bank",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Later\" has become a habit."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "future": "started",
+       "tomorrow": "escalate"
+      },
+      {
+       "future": "started"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.39,
+     0.61
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Blue streets, Dad's stories, and a weekend the family still talks about."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trip": "trip"
+      },
+      {
+       "trip": "sofa"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A beautiful sofa, and a trip that's still \"one day\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trip": "trip"
+      },
+      {
+       "trip": "sofa"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "They went, and loved it. You saw the photos."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trip": "trip"
+      },
+      {
+       "trip": "sofa"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A year ago, a bonus felt like free money."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "enough": "tool"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Now you know: money is a tool, the brain has strong opinions about it, and the best uses are usually time, people and peace of mind."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "enough": "tool"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A year of money lessons, some learned, some still in progress."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "enough": "tool"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Money isn't everything, and it isn't nothing."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "enough": "tool"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

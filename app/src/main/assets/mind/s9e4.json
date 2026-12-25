@@ -1,0 +1,2418 @@
+{
+ "id": "s9e4",
+ "season": 9,
+ "number": 4,
+ "topic": "Your information",
+ "title": "One story",
+ "intro": "A single face moves us more than a million numbers. That's part of being human, and it's not all bad: stories make us care. But stories also decide, for us, things that numbers should decide. This episode is about when to listen to the story, and when to look past it.",
+ "stats": [
+  {
+   "key": "sharp",
+   "name": "Your judgement",
+   "start": 5
+  },
+  {
+   "key": "bond",
+   "name": "Your people",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "victim",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Monday · Charity committee",
+     "say": {
+      "who": "nadia",
+      "text": "Two posters for the winter collection. Which one do we print?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You and Nadia run the office's winter charity collection for families in the Atlas mountains. Poster A: a photo of one girl, Amina, 7, in a cold classroom: \"Help Amina stay warm this winter.\" Poster B: the facts: \"12,000 children in mountain villages lack winter clothing. €15 equips one child.\" You also want to include both: Amina and the 12,000."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "Honestly, B feels more serious. More professional."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Let's put both: Amina and the statistics. More information is better.\"",
+       "answer": "Okay, both. Makes sense.",
+       "face": "neutral",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"I'm not sure more information is better here. Let me check what works.\"",
+       "answer": "Go on, Professor.",
+       "face": "smug",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Which poster?",
+    "options": [
+     {
+      "text": "Both on one poster: Amina's face, and the 12,000 behind her.",
+      "tag": "fell",
+      "set": {
+       "victim": "both"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "Less money than Amina alone would likely have raised.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "nadia",
+        "text": "Hm. Less than last year."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The collection raises less than last year. The statistics seem to have cooled the warmth Amina's face created."
+       }
+      ]
+     },
+     {
+      "text": "Amina's story and one simple action. Numbers go in the report.",
+      "tag": "resisted",
+      "set": {
+       "victim": "story"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "The best collection the office has had.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "nadia",
+        "text": "Our best collection ever. Karim gave twice!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Amina's poster works: people stop, read, give. It's the office's best collection ever. In the report, you use the real numbers: how many children, what each euro did. Story to move people; numbers to steer the help."
+       }
+      ]
+     },
+     {
+      "text": "Only the facts. Using a child's face to get money feels wrong.",
+      "tag": "mixed",
+      "set": {
+       "victim": "stats"
+      },
+      "stats": {
+       "sharp": 0
+      },
+      "note": "Accurate, and nobody stopped to read it.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The poster is accurate and nobody looks at it twice. Numbers alone rarely make people care."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "identifiable",
+    "title": "One face moves us more than many",
+    "body": "We feel more for one identifiable person than for many statistical ones, and adding statistics to a personal story can even reduce how much we care. That's the identifiable victim effect. It's useful for raising compassion, and dangerous when it decides where help goes: the most photographed need isn't always the greatest.",
+    "research": "Small, Loewenstein and Slovic (2007) asked people to donate to Save the Children. With a letter about Rokia, a 7-year-old girl in Mali, they gave $2.38 on average. With statistics about millions of hungry people, $1.14. With Rokia plus the statistics, $1.43: the numbers reduced giving to Rokia without increasing sympathy for the millions.",
+    "bar": {
+     "a": "average donation, Rokia's story ($)",
+     "av": 2.38,
+     "b": "statistics only ($)",
+     "bv": 1.14,
+     "max": 3
+    },
+    "better": "Use stories to make people care, and numbers to decide what to do. When you're the one being moved, ask: is this the biggest need, or just the most visible one?"
+   },
+   "next": "anecdote",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday\nCharity committee",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two posters for the winter collection. Which one do we print?"
+       }
+      ],
+      "who": "nadia",
+      "pan": [
+       0.41,
+       0.48
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You and Nadia run the office's winter charity collection for families in the Atlas mountains."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       },
+       {
+        "who": "yassine",
+        "face": "sad"
+       },
+       {
+        "who": "salma",
+        "face": "thinking"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "Amina, 7"
+       ],
+       "sub": "\"Help Amina stay warm this winter\""
+      },
+      "score": "score_think",
+      "secs": 3.4,
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Poster A: a photo of one girl, Amina, 7, in a cold classroom: \"Help Amina stay warm this winter.\""
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Poster B",
+       "lines": [
+        "Children without winter clothes|12000 children",
+        "Equipped by €15|1 child"
+       ]
+      },
+      "secs": 6.05625
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Poster B: the facts: \"12,000 children in mountain villages lack winter clothing. €15 equips one child.\""
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You also want to include both: Amina and the 12,000."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hm. Less than last year."
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The collection raises less than last year."
+        }
+       ],
+       "pan": [
+        0.29,
+        0.36
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The statistics seem to have cooled the warmth Amina's face created."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.74,
+        0.52
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Our best collection ever. Karim gave twice!"
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Amina's poster works: people stop, read, give."
+        }
+       ],
+       "pan": [
+        0.69,
+        0.62
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's the office's best collection ever."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In the report, you use the real numbers: how many children, what each euro did."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Story to move people; numbers to steer the help."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.52,
+        0.3
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The poster is accurate and nobody looks at it twice."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Numbers alone rarely make people care."
+        }
+       ],
+       "pan": [
+        0.56,
+        0.49
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "anecdote",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Wednesday",
+     "props": [
+      "msg_yassine_knee"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_yassine_stories"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Yassine has torn a knee ligament playing football in Montréal. Two options: surgery (about 80% return to full sport, according to his surgeon) or physiotherapy alone (about 55%). But his teammate had the surgery and \"never ran properly again\", and his cousin did physio only and \"plays better than ever\". He's leaning towards physio."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(voice note) Bro, you heard Karim's story? Surgery ruined him. I'm not doing it."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, that story's scary. Go with physio.\"",
+       "answer": "That's what I'm thinking.",
+       "face": "neutral",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"That's one person. What did your surgeon say about everyone?\"",
+       "answer": "...Eighty per cent, she said.",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell Yassine?",
+    "options": [
+     {
+      "text": "\"You know these two people. I'd trust them more than a percentage.\"",
+      "tag": "fell",
+      "set": {
+       "anecdote": "story"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Two stories outweighed thousands of patients.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Six months later",
+       "props": [
+        "msg_yassine_knee2"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He chooses physio based on two stories. It might go well; it might not. Either way, the decision was made by two people instead of thousands."
+       }
+      ]
+     },
+     {
+      "text": "Draw 100 people like him, and colour in how each one ended up.",
+      "tag": "resisted",
+      "set": {
+       "anecdote": "picture"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "He saw the 100 faces. Then asked his surgeon better questions.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_yassine_100"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You send him a grid of 100 little figures, coloured by outcome. \"Okay. Karim is one red guy. I get it.\" He goes back to his surgeon with real questions: recovery time, risks, his own goals. The decision is his, and now it's informed."
+       }
+      ],
+      "trust": {
+       "yassine": 1
+      }
+     },
+     {
+      "text": "\"One bad story doesn't count. Do what the surgeon tells you.\"",
+      "tag": "mixed",
+      "set": {
+       "anecdote": "dismiss"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "It counts as one. That's the point.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_yassine_annoyed"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He gets annoyed: it's his friend. The story does count, as one case among many. Dismissing it just makes him hold on to it harder."
+       }
+      ],
+      "trust": {
+       "yassine": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "anecdote",
+    "title": "One story, many patients",
+    "body": "Personal stories are vivid and memorable, and they can outweigh much stronger statistical evidence. A friend's bad experience feels more real than \"80% of patients\". But a story is one case. Visual statistics (like a grid of 100 people) help numbers compete with stories.",
+    "research": "Fagerlin, Wang and Ubel (2005) told people that bypass surgery cured angina in 75% of cases and angioplasty in 50%, then showed them patient stories. When the stories were unrepresentative (more successes for the weaker treatment), only 20% chose bypass, compared with 41% when the stories matched the statistics. Showing the cure rates as a pictograph of 100 people reduced the stories' influence.",
+    "better": "When a story pulls you strongly, place it in the bigger picture: out of 100 people, how many have that outcome? Draw the grid. Then let the story remind you what matters to you, not what's likely."
+   },
+   "next": "reviews",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Wednesday",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.27,
+       0.49
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Yassine",
+       "lines": [
+        "Torn ligament 😩",
+        "Surgeon says surgery: 80% back to full sport",
+        "Physio only: about 55%"
+       ]
+      },
+      "secs": 7.18125,
+      "fx": [
+       [
+        "msg5",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine has torn a knee ligament playing football in Montréal."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Back to full sport",
+       "lines": [
+        "Surgery|80",
+        "Physio only|55"
+       ],
+       "max": 100
+      },
+      "secs": 4.65
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two options: surgery (about 80% return to full sport, according to his surgeon) or physiotherapy alone (about 55%)."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Yassine",
+       "lines": [
+        "But my teammate Karim had the surgery and never ran properly again",
+        "My cousin did physio only, plays better than ever",
+        "Thinking physio"
+       ]
+      },
+      "secs": 8.7125,
+      "fx": [
+       [
+        "msg5",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But his teammate had the surgery and \"never ran properly again\", and his cousin did physio only and \"plays better than ever\"."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's leaning towards physio."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Six months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Yassine",
+        "lines": [
+         "Physio it is",
+         "Fingers crossed 🤞"
+        ]
+       },
+       "secs": 4.80625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg5",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He chooses physio based on two stories. It might go well; it might not."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Either way, the decision was made by two people instead of thousands."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Yassine",
+        "lines": [
+         "> 🟢🟢🟢🟢🟢🟢🟢🟢🔴🔴 ×10",
+         "> 80 of 100 back to sport after surgery",
+         "Okay. Karim is one red guy. I get it."
+        ]
+       },
+       "secs": 7.525,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_light",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You send him a grid of 100 little figures, coloured by outcome.",
+         "fx": [
+          [
+           "sent",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Okay. Karim is one red guy. I get it.\""
+        }
+       ],
+       "pan": [
+        0.46,
+        0.68
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He goes back to his surgeon with real questions: recovery time, risks, his own goals."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The decision is his, and now it's informed."
+        }
+       ],
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Yassine",
+        "lines": [
+         "He's my friend, bro",
+         "His knee is real"
+        ]
+       },
+       "secs": 4.99375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg5",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He gets annoyed: it's his friend."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The story does count, as one case among many."
+        }
+       ],
+       "pan": [
+        0.15,
+        0.37
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dismissing it just makes him hold on to it harder."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reviews",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Saturday",
+     "props": [
+      "msg_reviews"
+     ]
+    },
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday · Outside the restaurant",
+     "say": {
+      "who": "salma",
+      "text": "You booked this place? Someone wrote it's the worst food in Tangier."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You booked dinner for Salma's birthday at a small family restaurant everyone you know loves. Then Salma finds the online reviews: lots of 5-star, a few furious 1-star (\"WORST food in Tangier, rude staff, NEVER again\"), almost nothing in between. The angry review is the first one she sees."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Should we go somewhere else? I don't want a bad birthday."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Let's cancel. That review is scary.\"",
+       "answer": "Okay... the chain place, then?",
+       "face": "worried",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"Reviews are written by the happiest and angriest people. Let's look at what people actually describe.\"",
+       "answer": "You and your research.",
+       "face": "smug",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Cancel. It's her birthday, and it isn't worth taking the risk.",
+      "tag": "fell",
+      "set": {
+       "reviews": "cancel"
+      },
+      "stats": {
+       "sharp": -1,
+       "bond": -1
+      },
+      "note": "A forgettable chain dinner instead.",
+      "panel": {
+       "bg": "mall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday, 21:00",
+       "say": {
+        "who": "salma",
+        "text": "It's fine. It's... fine."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You end up at a chain restaurant in the mall. It's fine. Salma says it's fine three times."
+       }
+      ]
+     },
+     {
+      "text": "See what the angry ones describe, and ask who you know has been.",
+      "tag": "resisted",
+      "set": {
+       "reviews": "weigh"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "The 1-star was about a 40-minute wait on a busy night. Dinner was wonderful.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday, 21:30",
+       "say": {
+        "who": "salma",
+        "text": "Best tagine of my life. Who wrote that review?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The furious review is about waiting 40 minutes on a busy Friday. The 5-star ones describe specific dishes. You go. The owner brings Salma a candle in her dessert. \"Best birthday dinner in years.\""
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "Go by the average. 4.1 stars from that many people can't be wrong.",
+      "tag": "mixed",
+      "set": {
+       "reviews": "average"
+      },
+      "stats": {
+       "sharp": 0
+      },
+      "note": "4.1 stars. Not very informative.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_reviews"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "4.1 stars. The average hides the fact that nobody had an \"average\" experience: people loved it, or had one bad night."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reviews",
+    "title": "Reviews come from the extremes",
+    "body": "Online reviews aren't a random sample of customers. People with very good or very bad experiences are much more likely to write one; people with ordinary experiences mostly stay silent. That's why many products have lots of 5-star and 1-star reviews and few in between, and why one angry review shouldn't outweigh the people you know.",
+    "research": "Hu, Pavlou and Zhang (2009) found that online product reviews often follow a \"J-shaped\" distribution: many 5-star, some 1-star, few in the middle. When they asked a random sample of buyers to rate the same products, the ratings formed a normal bell curve instead. The J shape came from who chooses to write reviews, not from the products themselves.",
+    "better": "Read what reviews describe (a long wait once? food poisoning?), not just the stars. Look for patterns across many reviews, not the most dramatic one. And trust the people you know who've actually been."
+   },
+   "next": null,
+   "game": {
+    "type": "sort",
+    "title": "Read the stars",
+    "intro": "Is the review about the food, or about someone's evening?",
+    "left": "Their evening",
+    "right": "The restaurant",
+    "items": [
+     {
+      "text": "\"Waited 40 minutes on a Friday, NEVER again\"",
+      "side": 0
+     },
+     {
+      "text": "\"The lamb falls off the bone\"",
+      "side": 1
+     },
+     {
+      "text": "\"My ex was at the next table\"",
+      "side": 0
+     },
+     {
+      "text": "\"Best harira I've had outside my mother's\"",
+      "side": 1
+     },
+     {
+      "text": "\"Couldn't find a parking space, 1 star\"",
+      "side": 0
+     },
+     {
+      "text": "\"Clean, small, very kind owner\"",
+      "side": 1
+     }
+    ],
+    "win": "Everyone who talks about the food loved it.",
+    "lose": "The one-star reviews were about parking, waiting, and an ex.",
+    "seconds": 22,
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "street",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Saturday",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.27,
+       0.49
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You booked dinner for Salma's birthday at a small family restaurant everyone you know loves."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Reviews ★ 4.1",
+       "lines": [
+        "★★★★★ The lamb tagine. Go for the lamb tagine.",
+        "★☆☆☆☆ WORST food in Tangier, waited 40 min, NEVER again",
+        "★★★★★ Like eating at my grandmother's"
+       ]
+      },
+      "secs": 9.05625,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "Outside the restaurant",
+      "tr": "fade",
+      "secs": 3.0,
+      "pan": [
+       0.52,
+       0.3
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You booked this place? Someone wrote it's the worst food in Tangier."
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Then Salma finds the online reviews: lots of 5-star,"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "a few furious 1-star (\"WORST food in Tangier, rude staff, NEVER again\"), almost nothing in between."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The angry review is the first one she sees."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "mall",
+       "grade": "night",
+       "chars": [],
+       "card": "Saturday, 21:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.4,
+        0.62
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_mall",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "mall",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's fine. It's... fine."
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "wide",
+       "bg": "mall",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You end up at a chain restaurant in the mall. It's fine."
+        }
+       ],
+       "pan": [
+        0.35,
+        0.42
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "mall",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma says it's fine three times."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Saturday, 21:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Best tagine of my life. Who wrote that review?"
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The furious review is about waiting 40 minutes on a busy Friday."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.66
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The 5-star ones describe specific dishes. You go."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The owner brings Salma a candle in her dessert.",
+         "fx": [
+          [
+           "plate",
+           23
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Best birthday dinner in years.\""
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Reviews ★ 4.1",
+        "lines": [
+         "★★★★★ The lamb tagine. Go for the lamb tagine.",
+         "★☆☆☆☆ WORST food in Tangier, waited 40 min, NEVER again",
+         "★★★★★ Like eating at my grandmother's"
+        ]
+       },
+       "secs": 9.05625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "4.1 stars."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The average hides the fact that nobody had an \"average\" experience: people loved it, or had one bad night."
+        }
+       ],
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Stories",
+   "text": [
+    {
+     "if": {
+      "victim": "story",
+      "anecdote": "picture",
+      "reviews": "weigh"
+     },
+     "text": "Amina's face on the poster, the numbers in the report. A grid of 100 for Yassine. A wonderful tagine. Stories to care, numbers to decide."
+    },
+    {
+     "if": {},
+     "text": "Stories moved you this week. Some of them decided things numbers should have decided."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: a rumour at work says Nadia is being fired. It isn't true. Correcting it turns out to be much harder than starting it.",
+ "cards": [
+  {
+   "id": 1173,
+   "title": "One face, many lives",
+   "ev": "Moderate",
+   "idea": "People gave twice as much to one identified child as to statistics; adding statistics reduced giving.",
+   "more": [
+    [
+     "Why it happens",
+     "One person triggers sympathy; large numbers feel abstract."
+    ],
+    [
+     "The evidence",
+     "Small, Loewenstein and Slovic (2007): $2.38 for Rokia, $1.14 for statistics, $1.43 for both."
+    ],
+    [
+     "How to use it",
+     "Stories to make people care; numbers to decide where help goes."
+    ]
+   ],
+   "keep": "Most visible isn't always greatest.",
+   "src": "Small, Loewenstein and Slovic, 2007",
+   "url": "https://doi.org/10.1016/j.obhdp.2006.01.005"
+  },
+  {
+   "id": 1174,
+   "title": "Draw the 100 people",
+   "ev": "Moderate",
+   "idea": "Patient stories swayed treatment choices against the statistics; pictographs reduced their pull.",
+   "more": [
+    [
+     "Why it happens",
+     "A vivid story feels more real than a percentage."
+    ],
+    [
+     "The evidence",
+     "Fagerlin, Wang and Ubel (2005): unrepresentative stories cut choice of the better treatment from 41% to 20%; pictographs helped."
+    ],
+    [
+     "How to use it",
+     "Place the story in a grid of 100: how many end up like that?"
+    ]
+   ],
+   "keep": "One story is one dot.",
+   "src": "Fagerlin, Wang and Ubel, 2005",
+   "url": "https://doi.org/10.1177/0272989X05278931"
+  },
+  {
+   "id": 1175,
+   "title": "Reviews come from the extremes",
+   "ev": "Moderate",
+   "idea": "Online reviews over-represent the happiest and angriest customers.",
+   "more": [
+    [
+     "Why it happens",
+     "People with ordinary experiences rarely write reviews."
+    ],
+    [
+     "The evidence",
+     "Hu, Pavlou and Zhang (2009): online ratings were J-shaped; a random sample of buyers gave a normal bell curve."
+    ],
+    [
+     "How to use it",
+     "Read what reviews describe, look for patterns, and weigh people you know."
+    ]
+   ],
+   "keep": "Who bothered to write?",
+   "src": "Hu, Pavlou and Zhang, 2009",
+   "url": "https://doi.org/10.1145/1562764.1562800"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Small et al. (2007), what happened when statistics were added to Rokia's story?",
+   "options": [
+    "Donations increased",
+    "Donations decreased",
+    "No change"
+   ],
+   "answer": 1,
+   "why": "$1.43 instead of $2.38."
+  },
+  {
+   "q": "What reduced the influence of unrepresentative patient stories in Fagerlin et al. (2005)?",
+   "options": [
+    "More stories",
+    "A pictograph of the cure rates",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "Visual statistics compete better with stories."
+  },
+  {
+   "q": "Why do online reviews often show many 5-star and 1-star ratings, few in between?",
+   "options": [
+    "Products are either great or terrible",
+    "People with extreme experiences are more likely to write reviews",
+    "Websites delete middle ratings"
+   ],
+   "answer": 1,
+   "why": "Hu, Pavlou and Zhang (2009): a random sample of buyers gave a bell curve."
+  },
+  {
+   "q": "Your friend had a bad outcome from a treatment that works for 80% of people. That story is...",
+   "options": [
+    "Proof the treatment doesn't work",
+    "One case, likely among the 20%",
+    "Irrelevant"
+   ],
+   "answer": 1,
+   "why": "It counts, as one dot among 100."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "That winter",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.53,
+     0.31
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Amina's face on the poster, the numbers in the report."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "victim": "story",
+       "anecdote": "picture",
+       "reviews": "weigh"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A grid of 100 for Yassine. A wonderful tagine."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "victim": "story",
+       "anecdote": "picture",
+       "reviews": "weigh"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "nadia",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Stories to care, numbers to decide."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "victim": "story",
+       "anecdote": "picture",
+       "reviews": "weigh"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.64,
+     0.57
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Stories moved you this week."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "victim": "story",
+       "anecdote": "picture",
+       "reviews": "weigh"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Some of them decided things numbers should have decided."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "victim": "story",
+       "anecdote": "picture",
+       "reviews": "weigh"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.72,
+     0.5
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

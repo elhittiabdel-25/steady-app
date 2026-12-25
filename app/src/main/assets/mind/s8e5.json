@@ -1,0 +1,4244 @@
+{
+ "id": "s8e5",
+ "season": 8,
+ "number": 5,
+ "topic": "Your body",
+ "title": "Mum's check-up",
+ "finale": true,
+ "intro": "Thursday: Mum's ultrasound. The doctor said it's probably nothing. Mum says she's fine. She hasn't been sleeping. The last episode of the season is about the most underrated health factor of all: other people.",
+ "stats": [
+  {
+   "key": "body",
+   "name": "Your body",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "waiting",
+   "panels": [
+    {
+     "bg": "clinic",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 9:10 · Waiting room"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The waiting room smells of disinfectant. Mum is twisting the strap of her bag, reading the same poster about flu vaccines for the fifth time. You don't know what to say. You're not a hand-holding family. Mostly you talk about food."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "They're late. Why are they always late?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Want me to go ask at the desk?\"",
+       "answer": "No, no. Sit.",
+       "face": "worried"
+      },
+      {
+       "text": "\"I'm here, Mum. We'll wait together.\"",
+       "answer": "...Yes.",
+       "face": "sad",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do while you wait?",
+    "options": [
+     {
+      "text": "Look at your phone. She'd hate to feel that she's being watched.",
+      "tag": "fell",
+      "set": {
+       "waiting": "phone"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Twenty minutes, side by side, alone.",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You scroll. She twists the strap. Twenty minutes, side by side, each alone with the worry."
+       }
+      ]
+     },
+     {
+      "text": "Take her hand, and don't say anything at all.",
+      "tag": "resisted",
+      "set": {
+       "waiting": "hand"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "She didn't let go until they called her name.",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Your hands are cold. You should eat more."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She looks surprised, then squeezes back. She doesn't let go until they call her name. Her first words: \"Your hands are cold. You should eat more.\" Which, in your family, means thank you."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Get her talking about Salma's baby, the neighbours, anything.",
+      "tag": "mixed",
+      "set": {
+       "waiting": "talk"
+      },
+      "stats": {
+       "calm": 1
+      },
+      "note": "Helpful, mostly. She kept looking at the door.",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Salma wants to call him Adam. Adam! Like nobody else is called Adam."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She enjoys complaining about the baby names. It helps a bit; her eyes keep going to the door."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "hand",
+    "title": "A held hand calms the threat",
+    "body": "Physical contact with someone we trust is not just a nice gesture: it changes how the brain handles threat. Holding a trusted person's hand can make a stressful moment measurably less alarming, without a single word.",
+    "research": "Coan, Schaefer and Davidson (2006) told women in a brain scanner that they might receive a mild electric shock. When they held their husband's hand, threat-related brain activity was reduced, more than when they held a stranger's hand, and most of all for those in the happiest marriages.",
+    "better": "When someone you love is waiting for something frightening, you don't need the right words. Sit close. Offer a hand. Presence is the support."
+   },
+   "next": "x_first",
+   "game": {
+    "type": "steady",
+    "title": "Room 2",
+    "intro": "Mum is twisting the strap of her bag. Sit close to her, and breathe slowly.",
+    "rounds": 4,
+    "win": "After a while, the strap stops moving.",
+    "lose": "She looks at you. \"Are you all right, my son?\"",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "clinic",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [],
+      "card": "Thursday, 9:10\nWaiting room",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.54,
+       0.32
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_clinic",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.47,
+       0.54
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The waiting room smells of disinfectant."
+       }
+      ],
+      "pan": [
+       0.59,
+       0.52
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "salma",
+        "face": "sad"
+       },
+       {
+        "who": "hamza",
+        "face": "worried"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum is twisting the strap of her bag, reading the same poster about flu vaccines for the fifth time."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You don't know what to say. You're not a hand-holding family."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mostly you talk about food."
+       }
+      ],
+      "pan": [
+       0.69,
+       0.62
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You scroll. She twists the strap."
+        }
+       ],
+       "score": "score_tense",
+       "pan": [
+        0.76,
+        0.69
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twenty minutes, side by side, each alone with the worry."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.8,
+       "score": ""
+      },
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She looks surprised, then squeezes back."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.49
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't let go until they call her name."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your hands are cold. You should eat more."
+        }
+       ],
+       "who": "mum",
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Which, in your family, means thank you."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma wants to call him Adam. Adam! Like nobody else is called Adam."
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She enjoys complaining about the baby names."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.56
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It helps a bit; her eyes keep going to the door."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_first",
+   "echo": true,
+   "needs": {
+    "s7e5/salma_open": "2"
+   },
+   "because": "Salma had asked you not to tell Mum. You told her.",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "sad",
+       "look": -1
+      }
+     ],
+     "caption": "10:50 · Outside the clinic",
+     "say": {
+      "who": "salma",
+      "text": "Mum says you're not allowed to tell me anything. Funny, isn't it? You keep secrets now."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum made you promise in the waiting room: nothing to Salma, not in her condition. Now Salma is standing in front of you, eight months pregnant, and she already has the answer from your face."
+    }
+   ],
+   "choice": {
+    "prompt": "One of them will be angry with you.",
+    "options": [
+     {
+      "text": "Tell Salma. She has a right to know.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She holds on to the wall and breathes. \"Thank you,\" she says. That evening Mum doesn't say goodnight to you."
+       }
+      ],
+      "note": "Mum didn't say goodnight.",
+      "trust": {
+       "salma": 3,
+       "mum": -2
+      }
+     },
+     {
+      "text": "Keep the promise: \"You have to ask Mum.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"So it's something,\" she says. She goes in by herself. You learn later that they sat there together for an hour, and that she held Mum's bag."
+       }
+      ],
+      "note": "She held Mum's bag.",
+      "trust": {
+       "mum": 1,
+       "salma": -1
+      }
+     },
+     {
+      "text": "Go back in, and get Mum to tell her now.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mum gives you a look that could cut glass. Then she sees Salma behind you, and it's gone. They both cry, and they both blame you, and they're both holding your sleeves."
+       }
+      ],
+      "note": "They were both holding your sleeves.",
+      "trust": {
+       "salma": 1,
+       "mum": 1
+      }
+     }
+    ]
+   },
+   "next": "hug",
+   "film": {
+    "bg": "street",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [],
+      "card": "10:50\nOutside the clinic",
+      "secs": 5.725,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "Salma had asked you not to tell Mum. You told her.",
+      "pan": [
+       0.4,
+       0.62
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum says you're not allowed to tell me anything. Funny, isn't it? You keep secrets now."
+       }
+      ],
+      "who": "salma",
+      "pan": [
+       0.46,
+       0.53
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum made you promise in the waiting room: nothing to Salma, not in her condition."
+       }
+      ],
+      "pan": [
+       0.36,
+       0.43
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now Salma is standing in front of you, eight months pregnant, and she already has the answer from your face."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She holds on to the wall and breathes.",
+         "fx": [
+          [
+           "breath",
+           25
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Thank you,\" she says. That evening Mum doesn't say goodnight to you."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.31
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"So it's something,\" she says. She goes in by herself."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You learn later that they sat there together for an hour, and that she held Mum's bag."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.31
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum gives you a look that could cut glass."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then she sees Salma behind you, and it's gone."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "They both cry, and they both blame you, and they're both holding your sleeves."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hug",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 11:00 · Outside the clinic",
+     "say": {
+      "who": "salma",
+      "text": "I came as soon as I could. How is she? What did they say?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Results in a few days, they said. Mum went to the pharmacy. Salma arrives out of breath, eight months pregnant, eyes red. She's been worried all night. You're both standing there awkwardly. You're not huggers either. You've hugged maybe twice since you were twelve."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "Salma is about to cry. What do you do?",
+    "options": [
+     {
+      "text": "\"Results in a few days. They said it's probably nothing.\"",
+      "tag": "mixed",
+      "set": {
+       "hug": "facts"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "Accurate. She still looked alone.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Probably. Right."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She nods. The information helps a little. She still looks very alone, standing on the pavement with her hand on her belly."
+       }
+      ]
+     },
+     {
+      "text": "Hug her, even though neither of you knows how to do it.",
+      "tag": "resisted",
+      "set": {
+       "hug": "hug"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "Awkward for two seconds. Then not.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Since when do you do hugs? ...Don't stop."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's awkward for about two seconds: a baby bump is in the way and you don't know where to put your arms. Then she leans in and cries a bit, and laughs: \"Since when do you do hugs?\""
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "\"Come, let's sit down with a coffee, and wait for Mum.\"",
+      "tag": "mixed",
+      "set": {
+       "hug": "coffee"
+      },
+      "stats": {
+       "calm": 1
+      },
+      "note": "Coffee, company, a bit of comfort.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Sitting together helps. Some of the tension stays in her shoulders until Mum arrives."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "hugs",
+    "title": "Hugs are a buffer",
+    "body": "Physical affection is one of the ways social support gets \"under the skin\". People who feel supported and get more hugs seem to be partly protected from the effects of stress, even on their physical health.",
+    "research": "Cohen, Janicki-Deverts, Turner and Doyle (2015) interviewed 404 healthy adults every evening for two weeks about conflicts and hugs, then exposed them to a common cold virus in quarantine. Feeling supported protected against the link between stress and infection; hugs explained about a third of that protective effect. Among those who got infected, people who received more hugs had less severe symptoms.",
+    "better": "With people you're close to, a hug can say what words can't. If physical affection isn't natural in your family, start small: a hand on the shoulder, a brief hug at hard moments."
+   },
+   "next": "mum_open",
+   "film": {
+    "bg": "street",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [],
+      "card": "Thursday, 11:00\nOutside the clinic",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.81,
+       0.59
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_street1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I came as soon as I could. How is she? What did they say?"
+       }
+      ],
+      "who": "salma",
+      "pan": [
+       0.75,
+       0.68
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Results in a few days, they said. Mum went to the pharmacy."
+       }
+      ],
+      "pan": [
+       0.69,
+       0.62
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma arrives out of breath, eight months pregnant, eyes red.",
+        "fx": [
+         [
+          "steps_in",
+          14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's been worried all night. You're both standing there awkwardly."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You're not huggers either."
+       }
+      ],
+      "pan": [
+       0.47,
+       0.69
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've hugged maybe twice since you were twelve."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Probably. Right."
+        }
+       ],
+       "who": "salma",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She nods. The information helps a little."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She still looks very alone, standing on the pavement with her hand on her belly."
+        }
+       ],
+       "pan": [
+        0.67,
+        0.6
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.8,
+       "score": ""
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's awkward for about two seconds: a baby bump is in the way and you don't know where to put your arms.",
+         "fx": [
+          [
+           "hug",
+           5
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.52,
+        0.45
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Since when do you do hugs?"
+        }
+       ],
+       "who": "salma",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...Don't stop."
+        }
+       ],
+       "who": "salma",
+       "tr": "hold"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "secs": 2.0
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sitting together helps."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.4,
+        0.47
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Some of the tension stays in her shoulders until Mum arrives."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mum_open",
+   "needs": {
+    "trust:mum": ">=6"
+   },
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 23:00 · Mum's flat",
+     "say": {
+      "who": "mum",
+      "text": "I can't sleep. I keep thinking: what if it's bad? Who will help Salma with the baby? I didn't want to scare you."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You stayed the night at Mum's. At 23:00 she knocks on your door. Over the years, you've been there for her; she trusts you. So tonight, for the first time, she says the fears out loud: the result, Salma, the baby, being alone."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "Your father would have known what to say."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I don't know what to say either. But I'm listening.\"",
+       "answer": "That's enough.",
+       "face": "sad",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Don't think like that, Mum. Go to sleep.\"",
+       "answer": "...Yes. Goodnight.",
+       "face": "neutral",
+       "stats": {
+        "calm": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with Mum's fears?",
+    "options": [
+     {
+      "text": "\"Don't think about it, Mum. It'll be fine. Try to sleep.\"",
+      "tag": "fell",
+      "set": {
+       "mum": "dismiss"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "She went back to bed with all of it.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Yes. You're right. Goodnight."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She nods and goes back to bed, carrying all of it alone again. You hear her walking around until 2 a.m."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "Listen to all of it. Then offer her paper, a pen, and tea.",
+      "tag": "resisted",
+      "set": {
+       "mum": "write"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "Two pages, a tea, and sleep by midnight.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "23:30",
+       "say": {
+        "who": "mum",
+        "text": "Two pages. I didn't know I had two pages in me."
+       },
+       "props": [
+        "notebook"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She listens to herself as she writes, sometimes crying, sometimes crossing out. Two pages. \"I didn't know I had two pages in me.\" She sleeps by midnight. You don't read it; it's hers."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Look up the numbers with her. They're good, she'll see.",
+      "tag": "mixed",
+      "set": {
+       "mum": "stats"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "The numbers were good. Reading them was not.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "0:30",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The numbers are mostly reassuring. Reading them at midnight is not. You've both slipped back into Dr Google."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "writing",
+    "title": "Write the fear down",
+    "body": "Putting worries and emotions into words, on paper, for a short time, can help people process them. It's no miracle cure, and effects in research are modest, but it's free, private, and can make a heavy night lighter.",
+    "research": "Frattaroli (2006) pooled 146 studies of expressive writing (writing about emotional experiences, usually for 15 to 20 minutes over a few sessions). Overall, it had a small but positive effect on psychological and physical health outcomes. Effects varied, and some studies found nothing, so it's worth trying, not worth over-promising.",
+    "better": "When fears keep someone awake, listen first. Then suggest writing them down for 15 minutes, freely, without editing or showing anyone. If it makes things worse, stop: it isn't for everyone."
+   },
+   "next": "mum_closed",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Thursday, 23:00\nMum's flat",
+      "score": "",
+      "sfx": "tick",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.18,
+       0.4
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You stayed the night at Mum's. At 23:00 she knocks on your door.",
+        "fx": [
+         [
+          "knock",
+          44
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I can't sleep."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I keep thinking: what if it's bad? Who will help Salma with the baby?"
+       }
+      ],
+      "who": "mum",
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I didn't want to scare you."
+       }
+      ],
+      "who": "mum",
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Over the years, you've been there for her; she trusts you."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So tonight, for the first time, she says the fears out loud: the result, Salma, the baby, being alone."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yes. You're right. Goodnight."
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She nods and goes back to bed, carrying all of it alone again."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You hear her walking around until 2 a.m."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "23:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She listens to herself as she writes, sometimes crying, sometimes crossing out.",
+         "fx": [
+          [
+           "pen",
+           23
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two pages."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"I didn't know I had two pages in me.\""
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She sleeps by midnight. You don't read it; it's hers."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "0:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The numbers are mostly reassuring. Reading them at midnight is not."
+        }
+       ],
+       "pan": [
+        0.58,
+        0.51
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've both slipped back into Dr Google."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mum_closed",
+   "needs": {
+    "trust:mum": "<=5"
+   },
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Thursday, 23:40",
+     "props": [
+      "msg_salma_mum_awake"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Friday morning · Mum's flat",
+     "say": {
+      "who": "mum",
+      "text": "I'm fine. Why does everyone keep asking? Eat something."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum doesn't talk to you about her worries. She tells Salma, and Salma tells you: Mum isn't sleeping, she walks around at night. In the morning, when you visit, Mum is cheerful and busy, and changes the subject every time."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "Did you eat? You never eat."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Mum, Salma told me you're not sleeping.\"",
+       "answer": "Salma talks too much.",
+       "face": "angry",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"I ate. Mum... I'm here, if you want to talk. Any time.\"",
+       "answer": "...I know.",
+       "face": "sad",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Mum won't open up to you. What do you do?",
+    "options": [
+     {
+      "text": "\"I know you're not sleeping, Mum. You have to talk about it.\"",
+      "tag": "fell",
+      "set": {
+       "mum": "push"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "She closed even more.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "I said I'm fine."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She closes completely, and is annoyed at Salma for the rest of the day. Trust can't be demanded at the moment it's needed."
+       }
+      ],
+      "trust": {
+       "mum": -2
+      }
+     },
+     {
+      "text": "Stay for lunch, peel the potatoes, leave a notebook on the table.",
+      "tag": "resisted",
+      "set": {
+       "mum": "near"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "She didn't talk. She did write, later. Salma saw the notebook.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Peel those properly. Thinner."
+       },
+       "props": [
+        "notebook"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You peel potatoes, badly, under supervision. She doesn't talk about the test. But that evening Salma texts: \"She's writing something in a notebook. Did you give her that?\""
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Leave it to Salma. Mum talks to her, and you'd only make it worse.",
+      "tag": "mixed",
+      "set": {
+       "mum": "salma"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "Salma, eight months pregnant, carries it all.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_salma_tired"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Salma handles it. Eight months pregnant, carrying Mum's worries and her own."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "writing",
+    "title": "Write the fear down",
+    "body": "Putting worries and emotions into words, on paper, for a short time, can help people process them, even when they don't want to talk. It's no miracle cure, and effects in research are modest, but it's free and private.",
+    "research": "Frattaroli (2006) pooled 146 studies of expressive writing (writing about emotional experiences, usually for 15 to 20 minutes over a few sessions). Overall, it had a small but positive effect on psychological and physical health outcomes. Effects varied, and some studies found nothing.",
+    "better": "If someone won't talk, don't force it. Stay close in practical ways, keep the door open, and offer a private outlet like writing. Trust is built in ordinary moments, long before the hard ones."
+   },
+   "next": "result",
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Thursday, 23:40",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Salma",
+       "lines": [
+        "Mum just called me. She can't sleep.",
+        "She told me not to tell you.",
+        "So I'm telling you."
+       ]
+      },
+      "secs": 7.24375,
+      "fx": [
+       [
+        "msg4",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum doesn't talk to you about her worries. She tells Salma, and Salma tells you: Mum isn't sleeping, she walks around at night."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Friday morning\nMum's flat",
+      "tr": "fade",
+      "score": "score_light",
+      "secs": 3.0,
+      "pan": [
+       0.29,
+       0.51
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'm fine. Why does everyone keep asking? Eat something."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In the morning, when you visit, Mum is cheerful and busy, and changes the subject every time."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.6,
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I said I'm fine."
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She closes completely, and is annoyed at Salma for the rest of the day."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Trust can't be demanded at the moment it's needed."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Peel those properly. Thinner."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You peel potatoes, badly, under supervision."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.46
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't talk about the test."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But that evening Salma texts: \"She's writing something in a notebook. Did you give her that?\"",
+         "fx": [
+          [
+           "msg4",
+           17
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.57,
+        0.5
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Salma",
+        "lines": [
+         "Mum called 4 times today.",
+         "I'm so tired.",
+         "Can you call her too?"
+        ]
+       },
+       "secs": 6.49375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg4",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma handles it."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Eight months pregnant, carrying Mum's worries and her own."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "result",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Monday, 10:05",
+     "props": [
+      "msg_mum_result"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.2,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "salma",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      },
+      {
+       "who": "you",
+       "x": 0.8,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday after · Mum's flat",
+     "say": {
+      "who": "mum",
+      "text": "A cyst. Benign. Nothing to do. So: who's hungry?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trust:mum": ">=6"
+     },
+     "text": "A harmless cyst. Nothing to do. Mum calls you first, before Salma. That's new. On Sunday she cooks for an army, as if to celebrate, and the three of you eat for three hours."
+    },
+    {
+     "if": {},
+     "text": "A harmless cyst. Nothing to do. On Sunday Mum cooks for an army, as if to celebrate, and the three of you eat for three hours."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "We should do this more. Not only when someone's scared."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, we're all busy, though.\"",
+       "answer": "We're always busy.",
+       "face": "sad"
+      },
+      {
+       "text": "\"Every first Sunday. I'll put it in my calendar now.\"",
+       "answer": "You? A calendar? For family? Who are you?",
+       "face": "surprised",
+       "stats": {
+        "body": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "The scare is over. What now?",
+    "options": [
+     {
+      "text": "Back to normal. Everyone's fine, and everyone has a busy month.",
+      "tag": "fell",
+      "set": {
+       "result": "normal"
+      },
+      "stats": {
+       "body": -1
+      },
+      "note": "Next family lunch: probably the next scare.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Three months later",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Life fills up again. The next long family lunch will probably be the next scare."
+       }
+      ]
+     },
+     {
+      "text": "Lunch here every first Sunday, and a call with Salma every week.",
+      "tag": "resisted",
+      "set": {
+       "result": "ritual"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 2
+      },
+      "note": "First Sundays. Non-negotiable. Mum makes too much food.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.2,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        },
+        {
+         "who": "you",
+         "x": 0.8,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "First Sunday of the month",
+       "say": {
+        "who": "mum",
+        "text": "Eat. You look thin. You always look thin."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "First Sundays become a thing. Some are boring, most are noisy, all have too much food. It's the most reliable health habit you have."
+       }
+      ],
+      "trust": {
+       "mum": 1,
+       "salma": 1
+      }
+     },
+     {
+      "text": "Promise to come more often. You all mean it, and that's enough.",
+      "tag": "mixed",
+      "set": {
+       "result": "vague"
+      },
+      "stats": {
+       "body": 0
+      },
+      "note": "\"More\" became \"when I can\".",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_mum_when"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"More\" becomes \"when I can\", which becomes \"soon\". Good intentions without a plan."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "social_health",
+    "title": "Relationships are health",
+    "body": "Social connection isn't a luxury on top of health; it's part of it. People with stronger relationships tend to live longer, a link comparable in size to well-known risk factors like smoking. Regular, ordinary contact counts.",
+    "research": "Holt-Lunstad, Smith and Layton (2010) combined 148 studies following over 300,000 people for an average of seven and a half years. People with stronger social relationships had about a 50% greater likelihood of survival over the study periods. The studies are observational, so they show a strong association, not a proven cause, but the pattern held across ages, sexes and countries.",
+    "bar": {
+     "a": "likelihood of survival, stronger social ties (relative)",
+     "av": 150,
+     "b": "weaker social ties",
+     "bv": 100,
+     "max": 170
+    },
+    "better": "Treat relationships like a health habit: small, regular and protected. A fixed family lunch, a weekly call, a standing walk with a friend. Don't wait for the next scare."
+   },
+   "next": null,
+   "film": {
+    "bg": "home",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 10:05",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.21,
+       0.43
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Mum",
+       "lines": [
+        "The doctor called.",
+        "A cyst. Benign. Nothing to do!",
+        "Lunch Sunday. Bring bread."
+       ]
+      },
+      "secs": 6.9625,
+      "fx": [
+       [
+        "msg2",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.4
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A harmless cyst. Nothing to do. Mum calls you first, before Salma.",
+        "fx": [
+         [
+          "ring",
+          32
+         ]
+        ]
+       }
+      ],
+      "score": "score_light",
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "That's new."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "Sunday\nMum's flat",
+      "tr": "fade",
+      "secs": 3.0,
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.59,
+       0.37
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "salma",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A cyst. Benign. Nothing to do. So: who's hungry?"
+       }
+      ],
+      "who": "mum",
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.6,
+       0.53
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "salma",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On Sunday she cooks for an army, as if to celebrate, and the three of you eat for three hours.",
+        "fx": [
+         [
+          "eat",
+          74
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.6,
+       0.53
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A harmless cyst. Nothing to do."
+       }
+      ],
+      "score": "score_light",
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "Sunday\nMum's flat",
+      "tr": "fade",
+      "secs": 3.0,
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.57,
+       0.35
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "salma",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A cyst. Benign. Nothing to do. So: who's hungry?"
+       }
+      ],
+      "who": "mum",
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.17,
+       0.24
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "salma",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On Sunday Mum cooks for an army, as if to celebrate, and the three of you eat for three hours.",
+        "fx": [
+         [
+          "eat",
+          74
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:mum": ">=6"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.17,
+       0.24
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.17,
+        0.39
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Life fills up again."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next long family lunch will probably be the next scare."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "First Sunday of the month",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Eat. You look thin. You always look thin."
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "First Sundays become a thing."
+        }
+       ],
+       "pan": [
+        0.67,
+        0.6
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Some are boring, most are noisy, all have too much food."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's the most reliable health habit you have."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.48
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mum",
+        "lines": [
+         "When are you coming?",
+         "> Soon Mum, busy week.",
+         "You always say soon."
+        ]
+       },
+       "secs": 6.5875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg2",
+         0.3
+        ],
+        [
+         "sent",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"More\" becomes \"when I can\", which becomes \"soon\"."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Good intentions without a plan."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Season 8: Your body",
+   "text": [
+    {
+     "if": {
+      "waiting": "hand",
+      "hug": "hug",
+      "result": "ritual"
+     },
+     "text": "A held hand, an awkward hug, a notebook and a fixed Sunday. Your body was never only yours: it's connected to everyone you love."
+    },
+    {
+     "if": {},
+     "text": "Your body listens to how you sleep, move, worry and connect. This season, you heard some of what it says."
+    }
+   ]
+  },
+  {
+   "title": "Mum",
+   "text": [
+    {
+     "if": {
+      "trust:mum": ">=6"
+     },
+     "text": "This time, she told you the fears out loud. She trusts you."
+    },
+    {
+     "if": {},
+     "text": "She didn't talk about the fears with you. Trust is built in ordinary moments, long before the hard ones."
+    }
+   ]
+  },
+  {
+   "title": "First Sundays",
+   "text": [
+    {
+     "if": {
+      "result": "ritual"
+     },
+     "text": "Every first Sunday, too much food, three people around a table."
+    },
+    {
+     "if": {},
+     "text": "\"We should do this more.\" Maybe."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next season: \"Your information\". A video your uncle shared, a headline about a 50% risk, and a rumour at work that won't die even after it's been corrected.",
+ "cards": [
+  {
+   "id": 1158,
+   "title": "Hold their hand",
+   "ev": "Moderate",
+   "idea": "Holding a trusted person's hand reduced the brain's response to threat, more than a stranger's hand.",
+   "more": [
+    [
+     "Why it happens",
+     "Trusted contact signals safety, so the brain spends less effort on threat."
+    ],
+    [
+     "The evidence",
+     "Coan, Schaefer and Davidson (2006): under threat of shock, holding a husband's hand reduced threat-related activity most, especially in happier marriages."
+    ],
+    [
+     "How to use it",
+     "In a waiting room, you don't need words. Offer a hand."
+    ]
+   ],
+   "keep": "Presence is support.",
+   "src": "Coan, Schaefer and Davidson, 2006",
+   "url": "https://doi.org/10.1111/j.1467-9280.2006.01832.x"
+  },
+  {
+   "id": 1159,
+   "title": "Hugs buffer stress",
+   "ev": "Moderate",
+   "idea": "Feeling supported, and hugs, were linked to protection against stress-related infection and milder cold symptoms.",
+   "more": [
+    [
+     "Why it happens",
+     "Touch and support dampen the stress response."
+    ],
+    [
+     "The evidence",
+     "Cohen et al. (2015): 404 adults exposed to a cold virus; support protected against stress-linked infection, hugs explained about a third of it, and huggers had milder symptoms."
+    ],
+    [
+     "How to use it",
+     "At hard moments, a brief hug or a hand on the shoulder."
+    ]
+   ],
+   "keep": "Awkward for two seconds, worth it.",
+   "src": "Cohen, Janicki-Deverts, Turner and Doyle, 2015",
+   "url": "https://doi.org/10.1177/0956797614559284"
+  },
+  {
+   "id": 1160,
+   "title": "Fifteen minutes on paper",
+   "ev": "Mixed",
+   "idea": "Writing freely about worries for about 15 minutes has a small, positive effect on average.",
+   "more": [
+    [
+     "Why it happens",
+     "Putting emotions into words helps organise and process them."
+    ],
+    [
+     "The evidence",
+     "Frattaroli (2006): 146 studies, small positive average effect, with variation."
+    ],
+    [
+     "How to use it",
+     "Write without editing, for yourself only. Stop if it makes things worse."
+    ]
+   ],
+   "keep": "Out of the head, onto the page.",
+   "src": "Frattaroli, 2006",
+   "url": "https://doi.org/10.1037/0033-2909.132.6.823"
+  },
+  {
+   "id": 1161,
+   "title": "Relationships are health",
+   "ev": "Strong",
+   "idea": "Stronger social relationships were linked to about 50% greater likelihood of survival.",
+   "more": [
+    [
+     "Why it happens",
+     "Support affects stress, habits, care and meaning."
+    ],
+    [
+     "The evidence",
+     "Holt-Lunstad et al. (2010): 148 studies, 300,000+ people; association comparable to well-known risk factors."
+    ],
+    [
+     "How to use it",
+     "Make contact small, regular and fixed: a first-Sunday lunch, a weekly call."
+    ]
+   ],
+   "keep": "Don't wait for the next scare.",
+   "src": "Holt-Lunstad, Smith and Layton, 2010",
+   "url": "https://doi.org/10.1371/journal.pmed.1000316"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Coan et al. (2006), whose hand reduced threat-related brain activity the most?",
+   "options": [
+    "A stranger's",
+    "A trusted partner's",
+    "Nobody's: hand-holding had no effect"
+   ],
+   "answer": 1,
+   "why": "Especially in the happiest marriages."
+  },
+  {
+   "q": "In the cold-virus study, what did more hugs predict among people who got infected?",
+   "options": [
+    "More severe symptoms",
+    "Less severe symptoms",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "Cohen et al. (2015)."
+  },
+  {
+   "q": "What does research say about expressive writing overall?",
+   "options": [
+    "It cures anxiety",
+    "A small positive effect on average, with variation",
+    "It always makes things worse"
+   ],
+   "answer": 1,
+   "why": "Frattaroli (2006)."
+  },
+  {
+   "q": "Stronger social relationships were linked to roughly how much greater likelihood of survival?",
+   "options": [
+    "5%",
+    "50%",
+    "500%"
+   ],
+   "answer": 1,
+   "why": "Holt-Lunstad et al. (2010), observational data."
+  },
+  {
+   "q": "Mum won't talk to you about her fears. Best move?",
+   "options": [
+    "Insist she must talk",
+    "Stay close in practical ways and keep the door open",
+    "Leave it all to your pregnant sister"
+   ],
+   "answer": 1,
+   "why": "Trust can't be demanded at the moment it's needed."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "The end of the season",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.59,
+     0.37
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A held hand, an awkward hug, a notebook and a fixed Sunday."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "waiting": "hand",
+       "hug": "hug",
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your body was never only yours: it's connected to everyone you love."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "waiting": "hand",
+       "hug": "hug",
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.58,
+     0.36
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your body listens to how you sleep, move, worry and connect."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "waiting": "hand",
+       "hug": "hug",
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "This season, you heard some of what it says."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "waiting": "hand",
+       "hug": "hug",
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "This time, she told you the fears out loud. She trusts you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trust:mum": ">=6"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "She didn't talk about the fears with you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trust:mum": ">=6"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Trust is built in ordinary moments, long before the hard ones."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "trust:mum": ">=6"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Every first Sunday, too much food, three people around a table."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"We should do this more.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Maybe."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "result": "ritual"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.17,
+     0.39
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.17,
+     0.39
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,4254 @@
+{
+ "id": "s2e5",
+ "season": 2,
+ "number": 5,
+ "topic": "Your emotions",
+ "title": "The weekend",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "Season finale. Hamza and Mum come to stay in Montpellier for the weekend. Hamza needs money, he isn't doing well, and at dinner he'll say something that can't be unsaid. Two timed choices, and no debriefs until the very end: everything from this season is fair game.",
+ "stats": [
+  {
+   "key": "hamza",
+   "name": "You and Hamza",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "loan",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 19:00",
+     "say": {
+      "who": "hamza",
+      "text": "I need 5,000 euros for the food truck. Just for six months. You're my brother."
+     },
+     "props": [
+      "coffee"
+     ]
+    },
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "A minute later",
+     "say": {
+      "who": "hamza",
+      "text": "Okay, okay, I get it. What about 1,500? Just to get the permits. That's nothing for you."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "draft": "waited"
+     },
+     "text": "You said no to 5,000 straight away: it's almost half your savings. Hamza looked crushed. Now he's asking for 1,500, and after refusing the first request, saying no again feels cruel. Your chest is tight with guilt."
+    },
+    {
+     "if": {},
+     "text": "You said no to 5,000 straight away: it's almost half your savings. Hamza looked crushed, and things between you are already fragile. Now he's asking for 1,500, and after refusing once, saying no again feels cruel. Your chest is tight with guilt."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you answer?",
+    "options": [
+     {
+      "text": "\"Okay. 1,500.\" It's a lot less than 5,000, and he's your brother.",
+      "tag": "fell",
+      "set": {
+       "loan": "gave"
+      },
+      "stats": {
+       "savings": -1.5,
+       "hamza": 1,
+       "calm": -1
+      },
+      "note": "The guilt lifted for about an hour.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "I knew I could count on you!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Hamza hugs you. The guilt lifts. Later, in bed, you realise you never saw a plan, a budget or a permit, and that if he'd asked for 1,500 first, you'd have asked a lot of questions."
+       }
+      ]
+     },
+     {
+      "text": "\"Show me the plan tomorrow, as if 1,500 was the first thing you asked.\"",
+      "tag": "resisted",
+      "set": {
+       "loan": "plan"
+      },
+      "stats": {
+       "hamza": 1,
+       "calm": 1
+      },
+      "note": "Hamza went quiet, then said: \"Fair.\"",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Fair. I'll show you tomorrow. I don't really have a plan yet, honestly."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Hamza is surprised, then relieved: you're not saying no, you're taking him seriously. He admits he doesn't have a real plan yet. That's useful to know, for both of you."
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "\"No. Not 5,000, not 1,500. Please stop asking me for money.\"",
+      "tag": "mixed",
+      "set": {
+       "loan": "refused"
+      },
+      "stats": {
+       "hamza": -2
+      },
+      "note": "Your money is safe. Hamza went for a long walk.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Wow. Okay. Forget it."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your savings are safe, and maybe that's right. But the anger in your voice was guilt turned outwards, and Hamza heard \"you're a burden\". He goes for a long walk alone."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "doorface",
+    "title": "The door in the face",
+    "body": "After refusing a big request, a smaller one feels like the other person is making a concession, and we feel we should make one too. Guilt from the first \"no\" pushes us to say yes to the second, even if we'd have refused it had it come first. It happens whether the other person plans it or not.",
+    "research": "Cialdini and colleagues (1975) asked students to volunteer two hours a week for two years with young offenders. Almost all refused. When then asked to take the young people on a single two-hour trip to the zoo, about half agreed, compared with about 17% when asked about the zoo trip alone.",
+    "bar": {
+     "a": "agreed to the zoo trip after refusing a big request (%)",
+     "av": 50,
+     "b": "agreed when asked directly (%)",
+     "bv": 17,
+     "max": 100
+    },
+    "better": "After saying no, judge the next request on its own: \"Would I say yes if this were the first thing they'd asked?\" Kindness can wait for a clear head."
+   },
+   "next": "dinner",
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "You don't trust me, is that it?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Of course I trust you!\"",
+       "answer": "Then help me.",
+       "face": "sad"
+      },
+      {
+       "text": "\"I trust you. I don't know the plan yet. That's different.\"",
+       "answer": "...Okay. That's fair.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"With money? Honestly, no.\"",
+       "answer": "Wow.",
+       "face": "angry",
+       "stats": {
+        "hamza": -1
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "Hamza's folder",
+    "intro": "He's left his plan on the table. Three looks, before he comes back with the tea.",
+    "bg": "home",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.18,
+      "y": 0.6,
+      "name": "Page 1",
+      "clue": "A drawing of the truck, coloured in. He's given it a name.",
+      "good": false
+     },
+     {
+      "x": 0.36,
+      "y": 0.48,
+      "name": "Page 4",
+      "clue": "Rent for the spot: missing. There's just a question mark.",
+      "good": true
+     },
+     {
+      "x": 0.56,
+      "y": 0.66,
+      "name": "Receipt",
+      "clue": "He has already paid €400 for a cooking licence.",
+      "good": true
+     },
+     {
+      "x": 0.74,
+      "y": 0.5,
+      "name": "Page 6",
+      "clue": "Income: \"about €6,000 a month, inshallah\".",
+      "good": true
+     },
+     {
+      "x": 0.88,
+      "y": 0.7,
+      "name": "Napkin",
+      "clue": "\"Mint tea (free) for people who are sad.\"",
+      "good": false
+     }
+    ],
+    "win": "He's serious about it, and his numbers have a hole. You could look at them together.",
+    "lose": "You missed part of it: he's serious, and the rent is still a question mark.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 19:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I need 5,000 euros for the food truck. Just for six months. You're my brother."
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You said no to 5,000 straight away: it's almost half your savings."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       },
+       {
+        "who": "mum",
+        "face": "sad"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza looked crushed."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "tr": "fade"
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Okay, okay, I get it. What about 1,500? Just to get the permits. That's nothing for you."
+       }
+      ],
+      "who": "hamza",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now he's asking for 1,500, and after refusing the first request, saying no again feels cruel."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your chest is tight with guilt."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza looked crushed, and things between you are already fragile."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Okay, okay, I get it. What about 1,500? Just to get the permits. That's nothing for you."
+       }
+      ],
+      "who": "hamza",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now he's asking for 1,500, and after refusing once, saying no again feels cruel."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your chest is tight with guilt."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I knew I could count on you!"
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza hugs you. The guilt lifts.",
+         "fx": [
+          [
+           "hug",
+           6
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, in bed, you realise you never saw a plan, a budget or a permit,"
+        }
+       ],
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "and that if he'd asked for 1,500 first, you'd have asked a lot of questions."
+        }
+       ],
+       "tr": "hold",
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fair. I'll show you tomorrow. I don't really have a plan yet, honestly."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza is surprised, then relieved: you're not saying no, you're taking him seriously."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.51
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He admits he doesn't have a real plan yet."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's useful to know, for both of you."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Wow. Okay. Forget it."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your savings are safe, and maybe that's right."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the anger in your voice was guilt turned outwards, and Hamza heard \"you're a burden\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He goes for a long walk alone.",
+         "fx": [
+          [
+           "steps_out",
+           12
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dinner",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "mum",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 21:00 · dinner",
+     "say": {
+      "who": "hamza",
+      "text": "Mister Perfect here can't even ask for paracetamol at the pharmacy without rehearsing it. Tell her, go on!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Everyone laughs for half a second, then Mum stops. Hamza meant it as a joke, maybe. Your heart is racing, your face is burning, your hands are shaking. It's the thing you've worked hardest on, said out loud, at your own table."
+    }
+   ],
+   "choice": {
+    "prompt": "Your heart is pounding. What do you do?",
+    "timer": {
+     "seconds": 8,
+     "default": 0,
+     "note": "You didn't choose. The words came out on their own."
+    },
+    "options": [
+     {
+      "text": "\"At least I'm not 30 and asking my little brother for money.\"",
+      "tag": "fell",
+      "set": {
+       "dinner": "hitback"
+      },
+      "stats": {
+       "hamza": -2,
+       "calm": -2
+      },
+      "note": "Mum put her fork down. Nobody spoke.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Silence. Hamza stares at his plate. Mum puts her fork down. You've each hit the other where it hurts most, in front of the person you both most want to protect."
+       }
+      ],
+      "trust": {
+       "hamza": -2,
+       "mum": -1
+      }
+     },
+     {
+      "text": "\"That hurt. I'm too angry to talk now. I'll be back in twenty minutes.\"",
+      "tag": "resisted",
+      "set": {
+       "dinner": "break"
+      },
+      "stats": {
+       "hamza": 1,
+       "calm": 2
+      },
+      "note": "When you came back, Hamza had made tea.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "21:05 · around the block"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You walk around the block twice. Your heart slows. When you come back, Hamza has made tea and doesn't look at you, which is his way of saying sorry. Mum squeezes your arm."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "Laugh with everyone. It was a joke, and Mum has cooked all day.",
+      "tag": "mixed",
+      "set": {
+       "dinner": "laughed"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "You laughed. It didn't feel like laughing.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The moment passes. But you swallowed it, and it sits there for the rest of the evening. Hamza has no idea how much it hurt."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "flooding",
+    "title": "When you're flooded, take a break",
+    "body": "In a heated moment, the body can go into full alarm: racing heart, tunnel vision, attack or escape. In that state, listening and thinking are almost impossible, and we say the cruellest true thing we can find. The most useful skill isn't a perfect reply; it's noticing you're flooded and pausing.",
+    "research": "John Gottman and Robert Levenson studied couples arguing in the lab while measuring their heart rate. Strong physiological arousal during conflict predicted hostile exchanges and, over the years, unhappier relationships. In Gottman's later research, couples who took a real break of at least twenty minutes, doing something soothing rather than rehearsing the argument, came back calmer. This research is mostly on couples, but the same body alarm happens in families.",
+    "better": "When your heart is pounding in an argument, say what's happening and take a break: \"That hurt. I need twenty minutes.\" Use the time to calm your body, not to prepare your counter-attack, and come back."
+   },
+   "next": "x_saved",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "(quietly) Hamza. That's enough."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, Mum, let him talk.\"",
+       "answer": "(Hamza smirks.)",
+       "face": "worried"
+      },
+      {
+       "text": "\"Thanks, Mum. Give me a second.\"",
+       "answer": "(Mum puts her hand on your arm.)",
+       "face": "sad",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "Say nothing.",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "At the table",
+    "intro": "Everyone is looking at you. Your ears are burning. Hold on.",
+    "rounds": 4,
+    "win": "You can feel the sentence you'd have regretted, and you don't say it.",
+    "lose": "It's right there on your tongue, and it's a cruel one.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, 21:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.17,
+       0.39
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.15,
+       0.22
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mister Perfect here can't even ask for paracetamol at the pharmacy without rehearsing it. Tell her, go on!"
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone laughs for half a second, then Mum stops.",
+        "fx": [
+         [
+          "laughs1",
+          9
+         ]
+        ]
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.27,
+       0.34
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.6
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza meant it as a joke, maybe."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart is racing, your face is burning, your hands are shaking."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's the thing you've worked hardest on, said out loud, at your own table."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "surprised"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.4,
+       "score": "",
+       "sfx": "hit"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Silence. Hamza stares at his plate. Mum puts her fork down.",
+         "fx": [
+          [
+           "fork",
+           49
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've each hit the other where it hurts most, in front of the person you both most want to protect."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "card": "21:05\naround the block",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk around the block twice. Your heart slows.",
+         "fx": [
+          [
+           "steps_street",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "When you come back, Hamza has made tea and doesn't look at you, which is his way of saying sorry.",
+         "fx": [
+          [
+           "pour",
+           30
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum squeezes your arm."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The moment passes."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.48,
+        0.55
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But you swallowed it, and it sits there for the rest of the evening."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza has no idea how much it hurt."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_saved",
+   "echo": true,
+   "needs": {
+    "s2e2/draft": "0"
+   },
+   "because": "You sent Hamza that long message at midnight.",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 22:10 · the kitchen",
+     "say": {
+      "who": "mum",
+      "text": "He showed me what you wrote to him. He knows it by heart."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum is drying the same plate again and again. She isn't angry. She quotes one sentence of it, slowly, word for word, and you remember being quite pleased with that sentence."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say to her?",
+    "options": [
+     {
+      "text": "\"It was all true, Mum.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"I know,\" she says. \"That's why he learned it.\" She puts the plate away."
+       }
+      ],
+      "note": "\"That's why he learned it.\"",
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "\"Would you give him something from me?\" Write one line.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You write it on the back of a receipt. She folds it into her apron. You never find out if she gave it to him tonight, or kept it for a better day."
+       }
+      ],
+      "note": "She folded it into her apron.",
+      "trust": {
+       "mum": 1,
+       "hamza": 1
+      }
+     },
+     {
+      "text": "Dry the rest of the plates with her, and say nothing.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You dry eleven plates. Near the end she leans her head on your arm for a second."
+       }
+      ],
+      "note": "Eleven plates.",
+      "trust": {
+       "mum": 1
+      }
+     }
+    ]
+   },
+   "next": "balcony",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, 22:10\nthe kitchen",
+      "secs": 5.4125,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You sent Hamza that long message at midnight.",
+      "pan": [
+       0.19,
+       0.41
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He showed me what you wrote to him. He knows it by heart."
+       }
+      ],
+      "who": "mum",
+      "pan": [
+       0.13,
+       0.2
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum is drying the same plate again and again. She isn't angry.",
+        "fx": [
+         [
+          "plates",
+          14
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.23,
+       0.3
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She quotes one sentence of it, slowly, word for word, and you remember being quite pleased with that sentence."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"I know,\" she says."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"That's why he learned it.\""
+        }
+       ],
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She puts the plate away.",
+         "fx": [
+          [
+           "plate",
+           9
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You write it on the back of a receipt. She folds it into her apron.",
+         "fx": [
+          [
+           "pen",
+           4
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You never find out if she gave it to him tonight, or kept it for a better day."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You dry eleven plates.",
+         "fx": [
+          [
+           "plates",
+           8
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Near the end she leans her head on your arm for a second."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "balcony",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 00:30 · on the balcony",
+     "say": {
+      "who": "hamza",
+      "text": "I feel like a failure. Two businesses, both dead. I feel it, so it must be true. You're the one who made it, not me."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "dinner": "hitback"
+     },
+     "text": "Hamza came out with two cups of tea. After the dinner, this is the most honest he's been in years. He looks smaller than you remember."
+    },
+    {
+     "if": {},
+     "text": "Hamza came out with two cups of tea. This is the most honest he's been in years. He looks smaller than you remember."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you respond?",
+    "options": [
+     {
+      "text": "\"You did close two businesses. A steady job isn't a shameful thing.\"",
+      "tag": "fell",
+      "set": {
+       "balcony": "agreed"
+      },
+      "stats": {
+       "hamza": -2
+      },
+      "note": "Hamza went to bed without a word.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Yeah. Thanks."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You meant it as practical advice. He heard confirmation: even his brother thinks he's a failure. He goes to bed without a word."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     },
+     {
+      "text": "\"If a friend told you this story, would you call him a failure?\"",
+      "tag": "resisted",
+      "set": {
+       "balcony": "questions"
+      },
+      "stats": {
+       "hamza": 2,
+       "calm": 1
+      },
+      "note": "You talked until 2 a.m. He made a list.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "The first one, no customers. The second one, the partner left. Neither was really... me being useless."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He's quiet for a long time. Then he starts listing what went wrong each time, and it's mostly bad luck and one bad partner, not him. By two in the morning he's sketching what he'd do differently."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "\"You're not a failure at all! You're the most talented one of us.\"",
+      "tag": "mixed",
+      "set": {
+       "balcony": "reassured"
+      },
+      "stats": {
+       "hamza": 0
+      },
+      "note": "\"You have to say that, you're my brother.\"",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "You have to say that. You're my brother."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He smiles a little, but it doesn't reach his eyes. Reassurance from outside bounces off a feeling that strong. He thanks you and still believes it."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "emoreasoning",
+    "title": "Feelings aren't facts",
+    "body": "\"I feel like a failure, so I must be one\" is called emotional reasoning: treating a feeling as evidence. Arguing with the feeling or simply reassuring rarely helps, because the person hasn't changed how they see the evidence. Questions that let them examine it themselves work better.",
+    "research": "Aaron Beck described emotional reasoning as one of the thinking patterns that keep depression and anxiety going. Cognitive behavioural therapy, which teaches people to test thoughts like this against evidence, is one of the best-supported psychological treatments (Hofmann and colleagues, 2012, reviewed over 100 meta-analyses). In therapy sessions, Braun and colleagues (2015) found that more use of guided questions, rather than telling, predicted bigger improvements the following week.",
+    "better": "When someone (or you) says \"I feel X, so X is true\", don't argue or reassure. Ask: \"What would you say to a friend with this story?\" and \"What's the evidence for and against?\" Let them reach the new view themselves."
+   },
+   "next": "sunday",
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Can I tell you something? Without you giving advice?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Sure, but I might have advice.\"",
+       "answer": "Of course you will.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Yes. I'll just listen.\"",
+       "answer": "Okay. Thanks.",
+       "face": "sad",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"If it's about the money again...\"",
+       "answer": "It's not. Forget it.",
+       "face": "angry",
+       "stats": {
+        "hamza": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Saturday, 00:30\non the balcony",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza came out with two cups of tea.",
+        "fx": [
+         [
+          "cup1",
+          24
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I feel like a failure. Two businesses, both dead. I feel it, so it must be true. You're the one who made it, not me."
+       }
+      ],
+      "who": "hamza",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "After the dinner, this is the most honest he's been in years."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He looks smaller than you remember."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "This is the most honest he's been in years."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He looks smaller than you remember."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yeah. Thanks."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You meant it as practical advice."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He heard confirmation: even his brother thinks he's a failure."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He goes to bed without a word."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first one, no customers. The second one, the partner left. Neither was really... me being useless."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's quiet for a long time."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then he starts listing what went wrong each time, and it's mostly bad luck and one bad partner, not him."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By two in the morning he's sketching what he'd do differently."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You have to say that. You're my brother."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He smiles a little, but it doesn't reach his eyes."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Reassurance from outside bounces off a feeling that strong."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He thanks you and still believes it."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sunday",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday, 10:30 · two hours before their train",
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "balcony": "questions"
+     },
+     "text": "Last night on the balcony helped. But the dinner is still between you. You both said things. Someone has to go first."
+    },
+    {
+     "if": {},
+     "text": "The dinner is still between you, and so is the balcony. You both said things. Someone has to go first."
+    }
+   ],
+   "choice": {
+    "prompt": "You decide to go first. What do you say?",
+    "options": [
+     {
+      "text": "\"I'm sorry if you were offended by anything I said at dinner.\"",
+      "tag": "fell",
+      "set": {
+       "sorry": "nonapology"
+      },
+      "stats": {
+       "hamza": -1
+      },
+      "note": "\"If I was offended?\" Hamza raised an eyebrow.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "\"If\" I was offended? Right."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It sounds like an apology, but it puts the problem on his reaction instead of your words. Hamza hears exactly that. The train leaves on time, and the air is still thick."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     },
+     {
+      "text": "\"What I said was cruel, and I said it to hurt you. That's on me.\"",
+      "tag": "resisted",
+      "set": {
+       "sorry": "real"
+      },
+      "stats": {
+       "hamza": 3,
+       "calm": 1
+      },
+      "note": "Hamza: \"I'm sorry about the pharmacy thing. That was low.\"",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "And I'm sorry about the pharmacy thing. That was low. I'm proud of you, actually."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You name what you did, take responsibility and offer something concrete. Hamza's shoulders drop. Then he apologises too, and adds something you didn't expect: he's proud of how you've been working on your anxiety."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Make him his favourite breakfast. Some things don't need words.",
+      "tag": "mixed",
+      "set": {
+       "sorry": "breakfast"
+      },
+      "stats": {
+       "hamza": 1
+      },
+      "note": "Msemen and honey. Nobody mentioned Saturday.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Msemen? You remembered!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A kind gesture, and Hamza enjoys it. But nothing is said, so nothing is settled. The next time you argue, Saturday will still be there."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "apology",
+    "title": "A real apology names what you did",
+    "body": "Apologies that work have specific parts: saying clearly what you did, taking responsibility without excuses, and offering to repair it. \"Sorry if you were offended\" fails because it apologises for the other person's feelings, not for your actions. Doing something nice without words can help, but doesn't settle what happened.",
+    "research": "Lewicki, Polin and Lount (2016) tested six parts of apologies: expressing regret, explaining what went wrong, acknowledging responsibility, declaring repentance, offering repair and asking for forgiveness. Acknowledging responsibility was rated the most important, followed by offering repair. Asking for forgiveness mattered least.",
+    "better": "Say what you did, in plain words. Own it with no \"but\" or \"if\". Offer something concrete to repair it or to do differently. Then let the other person respond in their own time."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Train's at one. So..."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"So. Breakfast?\"",
+       "answer": "Yeah. Breakfast.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"So, before you go, I want to say something about Saturday.\"",
+       "answer": "...Okay. Me too, actually.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"Have a good trip.\"",
+       "answer": "Right.",
+       "face": "sad",
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday, 10:30\ntwo hours before their train",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.77,
+       0.7
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Last night on the balcony helped. But the dinner is still between you."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.66,
+       0.59
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You both said things. Someone has to go first."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The dinner is still between you, and so is the balcony."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You both said things. Someone has to go first."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"If\" I was offended? Right."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It sounds like an apology, but it puts the problem on his reaction instead of your words."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza hears exactly that."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The train leaves on time, and the air is still thick.",
+         "fx": [
+          [
+           "train_go",
+           4
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "And I'm sorry about the pharmacy thing. That was low. I'm proud of you, actually."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You name what you did, take responsibility and offer something concrete."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza's shoulders drop."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then he apologises too, and adds something you didn't expect: he's proud of how you've been working on your anxiety."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Msemen? You remembered!"
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A kind gesture, and Hamza enjoys it."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But nothing is said, so nothing is settled."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next time you argue, Saturday will still be there."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The money",
+   "text": [
+    {
+     "if": {
+      "loan": "gave"
+     },
+     "text": "You lent 1,500. Three months later the truck still has no permit, and you still haven't seen a plan."
+    },
+    {
+     "if": {
+      "loan": "plan"
+     },
+     "text": "Hamza wrote a real plan. It showed he needed 3,000, not 5,000, and a small bank loan covered most of it. You helped with the spreadsheet."
+    },
+    {
+     "if": {},
+     "text": "Your savings are untouched. Hamza never asked again, and never mentioned the truck either."
+    }
+   ]
+  },
+  {
+   "title": "The dinner",
+   "text": [
+    {
+     "if": {
+      "dinner": "hitback"
+     },
+     "text": "Two cruel sentences, one each. Mum still brings it up when she's worried about you both."
+    },
+    {
+     "if": {
+      "dinner": "break"
+     },
+     "text": "Twenty minutes around the block, and a pot of tea when you came back. Mum calls it \"the walk\"."
+    },
+    {
+     "if": {},
+     "text": "You laughed. Hamza still doesn't know how much it hurt."
+    }
+   ]
+  },
+  {
+   "title": "The balcony",
+   "text": [
+    {
+     "if": {
+      "balcony": "questions"
+     },
+     "text": "Hamza now has a list on his phone: \"What went wrong, what I learned.\" He says it started on your balcony."
+    },
+    {
+     "if": {
+      "balcony": "agreed"
+     },
+     "text": "He went to bed believing what he came in believing."
+    },
+    {
+     "if": {},
+     "text": "He thanked you. He still feels like a failure."
+    }
+   ]
+  },
+  {
+   "title": "You and Hamza",
+   "text": [
+    {
+     "if": {
+      "sorry": "real"
+     },
+     "text": "He apologised for the pharmacy line, and said he's proud of you. You've replayed that sentence more than any argument."
+    },
+    {
+     "if": {
+      "sorry": "breakfast"
+     },
+     "text": "Msemen and honey, and silence about Saturday. You're fine. Mostly."
+    },
+    {
+     "if": {},
+     "text": "\"If you were offended.\" He noticed the if."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season 3, \"Other people\": Yassine's farewell party, a new team at work, and a group that agrees a little too easily. How the people around you shape what you think and do.",
+ "cards": [
+  {
+   "id": 1038,
+   "title": "Judge the second request on its own",
+   "ev": "Strong",
+   "idea": "After refusing a big request, a smaller one feels like a concession you should return. Ask whether you'd agree if it had come first.",
+   "more": [
+    [
+     "Why it happens",
+     "Reciprocity: when someone appears to back down, we feel pressure to meet them halfway. Guilt from the first refusal adds to it."
+    ],
+    [
+     "The evidence",
+     "Cialdini and colleagues (1975) found about half of students agreed to a zoo trip after refusing a large request, versus about 17% asked directly. A meta-analysis by Feeley and colleagues (2012) found the effect holds across decades of studies, though it is modest in size."
+    ],
+    [
+     "How to use it",
+     "After saying no, pause before the next request and ask: \"Would I say yes if this were the first thing they asked?\" It's fine to say yes; just say it for the right reason."
+    ]
+   ],
+   "keep": "Would I say yes if this came first?",
+   "src": "Cialdini et al., 1975; Feeley et al., 2012",
+   "url": "https://doi.org/10.1037/h0076284"
+  },
+  {
+   "id": 1039,
+   "title": "Flooded? Take twenty minutes",
+   "ev": "Moderate",
+   "idea": "When your body is in full alarm during an argument, you can't listen or think. Name it, take a real break, and come back.",
+   "more": [
+    [
+     "Why it happens",
+     "High physiological arousal narrows attention and pushes towards attack or escape. Words said in that state are often the cruellest true things we can find."
+    ],
+    [
+     "The evidence",
+     "Gottman and Levenson's research on couples linked high arousal during conflict to hostility and later relationship problems; Gottman recommends breaks of at least twenty minutes. Most of this research is on couples, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Say \"I'm too upset to talk well. I'll be back in twenty minutes.\" Walk, breathe, don't rehearse. Then come back and finish the conversation."
+    ]
+   ],
+   "keep": "Pause, calm the body, come back.",
+   "src": "Gottman and Levenson, 1992; Gottman, 1999",
+   "url": "https://doi.org/10.1037/0022-3514.63.2.221"
+  },
+  {
+   "id": 1040,
+   "title": "Feelings aren't facts",
+   "ev": "Strong",
+   "idea": "\"I feel like a failure, so I am one\" treats a feeling as evidence. Guided questions help people re-examine it better than arguing or reassuring.",
+   "more": [
+    [
+     "Why it happens",
+     "Strong feelings feel like truth. Beck called this emotional reasoning, one of the thinking patterns behind depression and anxiety."
+    ],
+    [
+     "The evidence",
+     "CBT, which teaches people to test such thoughts, is among the best-supported psychological treatments (Hofmann et al., 2012). Braun and colleagues (2015) found that guided questioning in sessions predicted greater improvement."
+    ],
+    [
+     "How to use it",
+     "For yourself or others, ask: \"What would I say to a friend with this story?\" and \"What's the evidence for and against?\" Use it on your own anxious thoughts too: \"I feel judged\" isn't the same as \"I am judged\"."
+    ]
+   ],
+   "keep": "A feeling is not evidence.",
+   "src": "Beck, 1979; Hofmann et al., 2012; Braun et al., 2015",
+   "url": "https://doi.org/10.1007/s10608-012-9476-1"
+  },
+  {
+   "id": 1041,
+   "title": "Own it, then offer repair",
+   "ev": "Moderate",
+   "idea": "The apologies that work name what you did, take responsibility without excuses, and offer to make it right.",
+   "more": [
+    [
+     "Why it happens",
+     "An apology repairs trust by showing you understand what you did and won't repeat it. \"Sorry if you were offended\" shifts the problem to the other person's reaction."
+    ],
+    [
+     "The evidence",
+     "Lewicki, Polin and Lount (2016) found acknowledging responsibility was the most important part of an apology, followed by offering repair; asking for forgiveness mattered least."
+    ],
+    [
+     "How to use it",
+     "Say: \"What I did was X. That's on me. Next time I'll do Y.\" No \"but\", no \"if\". Then give them time."
+    ]
+   ],
+   "keep": "Name it, own it, offer repair.",
+   "src": "Lewicki, Polin and Lount, 2016",
+   "url": "https://doi.org/10.1111/ncmr.12073"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You refused a €5,000 loan, and now you're asked for €1,500. What's the best question to ask yourself?",
+   "options": [
+    "Is 1,500 smaller than 5,000?",
+    "Would I say yes if this had been the first request?",
+    "Will they be upset if I refuse again?"
+   ],
+   "answer": 1,
+   "why": "Door in the face: the contrast and the guilt push you to accept. Judge it on its own."
+  },
+  {
+   "q": "Your heart is pounding in an argument. What does Gottman's research suggest?",
+   "options": [
+    "Answer quickly while it's fresh",
+    "Say you're flooded and take a break of about twenty minutes",
+    "Stay silent and stay in the room"
+   ],
+   "answer": 1,
+   "why": "Flooding blocks listening and thinking. A real break calms the body."
+  },
+  {
+   "q": "Someone says \"I feel like a failure, so I must be one.\" What helps most?",
+   "options": [
+    "Strong reassurance",
+    "Agreeing so they face reality",
+    "Questions that let them examine the evidence"
+   ],
+   "answer": 2,
+   "why": "Emotional reasoning. Guided questions work better than arguing or reassuring."
+  },
+  {
+   "q": "Which part of an apology mattered most in Lewicki and colleagues' study?",
+   "options": [
+    "Asking for forgiveness",
+    "Acknowledging responsibility",
+    "Explaining what went wrong"
+   ],
+   "answer": 1,
+   "why": "Owning what you did came first, then offering repair."
+  },
+  {
+   "q": "Looking back at the whole season, what's the common skill?",
+   "options": [
+    "Getting rid of emotions",
+    "Noticing the feeling, and choosing what to do with it",
+    "Always trusting your gut"
+   ],
+   "answer": 1,
+   "why": "Emotions aren't the enemy. Noticing them is what gives you a choice."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "card": "Three months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.38,
+     0.6
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You lent 1,500."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Three months later the truck still has no permit, and you still haven't seen a plan."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.37,
+     0.59
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Hamza wrote a real plan."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It showed he needed 3,000, not 5,000, and a small bank loan covered most of it."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.75,
+     0.53
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "hamza",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You helped with the spreadsheet."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.75,
+     0.68
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your savings are untouched."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Hamza never asked again, and never mentioned the truck either."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two cruel sentences, one each."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum still brings it up when she's worried about you both."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.49,
+     0.71
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Twenty minutes around the block, and a pot of tea when you came back.",
+      "fx": [
+       [
+        "pour",
+        39
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum calls it \"the walk\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You laughed. Hamza still doesn't know how much it hurt."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Hamza now has a list on his phone: \"What went wrong, what I learned.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He says it started on your balcony."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.55,
+     0.33
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He went to bed believing what he came in believing."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He thanked you. He still feels like a failure."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He apologised for the pharmacy line, and said he's proud of you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You've replayed that sentence more than any argument."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Msemen and honey, and silence about Saturday. You're fine. Mostly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"If you were offended.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He noticed the if."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

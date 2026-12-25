@@ -1,0 +1,3034 @@
+{
+ "id": "s7e4",
+ "season": 7,
+ "number": 4,
+ "topic": "Your conversations",
+ "title": "Feedback",
+ "intro": "A week of small social risks: telling a friend something she doesn't want to hear, making a fool of yourself in public, and calling someone instead of sending a text. Each time, your mind predicts disaster. Each time, the research says your mind is miscalibrated.",
+ "stats": [
+  {
+   "key": "connection",
+   "name": "Your connections",
+   "start": 5
+  },
+  {
+   "key": "courage",
+   "name": "Your courage",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "slide",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday, 9:40 · 20 minutes before the board",
+     "say": {
+      "who": "nadia",
+      "text": "Last check. Does it look okay? Be honest."
+     },
+     "props": [
+      "slides_uplift"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Nadia presents her first analysis to the board in twenty minutes. On slide 6, the headline says 12% growth. The table underneath says 1.2%. A board member will notice in seconds. She's nervous, and she asked you to be honest, but pointing it out now feels cruel. Maybe nobody will notice."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "I've checked it twenty times. I just need to hear it's fine."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It's great. You'll be great.\"",
+       "answer": "Okay. Okay. Thank you.",
+       "face": "happy",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"It's really good. Can I show you one thing on slide 6?\"",
+       "answer": "...What? What's wrong?",
+       "face": "worried",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do about slide 6?",
+    "options": [
+     {
+      "text": "Let her go. She's nervous enough, and maybe nobody will notice.",
+      "tag": "fell",
+      "set": {
+       "slide": "silent"
+      },
+      "stats": {
+       "connection": -2
+      },
+      "note": "Sophie spotted it in eight seconds.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "10:15",
+       "say": {
+        "who": "sophie",
+        "text": "12 or 1.2? These are not the same company."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Sophie Lambert, from the Paris office, finds it in eight seconds. Nadia goes red and stumbles through the rest. Afterwards she asks you: \"Did you see it?\" You can't quite meet her eyes."
+       }
+      ],
+      "trust": {
+       "nadia": -2
+      }
+     },
+     {
+      "text": "\"It's really good. One fix: slide 6 says 12%, the table says 1.2%.\"",
+      "tag": "resisted",
+      "set": {
+       "slide": "told"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 2
+      },
+      "note": "Fixed in two minutes. She nailed it.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "10:40",
+       "say": {
+        "who": "nadia",
+        "text": "You saved my life. If Sophie had seen that... Thank you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Her face drops for a second, then she fixes it in two minutes. The presentation goes very well. Afterwards she hugs you: \"Please always tell me. Always.\""
+       }
+      ],
+      "trust": {
+       "nadia": 2
+      }
+     },
+     {
+      "text": "\"Maybe look over the numbers one last time?\" She'll find it.",
+      "tag": "mixed",
+      "set": {
+       "slide": "hint"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "She checked slides 1 to 5 and ran out of time.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Which numbers? I've checked everything..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She panics, rechecks slides 1 to 5, and runs out of time before slide 6. A vague hint added stress without the useful part."
+       }
+      ],
+      "trust": {
+       "nadia": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "feedback",
+    "title": "People want feedback more than we think",
+    "body": "We often hold back constructive feedback (a mistake, a stain, a typo) because we focus on the awkwardness of saying it. We underestimate how much the other person wants to know, especially when it matters. Being told privately is far better than finding out in public.",
+    "research": "Abi-Esber, Abel, Schroeder and Gino (2022) ran five experiments with nearly 2,000 people, including friends giving each other real feedback. Feedback-givers consistently underestimated how much others wanted constructive feedback, and the gap was bigger when the stakes were higher. Imagining themselves in the receiver's shoes helped people speak up.",
+    "better": "Ask yourself: \"Would I want to know?\" If yes, tell them privately, quickly and specifically, with how to fix it. Hints add stress without the help."
+   },
+   "next": "stumble",
+   "game": {
+    "type": "search",
+    "title": "Twenty minutes to go",
+    "intro": "Nadia hands you her deck. \"Be honest.\" You have time for three slides.",
+    "bg": "meeting",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.15,
+      "y": 0.52,
+      "name": "Slide 2",
+      "clue": "A lovely photo of a hotel.",
+      "good": false
+     },
+     {
+      "x": 0.34,
+      "y": 0.68,
+      "name": "Slide 6, headline",
+      "clue": "\"Growth: 12%\"",
+      "good": true
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "Slide 6, table",
+      "clue": "Last line: 1.2%.",
+      "good": true
+     },
+     {
+      "x": 0.74,
+      "y": 0.66,
+      "name": "Slide 9",
+      "clue": "\"Thank you!\" with a cat. The cat again.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "Slide 11",
+      "clue": "Sources, all in order. She's good at this.",
+      "good": false
+     }
+    ],
+    "win": "12% in the headline, 1.2% in the table. It's one comma.",
+    "lose": "Slide 6: the headline says 12%, the table says 1.2%.",
+    "stat": "courage"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 9:40\n20 minutes before the board",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Last check. Does it look okay? Be honest."
+       }
+      ],
+      "who": "nadia"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nadia presents her first analysis to the board in twenty minutes."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "worried"
+       },
+       {
+        "who": "sophie",
+        "face": "neutral"
+       },
+       {
+        "who": "roux",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Slide 6",
+       "lines": [
+        "The headline|12",
+        "The table|1.2"
+       ],
+       "max": 14
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 4.775,
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On slide 6, the headline says 12% growth. The table underneath says 1.2%. A board member will notice in seconds."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's nervous, and she asked you to be honest, but pointing it out now feels cruel."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Maybe nobody will notice."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "10:15",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "12 or 1.2? These are not the same company."
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sophie Lambert, from the Paris office, finds it in eight seconds."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.51
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nadia goes red and stumbles through the rest."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Afterwards she asks you: \"Did you see it?\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You can't quite meet her eyes."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.28,
+        0.35
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "10:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You saved my life. If Sophie had seen that... Thank you."
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Her face drops for a second, then she fixes it in two minutes."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.7
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The presentation goes very well."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Afterwards she hugs you: \"Please always tell me. Always.\"",
+         "fx": [
+          [
+           "hug",
+           15
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.63,
+        0.56
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Which numbers? I've checked everything..."
+        }
+       ],
+       "who": "nadia",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She panics, rechecks slides 1 to 5, and runs out of time before slide 6."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A vague hint added stress without the useful part."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stumble",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "surprised",
+       "look": 0
+      }
+     ],
+     "caption": "Thursday, 18:00 · team evening, your three-minute talk"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You're giving a short talk at the team evening. In the first minute, you knock a glass of water across the table, then call the new director \"Christian\" (his name is Thomas), then lose your place. You finish, red-faced. Everyone must think you're a mess. You want to go home and never come back."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "Hey. That was good, you know. The water thing was funny."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Please don't. It was a disaster.\"",
+       "answer": "It really wasn't. Nobody cares about the water.",
+       "face": "thinking"
+      },
+      {
+       "text": "\"Ha. Thanks. My hands were shaking.\"",
+       "answer": "Didn't see it. The part about the churn data was great.",
+       "face": "happy",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the rest of the evening?",
+    "options": [
+     {
+      "text": "Slip out early. By next week, everyone will have forgotten.",
+      "tag": "fell",
+      "set": {
+       "stumble": "hide"
+      },
+      "stats": {
+       "courage": -2,
+       "connection": -1
+      },
+      "note": "Next week, nobody mentioned it. Except to ask where you went.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "The next week"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You leave before dinner. The next week, nobody mentions the water or the name. Two people ask why you left early; they wanted to talk to you about your slides."
+       }
+      ]
+     },
+     {
+      "text": "Joke about it once with Thomas, then stay and talk to people.",
+      "tag": "resisted",
+      "set": {
+       "stumble": "stayed"
+      },
+      "stats": {
+       "courage": 2,
+       "connection": 2
+      },
+      "note": "Thomas laughed. He asked for your slides.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Thomas laughs: \"Better than what my kids call me.\" Over dinner, three people mention your churn slide; nobody mentions the water. By the end of the evening you've almost forgotten it yourself."
+       }
+      ]
+     },
+     {
+      "text": "Stay, and apologise to each of them. They came to listen to you.",
+      "tag": "mixed",
+      "set": {
+       "stumble": "apologise"
+      },
+      "stats": {
+       "courage": 0
+      },
+      "note": "You reminded six people of something they'd forgotten.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Each person looks confused for a second, then says \"oh, the water? No worries\". You've spent the evening reminding people of a moment they'd already forgotten."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "blunder",
+    "title": "Others judge our blunders less harshly",
+    "body": "After an embarrassing moment, we're sure everyone now sees us differently. Observers judge us much less harshly than we expect: they see the blunder as one small moment among many, consider the situation, and often feel sympathy rather than contempt.",
+    "research": "Savitsky, Epley and Gilovich (2001) ran four studies in which people imagined social blunders, publicly failed at a test, or were described in an embarrassing way. In every study, they expected to be judged more harshly than observers actually judged them. Actors focused on the blunder; observers took in everything else too.",
+    "better": "After a blunder: one light acknowledgement if needed, then carry on. Don't hide, don't keep apologising. People are thinking about it much less than you are."
+   },
+   "next": "call",
+   "game": {
+    "type": "gauge",
+    "title": "Under the spotlight",
+    "intro": "Water, the wrong name, a lost page. It feels as if all forty people will talk about it for a week.",
+    "q": "The next day, how many of the forty mention it to you?",
+    "min": 0,
+    "max": 40,
+    "answer": 2,
+    "tol": 2,
+    "unit": "people",
+    "win": "Two. One of them had done the same thing in May.",
+    "lose": "Two. The other thirty-eight were busy with their own evening.",
+    "stat": "courage"
+   },
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday, 18:00\nyour three-minute talk",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.17,
+       0.39
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_hall",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're giving a short talk at the team evening."
+       }
+      ],
+      "score": "",
+      "sfx": "hit"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In the first minute, you knock a glass of water across the table,",
+        "fx": [
+         [
+          "spill",
+          25
+         ]
+        ]
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "then call the new director \"Christian\" (his name is Thomas), then lose your place."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You finish, red-faced. Everyone must think you're a mess."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You want to go home and never come back."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "The next week",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.38,
+        0.6
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You leave before dinner."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The next week, nobody mentions the water or the name."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two people ask why you left early; they wanted to talk to you about your slides."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thomas laughs: \"Better than what my kids call me.\"",
+         "fx": [
+          [
+           "laugh_m2",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Over dinner, three people mention your churn slide; nobody mentions the water."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the end of the evening you've almost forgotten it yourself."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Each person looks confused for a second, then says \"oh, the water? No worries\"."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've spent the evening reminding people of a moment they'd already forgotten."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "call",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Saturday morning",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_reda_old"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Reda, your best friend from university, posted that he's moved back to Montpellier. You haven't spoken in two years, for no reason except life. You've written \"Hey! Saw you're back, welcome home!\" Or you could call him. Calling after two years feels too much. What would you even say for the first ten seconds?"
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(text) Reda?? Call him! You loved him."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"A call is too much. I'll text.\"",
+       "answer": "Coward 😂 but okay.",
+       "face": "smug",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"Okay. Calling. If it's awkward, it's your fault.\"",
+       "answer": "Deal 😂",
+       "face": "happy",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you reach Reda?",
+    "options": [
+     {
+      "text": "Send the text. A call out of nowhere would put him on the spot.",
+      "tag": "fell",
+      "set": {
+       "call": "text"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Two friendly messages, then nothing.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Saturday",
+       "props": [
+        "msg_reda_text"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He replies with a heart and \"we should catch up!\". You reply \"definitely!\". Then nothing, for another year. The message was easy; it just didn't connect."
+       }
+      ]
+     },
+     {
+      "text": "Call him: \"Reda! I saw you're back, and I wanted to hear your voice.\"",
+      "tag": "resisted",
+      "set": {
+       "call": "called"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 2
+      },
+      "note": "Ten awkward seconds, then 74 minutes.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "74 minutes later",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The first ten seconds are slightly awkward. Then he laughs your name like it's 2015, and you talk for 74 minutes. You're having dinner on Thursday. You feel closer to him than you have in years."
+       }
+      ]
+     },
+     {
+      "text": "Write him a real message, long, with everything from these two years.",
+      "tag": "mixed",
+      "set": {
+       "call": "long"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Lovely. Hard to reply to.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_reda_text"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He loves it, and says he'll reply properly \"when I have time\". A long message is warm, but it's still one-way, and hard to answer."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "call",
+    "title": "Calling isn't as awkward as we fear",
+    "body": "To avoid awkwardness, we text when we could call. But hearing someone's voice creates a noticeably stronger sense of connection than typing, and the expected awkwardness mostly doesn't happen. Fear of the first ten seconds pushes us towards the weaker option.",
+    "research": "Kumar and Epley (2021) had people reconnect with an old friend by phone or by email, and chat with strangers by voice or text. People expected calls to be more awkward, and chose text. In reality, voice created a significantly stronger bond and was not more awkward. Audio alone connected as well as video.",
+    "better": "When you want to feel closer to someone, call instead of texting. If calling out of the blue feels strange, text \"free for a quick call?\" first, then actually call."
+   },
+   "next": "weak",
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Saturday morning",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.19,
+       0.41
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Reda · new post",
+       "lines": [
+        "Back in Montpellier after 6 years! 🌊",
+        "47 likes"
+       ]
+      },
+      "secs": 5.2125,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Reda, your best friend from university, posted that he's moved back to Montpellier."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You haven't spoken in two years, for no reason except life. You've written \"Hey! Saw you're back, welcome home!\""
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Or you could call him. Calling after two years feels too much."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "What would you even say for the first ten seconds?"
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Saturday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Reda",
+        "lines": [
+         "> Hey! Saw you're back, welcome home!",
+         "Thanks man!! ❤️ We should catch up!",
+         "> Definitely!"
+        ]
+       },
+       "secs": 7.30625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "sent",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He replies with a heart and \"we should catch up!\".",
+         "fx": [
+          [
+           "msg8",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You reply \"definitely!\". Then nothing, for another year."
+        }
+       ],
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The message was easy; it just didn't connect."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "74 minutes later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first ten seconds are slightly awkward."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then he laughs your name like it's 2015, and you talk for 74 minutes.",
+         "fx": [
+          [
+           "laugh_m1",
+           8
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're having dinner on Thursday."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You feel closer to him than you have in years."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Reda",
+        "lines": [
+         "> Hey! Saw you're back, welcome home!",
+         "Thanks man!! ❤️ We should catch up!",
+         "> Definitely!"
+        ]
+       },
+       "secs": 7.30625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "sent",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He loves it, and says he'll reply properly \"when I have time\"."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A long message is warm, but it's still one-way, and hard to answer."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "weak",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "roux",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday · the stairwell",
+     "say": {
+      "who": "roux",
+      "text": "There you are! I haven't seen you for weeks. How's your mother?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Madame Roux, your neighbour, wants to chat. You're tired, and she isn't really a friend. Your plan for the day: rest, and keep your energy for the people who matter, your close friends and family. Small talk with neighbours and colleagues feels like a waste of a Sunday."
+    }
+   ],
+   "talk": [
+    {
+     "who": "roux",
+     "line": [
+      {
+       "if": {},
+       "text": "Minou had kittens! Do you want to see a photo?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Maybe later, Madame Roux, I'm in a rush.\"",
+       "answer": "Of course, dear. Another time.",
+       "face": "sad",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"Kittens! Show me.\"",
+       "answer": "Look at this one, he's a little monster.",
+       "face": "happy",
+       "stats": {
+        "connection": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you approach your \"weak ties\" from now on?",
+    "options": [
+     {
+      "text": "Keep your energy for the people you love. Nobody can care about everyone.",
+      "tag": "fell",
+      "set": {
+       "weak": "close_only"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Your weeks felt lonelier, even with friends.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "A few weeks later",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your close friends are busy most days. Between their visits, your days are quiet and grey. The little chats you skipped turn out to have been a big part of feeling part of a neighbourhood."
+       }
+      ]
+     },
+     {
+      "text": "One minute each: Madame Roux, Léa at the café, the security guard.",
+      "tag": "resisted",
+      "set": {
+       "weak": "many"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "Your days felt fuller, and you felt you belonged.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "roux",
+        "text": "You should take one! A kitten is good for a young person living alone."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ten minutes of kittens, Léa's \"how was the weekend?\", the guard's football predictions. None of them are close friends. Together, they make your days feel noticeably warmer."
+       }
+      ]
+     },
+     {
+      "text": "Be polite and quick with all of them. That's what neighbours expect.",
+      "tag": "mixed",
+      "set": {
+       "weak": "polite"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Pleasant, and a little distant.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nobody is offended, and nobody gets to know you. Politeness keeps things smooth; a minute of real interest makes them warm."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "weak_ties",
+    "title": "Acquaintances matter for happiness too",
+    "body": "We think happiness comes from close relationships only, and dismiss interactions with acquaintances (neighbours, colleagues, café staff) as unimportant. But these \"weak ties\" contribute to everyday wellbeing and the feeling of belonging. On days we talk with more of them, we tend to feel happier.",
+    "research": "Sandstrom and Dunn (2014) tracked students' interactions with classmates, and adults' daily interactions with strong and weak ties. People were happier and felt more belonging on days when they had more interactions with weak ties than usual, over and above their interactions with close friends and family.",
+    "better": "Don't skip the small chats. A minute with a neighbour, a colleague from another team, or the person at the café adds up to a day that feels connected."
+   },
+   "next": null,
+   "film": {
+    "bg": "building",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "day",
+      "chars": [],
+      "card": "Sunday\nthe stairwell",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.45,
+       0.67
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_building",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "There you are! I haven't seen you for weeks. How's your mother?"
+       }
+      ],
+      "who": "roux",
+      "pan": [
+       0.39,
+       0.46
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Madame Roux, your neighbour, wants to chat."
+       }
+      ],
+      "pan": [
+       0.32,
+       0.39
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're tired, and she isn't really a friend."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "day",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Your plan for the day: rest, and keep your energy for the people who matter, your close friends and family."
+       }
+      ],
+      "pan": [
+       0.2,
+       0.42
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Small talk with neighbours and colleagues feels like a waste of a Sunday."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "A few weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your close friends are busy most days."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Between their visits, your days are quiet and grey."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The little chats you skipped turn out to have been a big part of feeling part of a neighbourhood."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You should take one! A kitten is good for a young person living alone."
+        }
+       ],
+       "who": "roux",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten minutes of kittens, Léa's \"how was the weekend?\", the guard's football predictions."
+        }
+       ],
+       "pan": [
+        0.51,
+        0.44
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "None of them are close friends."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Together, they make your days feel noticeably warmer."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.57
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody is offended, and nobody gets to know you."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Politeness keeps things smooth; a minute of real interest makes them warm."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.47
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Nadia's slide",
+   "text": [
+    {
+     "if": {
+      "slide": "told"
+     },
+     "text": "You told her privately, in time. She asked you to always tell her."
+    },
+    {
+     "if": {
+      "slide": "silent"
+     },
+     "text": "Sophie found it in eight seconds. You had seen it first."
+    },
+    {
+     "if": {},
+     "text": "A vague hint and a panicked friend."
+    }
+   ]
+  },
+  {
+   "title": "The water glass",
+   "text": [
+    {
+     "if": {
+      "stumble": "stayed"
+     },
+     "text": "One joke, then dinner. Nobody remembers the water; three people remember your slide."
+    },
+    {
+     "if": {
+      "stumble": "hide"
+     },
+     "text": "You hid for a week from a moment nobody remembered."
+    },
+    {
+     "if": {},
+     "text": "You apologised for something everyone had forgotten."
+    }
+   ]
+  },
+  {
+   "title": "Reda and the neighbours",
+   "text": [
+    {
+     "if": {
+      "call": "called",
+      "weak": "many"
+     },
+     "text": "74 minutes with Reda, kittens with Madame Roux, and a week that felt full."
+    },
+    {
+     "if": {
+      "call": "called"
+     },
+     "text": "You called Reda, and found an old friend again."
+    },
+    {
+     "if": {},
+     "text": "A friendly text, a quiet week."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: Yassine is visiting from Montréal for one weekend. Your sister is going through something she hasn't told you about. And Nadia asks you a question nobody has asked you in years.",
+ "cards": [
+  {
+   "id": 1134,
+   "title": "Would you want to know?",
+   "ev": "Strong",
+   "idea": "We underestimate how much others want constructive feedback, especially when stakes are high.",
+   "more": [
+    [
+     "Why it happens",
+     "We focus on the discomfort of saying it, not on the value of hearing it."
+    ],
+    [
+     "The evidence",
+     "Abi-Esber et al. (2022): across five experiments with nearly 2,000 people, givers underestimated receivers' desire for feedback; the gap grew with the stakes."
+    ],
+    [
+     "How to use it",
+     "Privately, quickly, specifically, with the fix. Hints only add stress."
+    ]
+   ],
+   "keep": "Tell them before the board does.",
+   "src": "Abi-Esber, Abel, Schroeder and Gino, 2022",
+   "url": "https://doi.org/10.1037/pspi0000393"
+  },
+  {
+   "id": 1135,
+   "title": "Your blunder is smaller in their eyes",
+   "ev": "Strong",
+   "idea": "Observers judge our embarrassing moments much less harshly than we expect.",
+   "more": [
+    [
+     "Why it happens",
+     "We focus on the blunder; they see it in context, along with everything else."
+    ],
+    [
+     "The evidence",
+     "Savitsky, Epley and Gilovich (2001): across four studies, people expected harsher judgements after blunders and failures than observers gave."
+    ],
+    [
+     "How to use it",
+     "Acknowledge lightly once, then carry on. Don't hide; don't keep apologising."
+    ]
+   ],
+   "keep": "They've already moved on.",
+   "src": "Savitsky, Epley and Gilovich, 2001",
+   "url": "https://doi.org/10.1037/0022-3514.81.1.44"
+  },
+  {
+   "id": 1136,
+   "title": "Call, don't type",
+   "ev": "Strong",
+   "idea": "Voice creates a stronger bond than text, and isn't more awkward. Fear of the first seconds misleads us.",
+   "more": [
+    [
+     "Why it happens",
+     "We overweight the risk of an awkward start and underweight the connection a voice brings."
+    ],
+    [
+     "The evidence",
+     "Kumar and Epley (2021): reconnecting by phone created stronger bonds than email, without more awkwardness; audio connected as well as video."
+    ],
+    [
+     "How to use it",
+     "Text \"free for a quick call?\" if you need to, then call."
+    ]
+   ],
+   "keep": "Ten awkward seconds, then the real thing.",
+   "src": "Kumar and Epley, 2021",
+   "url": "https://news.utexas.edu/phone-calls-create-stronger-bonds-than-text-based-communications"
+  },
+  {
+   "id": 1137,
+   "title": "Weak ties, warm days",
+   "ev": "Moderate",
+   "idea": "Interactions with acquaintances (neighbours, colleagues, café staff) add to daily happiness and belonging.",
+   "more": [
+    [
+     "Why it happens",
+     "Belonging comes from many small connections, not only a few close ones."
+    ],
+    [
+     "The evidence",
+     "Sandstrom and Dunn (2014): people felt happier and more connected on days with more weak-tie interactions than usual."
+    ],
+    [
+     "How to use it",
+     "Don't skip the minute-long chats. Collect them."
+    ]
+   ],
+   "keep": "Small chats, big days.",
+   "src": "Sandstrom and Dunn, 2014",
+   "url": "https://doi.org/10.1177/0146167214529799"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Abi-Esber et al. found feedback-givers usually...",
+   "options": [
+    "Overestimate how much others want feedback",
+    "Underestimate how much others want feedback",
+    "Estimate it accurately"
+   ],
+   "answer": 1,
+   "why": "And the gap grows when stakes are higher."
+  },
+  {
+   "q": "After a public blunder, how harshly do observers judge you?",
+   "options": [
+    "More harshly than you expect",
+    "Less harshly than you expect",
+    "They always forget instantly"
+   ],
+   "answer": 1,
+   "why": "Savitsky, Epley and Gilovich (2001)."
+  },
+  {
+   "q": "Reconnecting with an old friend: phone or email?",
+   "options": [
+    "Email: less awkward, same connection",
+    "Phone: stronger bond, not more awkward",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "Kumar and Epley (2021)."
+  },
+  {
+   "q": "What did Sandstrom and Dunn find about acquaintances?",
+   "options": [
+    "They don't affect wellbeing",
+    "More weak-tie interactions went with happier, more connected days",
+    "They make people anxious"
+   ],
+   "answer": 1,
+   "why": "Weak ties contribute to everyday wellbeing."
+  },
+  {
+   "q": "A friend has a mistake on a slide before a big meeting. Best move?",
+   "options": [
+    "Say nothing",
+    "Hint vaguely",
+    "Tell them privately, specifically, with the fix"
+   ],
+   "answer": 2,
+   "why": "People want to know, especially when it matters."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "card": "Looking back",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.22,
+     0.44
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You told her privately, in time. She asked you to always tell her."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slide": "told"
+      },
+      {
+       "slide": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sophie found it in eight seconds. You had seen it first."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slide": "told"
+      },
+      {
+       "slide": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A vague hint and a panicked friend."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slide": "told"
+      },
+      {
+       "slide": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "One joke, then dinner."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "stumble": "stayed"
+      },
+      {
+       "stumble": "hide"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Nobody remembers the water; three people remember your slide."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "stumble": "stayed"
+      },
+      {
+       "stumble": "hide"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You hid for a week from a moment nobody remembered."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "stumble": "stayed"
+      },
+      {
+       "stumble": "hide"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You apologised for something everyone had forgotten."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "stumble": "stayed"
+      },
+      {
+       "stumble": "hide"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "74 minutes with Reda, kittens with Madame Roux, and a week that felt full."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "call": "called",
+       "weak": "many"
+      },
+      {
+       "call": "called"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You called Reda, and found an old friend again."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "call": "called",
+       "weak": "many"
+      },
+      {
+       "call": "called"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A friendly text, a quiet week."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "call": "called",
+       "weak": "many"
+      },
+      {
+       "call": "called"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.53,
+     0.31
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

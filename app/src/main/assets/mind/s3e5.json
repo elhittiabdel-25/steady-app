@@ -1,0 +1,3807 @@
+{
+ "id": "s3e5",
+ "season": 3,
+ "number": 5,
+ "topic": "Other people",
+ "title": "Last weekend",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "Season finale. Yassine's last weekend in France. A group decision, a speech you didn't plan to give, a very friendly stranger at the airport, and a goodbye. No debriefs until the end, and one timed choice. Everything from this season and the last ones can come back.",
+ "stats": [
+  {
+   "key": "yassine",
+   "name": "You and Yassine",
+   "start": 7
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "gift",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 18:00 · choosing Yassine's present",
+     "say": {
+      "who": "nabil",
+      "text": "I say a watch. A nice watch. Right, everyone? A watch?"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Eight friends, €400 collected, one present to choose. Nabil, the loudest, has already said \"a watch\" twice, and heads are starting to nod. You've known Yassine fifteen years. He hasn't worn a watch since school."
+    }
+   ],
+   "choice": {
+    "prompt": "How should the group decide?",
+    "options": [
+     {
+      "text": "Go with the watch. Most people nodded, and time is running out.",
+      "tag": "fell",
+      "set": {
+       "gift": "watch"
+      },
+      "stats": {
+       "yassine": 0,
+       "voice": -1
+      },
+      "note": "A beautiful watch, still in its box.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "surprised",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday",
+       "say": {
+        "who": "yassine",
+        "text": "A watch! Wow. Thank you, guys. Really."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A beautiful watch. Yassine is polite and touched. You see it later in his suitcase, still in its box."
+       }
+      ]
+     },
+     {
+      "text": "\"Let's each write down one idea without showing it, then compare.\"",
+      "tag": "resisted",
+      "set": {
+       "gift": "ideas"
+      },
+      "stats": {
+       "yassine": 2,
+       "voice": 2
+      },
+      "note": "Five of eight wrote something about Morocco. You chose a framed map of Tangier with all your memories marked.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday",
+       "say": {
+        "who": "yassine",
+        "text": "Our street... the stadium... the beach. Guys. Stop. I'm going to cry."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Written separately, eight ideas come out, and five are about home: Tangier, your school, the beach. Nobody had said it out loud because Nabil spoke first. You choose a framed map of Tangier with all your shared places marked."
+       }
+      ]
+     },
+     {
+      "text": "\"Let's ask Yassine what he wants. Then we can't get it wrong.\"",
+      "tag": "mixed",
+      "set": {
+       "gift": "asked"
+      },
+      "stats": {
+       "yassine": 1
+      },
+      "note": "A gift card. Useful, and not very moving.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday",
+       "say": {
+        "who": "yassine",
+        "text": "A gift card for the outdoor shop? Useful for Canadian winter, thanks!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He asks for something practical, a gift card for winter gear. Useful, and fine. Nobody's surprised, and nobody remembers it."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "crowd",
+    "title": "Crowds are wise only when independent",
+    "body": "A group's average judgment can be better than almost any individual's, but only if people think independently before sharing. Once the first loud opinion is heard, others anchor on it, and the group's diversity of ideas collapses into one.",
+    "research": "Galton (1907) found the average of about 800 guesses of an ox's weight at a fair was within 1% of the true weight. Lorenz and colleagues (2011) asked people estimation questions in groups; when they could see each other's answers, their guesses became more similar but not more accurate, and their confidence went up: the wisdom of the crowd was undermined.",
+    "better": "For group decisions, collect ideas or estimates privately first (written, anonymous, at the same time), then discuss. Let the most senior or loudest person speak last."
+   },
+   "next": "speech",
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "Come on, you agree. A watch is classy."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Sure, a watch.\"",
+       "answer": "See, unanimous!",
+       "face": "happy",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"Maybe. Can we hear everyone's idea first?\"",
+       "answer": "Everyone? That'll take forever. ...Okay, fine.",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"He hasn't worn a watch since school.\"",
+       "answer": "So he needs one!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 18:00\nchoosing Yassine's present",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I say a watch. A nice watch. Right, everyone? A watch?"
+       }
+      ],
+      "who": "nabil",
+      "pan": [
+       0.8,
+       0.73
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Eight friends, €400 collected, one present to choose."
+       }
+      ],
+      "pan": [
+       0.7,
+       0.63
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       },
+       {
+        "who": "nabil",
+        "face": "happy"
+       },
+       {
+        "who": "karl",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nabil, the loudest, has already said \"a watch\" twice, and heads are starting to nod."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've known Yassine fifteen years. He hasn't worn a watch since school."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "Saturday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A watch! Wow. Thank you, guys. Really."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A beautiful watch. Yassine is polite and touched."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You see it later in his suitcase, still in its box."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "Saturday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Our street... the stadium... the beach. Guys. Stop. I'm going to cry."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Written separately, eight ideas come out, and five are about home: Tangier, your school, the beach."
+        }
+       ],
+       "pan": [
+        0.32,
+        0.39
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody had said it out loud because Nabil spoke first."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You choose a framed map of Tangier with all your shared places marked."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "Saturday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A gift card for the outdoor shop? Useful for Canadian winter, thanks!"
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He asks for something practical, a gift card for winter gear."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Useful, and fine. Nobody's surprised, and nobody remembers it."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "speech",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 22:00 · Mama Fatma's terrace, thirty guests",
+     "say": {
+      "who": "yassine",
+      "text": "And now my brother from another mother says a few words! Come on, come on!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "speech": "spotlight"
+     },
+     "text": "Thirty people turn to look at you. You didn't prepare anything. Your heart jumps. But you remember Salma, on that stage in Tangier, finding Mum's face and carrying on."
+    },
+    {
+     "if": {},
+     "text": "Thirty people turn to look at you. You didn't prepare anything. Your heart jumps, your hands go cold, and every part of you wants to disappear."
+    }
+   ],
+   "choice": {
+    "prompt": "Everyone is waiting. What do you do?",
+    "timer": {
+     "seconds": 8,
+     "default": 0,
+     "note": "You hesitated too long. Your body chose the exit."
+    },
+    "options": [
+     {
+      "text": "Laugh it off and hand the moment to Nabil. He's good at this.",
+      "tag": "fell",
+      "set": {
+       "speech2": "avoided"
+      },
+      "stats": {
+       "voice": -2,
+       "yassine": -1
+      },
+      "note": "Relief. Then regret, all the way home.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nabil",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "nabil",
+        "text": "Okay, I'll do it! So, Yassine, the first time we met..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Relief floods in. Nabil gives a funny speech. On the way home, you replay it: you were the person with the most to say, and you said nothing. The fear got its way, and next time it'll ask for more."
+       }
+      ],
+      "trust": {
+       "yassine": -1
+      }
+     },
+     {
+      "text": "Stand up, look only at Yassine, and say three things that are true.",
+      "tag": "resisted",
+      "set": {
+       "speech2": "spoke"
+      },
+      "stats": {
+       "voice": 3,
+       "yassine": 3
+      },
+      "note": "Your voice shook on the first sentence. Yassine hugged you on the third.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "yassine",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "22:02",
+       "say": {
+        "who": "you",
+        "text": "...and third: you taught me that being scared is not a reason to stay quiet. So here I am. Scared. Bon voyage, brother."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your voice shakes on the first sentence and steadies on the second. You look at Yassine and talk to him, not to thirty people. On the third point, he's up, hugging you. The room claps for a long time."
+       }
+      ],
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "Stand up, and read something nice from your phone, eyes on the screen.",
+      "tag": "mixed",
+      "set": {
+       "speech2": "phone"
+      },
+      "stats": {
+       "voice": 1,
+       "yassine": 1
+      },
+      "note": "You did it. It didn't feel like you did.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You get through a quick \"good luck in Canada\" text you found online, eyes on the screen. People clap kindly. You did speak, but hiding behind the phone told your brain the room was dangerous."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "safety",
+    "title": "Avoiding the fear feeds it",
+    "body": "When we escape a feared situation, or get through it while hiding (reading from a phone, avoiding eye contact, rushing), anxiety drops in the moment. But the brain learns \"that was dangerous, and I only survived because I hid\". The fear grows. Facing it fully, without the safety behaviours, is how the brain learns it can cope.",
+    "research": "Clark and Wells (1995) described how safety behaviours maintain social anxiety. Wells and colleagues (1995) found that one session of exposure where people dropped their safety behaviours reduced anxiety much more than exposure alone. Cognitive therapy built on this model is among the most effective treatments for social anxiety (Mayo-Wilson and colleagues, 2014, network meta-analysis).",
+    "better": "When fear says \"escape\" or \"hide\", take one small step towards it instead: stand up, say one true sentence, look at one friendly face. Drop the crutches, even if your voice shakes. It will steady."
+   },
+   "next": "x_nabil",
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "(shouting) Speech! Speech! Speech!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "Wave it away with a laugh.",
+       "answer": "Booooo!",
+       "face": "smug"
+      },
+      {
+       "text": "Take a breath and stand up.",
+       "answer": "Yesss!",
+       "face": "happy",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "Look at Yassine for help.",
+       "answer": "(Yassine grins. No help coming.)",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "Thirty faces",
+    "intro": "They've turned to look at you. You have a few seconds before you stand up.",
+    "rounds": 4,
+    "win": "Your knees hold. Look at him, not at them.",
+    "lose": "Your knees are shaking. Nobody can see your knees.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "Saturday, 22:00\nMama Fatma's terrace",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "And now my brother from another mother says a few words! Come on, come on!"
+       }
+      ],
+      "who": "yassine"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Thirty people turn to look at you. You didn't prepare anything."
+       }
+      ],
+      "score": "",
+      "sfx": "hit"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart jumps."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But you remember Salma, on that stage in Tangier, finding Mum's face and carrying on."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.6,
+      "tr": "fade",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart jumps, your hands go cold, and every part of you wants to disappear."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.4,
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.6,
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay, I'll do it! So, Yassine, the first time we met..."
+        }
+       ],
+       "who": "nabil",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Relief floods in. Nabil gives a funny speech."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way home, you replay it: you were the person with the most to say, and you said nothing."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The fear got its way, and next time it'll ask for more."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.72,
+        0.65
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.8,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your voice shakes on the first sentence and steadies on the second."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You look at Yassine and talk to him, not to thirty people."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...and third: you taught me that being scared is not a reason to stay quiet. So here I am. Scared. Bon voyage, brother."
+        }
+       ],
+       "who": "you"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad"
+        }
+       ],
+       "secs": 2.0,
+       "score": ""
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the third point, he's up, hugging you. The room claps for a long time.",
+         "fx": [
+          [
+           "clap",
+           46
+          ]
+         ]
+        }
+       ],
+       "score": "score_light",
+       "pan": [
+        0.29,
+        0.36
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You get through a quick \"good luck in Canada\" text you found online, eyes on the screen."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "People clap kindly.",
+         "fx": [
+          [
+           "claps",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You did speak, but hiding behind the phone told your brain the room was dangerous."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_nabil",
+   "echo": true,
+   "needs": {
+    "s3e1/favour": "0"
+   },
+   "because": "You told them Nabil was excellent. You'd never worked with him.",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 16:00",
+     "say": {
+      "who": "nabil",
+      "text": "Third week in the job! They say you described me as \"excellent\". Listen... what's a join?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "He isn't joking. He's in charge of the customer database until the end of his trial period, and a \"join\" is what you do there, all day. His manager is a friend of Karim's."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do about it?",
+    "options": [
+     {
+      "text": "Teach him. Every Tuesday evening, for a month.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He learns fast, actually. You lose four Tuesdays, and on the last one he brings a cake that says SELECT."
+       }
+      ],
+      "note": "SELECT * FROM cake."
+     },
+     {
+      "text": "Call his manager, and correct what you said.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's an awful phone call. She's polite. Nabil keeps the job, with someone checking his work, and he stops inviting you to things."
+       }
+      ],
+      "note": "You corrected it. He heard about it."
+     },
+     {
+      "text": "Wish him luck, and change the subject.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "In February, half of a mailing goes to the wrong country. Karim mentions the name. \"Didn't you recommend him?\""
+       }
+      ],
+      "note": "\"Didn't you recommend him?\""
+     }
+    ]
+   },
+   "next": "airport",
+   "film": {
+    "bg": "street",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday, 16:00",
+      "secs": 6.5375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You told them Nabil was excellent. You'd never worked with him.",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Third week in the job! They say you described me as \"excellent\". Listen... what's a join?"
+       }
+      ],
+      "who": "nabil",
+      "pan": [
+       0.23,
+       0.3
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He isn't joking."
+       }
+      ],
+      "pan": [
+       0.13,
+       0.2
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's in charge of the customer database until the end of his trial period, and a \"join\" is what you do there, all day."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "His manager is a friend of Karim's."
+       }
+      ],
+      "pan": [
+       0.35,
+       0.42
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He learns fast, actually."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You lose four Tuesdays, and on the last one he brings a cake that says SELECT."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's an awful phone call. She's polite."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nabil keeps the job, with someone checking his work, and he stops inviting you to things."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In February, half of a mailing goes to the wrong country."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Karim mentions the name."
+        }
+       ],
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Didn't you recommend him?\""
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "airport",
+   "panels": [
+    {
+     "bg": "airport",
+     "chars": [
+      {
+       "who": "karl",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday, 11:00 · Montpellier airport",
+     "say": {
+      "who": "karl",
+      "text": "Tangier? No way, my mother's from there too! Listen, brother, let me show you something..."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "While Yassine checks in, a well-dressed man starts chatting with you. In five minutes he's found that you share a hometown, a football club and a birthday month. He's warm and funny. Now he's showing you a \"members' card\" for airport lounges and hotels: €290 a year, \"but for a brother from Tangier, €190, today only\"."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"For a brother from Tangier, why not.\" €190 a year isn't that much.",
+      "tag": "fell",
+      "set": {
+       "airport": "paid"
+      },
+      "stats": {
+       "savings": -0.19,
+       "voice": -1
+      },
+      "note": "The card works in two lounges. Neither is in your airport.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Monday",
+       "props": [
+        "msg_card"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He's lovely about it. On Monday you look up the card: it works in two lounges, neither in France, and online reviews describe the same friendly man in three airports."
+       }
+      ]
+     },
+     {
+      "text": "\"You're very nice. But I'd say no to anyone selling this. No, thanks.\"",
+      "tag": "resisted",
+      "set": {
+       "airport": "declined"
+      },
+      "stats": {
+       "voice": 2
+      },
+      "note": "He shrugged, smiled, and moved on to the next traveller.",
+      "panel": {
+       "bg": "airport",
+       "chars": [
+        {
+         "who": "karl",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karl",
+        "text": "No problem, brother! Bon voyage."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He takes it with a smile and a shrug, and three minutes later you see him chatting with a family from Lyon, about Lyon."
+       }
+      ]
+     },
+     {
+      "text": "\"I'll think about it.\" Take his card, so he doesn't feel rejected.",
+      "tag": "mixed",
+      "set": {
+       "airport": "card"
+      },
+      "stats": {
+       "voice": 0
+      },
+      "note": "He called twice that week.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Wednesday",
+       "props": [
+        "msg_karl"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No money spent. But you gave him your number \"to send the details\", and he calls twice that week, each time warmer."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "liking",
+    "title": "We say yes to people we like, and like people like us",
+    "body": "We're more easily persuaded by people we like, and we like people who seem similar to us: same hometown, same name, same birthday. Similarities can be real or invented, and a few minutes of them are enough to lower our guard.",
+    "research": "Burger and colleagues (2004) found that when a requester appeared to share a participant's birthday, 62% agreed to her request (reading and critiquing an essay), compared with 34% when they didn't share it. Cialdini lists liking among the six main principles of influence; salespeople are trained to look for common ground quickly.",
+    "bar": {
+     "a": "agreed when sharing a birthday (%)",
+     "av": 62,
+     "b": "agreed with no shared birthday (%)",
+     "bv": 34,
+     "max": 100
+    },
+    "better": "When you feel a sudden warmth towards someone selling something, separate the person from the offer: \"Would I buy this from someone I had nothing in common with?\""
+   },
+   "next": "goodbye",
+   "talk": [
+    {
+     "who": "karl",
+     "line": [
+      {
+       "if": {},
+       "text": "We Tangier people have to stick together, right?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Absolutely!\"",
+       "answer": "That's what I like to hear!",
+       "face": "happy"
+      },
+      {
+       "text": "\"Ha, sure. What part of Tangier is your mother from?\"",
+       "answer": "Er... the centre. Near the... big mosque.",
+       "face": "worried",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"I guess.\"",
+       "answer": "You guess! Come on, brother!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "catch",
+    "title": "A brother from Tangier",
+    "intro": "He's very nice. One thing he says doesn't hold up.",
+    "who": "karl",
+    "face": "happy",
+    "fact": "He told you five minutes ago that he landed here for the first time this morning.",
+    "lines": [
+     "My mother is from there too. Which neighbourhood are you from?",
+     "March? I'm from March as well! I knew it.",
+     "I sell these here every Friday, ask anybody.",
+     "It's €190. For a brother."
+    ],
+    "wrong": 2,
+    "win": "Every Friday, in an airport he saw for the first time today.",
+    "lose": "He sells here \"every Friday\", and he arrived for the first time this morning.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "airport",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [],
+      "card": "Sunday, 11:00\nMarseille airport",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_airport",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tangier? No way, my mother's from there too! Listen, brother, let me show you something..."
+       }
+      ],
+      "who": "karl"
+     },
+     {
+      "shot": "wide",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "While Yassine checks in, a well-dressed man starts chatting with you."
+       }
+      ],
+      "pan": [
+       0.77,
+       0.7
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In five minutes he's found that you share a hometown, a football club and a birthday month."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's warm and funny."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€190"
+       ],
+       "sub": "for a brother from Tangier"
+      },
+      "score": "",
+      "secs": 3.275
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now he's showing you a \"members' card\" for airport lounges and hotels: €290 a year, \"but for a brother from Tangier, €190, today only\"."
+       }
+      ],
+      "score": "score_tense"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Monday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Search results",
+        "lines": [
+         "\"Elite Members Card\" reviews: 1.4★",
+         "Valid in 2 lounges (Dubai, Doha)",
+         "\"Same friendly guy in Nice and Lyon\""
+        ]
+       },
+       "secs": 7.8375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's lovely about it."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On Monday you look up the card: it works in two lounges, neither in France,"
+        }
+       ],
+       "score": "",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "and online reviews describe the same friendly man in three airports."
+        }
+       ],
+       "tr": "hold",
+       "sfx": "sting",
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "airport",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No problem, brother! Bon voyage."
+        }
+       ],
+       "who": "karl",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "airport",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He takes it with a smile and a shrug, and three minutes later you see him chatting with a family from Lyon, about Lyon."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Wednesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Karl (airport)",
+        "lines": [
+         "Brother! Still thinking about the card?",
+         "Last day for the Tangier price 😉"
+        ]
+       },
+       "secs": 6.025,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg8",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No money spent."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But you gave him your number \"to send the details\", and he calls twice that week, each time warmer.",
+         "fx": [
+          [
+           "ring",
+           59
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "goodbye",
+   "panels": [
+    {
+     "bg": "airport",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "sad",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday, 12:30 · security gates",
+     "say": {
+      "who": "yassine",
+      "text": "So... we stay in touch, yeah? We'll call. Often."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "speech2": "spoke"
+     },
+     "text": "Fifteen years of friendship, and now an ocean and six hours of time difference. Everyone says \"we'll stay in touch\". You've said it before, to other friends, and you know how that ended."
+    },
+    {
+     "if": {},
+     "text": "Fifteen years of friendship, and now an ocean and six hours of time difference. Everyone says \"we'll stay in touch\". You've said it before, to other friends."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"We'll call all the time.\" After fifteen years, you don't need a plan.",
+      "tag": "fell",
+      "set": {
+       "goodbye": "vague"
+      },
+      "stats": {
+       "yassine": -1
+      },
+      "note": "One call in October. Then messages. Then likes.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Four months later",
+       "props": [
+        "msg_rare"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You mean it completely. One long call in October. Then voice notes. Then likes on photos. Nobody decided to drift; nobody decided not to."
+       }
+      ]
+     },
+     {
+      "text": "\"Every other Sunday, 17:00 for me, 11:00 for you. We move it, never skip.\"",
+      "tag": "resisted",
+      "set": {
+       "goodbye": "ritual"
+      },
+      "stats": {
+       "yassine": 3
+      },
+      "note": "Every other Sunday, 17:00. Four months later, you haven't missed one.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Four months later · Sunday 17:00",
+       "props": [
+        "phone",
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He laughs, then puts it in his calendar at the gate. Every other Sunday at 17:00, his snow, your sunset. Four months later, you haven't missed one, though you've moved a few."
+       }
+      ],
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "\"Next year we'll do a big trip together, somewhere amazing.\"",
+      "tag": "mixed",
+      "set": {
+       "goodbye": "trip"
+      },
+      "stats": {
+       "yassine": 1
+      },
+      "note": "The trip is still \"next year\".",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Four months later",
+       "props": [
+        "msg_trip"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A great plan, and the group chat for it gets a name and an emoji. Without the small regular contact in between, it's still \"next year\"."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "ifthen",
+    "title": "Good intentions need a when and a where",
+    "body": "\"We'll stay in touch\" is a goal, not a plan. Goals with no specific time and trigger lose to busy weeks. Deciding exactly when, where and how in advance (an \"if-then\" plan) makes us far more likely to follow through. Friendships, especially, are kept alive by regular small contact.",
+    "research": "Gollwitzer and Sheeran (2006) reviewed 94 studies: forming specific \"implementation intentions\" (when X happens, I will do Y) had a medium-to-large effect on reaching goals. Hall (2019) estimated that turning an acquaintance into a close friend takes about 200 hours together, and Roberts and Dunbar (2011) found that friendships decline fast when contact drops, unless effort is kept up.",
+    "better": "Turn \"let's stay in touch\" into a ritual with a time: \"every other Sunday at 17:00\". Same for any goal: \"When X, I will Y.\""
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "Don't cry, you'll make me cry."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'm not crying. It's the airport air.\"",
+       "answer": "Sure. The air.",
+       "face": "happy"
+      },
+      {
+       "text": "\"I'm going to miss you, man. Really.\"",
+       "answer": "Me too. Fifteen years.",
+       "face": "sad",
+       "stats": {
+        "yassine": 0.5
+       },
+       "trust": {
+        "yassine": 1
+       }
+      },
+      {
+       "text": "\"It's only Canada.\"",
+       "answer": "Only Canada. Six hours and an ocean.",
+       "face": "sad",
+       "trust": {
+        "yassine": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "airport",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [],
+      "card": "12:30\nsecurity gates",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.58,
+       0.36
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_airport",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So... we stay in touch, yeah? We'll call. Often."
+       }
+      ],
+      "who": "yassine"
+     },
+     {
+      "shot": "wide",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Fifteen years of friendship, and now an ocean and six hours of time difference."
+       }
+      ],
+      "pan": [
+       0.55,
+       0.48
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone says \"we'll stay in touch\"."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've said it before, to other friends, and you know how that ended."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "speech2": "spoke"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've said it before, to other friends."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "speech2": "spoke"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Four months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Yassine",
+        "lines": [
+         "Oct 3 · 🎤 Voice note (4:12)",
+         "Nov 20 · ❤️ liked your photo",
+         "Jan 8 · haha"
+        ]
+       },
+       "secs": 6.74375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg5",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You mean it completely. One long call in October. Then voice notes."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then likes on photos. Nobody decided to drift; nobody decided not to."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "card": "Four months later\nSunday 17:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He laughs, then puts it in his calendar at the gate.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Every other Sunday at 17:00, his snow, your sunset."
+        }
+       ],
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Four months later, you haven't missed one, though you've moved a few."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Four months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Trip 2027 🌍",
+        "lines": [
+         "Japan? Iceland? 🤔",
+         "Let's decide in Jan",
+         "(no new messages)"
+        ]
+       },
+       "secs": 6.30625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A great plan, and the group chat for it gets a name and an emoji."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Without the small regular contact in between, it's still \"next year\"."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The present",
+   "text": [
+    {
+     "if": {
+      "gift": "ideas"
+     },
+     "text": "A framed map of Tangier with your places marked. It hangs in Yassine's flat in Montréal. He sends a photo of it in the snow light."
+    },
+    {
+     "if": {
+      "gift": "watch"
+     },
+     "text": "A beautiful watch in a box in a drawer in Montréal."
+    },
+    {
+     "if": {},
+     "text": "A gift card. He bought very warm boots."
+    }
+   ]
+  },
+  {
+   "title": "The speech",
+   "text": [
+    {
+     "if": {
+      "speech2": "spoke"
+     },
+     "text": "\"Being scared is not a reason to stay quiet.\" Someone filmed it. Yassine watches it when he's homesick."
+    },
+    {
+     "if": {
+      "speech2": "avoided"
+     },
+     "text": "Nabil gave the speech. You had the most to say."
+    },
+    {
+     "if": {},
+     "text": "You spoke, eyes on your phone. It counts. Next time, eyes up."
+    }
+   ]
+  },
+  {
+   "title": "The airport",
+   "text": [
+    {
+     "if": {
+      "airport": "paid"
+     },
+     "text": "€190 for a card that works in two lounges abroad."
+    },
+    {
+     "if": {
+      "airport": "declined"
+     },
+     "text": "A friendly man from \"Tangier\", and a polite no."
+    },
+    {
+     "if": {},
+     "text": "He stopped calling eventually."
+    }
+   ]
+  },
+  {
+   "title": "Yassine",
+   "text": [
+    {
+     "if": {
+      "goodbye": "ritual"
+     },
+     "text": "Every other Sunday at 17:00. Four months, no missed calls, a few moved ones. His snow, your sunset."
+    },
+    {
+     "if": {
+      "goodbye": "vague"
+     },
+     "text": "Voice notes, then likes. You miss him more than your messages show."
+    },
+    {
+     "if": {},
+     "text": "The trip is still \"next year\". You talk sometimes."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season 4, \"Your habits\": January, a fresh start, and the gap between who you plan to be and who you are at 23:00 with your phone in your hand.",
+ "cards": [
+  {
+   "id": 1058,
+   "title": "Think alone, then together",
+   "ev": "Strong",
+   "idea": "A group's combined judgment is wise only if people think independently first. Collect ideas privately before discussing.",
+   "more": [
+    [
+     "Why it happens",
+     "The first opinion heard anchors everyone else. Independent errors cancel out; shared errors add up."
+    ],
+    [
+     "The evidence",
+     "Galton (1907) found the average guess of an ox's weight was within 1% of the truth. Lorenz and colleagues (2011) found that seeing others' estimates made groups more confident but not more accurate."
+    ],
+    [
+     "How to use it",
+     "In meetings, ask everyone to write their estimate or idea first. Let the most senior or loudest person speak last."
+    ]
+   ],
+   "keep": "Write first, talk second.",
+   "src": "Galton, 1907; Lorenz et al., 2011",
+   "url": "https://doi.org/10.1073/pnas.1008636108"
+  },
+  {
+   "id": 1059,
+   "title": "Drop the crutches",
+   "ev": "Strong",
+   "idea": "Escaping or hiding during a feared situation keeps the fear alive. Facing it without safety behaviours teaches the brain you can cope.",
+   "more": [
+    [
+     "Why it happens",
+     "Avoidance and safety behaviours bring short-term relief, so the brain concludes the danger was real and the crutch saved you."
+    ],
+    [
+     "The evidence",
+     "Clark and Wells (1995) described how safety behaviours maintain social anxiety. Wells and colleagues (1995) found exposure without safety behaviours reduced anxiety more. Mayo-Wilson and colleagues (2014) found cognitive therapy based on this model among the most effective treatments for social anxiety."
+    ],
+    [
+     "How to use it",
+     "Notice your crutches: reading from notes, avoiding eye contact, rehearsing, rushing. Drop one at a time. Look at one friendly face and say one true sentence."
+    ]
+   ],
+   "keep": "Shaky and present beats hidden and safe.",
+   "src": "Clark and Wells, 1995; Wells et al., 1995; Mayo-Wilson et al., 2014",
+   "url": "https://doi.org/10.1016/S2215-0366(14)70329-3"
+  },
+  {
+   "id": 1060,
+   "title": "Separate the person from the offer",
+   "ev": "Moderate",
+   "idea": "We say yes more to people we like, and we like people who seem similar to us. Ask whether you'd agree with a stranger.",
+   "more": [
+    [
+     "Why it happens",
+     "Similarity signals \"one of us\", and we trust our group. Persuaders look for common ground fast, real or not."
+    ],
+    [
+     "The evidence",
+     "Burger and colleagues (2004) found compliance rose from 34% to 62% when the requester shared the participant's birthday. Effects of incidental similarity are real but vary across studies, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "When a salesperson becomes your \"brother\" in five minutes, ask: \"Would I buy this from someone I had nothing in common with?\""
+    ]
+   ],
+   "keep": "Like the person; judge the offer.",
+   "src": "Burger et al., 2004; Cialdini, 1984",
+   "url": "https://doi.org/10.1177/0146167203258838"
+  },
+  {
+   "id": 1061,
+   "title": "When, where, how",
+   "ev": "Strong",
+   "idea": "Goals without a specific time and trigger lose to busy weeks. Plan \"When X, I will Y\", for habits and for friendships.",
+   "more": [
+    [
+     "Why it happens",
+     "A specific plan links the action to a cue, so it happens automatically instead of relying on remembering and motivation."
+    ],
+    [
+     "The evidence",
+     "Gollwitzer and Sheeran's meta-analysis (2006) of 94 studies found a medium-to-large effect of implementation intentions. Roberts and Dunbar (2011) found friendships decay quickly when contact drops."
+    ],
+    [
+     "How to use it",
+     "Turn every \"we should\" into a date, a time and a place. For friends far away, a recurring call beats good intentions."
+    ]
+   ],
+   "keep": "A goal needs a when and a where.",
+   "src": "Gollwitzer and Sheeran, 2006; Roberts and Dunbar, 2011",
+   "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How should a group choose a present so it benefits from everyone's knowledge?",
+   "options": [
+    "Let the loudest person suggest first",
+    "Everyone writes an idea privately, then compare",
+    "Vote immediately"
+   ],
+   "answer": 1,
+   "why": "Crowds are wise only when people think independently first."
+  },
+  {
+   "q": "You get through a speech by reading from your phone and avoiding eye contact. What does the brain learn?",
+   "options": [
+    "That speaking is safe",
+    "That you only survived because you hid",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "why": "Safety behaviours maintain anxiety. Dropping them lets the brain learn you can cope."
+  },
+  {
+   "q": "In Burger's study, what raised compliance from 34% to 62%?",
+   "options": [
+    "A small gift",
+    "Sharing a birthday with the requester",
+    "A deadline"
+   ],
+   "answer": 1,
+   "why": "Similarity increases liking, and liking increases compliance."
+  },
+  {
+   "q": "Which promise most likely keeps a long-distance friendship alive?",
+   "options": [
+    "\"We'll call often\"",
+    "\"Every other Sunday at 17:00\"",
+    "\"Let's do a big trip next year\""
+   ],
+   "answer": 1,
+   "why": "Implementation intentions: a specific when and where."
+  },
+  {
+   "q": "What's the common thread of Season 3?",
+   "options": [
+    "Other people are dangerous",
+    "Groups and individuals shape us; noticing it lets us choose",
+    "Always go your own way"
+   ],
+   "answer": 1,
+   "why": "Influence is normal. Seeing it is what gives you a choice."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "Four months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.61,
+     0.39
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A framed map of Tangier with your places marked."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It hangs in Yassine's flat in Montréal."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "yassine",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He sends a photo of it in the snow light.",
+      "fx": [
+       [
+        "msg5",
+        3
+       ]
+      ]
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.6,
+     0.53
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A beautiful watch in a box in a drawer in Montréal."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A gift card. He bought very warm boots."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Being scared is not a reason to stay quiet.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Someone filmed it. Yassine watches it when he's homesick."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.62,
+     0.4
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Nabil gave the speech. You had the most to say."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You spoke, eyes on your phone. It counts. Next time, eyes up."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "€190 for a card that works in two lounges abroad."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "airport": "paid"
+      },
+      {
+       "airport": "declined"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A friendly man from \"Tangier\", and a polite no."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "airport": "paid"
+      },
+      {
+       "airport": "declined"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He stopped calling eventually."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "airport": "paid"
+      },
+      {
+       "airport": "declined"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Every other Sunday at 17:00."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Four months, no missed calls, a few moved ones. His snow, your sunset."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.7,
+     0.48
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Voice notes, then likes. You miss him more than your messages show."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The trip is still \"next year\". You talk sometimes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

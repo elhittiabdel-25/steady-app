@@ -1,0 +1,3456 @@
+{
+ "id": "s5e1",
+ "season": 5,
+ "number": 1,
+ "topic": "Your memory",
+ "title": "The witness",
+ "intro": "On your way home, a car and a scooter collide in front of you. Nobody is badly hurt, but the police need witnesses, and you saw it. Your memory feels like a recording you can replay. This season shows it's more like a story that gets rewritten every time it's told.",
+ "stats": [
+  {
+   "key": "memory",
+   "name": "Your memory",
+   "start": 5
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "question",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "durand",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 18:40 · Cours Gambetta",
+     "say": {
+      "who": "durand",
+      "text": "You saw it? Good. How fast was the car going when it smashed into the scooter?"
+     },
+     "props": [
+      "car"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It happened in two seconds: a grey car turning, a scooter, a thud, the rider on the ground, already sitting up and swearing. Officer Durand has her notebook out. Her question has a word in it you didn't use: \"smashed\"."
+    }
+   ],
+   "talk": [
+    {
+     "who": "durand",
+     "line": [
+      {
+       "if": {},
+       "text": "Take your time. You're not in trouble. Were you on foot?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes, I was right there, I saw everything.\"",
+       "answer": "Everything? Good. Very useful.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"On foot, about twenty metres away. I saw the last two seconds.\"",
+       "answer": "That's precise. Thank you.",
+       "face": "thinking",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"I think so... I mean, yes, on foot.\"",
+       "answer": "Okay. Breathe.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you answer?",
+    "options": [
+     {
+      "text": "\"Very fast. Fifty, sixty? It really smashed into him.\"",
+      "tag": "fell",
+      "set": {
+       "question": "smashed"
+      },
+      "stats": {
+       "memory": -1
+      },
+      "note": "By evening, you \"remembered\" broken glass.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "That evening"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She writes it down. That evening, replaying it, you see broken glass on the road. There wasn't any: the photos later show an intact headlight."
+       }
+      ]
+     },
+     {
+      "text": "\"I saw it turn, and then they touched. I can't judge the speed.\"",
+      "tag": "resisted",
+      "set": {
+       "question": "ownwords"
+      },
+      "stats": {
+       "memory": 2,
+       "voice": 1
+      },
+      "note": "Durand crossed out \"smashed\" in her notes.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "durand",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "durand",
+        "text": "Fair. \"Collided\", then. Go on, in order."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She nods and lets you tell it in order. Your account is shorter and less dramatic, and it matches the camera footage almost exactly."
+       }
+      ]
+     },
+     {
+      "text": "\"No idea, sorry. It was over before I could see anything.\"",
+      "tag": "mixed",
+      "set": {
+       "question": "noidea"
+      },
+      "stats": {
+       "memory": 0,
+       "voice": -1
+      },
+      "note": "Honest, but you knew more than you said.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "durand",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "durand",
+        "text": "Okay. Here's my card if anything comes back."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Not wrong, but you did see the turn and the angle. Afraid of saying something false, you said almost nothing useful."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "leading",
+    "title": "The question shapes the memory",
+    "body": "Memory isn't a recording. When we recall, we rebuild the event, and the words in a question become building material. A dramatic word like \"smashed\" changes not only the answer, but what you remember afterwards.",
+    "research": "Loftus and Palmer (1974) showed people a film of a car crash and asked how fast the cars were going when they \"smashed\", \"collided\", \"bumped\", \"hit\" or \"contacted\" each other. Estimates went from about 32 mph for \"contacted\" to about 41 mph for \"smashed\". A week later, 32% of the \"smashed\" group said they had seen broken glass, compared with 14% of the \"hit\" group. There was no broken glass in the film.",
+    "bar": {
+     "a": "remembered broken glass after \"smashed\" (%)",
+     "av": 32,
+     "b": "after \"hit\" (%)",
+     "bv": 14,
+     "max": 50
+    },
+    "better": "When you're asked to recall something important, tell it first in your own words, in order, before answering specific questions. Notice loaded words in questions, and say what you didn't see."
+   },
+   "next": "conformity",
+   "game": {
+    "type": "search",
+    "title": "What did you see?",
+    "intro": "Close your eyes. Three looks into your own memory.",
+    "bg": "street",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.16,
+      "y": 0.54,
+      "name": "The car",
+      "clue": "Grey. Turning. No indicator, as far as you know.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.7,
+      "name": "The baker",
+      "clue": "She was outside. Or was that yesterday?",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.48,
+      "name": "The speed",
+      "clue": "There's nothing there. Only the sound.",
+      "good": true
+     },
+     {
+      "x": 0.72,
+      "y": 0.66,
+      "name": "Broken glass",
+      "clue": "You can see it... since the officer said \"smashed\".",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.5,
+      "name": "The rider",
+      "clue": "Sitting up. Swearing. A red jacket.",
+      "good": true
+     }
+    ],
+    "win": "You have the car, the rider and a sound. You don't have a speed.",
+    "lose": "Some of that came from her question. You never had a speed.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "street",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday, 18:40\nCours Gambetta",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.41,
+       0.63
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_street3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.4,
+      "sfx": "hit"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It happened in two seconds: a grey car turning, a scooter, a thud, the rider on the ground, already sitting up and swearing.",
+        "fx": [
+         [
+          "crash",
+          59
+         ]
+        ]
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "title",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       },
+       {
+        "who": "witness",
+        "face": "angry"
+       },
+       {
+        "who": "yassine",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Officer Durand has her notebook out.",
+        "fx": [
+         [
+          "page",
+          23
+         ]
+        ]
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You saw it? Good. How fast was the car going when it smashed into the scooter?"
+       }
+      ],
+      "who": "durand"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Her question has a word in it you didn't use: \"smashed\"."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "That evening",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She writes it down.",
+         "fx": [
+          [
+           "pen",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "That evening, replaying it, you see broken glass on the road."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "There wasn't any: the photos later show an intact headlight."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fair. \"Collided\", then. Go on, in order."
+        }
+       ],
+       "who": "durand",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She nods and lets you tell it in order."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.51
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your account is shorter and less dramatic, and it matches the camera footage almost exactly."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. Here's my card if anything comes back."
+        }
+       ],
+       "who": "durand",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Not wrong, but you did see the turn and the angle."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Afraid of saying something false, you said almost nothing useful."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.45
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "conformity",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "witness",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "18:50 · waiting to sign the statement",
+     "say": {
+      "who": "witness",
+      "text": "The scooter went through the red, obviously. You saw it too, didn't you? These scooters, always the same."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Another witness, a man in his seventies, is very sure. You didn't see the traffic light at all; you were looking at the car. But he sounds so certain, and now that he says it, you can almost picture the red light."
+    }
+   ],
+   "talk": [
+    {
+     "who": "witness",
+     "line": [
+      {
+       "if": {},
+       "text": "You're young, you've got good eyes. Tell the officer it was the scooter's fault."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes, I think you're right.\"",
+       "answer": "Of course I'm right.",
+       "face": "smug",
+       "stats": {
+        "memory": -0.5
+       }
+      },
+      {
+       "text": "\"I was looking at the car. I really didn't see the light.\"",
+       "answer": "Hmph. Well, I did.",
+       "face": "angry",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"Maybe...\"",
+       "answer": "No maybe. It was red.",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Durand asks you about the light.",
+    "options": [
+     {
+      "text": "\"Red for the scooter, I think. This gentleman saw it better than me.\"",
+      "tag": "fell",
+      "set": {
+       "conformity": "adopted"
+      },
+      "stats": {
+       "memory": -2,
+       "voice": -1
+      },
+      "note": "The camera showed the light was green for the scooter.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Two weeks later · a letter",
+       "props": [
+        "msg_police"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two witnesses agree, so it goes in the report. The traffic camera later shows the scooter's light was green. Your \"memory\" belonged to someone else."
+       }
+      ]
+     },
+     {
+      "text": "\"I didn't see the light. I can only tell you what I saw.\"",
+      "tag": "resisted",
+      "set": {
+       "conformity": "own"
+      },
+      "stats": {
+       "memory": 2,
+       "voice": 2
+      },
+      "note": "Your statement held up when the footage came in.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "durand",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "durand",
+        "text": "That's exactly what I need. Only what you saw."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The man huffs. Durand thanks you. When the camera footage arrives, it contradicts his account and confirms yours."
+       }
+      ]
+     },
+     {
+      "text": "\"Sir, you can't be sure of that. You were looking the other way.\"",
+      "tag": "mixed",
+      "set": {
+       "conformity": "argued"
+      },
+      "stats": {
+       "memory": 1,
+       "voice": 0
+      },
+      "note": "Right about your own memory. Rude about his.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "witness",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "witness",
+        "text": "Making it up?! How dare you!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't adopt his version, which is good. But accusing him of lying makes a scene; he believes what he says, and his memory may have its own gaps."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "conformity_mem",
+    "title": "Other people's memories get into yours",
+    "body": "When witnesses talk to each other, details one of them mentions can slip into the other's memory and feel like their own. The more confident the other person, the stronger the effect. It's not lying; it's how memory rebuilds itself from everything available.",
+    "research": "Gabbert, Memon and Allan (2003) showed pairs of people slightly different videos of the same crime, then let them discuss it. Afterwards, 71% of those who had discussed it reported at least one detail they could only have learned from their partner. Police guidelines now ask that witnesses be separated before giving statements for this reason.",
+    "better": "Keep your memory separate from others' until you've told it. Say clearly what you saw yourself and what you only heard. \"I didn't see that\" is useful information."
+   },
+   "next": "notes",
+   "film": {
+    "bg": "street",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "18:50",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.48,
+       0.7
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_street3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "witness",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The scooter went through the red, obviously. You saw it too, didn't you? These scooters, always the same."
+       }
+      ],
+      "who": "witness"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "witness",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Another witness, a man in his seventies, is very sure."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You didn't see the traffic light at all; you were looking at the car."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But he sounds so certain, and now that he says it, you can almost picture the red light."
+       }
+      ],
+      "score": "score_tense"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "witness",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Two weeks later\na letter",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Police nationale",
+        "lines": [
+         "Accident of 14 March, Cours Gambetta.",
+         "Traffic camera: light was GREEN for the scooter.",
+         "Your statement mentions a red light."
+        ]
+       },
+       "secs": 8.43125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two witnesses agree, so it goes in the report."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The traffic camera later shows the scooter's light was green."
+        }
+       ],
+       "pan": [
+        0.71,
+        0.49
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your \"memory\" belonged to someone else."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's exactly what I need. Only what you saw."
+        }
+       ],
+       "who": "durand",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The man huffs. Durand thanks you."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.51
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "When the camera footage arrives, it contradicts his account and confirms yours."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "witness",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Making it up?! How dare you!"
+        }
+       ],
+       "who": "witness",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't adopt his version, which is good."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "witness",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But accusing him of lying makes a scene; he believes what he says, and his memory may have its own gaps."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.45
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "notes",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "caption": "Thursday, 22:00",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You're home. Durand said someone from an insurance company might call in a few weeks. The memory is still sharp now: the angle of the car, the rider's red jacket, the driver's first words. It feels like you'll never forget it."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(voice note from Montréal) Bro, you saw an accident?? Tell me everything!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "Tell him the dramatic version.",
+       "answer": "Woah! Crazy!",
+       "face": "surprised",
+       "stats": {
+        "memory": -0.5
+       }
+      },
+      {
+       "text": "Tell him just what you saw, in order.",
+       "answer": "Wow. Glad the guy's okay. You sound very calm about it.",
+       "face": "thinking",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"Later, I'm tired.\"",
+       "answer": "Okay! Call me tomorrow.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Anything to do tonight?",
+    "options": [
+     {
+      "text": "Nothing. You'll never forget a thing like that, not in a few weeks.",
+      "tag": "fell",
+      "set": {
+       "notes": "none"
+      },
+      "stats": {
+       "memory": -1
+      },
+      "note": "A month later, the red jacket had become blue.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "A month later",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A month later the insurer calls. You're confident, and wrong about two details: the jacket was red, not blue, and the driver got out after, not before, he spoke."
+       }
+      ]
+     },
+     {
+      "text": "Write it down tonight: what you saw, and what you only heard.",
+      "tag": "resisted",
+      "set": {
+       "notes": "written"
+      },
+      "stats": {
+       "memory": 2
+      },
+      "note": "Ten lines in your notes app, dated Thursday 22:10.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Notes · Thursday 22:10",
+       "props": [
+        "msg_notes"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ten lines, five minutes. \"Saw: grey car turning left, scooter, contact. Did NOT see: the light. Heard: driver said 'I didn't see him'.\" It feels unnecessary tonight."
+       }
+      ]
+     },
+     {
+      "text": "Record a long voice memo, with the other witness's version too.",
+      "tag": "mixed",
+      "set": {
+       "notes": "memo"
+      },
+      "stats": {
+       "memory": 0
+      },
+      "note": "A record, mixed with someone else's version.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A good instinct to record it, but you mix in the old man's red-light story without marking it as his. The memo preserves the confusion along with the memory."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "forgetting",
+    "title": "Memory fades fast, then rewrites itself",
+    "body": "Most forgetting happens quickly: much of a new memory fades within the first days. What's left gets filled in with assumptions, later information and retellings, and it still feels vivid and certain. Writing things down early, separating what you saw from what you heard, freezes the memory before it changes.",
+    "research": "Ebbinghaus (1885) found that he forgot a large part of newly learned material within the first day, with the loss slowing afterwards. Murre and Dros (2015) replicated his forgetting curve. In a famous study, Neisser and Harsch (1992) asked students the day after the Challenger explosion how they had heard the news. Two and a half years later, many gave quite different accounts, with high confidence, and some insisted their new version was right even when shown their own original notes.",
+    "better": "For anything that might matter later (an incident, a conflict at work, a medical appointment), write a short, dated note the same day. Mark what you saw, what you heard, and what you're unsure of."
+   },
+   "next": "x_camera",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Thursday, 22:00",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.81,
+       0.59
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're home."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Durand said someone from an insurance company might call in a few weeks."
+       }
+      ],
+      "tr": "dissolve"
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "The memory is still sharp now: the angle of the car, the rider's red jacket, the driver's first words."
+       }
+      ],
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like you'll never forget it."
+       }
+      ],
+      "tr": "fade",
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A month later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A month later the insurer calls.",
+         "fx": [
+          [
+           "ring",
+           18
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're confident, and wrong about two details: the jacket was red, not blue, and the driver got out after, not before, he spoke."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.23,
+        0.3
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Notes\nThursday 22:10",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Notes · Thu 22:10",
+        "lines": [
+         "> SAW: grey car turning left, scooter, contact. Rider red jacket.",
+         "> Driver: man 40s, glasses, short grey hair.",
+         "> Did NOT see: the traffic light.",
+         "> HEARD: driver said \"I didn't see him\"."
+        ]
+       },
+       "secs": 11.0875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetype",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten lines, five minutes."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Saw: grey car turning left, scooter, contact. Did NOT see: the light. Heard: driver said 'I didn't see him'.\""
+        }
+       ],
+       "pan": [
+        0.71,
+        0.49
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels unnecessary tonight."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A good instinct to record it, but you mix in the old man's red-light story without marking it as his."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The memo preserves the confusion along with the memory."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.52
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_camera",
+   "echo": true,
+   "needs": {
+    "s5e1/conformity": "0"
+   },
+   "because": "You said the light was red. You hadn't seen it.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "durand",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Ten days later",
+     "say": {
+      "who": "durand",
+      "text": "The bakery has a camera. The light was green for the scooter. Two of you told me it was red."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The rider has a broken wrist, and his insurance has stopped paying because of two witnesses. One of them is you. The officer isn't accusing you. She has a new sheet of paper in front of her."
+    }
+   ],
+   "choice": {
+    "prompt": "What goes on the paper?",
+    "options": [
+     {
+      "text": "\"I never saw the light. I repeated what he said.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She writes it down exactly as you said it. It takes one line. The rider's lawyer calls you twice after that, and one of the calls is a thank you."
+       }
+      ],
+      "note": "One line, ten days late."
+     },
+     {
+      "text": "\"I honestly thought it was red.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's half true by now: you can see the red when you close your eyes. The rider gets his money anyway, three months later, thanks to the bakery."
+       }
+      ],
+      "note": "You can still see the red."
+     },
+     {
+      "text": "\"Ask the gentleman. He was the one who was sure.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She does. He says that you were the one who was sure."
+       }
+      ],
+      "note": "He says it was you."
+     }
+    ]
+   },
+   "next": "lineup",
+   "film": {
+    "bg": "office",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Ten days later",
+      "secs": 5.5375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You said the light was red. You hadn't seen it.",
+      "pan": [
+       0.28,
+       0.5
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The bakery has a camera. The light was green for the scooter. Two of you told me it was red."
+       }
+      ],
+      "who": "durand",
+      "pan": [
+       0.22,
+       0.29
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The rider has a broken wrist, and his insurance has stopped paying because of two witnesses."
+       }
+      ],
+      "pan": [
+       0.14,
+       0.21
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "One of them is you. The officer isn't accusing you."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She has a new sheet of paper in front of her."
+       }
+      ],
+      "pan": [
+       0.38,
+       0.45
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She writes it down exactly as you said it. It takes one line.",
+         "fx": [
+          [
+           "pen",
+           4
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The rider's lawyer calls you twice after that, and one of the calls is a thank you.",
+         "fx": [
+          [
+           "ring",
+           12
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's half true by now: you can see the red when you close your eyes."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The rider gets his money anyway, three months later, thanks to the bakery."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She does. He says that you were the one who was sure."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lineup",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "durand",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Two weeks later · police station",
+     "say": {
+      "who": "durand",
+      "text": "The driver drove off afterwards, it turns out. Here are six photos. Take your time."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "notes": "written"
+     },
+     "text": "You check your note from that night: \"Driver: man, 40s, glasses, short grey hair.\" Two photos fit. You're maybe 60% sure it's number 4. Durand is watching, and when your finger drifts towards number 4, she gives a tiny nod."
+    },
+    {
+     "if": {},
+     "text": "Two weeks later, your memory of the driver is fuzzier than you'd like. Two photos look possible. You're maybe 60% sure it's number 4. Durand is watching, and when your finger drifts towards number 4, she gives a tiny nod."
+    }
+   ],
+   "talk": [
+    {
+     "who": "durand",
+     "line": [
+      {
+       "if": {},
+       "text": "No pressure. If he's not there, that's a valid answer too."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"He's definitely there.\"",
+       "answer": "Okay. Take your time.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Good to know. I'm not completely sure yet.\"",
+       "answer": "That's fine. Say it as it is.",
+       "face": "thinking",
+       "stats": {
+        "memory": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"Number 4. Definitely.\" The officer's nod says you've got it right.",
+      "tag": "fell",
+      "set": {
+       "lineup": "certain"
+      },
+      "stats": {
+       "memory": -1,
+       "voice": -1
+      },
+      "note": "\"Definitely\" was 60% a minute earlier.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "durand",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "durand",
+        "text": "Good. That's our suspect. Thank you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"That's our suspect,\" she says, and suddenly you're 95% sure. Months later in court, you'd swear to it. Your confidence grew; the evidence didn't."
+       }
+      ]
+     },
+     {
+      "text": "\"Number 4, I think, but only 60% sure. Number 2 is possible.\"",
+      "tag": "resisted",
+      "set": {
+       "lineup": "calibrated"
+      },
+      "stats": {
+       "memory": 2,
+       "voice": 2
+      },
+      "note": "Durand wrote \"60%\" next to your choice.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "durand",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "durand",
+        "text": "Sixty percent. I'll write that down exactly. Thank you, that's honest."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She writes down your exact words and your confidence. It turns out number 4 is the driver, confirmed by his car's GPS. Your honest \"60%\" was more useful than a false \"definitely\"."
+       }
+      ]
+     },
+     {
+      "text": "\"I can't say. If I'm not certain, I'd rather not point at anyone.\"",
+      "tag": "mixed",
+      "set": {
+       "lineup": "none"
+      },
+      "stats": {
+       "memory": 0
+      },
+      "note": "Safe, and you had something useful.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "durand",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "durand",
+        "text": "Understood."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoid a mistake, but also hide a real, if uncertain, recognition. A 60% answer, clearly labelled, would have helped."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "feedback",
+    "title": "Confidence can grow without new evidence",
+    "body": "How sure we feel about a memory is easily changed afterwards: a nod, a \"good, that's him\", or retelling the story again and again all increase confidence, without making the memory more accurate. Your first, honest level of confidence is the most informative one.",
+    "research": "Wells and Bradfield (1998) showed people a security video and asked them to pick the culprit from a lineup in which he wasn't actually present. People who were told \"Good, you identified the suspect\" later reported being much more certain and said they'd had a better view, compared with those given no feedback. Wixted and Wells (2017) found that a witness's initial confidence, recorded before any feedback, can be a good indicator of accuracy.",
+    "better": "When you're unsure, say how unsure, in numbers if you can, and before anyone reacts. Don't let a nod or a retelling turn \"probably\" into \"definitely\"."
+   },
+   "next": null,
+   "game": {
+    "type": "gauge",
+    "title": "How sure?",
+    "intro": "In your head, you compare number 4 with number 2, then with number 4 again.",
+    "q": "Out of ten witnesses as unsure as you are, 60%, how many would be pointing at the wrong man?",
+    "min": 0,
+    "max": 10,
+    "answer": 4,
+    "tol": 1,
+    "unit": "of 10",
+    "win": "Four out of ten. It's worth saying out loud.",
+    "lose": "Four out of ten. 60% sure means wrong four times in ten.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [],
+      "card": "Two weeks later\npolice station",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.31,
+       0.53
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The driver drove off afterwards, it turns out. Here are six photos. Take your time."
+       }
+      ],
+      "who": "durand"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "Thursday, 22:10",
+       "lines": [
+        "Driver: man, 40s",
+        "Glasses",
+        "Short grey hair"
+       ]
+      },
+      "secs": 5.8375,
+      "case": {
+       "of": [
+        {
+         "notes": "written"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two photos fit. You're maybe 60% sure it's number 4."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "notes": "written"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Durand is watching, and when your finger drifts towards number 4, she gives a tiny nod."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "notes": "written"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two weeks later, your memory of the driver is fuzzier than you'd like."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "notes": "written"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two photos look possible. You're maybe 60% sure it's number 4."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "notes": "written"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Durand is watching, and when your finger drifts towards number 4, she gives a tiny nod."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "notes": "written"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "durand",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Good. That's our suspect. Thank you."
+        }
+       ],
+       "who": "durand",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"That's our suspect,\" she says, and suddenly you're 95% sure."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Months later in court, you'd swear to it."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your confidence grew; the evidence didn't."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sixty percent. I'll write that down exactly. Thank you, that's honest."
+        }
+       ],
+       "who": "durand",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She writes down your exact words and your confidence.",
+         "fx": [
+          [
+           "pen",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.35,
+        0.42
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It turns out number 4 is the driver, confirmed by his car's GPS."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your honest \"60%\" was more useful than a false \"definitely\"."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.47
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Understood."
+        }
+       ],
+       "who": "durand",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoid a mistake, but also hide a real, if uncertain, recognition."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "durand",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A 60% answer, clearly labelled, would have helped."
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your statement",
+   "text": [
+    {
+     "if": {
+      "question": "ownwords",
+      "conformity": "own"
+     },
+     "text": "Your own words, in order, only what you saw. It matched the camera footage almost exactly."
+    },
+    {
+     "if": {
+      "conformity": "adopted"
+     },
+     "text": "\"Smashed\", a red light you didn't see, and broken glass that wasn't there. Your statement was confident and partly wrong."
+    },
+    {
+     "if": {},
+     "text": "Some of it right, some of it shaped by other people's words."
+    }
+   ]
+  },
+  {
+   "title": "Your notes",
+   "text": [
+    {
+     "if": {
+      "notes": "written"
+     },
+     "text": "Ten lines from that Thursday night. You've started doing this for difficult meetings at work too."
+    },
+    {
+     "if": {
+      "notes": "none"
+     },
+     "text": "No notes. A month later, the red jacket had become blue in your mind."
+    },
+    {
+     "if": {},
+     "text": "A voice memo that mixed your memory with someone else's."
+    }
+   ]
+  },
+  {
+   "title": "The lineup",
+   "text": [
+    {
+     "if": {
+      "lineup": "calibrated"
+     },
+     "text": "\"Number 4, about 60%.\" It was him. Durand later told you calibrated witnesses are rare and precious."
+    },
+    {
+     "if": {
+      "lineup": "certain"
+     },
+     "text": "\"Definitely\" after a nod. It happened to be right this time."
+    },
+    {
+     "if": {},
+     "text": "No answer. Safe, and less helpful than you could have been."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a family weekend in Tangier, a box of old photos, and an argument with Hamza about who broke the TV in 1999. You're both certain. You can't both be right.",
+ "cards": [
+  {
+   "id": 1082,
+   "title": "The question shapes the memory",
+   "ev": "Strong",
+   "idea": "Words in a question (\"smashed\" vs \"hit\") change both the answer and the memory itself. Tell it in your own words first.",
+   "more": [
+    [
+     "Why it happens",
+     "Recall is reconstruction. Information in the question becomes part of the rebuilt memory."
+    ],
+    [
+     "The evidence",
+     "Loftus and Palmer (1974): speed estimates rose from about 32 to 41 mph with \"smashed\", and a week later 32% reported broken glass that wasn't there, versus 14% with \"hit\"."
+    ],
+    [
+     "How to use it",
+     "When recalling something important, start with a free account in order. Notice loaded words in questions. In meetings, ask open questions yourself: \"What happened?\" rather than \"Why did it fail?\"."
+    ]
+   ],
+   "keep": "Your words first, their questions second.",
+   "src": "Loftus and Palmer, 1974",
+   "url": "https://doi.org/10.1016/S0022-5371(74)80011-3"
+  },
+  {
+   "id": 1083,
+   "title": "Keep your memory separate",
+   "ev": "Strong",
+   "idea": "Details from other people's accounts slip into our own memories and feel like ours. Say what you saw, and what you only heard.",
+   "more": [
+    [
+     "Why it happens",
+     "Memory rebuilds itself from all available information, and a confident person's version is persuasive."
+    ],
+    [
+     "The evidence",
+     "Gabbert, Memon and Allan (2003) found 71% of witnesses who discussed an event reported details only their partner had seen. Police guidance now separates witnesses before statements."
+    ],
+    [
+     "How to use it",
+     "After any shared event (an incident, a tense meeting), note your own version before comparing. Use \"I saw\" versus \"I heard\"."
+    ]
+   ],
+   "keep": "\"I saw\" and \"I heard\" are different.",
+   "src": "Gabbert, Memon and Allan, 2003",
+   "url": "https://doi.org/10.1002/acp.946"
+  },
+  {
+   "id": 1084,
+   "title": "Write it down the same day",
+   "ev": "Strong",
+   "idea": "Much of a new memory fades within days, and the gaps get filled in without us noticing. A short, dated note freezes it.",
+   "more": [
+    [
+     "Why it happens",
+     "Forgetting is fastest at first; reconstruction then fills gaps with assumptions and later information, while confidence stays high."
+    ],
+    [
+     "The evidence",
+     "Ebbinghaus (1885) described the forgetting curve, replicated by Murre and Dros (2015). Neisser and Harsch (1992) found Challenger memories changed substantially over 2.5 years while confidence remained high."
+    ],
+    [
+     "How to use it",
+     "After incidents, difficult conversations or appointments: a short note the same day, separating seen, heard and unsure."
+    ]
+   ],
+   "keep": "Today's note beats next month's certainty.",
+   "src": "Ebbinghaus, 1885; Murre and Dros, 2015; Neisser and Harsch, 1992",
+   "url": "https://doi.org/10.1371/journal.pone.0120644"
+  },
+  {
+   "id": 1085,
+   "title": "Say how sure you are, first",
+   "ev": "Strong",
+   "idea": "Feedback and retelling inflate confidence without improving accuracy. Your first honest confidence level is the most informative.",
+   "more": [
+    [
+     "Why it happens",
+     "Confirmation (\"good, that's him\") feels like evidence, and each retelling makes the story more fluent and convincing."
+    ],
+    [
+     "The evidence",
+     "Wells and Bradfield (1998) found confirming feedback strongly inflated witnesses' certainty. Wixted and Wells (2017) found initial confidence, recorded before feedback, can indicate accuracy."
+    ],
+    [
+     "How to use it",
+     "State your confidence early and in numbers: \"about 60%\". At work too, when estimating or remembering what was agreed."
+    ]
+   ],
+   "keep": "Probably is a valid answer.",
+   "src": "Wells and Bradfield, 1998; Wixted and Wells, 2017",
+   "url": "https://doi.org/10.1037/0021-9010.83.3.360"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Loftus and Palmer's study, what did the word \"smashed\" lead people to remember a week later?",
+   "options": [
+    "Nothing different",
+    "Broken glass that wasn't in the film",
+    "A different car colour"
+   ],
+   "answer": 1,
+   "why": "32% after \"smashed\" versus 14% after \"hit\" reported broken glass."
+  },
+  {
+   "q": "Another witness confidently describes something you didn't see. What's the risk?",
+   "options": [
+    "None if they're confident",
+    "Their detail can slip into your memory and feel like yours",
+    "You'll forget everything"
+   ],
+   "answer": 1,
+   "why": "Memory conformity: 71% in Gabbert's study reported details from their partner."
+  },
+  {
+   "q": "When is the best time to write down what you witnessed?",
+   "options": [
+    "When someone asks",
+    "The same day, separating what you saw from what you heard",
+    "Never; memory is enough"
+   ],
+   "answer": 1,
+   "why": "Forgetting is fastest at first, and gaps get filled in."
+  },
+  {
+   "q": "An officer nods when you point at a photo. What happens to your confidence?",
+   "options": [
+    "It rises, without the memory getting more accurate",
+    "It stays the same",
+    "It drops"
+   ],
+   "answer": 0,
+   "why": "Post-identification feedback inflates confidence (Wells and Bradfield, 1998)."
+  },
+  {
+   "q": "Which witness answer is most useful?",
+   "options": [
+    "\"Definitely number 4\"",
+    "\"Number 4, about 60% sure; number 2 is possible\"",
+    "\"I can't say\""
+   ],
+   "answer": 1,
+   "why": "Calibrated, early confidence is informative."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "When the case closed",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.51,
+     0.29
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "durand",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your own words, in order, only what you saw."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "ownwords",
+       "conformity": "own"
+      },
+      {
+       "conformity": "adopted"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It matched the camera footage almost exactly."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "question": "ownwords",
+       "conformity": "own"
+      },
+      {
+       "conformity": "adopted"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.51,
+     0.29
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "durand",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Smashed\", a red light you didn't see, and broken glass that wasn't there."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "ownwords",
+       "conformity": "own"
+      },
+      {
+       "conformity": "adopted"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your statement was confident and partly wrong."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "question": "ownwords",
+       "conformity": "own"
+      },
+      {
+       "conformity": "adopted"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.49,
+     0.71
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some of it right, some of it shaped by other people's words."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "ownwords",
+       "conformity": "own"
+      },
+      {
+       "conformity": "adopted"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Ten lines from that Thursday night."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "notes": "written"
+      },
+      {
+       "notes": "none"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You've started doing this for difficult meetings at work too."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "notes": "written"
+      },
+      {
+       "notes": "none"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.5,
+     0.72
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No notes. A month later, the red jacket had become blue in your mind."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "notes": "written"
+      },
+      {
+       "notes": "none"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A voice memo that mixed your memory with someone else's."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "notes": "written"
+      },
+      {
+       "notes": "none"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "durand",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Number 4, about 60%.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "lineup": "calibrated"
+      },
+      {
+       "lineup": "certain"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It was him."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "lineup": "calibrated"
+      },
+      {
+       "lineup": "certain"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.62,
+     0.4
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "durand",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Durand later told you calibrated witnesses are rare and precious."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "lineup": "calibrated"
+      },
+      {
+       "lineup": "certain"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.63,
+     0.56
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "durand",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Definitely\" after a nod. It happened to be right this time."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "lineup": "calibrated"
+      },
+      {
+       "lineup": "certain"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No answer. Safe, and less helpful than you could have been."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "lineup": "calibrated"
+      },
+      {
+       "lineup": "certain"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.64,
+     0.42
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

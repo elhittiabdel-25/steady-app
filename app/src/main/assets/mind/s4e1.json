@@ -1,0 +1,3147 @@
+{
+ "id": "s4e1",
+ "season": 4,
+ "number": 1,
+ "topic": "Your habits",
+ "title": "Fresh start",
+ "intro": "January. New year, new you, or at least that's the plan: gym, Spanish, less phone, better sleep. This season is about the gap between who you plan to be and what you actually do on a Tuesday at 23:00. From now on, scenes include conversations: small replies that shape how people react, before the big choice.",
+ "stats": [
+  {
+   "key": "habits",
+   "name": "Your habits",
+   "start": 4
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "resolutions",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      }
+     ],
+     "caption": "1 January, 10:00",
+     "props": [
+      "papers",
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've written your list for the year: gym five times a week, Spanish every day, no phone after 22:00, bed by 23:00, read twelve books, cook every night. A clean page. You feel unstoppable. Hamza calls to say happy new year."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Happy new year! So, what's the plan? Mum says you've written a list."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Six resolutions. This is my year.\"",
+       "answer": "Six? Brother, I lasted four days with one.",
+       "face": "smug",
+       "stats": {
+        "habits": 0
+       }
+      },
+      {
+       "text": "\"A few. Honestly, I'm not sure which ones I'll keep.\"",
+       "answer": "That's the most honest resolution I've heard. Pick the one that matters most.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"No plan, just vibes.\"",
+       "answer": "Vibes. Sure. Call me in February.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you start the year?",
+    "options": [
+     {
+      "text": "All six, from tomorrow. While you feel like this, use the energy.",
+      "tag": "fell",
+      "set": {
+       "resolutions": "all"
+      },
+      "stats": {
+       "habits": -1,
+       "calm": -1
+      },
+      "note": "By 20 January, one survived, barely.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "20 January, 23:40",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Day one is perfect. Day four, Spanish slips. Day nine, the gym. By 20 January, you're on your phone at midnight, feeling like you've failed six times."
+       }
+      ]
+     },
+     {
+      "text": "One of them: the gym, three mornings a week. The rest can wait.",
+      "tag": "resisted",
+      "set": {
+       "resolutions": "one"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "Three mornings a week, still going in February.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "February · 07:30"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels almost too small. But by February the gym is just what Monday, Wednesday and Friday mornings are. You haven't failed at anything, which makes it easier to add the next thing."
+       }
+      ]
+     },
+     {
+      "text": "None. Everyone breaks their resolutions, so why pretend again?",
+      "tag": "mixed",
+      "set": {
+       "resolutions": "none"
+      },
+      "stats": {},
+      "note": "No failures. No changes.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "February",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No disappointment, but no change either. You let go of the one moment of the year when starting feels easiest."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "freshstart",
+    "title": "Use the fresh start, for one thing",
+    "body": "Dates that feel like a new beginning (a new year, a Monday, a birthday, a move) give us a burst of motivation: the old, imperfect self feels like the past. That burst is real and useful, but limited. Spread across six new habits at once, it runs out fast, and each failure drains confidence for the others.",
+    "research": "Dai, Milkman and Riis (2014) found that gym visits, searches for \"diet\" and commitments to goals all rose after temporal landmarks like the start of a week, a month, a year or a birthday. They called it the fresh start effect. Research on habit formation (Lally and colleagues, 2010) shows each new habit takes weeks to months of repetition, which is why piling up many at once is so hard.",
+    "better": "Use fresh starts on purpose, and use them for one habit at a time. When it runs on its own, the next landmark (a new month, a Monday) is the moment for the next one."
+   },
+   "next": "cue",
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "1 January, 10:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.13,
+       0.35
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.6
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "This year",
+       "lines": [
+        "Gym, 5 times a week",
+        "Spanish, every day",
+        "No phone after 22:00",
+        "Bed by 23:00",
+        "Read 12 books",
+        "Cook every night"
+       ]
+      },
+      "secs": 9.9625,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy"
+       },
+       {
+        "who": "hamza",
+        "face": "happy"
+       },
+       {
+        "who": "salma",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A clean page. You feel unstoppable."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Happy new year, brother!"
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.6
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "20 January, 23:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Day one is perfect. Day four, Spanish slips. Day nine, the gym."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By 20 January, you're on your phone at midnight, feeling like you've failed six times."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.17,
+        0.24
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [],
+       "card": "February\n07:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.63,
+        0.41
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_gym",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels almost too small."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But by February the gym is just what Monday, Wednesday and Friday mornings are."
+        }
+       ],
+       "pan": [
+        0.5,
+        0.72
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You haven't failed at anything, which makes it easier to add the next thing."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "February",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No disappointment, but no change either."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You let go of the one moment of the year when starting feels easiest."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cue",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday, 22:00"
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "resolutions": "one"
+     },
+     "text": "Tomorrow is the first gym morning. Your plan so far: \"Go when I feel motivated.\" The gym is ten minutes away, your bag is in a cupboard somewhere, and your alarm is set for the usual time."
+    },
+    {
+     "if": {},
+     "text": "Tomorrow you'd like to start the gym, at least. Your plan so far: \"Go when I feel motivated.\" The gym is ten minutes away, your bag is in a cupboard somewhere, and your alarm is set for the usual time."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(voice note from Montréal) It's minus 18 here and I still went to the gym, so no excuses! What's your trick going to be?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Motivation. I really want it this year.\"",
+       "answer": "Ha! Motivation is great in January. In February it's on holiday.",
+       "face": "smug"
+      },
+      {
+       "text": "\"No trick yet. What's yours?\"",
+       "answer": "Bag by the door, shoes on, and I go straight after the coffee. Don't think, just follow the line.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       },
+       "set": {
+        "tip": "yassine"
+       }
+      },
+      {
+       "text": "\"I'll go when it's warmer.\"",
+       "answer": "Brother, it's Montpellier. It's always warmer.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you set up tomorrow?",
+    "options": [
+     {
+      "text": "Keep it flexible. If you force it, you'll only end up hating it.",
+      "tag": "fell",
+      "set": {
+       "cue": "motivation"
+      },
+      "stats": {
+       "habits": -1
+      },
+      "note": "You felt like it twice in three weeks.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 07:30",
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Monday morning, you don't feel like it. Wednesday, a meeting. You go twice in three weeks, each time after a huge internal negotiation."
+       }
+      ]
+     },
+     {
+      "text": "Bag by the door tonight. After the first coffee, you put it on and walk.",
+      "tag": "resisted",
+      "set": {
+       "cue": "setup"
+      },
+      "stats": {
+       "habits": 2
+      },
+      "note": "Three weeks: nine sessions out of nine.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday, 07:40"
+      },
+      "outcome": [
+       {
+        "if": {
+         "tip": "yassine"
+        },
+        "text": "You do Yassine's line exactly: coffee, bag, door. The bag is in your way, so you pick it up. By week three you're walking to the gym before you've decided to."
+       },
+       {
+        "if": {},
+        "text": "Coffee, bag, door. The bag is literally in your way, so you pick it up. By week three you're walking to the gym before you've really decided to."
+       }
+      ]
+     },
+     {
+      "text": "Take the premium membership. At that price, you'll have to go.",
+      "tag": "mixed",
+      "set": {
+       "cue": "paid"
+      },
+      "stats": {
+       "habits": 0,
+       "savings": -0.5
+      },
+      "note": "€49 a month. Five visits in January.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "January"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The guilt of paying gets you there five times in January. Then the guilt turns into avoidance: you'd rather not think about the gym at all."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "cues",
+    "title": "Habits run on cues, not motivation",
+    "body": "Motivation goes up and down. Habits don't depend on it: they're triggered by a cue in a stable context (after coffee, at the door, on Mondays). Making the first step easy and the cue obvious (a bag in your way) matters more than wanting it badly. Paying more doesn't help much: people overestimate how often they'll go.",
+    "research": "Wood and Neal (2007) reviewed evidence that habits are actions automatically triggered by context cues, largely independent of current goals. DellaVigna and Malmendier (2006) found gym members on monthly contracts paid on average about $70 a month but went about 4 times, paying around $17 per visit, more than a pay-per-visit option would have cost.",
+    "better": "Attach the habit to something you already do (\"after my coffee\"), and remove friction from the first step (bag packed, by the door). Don't rely on feeling like it."
+   },
+   "next": "missed",
+   "game": {
+    "type": "sort",
+    "title": "Pack for tomorrow",
+    "intro": "It's 22:00. What makes 6:30 easier, and what makes it harder?",
+    "left": "Harder",
+    "right": "Easier",
+    "items": [
+     {
+      "text": "Shoes at the back of the cupboard",
+      "side": 0
+     },
+     {
+      "text": "The bag, by the door",
+      "side": 1
+     },
+     {
+      "text": "\"I'll see how I feel\"",
+      "side": 0
+     },
+     {
+      "text": "Clothes laid out on the chair",
+      "side": 1
+     },
+     {
+      "text": "One more episode",
+      "side": 0
+     },
+     {
+      "text": "The coffee machine, already filled",
+      "side": 1
+     }
+    ],
+    "win": "Tomorrow at 6:30, you'll only need to follow the objects.",
+    "lose": "What's hidden or left open makes it harder. What's ready and in sight makes it easier.",
+    "seconds": 20,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Sunday, 22:00",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.65,
+       0.43
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tomorrow is the first gym morning."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'll go when I feel motivated."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "The gym is ten minutes away, your bag is in a cupboard somewhere, and your alarm is set for the usual time."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 1.8,
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tomorrow you'd like to start the gym, at least."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'll go when I feel motivated."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "The gym is ten minutes away, your bag is in a cupboard somewhere, and your alarm is set for the usual time."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 1.8,
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "resolutions": "one"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Monday, 07:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Monday morning, you don't feel like it. Wednesday, a meeting."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You go twice in three weeks, each time after a huge internal negotiation."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [],
+       "card": "Wednesday, 07:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You do Yassine's line exactly: coffee, bag, door.",
+         "fx": [
+          [
+           "cup1",
+           31
+          ],
+          [
+           "bag",
+           39
+          ],
+          [
+           "door_close",
+           44
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "tip": "yassine"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The bag is in your way, so you pick it up."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "tip": "yassine"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By week three you're walking to the gym before you've decided to.",
+         "fx": [
+          [
+           "steps_street",
+           21
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "tip": "yassine"
+         },
+         {}
+        ],
+        "is": 0
+       },
+       "pan": [
+        0.8,
+        0.73
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Coffee, bag, door. The bag is literally in your way, so you pick it up.",
+         "fx": [
+          [
+           "cup1",
+           0
+          ],
+          [
+           "bag",
+           8
+          ],
+          [
+           "door_close",
+           13
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "tip": "yassine"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By week three you're walking to the gym before you've really decided to.",
+         "fx": [
+          [
+           "steps_street",
+           21
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "tip": "yassine"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.56,
+        0.49
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "day",
+       "chars": [],
+       "card": "January",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_gym",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The guilt of paying gets you there five times in January."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "gym",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then the guilt turns into avoidance: you'd rather not think about the gym at all."
+        }
+       ],
+       "pan": [
+        0.18,
+        0.25
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "missed",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Week 3 · Friday, 21:00",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "A cold, then a deadline: you've missed Wednesday and Friday. Your streak is broken. A familiar voice in your head says: \"See? You always do this. You start strong and then you quit.\""
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(message) How's the new gym routine going, sporty boy? 💪"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Done. I've already failed. Classic me.\"",
+       "answer": "Two days isn't failing! You're so hard on yourself.",
+       "face": "worried",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"I missed two because I was sick. Going Monday.\"",
+       "answer": "That's exactly how it's done. Proud of you.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "Leave it on read.",
+       "trust": {
+        "salma": -1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What happens next?",
+    "options": [
+     {
+      "text": "Start again properly on the 1st. A broken streak is a broken streak.",
+      "tag": "fell",
+      "set": {
+       "missed": "quit"
+      },
+      "stats": {
+       "habits": -2,
+       "calm": -1
+      },
+      "note": "Next month became March. Then April.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "March",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Waiting for a clean restart turns two missed days into six weeks. The habit was nearly formed, and now it has to start from scratch."
+       }
+      ]
+     },
+     {
+      "text": "Never miss twice in a row: go on Monday, even for twenty minutes.",
+      "tag": "resisted",
+      "set": {
+       "missed": "back"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "Monday: twenty minutes. Wednesday: the full session.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 07:40"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Monday you go for a short session, nothing heroic. It doesn't matter. The cue, the bag, the walk: the chain is intact. By Wednesday it's back to normal."
+       }
+      ]
+     },
+     {
+      "text": "Catch up this weekend, with two sessions a day until you're even.",
+      "tag": "mixed",
+      "set": {
+       "missed": "double"
+      },
+      "stats": {
+       "habits": 0,
+       "calm": -1
+      },
+      "note": "Sore for four days, and you missed Monday.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Monday"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Four sessions in two days. You're so sore that you skip Monday and Wednesday. Punishing yourself turned a small gap into a bigger one."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "missday",
+    "title": "Missing a day doesn't break a habit",
+    "body": "Habits are built by repetition over weeks, and a missed day or two barely changes that. What breaks habits is the story we tell after missing (\"I've failed, I'll restart later\"), which turns a small gap into a long one. Being kind to yourself after a slip makes you more likely to get back on track, not less.",
+    "research": "Lally and colleagues (2010) followed people forming a new daily habit for 12 weeks. It took a median of 66 days to become automatic (from 18 to 254 days), and missing one opportunity did not materially affect the process. Breines and Chen (2012) found that people who responded to a failure with self-compassion were more motivated to improve than those who responded with self-esteem boosting or nothing.",
+    "better": "After a slip, say: \"Missing once is normal. I won't miss twice.\" Make the next session small and easy, and keep the chain going."
+   },
+   "next": "tracking",
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Week 3\nFriday, 21:00",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.67,
+       0.45
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A cold, then a deadline: you've missed Wednesday and Friday."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your streak is broken."
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "See? You always do this."
+       }
+      ],
+      "who": "you",
+      "thought": true
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You start strong, and then you quit."
+       }
+      ],
+      "who": "you",
+      "tr": "hold",
+      "thought": true
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "March",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Waiting for a clean restart turns two missed days into six weeks."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The habit was nearly formed, and now it has to start from scratch."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [],
+       "card": "Monday, 07:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.63,
+        0.41
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_gym",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Monday you go for a short session, nothing heroic. It doesn't matter."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The cue, the bag, the walk: the chain is intact."
+        }
+       ],
+       "pan": [
+        0.5,
+        0.72
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By Wednesday it's back to normal."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Monday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Four sessions in two days."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You're so sore that you skip Monday and Wednesday."
+        }
+       ],
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Punishing yourself turned a small gap into a bigger one."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tracking",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "End of January · coffee with Lina",
+     "say": {
+      "who": "lina",
+      "text": "You should track it. I write down every session on a paper calendar on my fridge. Seeing the crosses is half the fun."
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Lina, from the task force, has been running for two years. You've never written anything down. It seems a bit childish."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "Do you know how many sessions you've done this month?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Not exactly. Quite a few, I think.\"",
+       "answer": "\"Quite a few\" is what everyone says until they count.",
+       "face": "smug"
+      },
+      {
+       "text": "\"No idea, honestly. Is it that important?\"",
+       "answer": "For me, yes. Data person. What you measure, you notice.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       }
+      },
+      {
+       "text": "\"Why does it matter? I know I went.\"",
+       "answer": "Sure. But do you know if you're going more or less than last month?",
+       "face": "thinking"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Do you track it?",
+    "options": [
+     {
+      "text": "No need. You know roughly how it's going, and it's not a school report.",
+      "tag": "fell",
+      "set": {
+       "tracking": "none"
+      },
+      "stats": {
+       "habits": -1
+      },
+      "note": "\"Roughly\" was twice as often as reality.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "surprised",
+         "look": 0
+        }
+       ],
+       "caption": "March · checking the gym app",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "In March, out of curiosity, you check the gym app's log. You'd have said three times a week. It was closer to one and a half."
+       }
+      ]
+     },
+     {
+      "text": "A paper calendar on the fridge: one cross each time, a look on Sundays.",
+      "tag": "resisted",
+      "set": {
+       "tracking": "paper"
+      },
+      "stats": {
+       "habits": 2
+      },
+      "note": "Crosses on the fridge. You hate leaving gaps now.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "February",
+       "props": [
+        "calendar_crosses"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels silly for a week. Then you start not wanting to leave a gap in the crosses. Every Sunday you see the real number, not the one you'd guess."
+       }
+      ]
+     },
+     {
+      "text": "Three apps with streaks, badges and reminders. Do it properly.",
+      "tag": "mixed",
+      "set": {
+       "tracking": "apps"
+      },
+      "stats": {
+       "habits": 0,
+       "calm": -1
+      },
+      "note": "Fifteen notifications a day. You muted all three.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "February",
+       "props": [
+        "msg_apps"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Badges, streaks, and so many notifications that you mute all three apps in a week. Tracking became one more thing to manage."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "monitoring",
+    "title": "What you track, you do",
+    "body": "We're bad at estimating how often we actually do things; memory flatters us. Simply recording progress, and looking at it regularly, makes people more likely to reach their goals. Keeping it simple and visible works better than complicated systems.",
+    "research": "Harkin and colleagues (2016) reviewed 138 studies and found that interventions that increased how often people monitored their progress improved goal attainment, especially when progress was physically recorded or reported. Kivetz, Urminsky and Zheng (2006) found that seeing progress towards a goal makes people speed up as they get closer: the goal-gradient effect.",
+    "better": "Choose one simple, visible tracker (a calendar, a note) and look at it once a week. Count reality, not impressions."
+   },
+   "next": null,
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "End of January\ncoffee with Lina",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You should track it. I write down every session on a paper calendar on my fridge. Seeing the crosses is half the fun.",
+        "fx": [
+         [
+          "pen",
+          23
+         ]
+        ]
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.49,
+       0.56
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina, from the task force, has been running for two years."
+       }
+      ],
+      "pan": [
+       0.59,
+       0.52
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've never written anything down. It seems a bit childish."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "March\nchecking the gym app",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In March, out of curiosity, you check the gym app's log."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You'd have said three times a week. It was closer to one and a half."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "February",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels silly for a week."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you start not wanting to leave a gap in the crosses."
+        }
+       ],
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Every Sunday you see the real number, not the one you'd guess."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "February",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Notifications",
+        "lines": [
+         "🔥 Don't break your streak!",
+         "🏅 New badge unlocked!",
+         "⏰ Time for your habit!",
+         "🔥 Your streak is at risk!"
+        ]
+       },
+       "secs": 8.3375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msgs",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Badges, streaks, and so many notifications that you mute all three apps in a week.",
+         "fx": [
+          [
+           "msgs",
+           21
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Tracking became one more thing to manage."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The list",
+   "text": [
+    {
+     "if": {
+      "resolutions": "one"
+     },
+     "text": "One habit at a time. The gym first; Spanish is next in line, from March."
+    },
+    {
+     "if": {
+      "resolutions": "all"
+     },
+     "text": "Six resolutions, one survivor, lots of guilt."
+    },
+    {
+     "if": {},
+     "text": "No resolutions, no changes. It's fine. It's also the same as last year."
+    }
+   ]
+  },
+  {
+   "title": "The gym",
+   "text": [
+    {
+     "if": {
+      "cue": "setup",
+      "missed": "back"
+     },
+     "text": "Coffee, bag, door. You've stopped deciding whether to go; you just go."
+    },
+    {
+     "if": {
+      "cue": "motivation"
+     },
+     "text": "You went when you felt like it, which wasn't often."
+    },
+    {
+     "if": {},
+     "text": "Some weeks yes, some weeks no. The habit is half built."
+    }
+   ]
+  },
+  {
+   "title": "The slip",
+   "text": [
+    {
+     "if": {
+      "missed": "back"
+     },
+     "text": "Two missed days, then Monday. You never missed twice."
+    },
+    {
+     "if": {
+      "missed": "quit"
+     },
+     "text": "Two missed days became six weeks."
+    },
+    {
+     "if": {},
+     "text": "A weekend of punishment, then a week of soreness."
+    }
+   ]
+  },
+  {
+   "title": "The fridge",
+   "text": [
+    {
+     "if": {
+      "tracking": "paper"
+     },
+     "text": "A calendar full of crosses. Lina sends a thumbs up when you show her."
+    },
+    {
+     "if": {
+      "tracking": "apps"
+     },
+     "text": "Three muted apps."
+    },
+    {
+     "if": {},
+     "text": "No record. Your memory says it's going well."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: the tax declaration you've been avoiding for three weeks, a Spanish exam, and a very convincing voice called \"tomorrow\".",
+ "cards": [
+  {
+   "id": 1062,
+   "title": "One fresh start, one habit",
+   "ev": "Strong",
+   "idea": "New beginnings (a new year, a Monday, a birthday) boost motivation. Use that boost on one habit, not six.",
+   "more": [
+    [
+     "Why it happens",
+     "Temporal landmarks make past failures feel like they belong to an old self, so starting feels easier. But the boost is limited, and habits take weeks to form."
+    ],
+    [
+     "The evidence",
+     "Dai, Milkman and Riis (2014) found gym visits and goal commitments rose after landmarks like new weeks, months and birthdays. Lally and colleagues (2010) found a new habit took a median of 66 days to become automatic."
+    ],
+    [
+     "How to use it",
+     "Pick the one habit that matters most and start it on a meaningful date. Add the next one at the next landmark, once the first runs on its own."
+    ]
+   ],
+   "keep": "Fresh start, one thing.",
+   "src": "Dai, Milkman and Riis, 2014; Lally et al., 2010",
+   "url": "https://doi.org/10.1287/mnsc.2014.1901"
+  },
+  {
+   "id": 1063,
+   "title": "Cue it, don't feel it",
+   "ev": "Strong",
+   "idea": "Habits are triggered by cues in a stable context, not by motivation. Attach the habit to an existing routine and make the first step easy.",
+   "more": [
+    [
+     "Why it happens",
+     "Repeated actions in the same context become linked to cues, so they start automatically, without needing a decision."
+    ],
+    [
+     "The evidence",
+     "Wood and Neal (2007) reviewed how habits are cued by context, independent of goals. DellaVigna and Malmendier (2006) found monthly gym members overestimated their attendance and paid about $17 per visit."
+    ],
+    [
+     "How to use it",
+     "Use \"After X, I do Y\". Prepare the first step the night before (bag by the door, book on the pillow). Paying more is not a plan."
+    ]
+   ],
+   "keep": "After X, I do Y.",
+   "src": "Wood and Neal, 2007; DellaVigna and Malmendier, 2006",
+   "url": "https://doi.org/10.1037/0033-295X.114.4.843"
+  },
+  {
+   "id": 1064,
+   "title": "Never miss twice",
+   "ev": "Moderate",
+   "idea": "A missed day barely affects a habit. The story after the slip is what breaks it. Be kind to yourself and keep the next step small.",
+   "more": [
+    [
+     "Why it happens",
+     "All-or-nothing thinking turns a gap into a failure, and \"I'll restart properly later\" delays the restart."
+    ],
+    [
+     "The evidence",
+     "Lally and colleagues (2010) found missing one opportunity did not materially affect habit formation. Breines and Chen (2012) found self-compassion after failure increased motivation to improve. The \"never miss twice\" rule itself is practical advice built on these findings, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "After a slip: \"Missing once is normal. I won't miss twice.\" Do a small version of the habit at the next chance."
+    ]
+   ],
+   "keep": "One slip is normal; two is a pattern.",
+   "src": "Lally et al., 2010; Breines and Chen, 2012",
+   "url": "https://doi.org/10.1002/ejsp.674"
+  },
+  {
+   "id": 1065,
+   "title": "Count reality",
+   "ev": "Strong",
+   "idea": "We overestimate how often we do good things. Simple, visible tracking reviewed weekly makes goals more likely.",
+   "more": [
+    [
+     "Why it happens",
+     "Memory flatters us. A record shows the real pattern, and seeing progress motivates more progress."
+    ],
+    [
+     "The evidence",
+     "Harkin and colleagues' meta-analysis (2016) of 138 studies found that monitoring progress improves goal attainment, especially when recorded or reported. Kivetz, Urminsky and Zheng (2006) found people speed up as they see themselves nearing a goal."
+    ],
+    [
+     "How to use it",
+     "One tracker, simple and visible. A weekly look. Count, don't estimate."
+    ]
+   ],
+   "keep": "Memory guesses; a calendar knows.",
+   "src": "Harkin et al., 2016; Kivetz, Urminsky and Zheng, 2006",
+   "url": "https://doi.org/10.1037/bul0000025"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Dai, Milkman and Riis find about \"fresh start\" dates?",
+   "options": [
+    "They make no difference",
+    "Motivation and goal actions rise after them",
+    "They make people more anxious"
+   ],
+   "answer": 1,
+   "why": "Temporal landmarks boost motivation. Use the boost for one habit."
+  },
+  {
+   "q": "What reliably triggers a habit?",
+   "options": [
+    "Strong motivation each day",
+    "A cue in a stable context, like after your morning coffee",
+    "Paying a lot for it"
+   ],
+   "answer": 1,
+   "why": "Habits are cue-driven and don't depend on daily motivation."
+  },
+  {
+   "q": "How long did it take, on average, for a new habit to become automatic in Lally's study?",
+   "options": [
+    "21 days",
+    "About 66 days, with a wide range",
+    "One week"
+   ],
+   "answer": 1,
+   "why": "Median 66 days, from 18 to 254. And missing one day didn't materially affect it."
+  },
+  {
+   "q": "You missed two gym days. What's the best response?",
+   "options": [
+    "Restart properly next month",
+    "Go next time, even briefly: never miss twice",
+    "Double sessions to make up for it"
+   ],
+   "answer": 1,
+   "why": "The story after the slip is what breaks habits."
+  },
+  {
+   "q": "Why track a habit on paper?",
+   "options": [
+    "It's more fun than apps",
+    "We overestimate what we do; recording and reviewing improves follow-through",
+    "It doesn't help"
+   ],
+   "answer": 1,
+   "why": "Monitoring progress improves goal attainment."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "In March",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.73,
+     0.51
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "One habit at a time. The gym first; Spanish is next in line, from March."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "resolutions": "one"
+      },
+      {
+       "resolutions": "all"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Six resolutions, one survivor, lots of guilt."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "resolutions": "one"
+      },
+      {
+       "resolutions": "all"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No resolutions, no changes. It's fine. It's also the same as last year."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "resolutions": "one"
+      },
+      {
+       "resolutions": "all"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Coffee, bag, door. You've stopped deciding whether to go; you just go.",
+      "fx": [
+       [
+        "cup1",
+        0
+       ],
+       [
+        "bag",
+        8
+       ],
+       [
+        "door_close",
+        13
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "cue": "setup",
+       "missed": "back"
+      },
+      {
+       "cue": "motivation"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You went when you felt like it, which wasn't often."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "cue": "setup",
+       "missed": "back"
+      },
+      {
+       "cue": "motivation"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some weeks yes, some weeks no. The habit is half built."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "cue": "setup",
+       "missed": "back"
+      },
+      {
+       "cue": "motivation"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two missed days, then Monday. You never missed twice."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "missed": "back"
+      },
+      {
+       "missed": "quit"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two missed days became six weeks."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "missed": "back"
+      },
+      {
+       "missed": "quit"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A weekend of punishment, then a week of soreness."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "missed": "back"
+      },
+      {
+       "missed": "quit"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A calendar full of crosses. Lina sends a thumbs up when you show her.",
+      "fx": [
+       [
+        "pen",
+        11
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tracking": "paper"
+      },
+      {
+       "tracking": "apps"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three muted apps."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tracking": "paper"
+      },
+      {
+       "tracking": "apps"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No record. Your memory says it's going well."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tracking": "paper"
+      },
+      {
+       "tracking": "apps"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.59,
+     0.37
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3734 @@
+{
+ "id": "s2e4",
+ "season": 2,
+ "number": 4,
+ "topic": "Your emotions",
+ "title": "En français",
+ "intro": "Christian wants you to present the quarter's campaign results to his own boss, Sophie Lambert. In French. Your heart will race; that part is not optional. What you do with it is. Later, stress will show up in Christian too, and he'll ask you for something you won't like.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "before",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 09:45 · fifteen minutes before",
+     "say": {
+      "who": "christian",
+      "text": "Sophie wants numbers, not stories. Ten minutes. Don't improvise."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your heart is pounding, your mouth is dry, your hands are cold. In fifteen minutes you'll be speaking French to a director you've never met. Your mind offers its usual advice: calm down, calm down, calm down."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell yourself?",
+    "options": [
+     {
+      "text": "\"Calm down.\" If your heart slows, your French will follow.",
+      "tag": "fell",
+      "set": {
+       "before": "calm"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Trying to calm down made you notice every heartbeat.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "09:55",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You try. Your body doesn't listen: going from a racing heart to calm in ten minutes isn't possible. Now you're anxious and failing at calm, which feels like proof that it's going badly."
+       }
+      ]
+     },
+     {
+      "text": "Say it quietly, out loud: \"I'm excited. This energy is for them.\"",
+      "tag": "resisted",
+      "set": {
+       "before": "excited"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "Same heartbeat. A different story about it.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "09:55",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels slightly silly. But your heart is racing either way, and \"excited\" points the energy forward instead of at the danger. You walk in with it, not against it."
+       }
+      ]
+     },
+     {
+      "text": "Go through the slides again. The better you know them, the safer you are.",
+      "tag": "mixed",
+      "set": {
+       "before": "cram"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "You knew the slides. You didn't know how to breathe.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "09:59",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You know your slides perfectly, and that's not the problem. You walk in tense, having spent fifteen minutes feeding the worry."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "excited",
+    "title": "Call it excitement",
+    "body": "Anxiety and excitement feel almost identical in the body: fast heart, energy, alertness. Going from anxious to calm is a huge jump; going from anxious to excited is a small step, because you keep the arousal and only change its meaning.",
+    "research": "Brooks (2014) asked people to say \"I am anxious\", \"I am calm\" or \"I am excited\" before singing karaoke, giving a public speech or doing a maths test. Saying \"I am excited\" led to better performance and, for speeches, people were rated as more persuasive and confident. Some later studies found smaller effects, so it's a useful tool rather than magic.",
+    "better": "Before a stressful moment, don't fight the racing heart. Say \"I'm excited\" and give the energy a job: your first sentence, your main point."
+   },
+   "next": "question",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "You're pale. You're not going to faint on me?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'm fine.\" (You're not.)",
+       "answer": "Good.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Nervous. But it's energy, I'll use it.\"",
+       "answer": "...Hm. Okay. Use it then.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"Can you present instead?\"",
+       "answer": "No.",
+       "face": "angry",
+       "stats": {
+        "trust": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "Fifteen minutes",
+    "intro": "Heart racing, dry mouth. Don't fight it. Just give it a rhythm.",
+    "rounds": 4,
+    "win": "It's still fast, and it feels like fuel now.",
+    "lose": "Trying to force it only made it louder. That's okay: you can still use it.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Thursday, 09:45\nfifteen minutes before",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.65,
+       0.43
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Sophie wants numbers, not stories. Ten minutes. Don't improvise."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart is pounding, your mouth is dry, your hands are cold."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       },
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "ines",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "In fifteen minutes you'll be speaking French to a director you've never met."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your mind offers its usual advice: calm down, calm down, calm down."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "09:55",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You try."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your body doesn't listen: going from a racing heart to calm in ten minutes isn't possible."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Now you're anxious and failing at calm, which feels like proof that it's going badly."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "09:55",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels slightly silly."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But your heart is racing either way, and \"excited\" points the energy forward instead of at the danger."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk in with it, not against it.",
+         "fx": [
+          [
+           "steps_in",
+           4
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "09:59",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You know your slides perfectly, and that's not the problem."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk in tense, having spent fifteen minutes feeding the worry.",
+         "fx": [
+          [
+           "steps_in",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "question",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "sophie",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 10:06 · slide 4",
+     "say": {
+      "who": "sophie",
+      "text": "Attendez. Ce chiffre de 3,1 %, il est comparé à quoi, exactement ? Et sur quelle période ?"
+     },
+     "props": [
+      "slides_uplift"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Sophie interrupts in fast French. You know the answer: the control group, over six weeks. But your mind has gone white. Your heart is thumping in your ears, Christian is staring at you, and the silence is getting longer."
+    }
+   ],
+   "choice": {
+    "prompt": "Everyone is waiting.",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "The silence chose for you: you rushed on."
+    },
+    "options": [
+     {
+      "text": "\"Pardon, je reviendrai là-dessus.\" Move on before it gets worse.",
+      "tag": "fell",
+      "set": {
+       "question": "skipped"
+      },
+      "stats": {
+       "trust": -1,
+       "calm": -1
+      },
+      "note": "Sophie wrote something down. Christian frowned.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "sophie",
+        "text": "Hm. D'accord."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You escape the moment, and lose the room. Sophie writes a note. The rest of the presentation feels like it's happening underwater."
+       }
+      ]
+     },
+     {
+      "text": "Remember the pounding is fuel. \"Bonne question. Laissez-moi dix secondes.\"",
+      "tag": "resisted",
+      "set": {
+       "question": "paused"
+      },
+      "stats": {
+       "trust": 2,
+       "calm": 2
+      },
+      "note": "Sophie nodded. \"Clair. Merci.\"",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "sophie",
+        "text": "Groupe de contrôle, six semaines. Très clair. Merci."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The ten seconds feel like a minute to you, and like nothing to Sophie. The answer comes back: control group, six weeks, 40,000 customers. She nods and writes \"clear\" in her notes."
+       }
+      ]
+     },
+     {
+      "text": "\"Sorry, may I answer in English?\" It'll be clearer for everyone.",
+      "tag": "mixed",
+      "set": {
+       "question": "english"
+      },
+      "stats": {
+       "trust": 0,
+       "calm": 1
+      },
+      "note": "It worked. You wish it hadn't been necessary.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "sophie",
+        "text": "Of course. Go ahead."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Sophie switches without blinking and you answer well. A reasonable move. But the French presentation became an English one, and next time French will feel a little harder."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "stressfuel",
+    "title": "Stress is fuel, if you let it be",
+    "body": "A racing heart and fast breathing are your body preparing to perform: more oxygen, more energy, sharper focus. Seen as danger, those signals spiral. Seen as resources, they help. A short pause to reinterpret them, and to think, costs far less than you fear.",
+    "research": "Jamieson and colleagues (2010) told some students before a practice exam that the arousal they felt could improve performance. They scored higher on the maths section, and did better on the real exam months later. In a later study (Jamieson et al., 2012), people who reappraised their stress before a public speech had healthier heart and blood-vessel responses, closer to how the body responds to a challenge than to a threat.",
+    "better": "When your body goes into alarm mid-task, tell yourself: \"This is my body getting ready.\" Then buy time out loud: \"Good question, give me ten seconds.\" Silence feels long to you and short to everyone else."
+   },
+   "next": "x_promise",
+   "talk": [
+    {
+     "who": "sophie",
+     "line": [
+      {
+       "if": {},
+       "text": "(leaning forward) C'est une question simple, non ?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Oui, oui, euh...\"",
+       "answer": "Je vous écoute.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Simple, oui. Je veux être précis.\"",
+       "answer": "D'accord. Prenez votre temps.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "Freeze.",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "10:06\nslide 4",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.28,
+       0.5
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Attendez. Ce chiffre de 3,1 %, il est comparé à quoi, exactement ? Et sur quelle période ?"
+       }
+      ],
+      "who": "sophie",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Sophie interrupts in fast French."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You know the answer: the control group, over six weeks."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But your mind has gone white."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart is thumping in your ears, Christian is staring at you, and the silence is getting longer.",
+        "fx": [
+         [
+          "clock",
+          74
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.6,
+       "score": ""
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hm. D'accord."
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You escape the moment, and lose the room. Sophie writes a note.",
+         "fx": [
+          [
+           "pen",
+           42
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.4
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The rest of the presentation feels like it's happening underwater."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 2.4,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The ten seconds feel like a minute to you, and like nothing to Sophie."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.3,
+         "look": 1
+        },
+        {
+         "who": "sophie",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The answer comes back: control group, six weeks, 40,000 customers."
+        }
+       ],
+       "score": "score_light",
+       "pan": [
+        0.79,
+        0.72
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Groupe de contrôle, six semaines. Très clair. Merci."
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She nods and writes \"clear\" in her notes.",
+         "fx": [
+          [
+           "pen",
+           13
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Of course. Go ahead."
+        }
+       ],
+       "who": "sophie",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sophie switches without blinking and you answer well. A reasonable move."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the French presentation became an English one, and next time French will feel a little harder."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_promise",
+   "echo": true,
+   "needs": {
+    "s1e2/forecast": "0|1"
+   },
+   "because": "You gave Christian a number, and no room around it.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 9:15",
+     "say": {
+      "who": "christian",
+      "text": "You told the board 22. We closed at 19.4. They kept the slide."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The open rate landed inside the range it has always moved in. But nobody in that room heard a range. They heard your number, and so did Christian, who repeated it twice upstairs."
+    }
+   ],
+   "choice": {
+    "prompt": "He wants something he can send them.",
+    "options": [
+     {
+      "text": "\"The mistake was mine: I gave one number. Here's the range.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He sends it, with your name on it. The board writes back: \"Clear, thank you.\" Your name is now next to the word \"mistake\" in an email you'll never see."
+       }
+      ],
+      "note": "He sent it with your name on it.",
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "\"19.4 is normal. It's in line with every quarter.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's true, and it sounds like an excuse. He doesn't argue. He just asks for two versions of everything from now on."
+       }
+      ],
+      "note": "True, and three weeks late."
+     },
+     {
+      "text": "Find a reason: the holiday, the weather, the subject line.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He picks the weather. It goes on a slide, and next quarter someone will ask you for a weather forecast."
+       }
+      ],
+      "note": "There's now a slide about the weather.",
+      "trust": {
+       "christian": -1
+      }
+     }
+    ]
+   },
+   "next": "control",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Friday, 9:15",
+      "secs": 5.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You gave Christian a number, and no room around it.",
+      "pan": [
+       0.36,
+       0.58
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You told the board 22. We closed at 19.4. They kept the slide."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.3,
+       0.37
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The open rate landed inside the range it has always moved in."
+       }
+      ],
+      "pan": [
+       0.41,
+       0.48
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But nobody in that room heard a range."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "They heard your number, and so did Christian, who repeated it twice upstairs."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He sends it, with your name on it.",
+         "fx": [
+          [
+           "sent",
+           3
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The board writes back: \"Clear, thank you.\"",
+         "fx": [
+          [
+           "msg1",
+           10
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.58,
+        0.36
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your name is now next to the word \"mistake\" in an email you'll never see."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's true, and it sounds like an excuse. He doesn't argue."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He just asks for two versions of everything from now on."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He picks the weather."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It goes on a slide, and next quarter someone will ask you for a weather forecast."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "control",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 08:30",
+     "say": {
+      "who": "christian",
+      "text": "From today, I'm in copy of every email. And a report at six, every evening. Every evening."
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Forwarded by Christian, Thursday 23:12",
+     "props": [
+      "msg_sophie"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "question": "paused"
+     },
+     "text": "After the meeting, Sophie sent Christian a one-line email at 23:12: \"Need the Q1 forecast by Monday. Results must improve.\" This morning Christian is tighter than ever: copy on every email, a report every evening. It feels like he doesn't trust you at all."
+    },
+    {
+     "if": {},
+     "text": "After the meeting, Sophie sent Christian a one-line email at 23:12: \"Need the Q1 forecast by Monday. Results must improve.\" This morning Christian is tighter than ever: copy on every email, a report every evening. It feels like a punishment for slide 4."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you respond?",
+    "options": [
+     {
+      "text": "Tell him plainly: this is micromanagement, and it slows everyone down.",
+      "tag": "fell",
+      "set": {
+       "control": "pushed"
+      },
+      "stats": {
+       "trust": -2
+      },
+      "note": "Christian added a Monday meeting. With you.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "It's not a discussion."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's partly true, and it makes everything worse. Christian hears a threat from below on top of the one from above. He tightens control further: now there's a Monday check-in too."
+       }
+      ],
+      "trust": {
+       "christian": -2
+      }
+     },
+     {
+      "text": "He's under pressure too. Offer him five lines at 17:30, risks first.",
+      "tag": "resisted",
+      "set": {
+       "control": "eased"
+      },
+      "stats": {
+       "trust": 2,
+       "calm": 1
+      },
+      "note": "After a week, Christian dropped the email copies.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Five lines. Risks first. Fine. Let's try that."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He blinks, then accepts. Your summary gives him exactly what he's afraid of not knowing. After a week of no surprises, he quietly stops asking to be copied on everything."
+       }
+      ],
+      "trust": {
+       "christian": 2
+      }
+     },
+     {
+      "text": "Copy him on everything without a word. He'll get tired of it first.",
+      "tag": "mixed",
+      "set": {
+       "control": "complied"
+      },
+      "stats": {
+       "trust": 0,
+       "calm": -2
+      },
+      "note": "Fifty emails a day in his inbox. Nobody's happy.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian gets fifty emails a day and reads none of them. You spend an hour every evening on a report he skims. The control stays, because nothing has reduced his fear."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "rigidity",
+    "title": "Under threat, people tighten their grip",
+    "body": "When people feel threatened, they tend to narrow their attention, fall back on familiar habits and centralise control. A stressed manager starts checking everything, not always because he distrusts you, but because control reduces his own anxiety. Seeing that changes how to respond.",
+    "research": "Staw, Sandelands and Dutton (1981) reviewed research on individuals, groups and organisations under threat and found the same pattern at every level: restricted information and tighter control, which they called threat rigidity. Later studies of managers under performance pressure have found similar shifts towards control and away from delegation.",
+    "better": "When someone starts micromanaging, ask what threat they're facing. Then reduce their uncertainty on your own terms: short, regular, risk-first updates. Fewer surprises usually means less control."
+   },
+   "next": "numbers",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "And don't take this personally."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"How can I not?\"",
+       "answer": "Because it's not about you.",
+       "face": "angry"
+      },
+      {
+       "text": "\"Okay. What's worrying you most about Monday?\"",
+       "answer": "...The forecast. Sophie wants a better number.",
+       "face": "worried",
+       "stats": {
+        "trust": 0.5
+       },
+       "trust": {
+        "christian": 1
+       }
+      },
+      {
+       "text": "\"Sure.\" (You take it very personally.)",
+       "answer": "Good.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Friday, 08:30",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.23,
+       0.45
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "From today, I'm in copy of every email. And a report at six, every evening. Every evening."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "night",
+      "chars": [],
+      "card": "Thursday, 23:12",
+      "tr": "whip",
+      "score": "",
+      "secs": 3.0,
+      "pan": [
+       0.18,
+       0.4
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "night",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Fwd: Sophie Lambert",
+       "lines": [
+        "Need the Q1 forecast by Monday.",
+        "Results must improve."
+       ]
+      },
+      "secs": 5.525,
+      "fx": [
+       [
+        "msg1",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.8
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "This morning Christian is tighter than ever: copy on every email, a report every evening."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like he doesn't trust you at all."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "question": "paused"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like a punishment for slide 4."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "question": "paused"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's not a discussion."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's partly true, and it makes everything worse."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian hears a threat from below on top of the one from above."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He tightens control further: now there's a Monday check-in too."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Five lines. Risks first. Fine. Let's try that."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He blinks, then accepts."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.34
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your summary gives him exactly what he's afraid of not knowing."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "After a week of no surprises, he quietly stops asking to be copied on everything."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian gets fifty emails a day and reads none of them."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You spend an hour every evening on a report he skims."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The control stays, because nothing has reduced his fear."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "numbers",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 08:10",
+     "say": {
+      "who": "christian",
+      "text": "For Sophie's forecast, write \"about 5% uplift\" instead of 3.1%. Everyone rounds. It's for the team."
+     },
+     "props": [
+      "chart_up"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "control": "eased"
+     },
+     "text": "Christian has been easier since your summaries. But this is different. 3.1% is the measured result. \"About 5%\" isn't rounding; it's a different number. He says it's just this once."
+    },
+    {
+     "if": {},
+     "text": "You've barely spoken since Friday. Now this. 3.1% is the measured result. \"About 5%\" isn't rounding; it's a different number. He says it's just this once."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Write \"about 5%\". It's close, it's once, and the team needs this.",
+      "tag": "fell",
+      "set": {
+       "numbers": "inflated"
+      },
+      "stats": {
+       "trust": 1,
+       "calm": -2
+      },
+      "note": "Next quarter, Christian asked for \"about 8%\".",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "caption": "Three months later",
+       "say": {
+        "who": "christian",
+        "text": "Last time was 5. Let's say about 8 this time."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It goes through. Sophie is pleased. Three months later, the next forecast has to beat 5%, and Christian asks for \"about 8\". The first step made the second one feel normal."
+       }
+      ]
+     },
+     {
+      "text": "\"I can't write that. But I can show 3.1%, and where it reached 5.4%.\"",
+      "tag": "resisted",
+      "set": {
+       "numbers": "honest"
+      },
+      "stats": {
+       "trust": 1,
+       "calm": 2
+      },
+      "note": "Sophie asked to scale up the 5.4% segment.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "x": 0.72,
+         "face": "surprised",
+         "look": -1
+        }
+       ],
+       "caption": "Tuesday",
+       "say": {
+        "who": "sophie",
+        "text": "5,4 % sur ce segment ? On peut étendre ça ?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian is tense for an afternoon. Then Sophie sees the segment result and asks to scale it up. Christian takes the credit, which you can live with. Your numbers stay yours."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "Write \"about 5%\" up top, with the exact 3.1% in a footnote.",
+      "tag": "mixed",
+      "set": {
+       "numbers": "footnote"
+      },
+      "stats": {
+       "trust": 0,
+       "calm": -1
+      },
+      "note": "Technically true somewhere. You still felt sick.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Everyone reads the headline; nobody reads the footnote. It's technically there, which helps you sleep a little. Not a lot."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "slope",
+    "title": "The slippery slope is real",
+    "body": "Big compromises rarely happen in one jump. They happen through small steps, each one only a little worse than the last, so each feels normal. The first small step matters most, because it moves your sense of what's acceptable. Under pressure and with a good reason (\"for the team\"), the first step is easiest to take.",
+    "research": "Welsh and colleagues (2015) found people were more likely to make a large dishonest choice when it came at the end of a series of small, gradually increasing ones than when it came suddenly. Gino and Bazerman (2009) found that observers were less likely to notice someone else's unethical behaviour when it grew gradually.",
+    "better": "Decide your lines before the pressure comes. When asked for a small step over one, refuse the step, not the person, and offer an honest alternative that still helps them."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "Nobody checks these things. Trust me."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"If you say so.\"",
+       "answer": "I do.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Sophie checked slide 4 in thirty seconds.\"",
+       "answer": "...She did, didn't she.",
+       "face": "worried",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"That's exactly why it's wrong.\"",
+       "answer": "Don't be dramatic.",
+       "face": "angry",
+       "trust": {
+        "christian": -1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "catch",
+    "title": "The draft slide",
+    "intro": "Christian has already written the slide. One line isn't true.",
+    "who": "christian",
+    "face": "smug",
+    "fact": "The report: +3.1% overall, +5.4% among repeat customers. Six weeks, with a control group.",
+    "lines": [
+     "The test ran for six weeks, with a control group.",
+     "Bookings went up by about 5% overall.",
+     "Repeat customers reacted the most.",
+     "We'd like to extend it in the spring."
+    ],
+    "wrong": 1,
+    "win": "5% isn't rounding. But 5.4% among repeat customers is real, and you can say it.",
+    "lose": "\"About 5% overall\" was false: it was 3.1%. The 5.4% was only repeat customers.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 08:10",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.34,
+       0.56
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "For Sophie's forecast, write \"about 5% uplift\" instead of 3.1%. Everyone rounds. It's for the team."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Uplift",
+       "lines": [
+        "Measured|3.1",
+        "What he wants|5"
+       ],
+       "max": 6
+      },
+      "score": "",
+      "secs": 4.74375
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Christian has been easier since your summaries. But this is different. 3.1% is the measured result."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"About 5%\" isn't rounding; it's a different number."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He says it's just this once."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've barely spoken since Friday. Now this. 3.1% is the measured result."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"About 5%\" isn't rounding; it's a different number."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He says it's just this once."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.36,
+        0.58
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Last time was 5. Let's say about 8 this time."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It goes through. Sophie is pleased."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months later, the next forecast has to beat 5%, and Christian asks for \"about 8\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first step made the second one feel normal."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Tuesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "5,4 % sur ce segment ? On peut étendre ça ?"
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "face": "surprised",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian is tense for an afternoon."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.7
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then Sophie sees the segment result and asks to scale it up."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian takes the credit, which you can live with."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your numbers stay yours."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone reads the headline; nobody reads the footnote."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's technically there, which helps you sleep a little. Not a lot."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.66
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The presentation",
+   "text": [
+    {
+     "if": {
+      "question": "paused"
+     },
+     "text": "\"Bonne question. Laissez-moi dix secondes.\" Sophie later told Christian you were \"solide\"."
+    },
+    {
+     "if": {
+      "question": "english"
+     },
+     "text": "You answered in English, and well. French is the next step."
+    },
+    {
+     "if": {},
+     "text": "Slide 4 still replays in your head sometimes. Sophie probably forgot it within a day. You won't, unless you let it go."
+    }
+   ]
+  },
+  {
+   "title": "Christian",
+   "text": [
+    {
+     "if": {
+      "control": "eased"
+     },
+     "text": "Five lines at 17:30, risks first. He dropped the email copies after a week. He'll never say thank you, but he trusts you more."
+    },
+    {
+     "if": {
+      "control": "pushed"
+     },
+     "text": "A Monday check-in, an evening report, and a cold silence between you."
+    },
+    {
+     "if": {},
+     "text": "Fifty emails a day, read by nobody. The control stayed."
+    }
+   ]
+  },
+  {
+   "title": "The numbers",
+   "text": [
+    {
+     "if": {
+      "numbers": "inflated"
+     },
+     "text": "5% this quarter. Next quarter he wants 8. You know where this goes."
+    },
+    {
+     "if": {
+      "numbers": "honest"
+     },
+     "text": "3.1% with an honest story, and a segment Sophie wants to scale. Your name is on numbers you can defend."
+    },
+    {
+     "if": {},
+     "text": "A headline nobody can defend and a footnote nobody read."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: Hamza comes to stay for the weekend. He needs money, he's not doing well, and he's about to say something at dinner that he can't take back. No debriefs until the end.",
+ "cards": [
+  {
+   "id": 1034,
+   "title": "Call it excitement",
+   "ev": "Moderate",
+   "idea": "Anxiety and excitement feel the same in the body. Saying \"I'm excited\" keeps the energy and points it forward.",
+   "more": [
+    [
+     "Why it happens",
+     "Both states are high arousal. Moving from anxious to calm is a big jump; moving to excited only changes the label, so it's easier and keeps the energy."
+    ],
+    [
+     "The evidence",
+     "Brooks (2014) found that saying \"I am excited\" before singing, a speech or a maths test improved performance compared with \"I am calm\". Some later studies found smaller effects, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Before a meeting or presentation, say \"I'm excited\" quietly, then give the energy a job: your first sentence."
+    ]
+   ],
+   "keep": "Same heartbeat, different story.",
+   "src": "Brooks, 2014",
+   "url": "https://doi.org/10.1037/a0035325"
+  },
+  {
+   "id": 1035,
+   "title": "Stress is fuel",
+   "ev": "Moderate",
+   "idea": "A racing heart is your body preparing to perform. Seeing stress as a resource improves performance and the body's stress response.",
+   "more": [
+    [
+     "Why it happens",
+     "How you interpret your arousal changes whether your body responds as to a challenge (efficient) or a threat (draining)."
+    ],
+    [
+     "The evidence",
+     "Jamieson and colleagues (2010) found students told that arousal helps scored higher on maths, including months later. Jamieson and colleagues (2012) found reappraisal improved cardiovascular responses during a stressful speech."
+    ],
+    [
+     "How to use it",
+     "When your body goes into alarm, say \"This is my body getting ready.\" Then pause out loud: \"Give me ten seconds.\""
+    ]
+   ],
+   "keep": "This is my body getting ready.",
+   "src": "Jamieson et al., 2010; Jamieson et al., 2012",
+   "url": "https://doi.org/10.1016/j.jesp.2009.08.015"
+  },
+  {
+   "id": 1036,
+   "title": "Under threat, people tighten their grip",
+   "ev": "Moderate",
+   "idea": "Stressed people narrow their attention and centralise control. Micromanagement often comes from fear, not distrust.",
+   "more": [
+    [
+     "Why it happens",
+     "Threat makes people fall back on habits and control, which reduce uncertainty in the short term."
+    ],
+    [
+     "The evidence",
+     "Staw, Sandelands and Dutton (1981) found the same threat-rigidity pattern in individuals, groups and organisations. Evidence comes from many kinds of studies, with varying strength, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "With a controlling manager, ask what pressure they're under. Offer short, regular, risk-first updates that reduce their uncertainty."
+    ]
+   ],
+   "keep": "Reduce their fear, and the control loosens.",
+   "src": "Staw, Sandelands and Dutton, 1981",
+   "url": "https://doi.org/10.2307/2392337"
+  },
+  {
+   "id": 1037,
+   "title": "Refuse the first small step",
+   "ev": "Moderate",
+   "idea": "Big compromises grow from small, gradual steps that each feel normal. Decide your lines in advance and refuse the first step.",
+   "more": [
+    [
+     "Why it happens",
+     "Each small step shifts what feels acceptable, so the next one seems like only a little more. Good reasons (\"for the team\") make the first step easier."
+    ],
+    [
+     "The evidence",
+     "Welsh and colleagues (2015) found gradual small infractions made larger ones more likely. Gino and Bazerman (2009) found people noticed others' unethical behaviour less when it grew gradually."
+    ],
+    [
+     "How to use it",
+     "Write down your lines before the pressure comes. When asked to cross one, refuse the step, not the person, and offer an honest alternative that still helps."
+    ]
+   ],
+   "keep": "The first step is the one to refuse.",
+   "src": "Welsh et al., 2015; Gino and Bazerman, 2009",
+   "url": "https://doi.org/10.1037/a0036628"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Your heart is racing before a presentation. What did Brooks (2014) find works better than \"I am calm\"?",
+   "options": [
+    "\"I am excited\"",
+    "\"I am anxious\"",
+    "Saying nothing"
+   ],
+   "answer": 0,
+   "why": "Excitement keeps the arousal and changes its meaning, which is a smaller step than calming down."
+  },
+  {
+   "q": "Someone asks a hard question and your mind goes blank. What's the best move?",
+   "options": [
+    "Apologise and skip ahead",
+    "Say \"Good question, give me ten seconds\" and treat the arousal as fuel",
+    "Laugh it off"
+   ],
+   "answer": 1,
+   "why": "A short pause feels long only to you, and reappraising stress improves performance."
+  },
+  {
+   "q": "A manager under pressure suddenly wants to see everything. What does threat rigidity suggest?",
+   "options": [
+    "He has decided you're incompetent",
+    "Fear is narrowing his attention and tightening his control",
+    "He's testing your loyalty"
+   ],
+   "answer": 1,
+   "why": "Threat leads to tighter control. Reduce his uncertainty and it often loosens."
+  },
+  {
+   "q": "Why does the first small compromise matter most?",
+   "options": [
+    "It's the most visible",
+    "It shifts what feels acceptable, so the next step feels normal",
+    "It's the one that gets caught"
+   ],
+   "answer": 1,
+   "why": "The slippery slope: gradual steps lead to larger ones."
+  },
+  {
+   "q": "Your manager asks you to report a number you didn't measure. Which response fits the episode's lesson?",
+   "options": [
+    "Comply this once",
+    "Refuse the step, and offer an honest version that still helps",
+    "Comply, with a footnote"
+   ],
+   "answer": 1,
+   "why": "Refuse the step, not the person, and give them a truthful alternative."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "card": "One quarter later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Bonne question. Laissez-moi dix secondes.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sophie later told Christian you were \"solide\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You answered in English, and well. French is the next step."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Slide 4 still replays in your head sometimes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sophie probably forgot it within a day. You won't, unless you let it go."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Five lines at 17:30, risks first."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He dropped the email copies after a week."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.19,
+     0.41
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "christian",
+      "face": "neutral",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He'll never say thank you, but he trusts you more."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.17,
+     0.24
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A Monday check-in, an evening report, and a cold silence between you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fifty emails a day, read by nobody. The control stayed."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "5% this quarter. Next quarter he wants 8. You know where this goes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "3.1% with an honest story, and a segment Sophie wants to scale."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your name is on numbers you can defend."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.46,
+     0.68
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A headline nobody can defend and a footnote nobody read."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.61,
+     0.39
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

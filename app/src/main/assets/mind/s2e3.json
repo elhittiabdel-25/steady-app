@@ -1,0 +1,4111 @@
+{
+ "id": "s2e3",
+ "season": 2,
+ "number": 3,
+ "topic": "Your emotions",
+ "title": "The wedding",
+ "intro": "Salma is getting married in Tangier. Three hundred guests, a mother in full panic, a caterer having the worst day of his life, and your sister terrified of her own speech. This episode is about other people's emotions: catching them, misreading them, and helping with them.",
+ "stats": [
+  {
+   "key": "family",
+   "name": "Family harmony",
+   "start": 6
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "panic",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, the day before · the family flat",
+     "say": {
+      "who": "mum",
+      "text": "The seating plan is a disaster! Aunt Khadija can't sit near the Bennanis, and the florist isn't answering!"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum is walking in circles with three phones and a seating plan covered in arrows. Her voice is getting higher and faster. You can feel your own shoulders rising, your breath getting short. In ten minutes, you'll be as frantic as she is."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Grab a phone and start calling everyone. She needs to see you move.",
+      "tag": "fell",
+      "set": {
+       "panic": "caught"
+      },
+      "stats": {
+       "calm": -2,
+       "family": -1
+      },
+      "note": "An hour later, two of you are panicking.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Not THAT florist! The other one!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Within minutes you're both talking over each other, calling the same people twice. Mum's panic didn't go down. It doubled."
+       }
+      ]
+     },
+     {
+      "text": "Sit down, lower your voice, and give her one single task.",
+      "tag": "resisted",
+      "set": {
+       "panic": "anchor"
+      },
+      "stats": {
+       "calm": 1,
+       "family": 2
+      },
+      "note": "Mum's voice came down to meet yours.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Okay. Okay. Khadija by the window. You call the florist."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You speak slowly and sit down. After a few minutes Mum sits too. Her voice drops to the level of yours. One problem at a time, the seating plan gets solved."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "\"Calm down, Mum, it's fine.\" Then go for a walk before you catch it.",
+      "tag": "mixed",
+      "set": {
+       "panic": "left"
+      },
+      "stats": {
+       "family": -1
+      },
+      "note": "\"Calm down\" didn't calm anyone down.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Calm down? Easy for you to say!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You protect your own calm, which is something. But being told to calm down makes Mum feel dismissed, and she handles it alone, more stressed than before."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "contagion",
+    "title": "Emotions are contagious, both ways",
+    "body": "We automatically mimic the faces, voices and postures of people around us, and our own feelings follow. Panic, irritation and calm all spread this way. Which means you can catch someone's panic, or they can catch your calm.",
+    "research": "Hatfield, Cacioppo and Rapson (1993) reviewed evidence that people unconsciously mirror others' expressions and then start to feel similar emotions. In a large study of Facebook users, Kramer and colleagues (2014) found that people who saw fewer positive posts wrote slightly fewer positive posts themselves. The effect was very small, but it showed emotions spreading even through text.",
+    "better": "When someone near you is panicking, become the slowest person in the room: lower voice, slower speech, sit down. Give them one concrete thing to do. Don't tell them to calm down; show them."
+   },
+   "next": "x_seat",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "Are you even listening? We have three hundred guests!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I know! Okay! What do we do?\"",
+       "answer": "I don't know, that's the problem!",
+       "face": "angry"
+      },
+      {
+       "text": "\"I'm listening. Sit with me for one minute and tell me the biggest problem first.\"",
+       "answer": "...The seating plan. The seating plan is the biggest.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Mum, it's just a wedding.\"",
+       "answer": "JUST a wedding?!",
+       "face": "angry",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "riad",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [],
+      "card": "Friday\nthe day before",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The seating plan is a disaster! Aunt Khadija can't sit near the Bennanis, and the florist isn't answering!"
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum is walking in circles with three phones and a seating plan covered in arrows."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "hamza",
+        "face": "neutral"
+       },
+       {
+        "who": "farid",
+        "face": "angry"
+       },
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Her voice is getting higher and faster."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You can feel your own shoulders rising, your breath getting short."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "wide",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In ten minutes, you'll be as frantic as she is."
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.69,
+       0.62
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Not THAT florist! The other one!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Within minutes you're both talking over each other, calling the same people twice."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.47
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum's panic didn't go down. It doubled."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. Okay. Khadija by the window. You call the florist."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You speak slowly and sit down. After a few minutes Mum sits too.",
+         "fx": [
+          [
+           "sit",
+           21
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Her voice drops to the level of yours."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One problem at a time, the seating plan gets solved."
+        }
+       ],
+       "pan": [
+        0.26,
+        0.33
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Calm down? Easy for you to say!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You protect your own calm, which is something."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But being told to calm down makes Mum feel dismissed, and she handles it alone, more stressed than before."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_seat",
+   "echo": true,
+   "needs": {
+    "s2e1/callback": "0|2"
+   },
+   "because": "You and Hamza never really made peace on that call.",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "hamza",
+       "x": 0.72,
+       "face": "angry",
+       "look": -1
+      }
+     ],
+     "caption": "The wedding, 19:10",
+     "say": {
+      "who": "hamza",
+      "text": "I moved my seat. It's better for everyone."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The seating plan says you and Hamza are side by side at the family table. He has moved his card to the far end, next to an uncle nobody likes. Mum has seen it. She's pretending to fix a flower."
+    }
+   ],
+   "choice": {
+    "prompt": "The guests are coming in. What do you do?",
+    "options": [
+     {
+      "text": "Move your own card next to his.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He sighs, but he doesn't get up. You eat six courses side by side and say about thirty words. When the music starts, he pushes his dessert towards you. He knows you like it."
+       }
+      ],
+      "note": "Thirty words, and a dessert.",
+      "trust": {
+       "hamza": 2,
+       "mum": 1
+      }
+     },
+     {
+      "text": "Leave it. Tonight is about Salma.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "The evening goes smoothly. In every family photo there are four people between you and your brother."
+       }
+      ],
+      "note": "Look at the photos.",
+      "trust": {
+       "hamza": -1
+      }
+     },
+     {
+      "text": "Tell Mum it's not your fault.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"I didn't ask whose fault it is,\" she says, still looking at the flower."
+       }
+      ],
+      "note": "That wasn't her question.",
+      "trust": {
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "next": "x_ring",
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "The wedding, 19:10",
+      "secs": 5.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You and Hamza never really made peace on that call.",
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I moved my seat. It's better for everyone."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.21,
+       0.28
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The seating plan says you and Hamza are side by side at the family table."
+       }
+      ],
+      "pan": [
+       0.26,
+       0.33
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He has moved his card to the far end, next to an uncle nobody likes."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum has seen it. She's pretending to fix a flower."
+       }
+      ],
+      "pan": [
+       0.39,
+       0.46
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He sighs, but he doesn't get up.",
+         "fx": [
+          [
+           "sigh",
+           3
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You eat six courses side by side and say about thirty words.",
+         "fx": [
+          [
+           "eat",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "When the music starts, he pushes his dessert towards you.",
+         "fx": [
+          [
+           "drums",
+           5
+          ],
+          [
+           "plate",
+           26
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He knows you like it."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The evening goes smoothly."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In every family photo there are four people between you and your brother."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"I didn't ask whose fault it is,\" she says, still looking at the flower."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_ring",
+   "echo": true,
+   "needs": {
+    "s2e1/callback": "1"
+   },
+   "because": "You listened to Hamza on that call.",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "The wedding, 19:10",
+     "say": {
+      "who": "hamza",
+      "text": "Don't tell anyone. I left the rings in the taxi."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza has pulled you behind a curtain. He's the one in charge of the rings, and he has come to you, not to Mum. The ceremony is in forty minutes. The taxi company isn't answering."
+    }
+   ],
+   "choice": {
+    "prompt": "He's waiting for you to say something.",
+    "options": [
+     {
+      "text": "Cover for him, and go and look for the taxi together.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You find it at the third petrol station. You walk in, sweating, one minute before the music. Mum asks why your shoes are dirty. You both say \"parking\"."
+       }
+      ],
+      "note": "Only the two of you know.",
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Tell Salma the truth now, calmly.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Salma laughs until she has to redo her make-up, and borrows two rings from her aunts. Hamza laughs too, but he'd asked you not to tell."
+       }
+      ],
+      "note": "He'd asked you not to tell.",
+      "trust": {
+       "salma": 2,
+       "hamza": -1
+      }
+     },
+     {
+      "text": "Stay with Mum, and send him to look alone.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He finds the taxi. He's twenty minutes late, and the whole hall sees him run in. You covered as well as you could."
+       }
+      ],
+      "note": "He ran in alone.",
+      "trust": {
+       "mum": 1,
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "next": "caterer",
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "The wedding, 19:10",
+      "secs": 4.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You listened to Hamza on that call.",
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Don't tell anyone. I left the rings in the taxi."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.21,
+       0.28
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza has pulled you behind a curtain."
+       }
+      ],
+      "pan": [
+       0.26,
+       0.33
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's the one in charge of the rings, and he has come to you, not to Mum."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The ceremony is in forty minutes. The taxi company isn't answering.",
+        "fx": [
+         [
+          "convoy",
+          0
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.39,
+       0.46
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You find it at the third petrol station."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk in, sweating, one minute before the music.",
+         "fx": [
+          [
+           "steps_in",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum asks why your shoes are dirty. You both say \"parking\"."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma laughs until she has to redo her make-up, and borrows two rings from her aunts.",
+         "fx": [
+          [
+           "laugh_f1",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza laughs too, but he'd asked you not to tell.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He finds the taxi.",
+         "fx": [
+          [
+           "car_door",
+           3
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He's twenty minutes late, and the whole hall sees him run in."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You covered as well as you could."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "caterer",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "farid",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 18:00 · the wedding hall",
+     "say": {
+      "who": "farid",
+      "text": "Not now! Can't you see I'm busy? The starters come when they come!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You only asked Farid, the caterer, whether the starters would be ready by eight. He snapped at you in front of your cousins. The family paid a lot for this. You feel your face going red."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you react?",
+    "options": [
+     {
+      "text": "Find the manager. The family paid for this, and he was rude in public.",
+      "tag": "fell",
+      "set": {
+       "caterer": "complained"
+      },
+      "stats": {
+       "family": -1,
+       "calm": -1
+      },
+      "note": "Dinner was 40 minutes late.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "farid",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "farid",
+        "text": "Two of my staff didn't come. The kitchen flooded. But yes, sorry, sir."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The manager drags Farid out of the kitchen to apologise. While he does, nobody is cooking. Then you learn why he was short with you: two staff missing and a flooded kitchen floor."
+       }
+      ]
+     },
+     {
+      "text": "Wait a moment. \"Is something going wrong back there? Can I help?\"",
+      "tag": "resisted",
+      "set": {
+       "caterer": "asked"
+      },
+      "stats": {
+       "family": 1,
+       "calm": 1
+      },
+      "note": "Your cousins carried trays. Dinner was 10 minutes late.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "farid",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "farid",
+        "text": "Two staff didn't come and the kitchen flooded. Honestly? Yes, please."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Farid deflates. Two staff missing, a flooded floor, three hundred guests. You send three cousins to help carry trays. Dinner is only ten minutes late, and Farid shakes your hand twice."
+       }
+      ]
+     },
+     {
+      "text": "Let it go for tonight. He'll read about it in your review tomorrow.",
+      "tag": "mixed",
+      "set": {
+       "caterer": "review"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Anger simmered through the whole dinner.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No scene, which Mum appreciates. But you spend dinner composing the review in your head, and you never find out what was going on in that kitchen."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "attribution",
+    "title": "Bad moment or bad person?",
+    "body": "When someone behaves badly, we tend to blame their character (\"he's rude\") and overlook the situation they're in (\"he's overwhelmed\"). When we behave badly, we see the situation clearly. This double standard is called the fundamental attribution error.",
+    "research": "In a classic study, Jones and Harris (1967) had people read essays praising or criticising Fidel Castro. Even when told the writers had been assigned their side by a coin toss, readers still believed the essays reflected the writers' true opinions. Ross (1977) named the pattern: we underestimate how much situations drive behaviour.",
+    "better": "Before judging someone's character, ask: \"What situation would make a decent person act like this?\" Then, if you can, ask them what's going on."
+   },
+   "next": "speech",
+   "talk": [
+    {
+     "who": "farid",
+     "line": [
+      {
+       "if": {},
+       "text": "(over his shoulder) And don't touch the trays!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I wasn't touching anything!\"",
+       "answer": "Good!",
+       "face": "angry"
+      },
+      {
+       "text": "\"Okay. You look slammed. What's happening back there?\"",
+       "answer": "Slammed? Ha. You have no idea.",
+       "face": "worried"
+      },
+      {
+       "text": "Say nothing and glare.",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "Saturday, 18:00\nthe wedding hall",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_hall",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "farid",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Not now! Can't you see I'm busy? The starters come when they come!"
+       }
+      ],
+      "who": "farid",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You only asked Farid, the caterer, whether the starters would be ready by eight."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He snapped at you in front of your cousins."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The family paid a lot for this. You feel your face going red."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "farid",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two of my staff didn't come. The kitchen flooded. But yes, sorry, sir."
+        }
+       ],
+       "who": "farid",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The manager drags Farid out of the kitchen to apologise."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "While he does, nobody is cooking."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you learn why he was short with you: two staff missing and a flooded kitchen floor."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two staff didn't come and the kitchen flooded. Honestly? Yes, please."
+        }
+       ],
+       "who": "farid",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Farid deflates. Two staff missing, a flooded floor, three hundred guests."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You send three cousins to help carry trays.",
+         "fx": [
+          [
+           "plates",
+           31
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dinner is only ten minutes late, and Farid shakes your hand twice."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No scene, which Mum appreciates."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But you spend dinner composing the review in your head, and you never find out what was going on in that kitchen."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "speech",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 21:30 · behind the stage",
+     "say": {
+      "who": "salma",
+      "text": "My hands are shaking. Everyone will see. My voice will crack and three hundred people will remember it forever."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Salma is due on stage in five minutes to thank everyone. She's holding her notes so tightly they're crumpled. You know this feeling well. You've felt it in meetings, in French, more times than you can count."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell her?",
+    "options": [
+     {
+      "text": "\"Don't be nervous! Just relax, breathe, and you'll be fine.\"",
+      "tag": "fell",
+      "set": {
+       "speech": "relax"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "Now she's nervous about being nervous.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "I can't just relax!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Kind words, but they give her one more thing to fail at: now she's nervous and failing to relax. She gets through the speech, rushed and staring at her notes."
+       }
+      ]
+     },
+     {
+      "text": "\"Nobody sees your hands as much as you do. Look at Mum when you speak.\"",
+      "tag": "resisted",
+      "set": {
+       "speech": "spotlight"
+      },
+      "stats": {
+       "family": 2,
+       "calm": 1
+      },
+      "note": "Her voice shook once. Nobody mentioned it. Everyone mentioned the speech.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "21:40 · on stage",
+       "say": {
+        "who": "salma",
+        "text": "And Mum, everything I am, I owe to you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Her voice wobbles on the first line. Then she finds Mum's face and keeps going. Afterwards, ten people tell her it was beautiful. Not one mentions her hands."
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "\"You don't have to do this. Give me the notes, I'll read it for you.\"",
+      "tag": "mixed",
+      "set": {
+       "speech": "replaced"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "Relief now. Regret later.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "21:40 · on stage"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Salma is relieved, for a moment. You give a decent speech. Later she says, quietly, that she wishes she'd done it herself. Avoiding the fear made it a little bigger."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "spotlight",
+    "title": "Nobody's watching as closely as you think",
+    "body": "We feel like a spotlight follows us: everyone sees our shaking hands, our blush, our mistakes. In reality, others are mostly busy with themselves, and notice far less than we imagine. We also overestimate how visible our nervousness is from the outside.",
+    "research": "Gilovich, Medvec and Savitsky (2000) had students walk into a room wearing an embarrassing Barry Manilow T-shirt. They guessed about half the room had noticed; in fact only about a quarter had. Savitsky and Gilovich (2003) found that simply telling nervous speakers that their anxiety is less visible than they think made them calmer, and observers rated their speeches as better.",
+    "better": "For someone else, or for yourself: \"People notice much less than I think, and most of them are on my side.\" Then give the attention a job: a friendly face, the first sentence, the message. Avoiding the moment makes the fear grow."
+   },
+   "next": "budget",
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Do I look as terrified as I feel?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"A little, yeah.\"",
+       "answer": "Oh no. Oh no no no.",
+       "face": "worried"
+      },
+      {
+       "text": "\"From the outside? You look like a bride who's a bit nervous. Which is normal.\"",
+       "answer": "Really? Okay. Okay.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      },
+      {
+       "text": "\"You look perfect!\"",
+       "answer": "You're just saying that.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "With Salma",
+    "intro": "Her hands are shaking. Breathe slowly, where she can see you. She'll follow.",
+    "rounds": 4,
+    "win": "Her shoulders come down. The notes stop trembling.",
+    "lose": "Now there are two of you breathing too fast.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "21:30\nbehind the stage",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "My hands are shaking. Everyone will see. My voice will crack and three hundred people will remember it forever."
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma is due on stage in five minutes to thank everyone."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's holding her notes so tightly they're crumpled."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You know this feeling well."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've felt it in meetings, in French, more times than you can count."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I can't just relax!"
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Kind words, but they give her one more thing to fail at: now she's nervous and failing to relax."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She gets through the speech, rushed and staring at her notes."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.73,
+        0.66
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:40\non stage",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "secs": 1.6,
+       "pan": [
+        0.18,
+        0.25
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Her voice wobbles on the first line."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then she finds Mum's face and keeps going."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "And Mum, everything I am, I owe to you."
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.3,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.72,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Afterwards, ten people tell her it was beautiful."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Not one mentions her hands."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:40\non stage",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma is relieved, for a moment. You give a decent speech."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later she says, quietly, that she wishes she'd done it herself."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Avoiding the fear made it a little bigger."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "budget",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 22:15 · by the kitchen door",
+     "say": {
+      "who": "hamza",
+      "text": "We've got 6,000 dirhams left in the budget. Upgrade the main course, or something for the end of the night?"
+     },
+     "props": [
+      "budget_note"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "callback": "reframed"
+     },
+     "text": "Since your talk, you and Hamza have been handling the wedding money together. It works surprisingly well. The meal lasts three hours. The end of the night lasts twenty minutes."
+    },
+    {
+     "if": {},
+     "text": "You and Hamza have been put in charge of the leftover budget together, which is awkward. The meal lasts three hours. The end of the night lasts twenty minutes."
+    }
+   ],
+   "choice": {
+    "prompt": "Where do you spend the 6,000 dirhams?",
+    "options": [
+     {
+      "text": "A better main course. It lasts three hours, so it matters the most.",
+      "tag": "fell",
+      "set": {
+       "budget2": "meal"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "A good meal. The night ended with the lights coming on.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "01:00 · the lights come on"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The lamb is excellent and people say so. Then the night ends abruptly: the lights come on, people hunt for their coats. A week later, guests remember the wedding as \"nice\"."
+       }
+      ]
+     },
+     {
+      "text": "The ending: musicians to walk the couple out, and a gift at the door.",
+      "tag": "resisted",
+      "set": {
+       "budget2": "ending"
+      },
+      "stats": {
+       "family": 2
+      },
+      "note": "Mum cried. Guests are still talking about it.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "01:00 · the send-off"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "At one in the morning, drums and trumpets lead the couple out through a tunnel of guests. Everyone leaves with a little box of sweets. A week later, people describe it as \"the best wedding in years\"."
+       }
+      ],
+      "trust": {
+       "salma": 1,
+       "hamza": 1
+      }
+     },
+     {
+      "text": "A bit of everything: food, decoration, the end. Nobody feels forgotten.",
+      "tag": "mixed",
+      "set": {
+       "budget2": "split"
+      },
+      "stats": {
+       "family": 1
+      },
+      "note": "Small improvements everywhere. None anyone noticed.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Fair, sensible, and nobody notices any of it. A few extra flowers, a few extra sweets, a slightly better playlist at the end."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "peakend",
+    "title": "People remember the peak and the end",
+    "body": "We don't remember experiences as an average of every moment. Memory keeps a few snapshots: the most intense moment and the final one. How long something lasted barely counts. A good ending can make a whole experience feel better in hindsight.",
+    "research": "Kahneman and colleagues (1993) had people hold a hand in painfully cold water for 60 seconds, and in another trial for 60 seconds plus 30 more seconds at a slightly less cold temperature. Most chose to repeat the longer trial, because it ended less badly. Redelmeier and Kahneman (1996) found the same in real medical procedures: patients' memories depended on the worst moment and the last few minutes.",
+    "better": "When you plan anything for others (a meeting, a trip, a dinner), invest in one high point and a strong ending. In a hard conversation, end on something warm."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "So. You and me, in charge of money. Mum's idea of a joke?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Probably. Let's not fight.\"",
+       "answer": "Who's fighting?",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Or her idea of a peace treaty. Let's prove her right.\"",
+       "answer": "Ha. Okay. Peace treaty.",
+       "face": "happy",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"I'll decide, you can relax.\"",
+       "answer": "Of course you will.",
+       "face": "angry",
+       "stats": {
+        "hamza": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, 22:15\nby the kitchen door",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "We've got 6,000 dirhams left in the budget. Upgrade the main course, or something for the end of the night?"
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.78,
+       0.71
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Since your talk, you and Hamza have been handling the wedding money together."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.72,
+       0.65
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It works surprisingly well. The meal lasts three hours."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The end of the night lasts twenty minutes."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You and Hamza have been put in charge of the leftover budget together, which is awkward."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.53,
+       0.46
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The meal lasts three hours. The end of the night lasts twenty minutes."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "01:00\nthe lights come on",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The lamb is excellent and people say so."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then the night ends abruptly: the lights come on, people hunt for their coats."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A week later, guests remember the wedding as \"nice\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "01:00\nthe send-off",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At one in the morning, drums and trumpets lead the couple out through a tunnel of guests.",
+         "fx": [
+          [
+           "drums",
+           23
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone leaves with a little box of sweets.",
+         "fx": [
+          [
+           "box",
+           23
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A week later, people describe it as \"the best wedding in years\"."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fair, sensible, and nobody notices any of it."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A few extra flowers, a few extra sweets, a slightly better playlist at the end."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Mum",
+   "text": [
+    {
+     "if": {
+      "panic": "caught"
+     },
+     "text": "Mum still says the day before was \"the worst day of my life\". You were right there in it with her."
+    },
+    {
+     "if": {
+      "panic": "anchor"
+     },
+     "text": "Mum tells everyone her son is \"like a cup of mint tea\": he calms everyone down."
+    },
+    {
+     "if": {},
+     "text": "Mum forgave the \"calm down\". Mostly."
+    }
+   ]
+  },
+  {
+   "title": "Farid",
+   "text": [
+    {
+     "if": {
+      "caterer": "complained"
+     },
+     "text": "Farid apologised for something that wasn't his fault, and dinner was late. Your cousins still call you \"the inspector\"."
+    },
+    {
+     "if": {
+      "caterer": "asked"
+     },
+     "text": "Farid sent a box of pastries to the family flat with a note: \"For the brother who carried trays.\""
+    },
+    {
+     "if": {},
+     "text": "You never posted the review. You still don't know what happened in that kitchen."
+    }
+   ]
+  },
+  {
+   "title": "Salma's speech",
+   "text": [
+    {
+     "if": {
+      "speech": "spotlight"
+     },
+     "text": "Salma watches the video of her speech every few weeks. She's proud of it, shaky first line included."
+    },
+    {
+     "if": {
+      "speech": "replaced"
+     },
+     "text": "Salma wishes she'd done it herself. Next time, she says, she will."
+    },
+    {
+     "if": {},
+     "text": "Salma got through it. She doesn't want to watch the video."
+    }
+   ]
+  },
+  {
+   "title": "The last twenty minutes",
+   "text": [
+    {
+     "if": {
+      "budget2": "ending"
+     },
+     "text": "Drums, trumpets and boxes of sweets. Guests call it \"the best wedding in years\"."
+    },
+    {
+     "if": {},
+     "text": "A great lamb, then the lights came on. A nice wedding."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a presentation in French, in front of Christian's boss. Your heart is going to race. The question is what you tell yourself about it.",
+ "cards": [
+  {
+   "id": 1030,
+   "title": "Be the calmest person in the room",
+   "ev": "Moderate",
+   "idea": "Emotions spread through faces, voices and posture. You can catch someone's panic, or they can catch your calm.",
+   "more": [
+    [
+     "Why it happens",
+     "We automatically mimic others' expressions and rhythms, and our own feelings follow our bodies."
+    ],
+    [
+     "The evidence",
+     "Hatfield, Cacioppo and Rapson (1993) reviewed evidence for emotional contagion through mimicry. Kramer and colleagues (2014) found a very small effect of others' Facebook posts on users' own emotional posts. Effects vary in size, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "With a stressed person, slow your voice and movements, sit down, and give them one concrete task. Avoid \"calm down\"; model it instead."
+    ]
+   ],
+   "keep": "Slow down on purpose, and others will follow.",
+   "src": "Hatfield, Cacioppo and Rapson, 1993; Kramer et al., 2014",
+   "url": "https://doi.org/10.1073/pnas.1320040111"
+  },
+  {
+   "id": 1031,
+   "title": "Bad moment, not bad person",
+   "ev": "Strong",
+   "idea": "We blame others' character for their behaviour and overlook their situation. Ask what would make a decent person act this way.",
+   "more": [
+    [
+     "Why it happens",
+     "We see the person, not the pressures around them. For ourselves, we see the pressures clearly. This is the fundamental attribution error."
+    ],
+    [
+     "The evidence",
+     "Jones and Harris (1967) found people attributed essay opinions to writers even when they knew the side was assigned. Ross (1977) named the effect, and it has been found in many settings since, though it's somewhat weaker in some cultures."
+    ],
+    [
+     "How to use it",
+     "When someone is rude or difficult (a colleague, a manager, a stranger), list two situational explanations before judging. Then, if you can, ask."
+    ]
+   ],
+   "keep": "What situation would make a decent person act like this?",
+   "src": "Jones and Harris, 1967; Ross, 1977",
+   "url": "https://doi.org/10.1016/0022-1031(67)90034-0"
+  },
+  {
+   "id": 1032,
+   "title": "Nobody's watching as closely as you think",
+   "ev": "Strong",
+   "idea": "We overestimate how much others notice our nervousness and mistakes. Knowing this makes people calmer and better speakers.",
+   "more": [
+    [
+     "Why it happens",
+     "We're the centre of our own experience, so we assume we're the centre of others' too. Our inner nerves feel obvious, but most of them don't show."
+    ],
+    [
+     "The evidence",
+     "Gilovich, Medvec and Savitsky (2000) found people wearing an embarrassing T-shirt guessed about 50% of others noticed; about 25% did. Savitsky and Gilovich (2003) found that telling speakers their nerves were less visible improved their speeches."
+    ],
+    [
+     "How to use it",
+     "Before speaking, remind yourself: \"They notice much less than I feel, and most of them want me to do well.\" Focus on one friendly face. Don't avoid the moment: avoidance feeds the fear."
+    ]
+   ],
+   "keep": "They notice far less than you feel.",
+   "src": "Gilovich, Medvec and Savitsky, 2000; Savitsky and Gilovich, 2003",
+   "url": "https://doi.org/10.1037/0022-3514.78.2.211"
+  },
+  {
+   "id": 1033,
+   "title": "Invest in the peak and the end",
+   "ev": "Strong",
+   "idea": "Memory keeps the most intense moment and the ending, not the average. A strong ending improves how a whole experience is remembered.",
+   "more": [
+    [
+     "Why it happens",
+     "The brain stores experiences as a few representative moments. Duration is largely ignored (duration neglect)."
+    ],
+    [
+     "The evidence",
+     "Kahneman and colleagues (1993) found people preferred to repeat a longer cold-water trial that ended less painfully. Redelmeier and Kahneman (1996) found the same pattern in patients' memories of medical procedures."
+    ],
+    [
+     "How to use it",
+     "In meetings, trips, presentations or difficult talks, plan a high point and finish well. End a hard conversation with something warm and specific."
+    ]
+   ],
+   "keep": "Make the ending count.",
+   "src": "Kahneman et al., 1993; Redelmeier and Kahneman, 1996",
+   "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00589.x"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Someone near you is panicking. What helps most?",
+   "options": [
+    "Tell them to calm down",
+    "Slow your own voice and movements, and give them one task",
+    "Match their energy to show you care"
+   ],
+   "answer": 1,
+   "why": "Emotions are contagious. Your calm can spread as easily as their panic."
+  },
+  {
+   "q": "A waiter snaps at you. What's the fundamental attribution error here?",
+   "options": [
+    "Assuming he's a rude person, ignoring his situation",
+    "Thinking you did something wrong",
+    "Tipping him less"
+   ],
+   "answer": 0,
+   "why": "We overrate character and underrate situations when judging others."
+  },
+  {
+   "q": "In the T-shirt study, how many people actually noticed the embarrassing shirt?",
+   "options": [
+    "About half, as wearers guessed",
+    "About a quarter",
+    "Almost everyone"
+   ],
+   "answer": 1,
+   "why": "The spotlight effect: others notice far less than we think."
+  },
+  {
+   "q": "What helped nervous speakers most in Savitsky and Gilovich's study?",
+   "options": [
+    "Being told to relax",
+    "Being told their nerves were less visible than they thought",
+    "Skipping the speech"
+   ],
+   "answer": 1,
+   "why": "Knowing about the illusion of transparency calmed them and improved their speeches."
+  },
+  {
+   "q": "With a fixed budget for an event, where does it have the most effect on memories?",
+   "options": [
+    "Spread evenly across the event",
+    "On the longest part",
+    "On a high point and the ending"
+   ],
+   "answer": 2,
+   "why": "The peak-end rule: memory keeps the best moment and the last one."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "card": "After the wedding",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.79,
+     0.57
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum still says the day before was \"the worst day of my life\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You were right there in it with her."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum tells everyone her son is \"like a cup of mint tea\": he calms everyone down."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum forgave the \"calm down\". Mostly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "farid",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Farid apologised for something that wasn't his fault, and dinner was late."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your cousins still call you \"the inspector\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.75,
+     0.53
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "farid",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Farid sent a box of pastries to the family flat with a note: \"For the brother who carried trays.\"",
+      "fx": [
+       [
+        "box",
+        13
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You never posted the review."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You still don't know what happened in that kitchen."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma watches the video of her speech every few weeks."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "She's proud of it, shaky first line included."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.38,
+     0.6
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma wishes she'd done it herself. Next time, she says, she will."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma got through it. She doesn't want to watch the video."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Drums, trumpets and boxes of sweets.",
+      "fx": [
+       [
+        "drums",
+        0
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "budget2": "ending"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Guests call it \"the best wedding in years\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "budget2": "ending"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A great lamb, then the lights came on. A nice wedding."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "budget2": "ending"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

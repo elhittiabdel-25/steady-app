@@ -1,0 +1,3964 @@
+{
+ "id": "s1e1",
+ "season": 1,
+ "number": 1,
+ "topic": "How you decide",
+ "title": "One week, five decisions",
+ "intro": "A normal week at Kolibo, the online shop where you work in marketing. Five decisions, none of them dramatic. Each one is a small test of how your mind decides. Your choices are remembered, here and in later episodes.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "team",
+   "name": "Your standing with the team",
+   "start": 5
+  },
+  {
+   "key": "budget",
+   "name": "Budget saved (€k)",
+   "start": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "estimate",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "ines",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 8:40 · the café downstairs",
+     "say": {
+      "who": "ines",
+      "text": "Quick one before the stand-up: how long for the new Black Friday email template, with tracking?"
+     },
+     "props": [
+      "coffee"
+     ]
+    },
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.35,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "You picture it",
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You picture the work: build the template, add the tracking, test it. In your head it goes smoothly. Two days, maybe. But the last template took longer than planned, and so did the one before."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell Inès?",
+    "options": [
+     {
+      "text": "\"Two days. I know this template by heart, so it should go quickly.\"",
+      "tag": "fell",
+      "set": {
+       "estimate": "optimistic"
+      },
+      "stats": {
+       "team": 1
+      },
+      "note": "Inès will plan around that.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "smug",
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "ines",
+        "text": "Perfect, I'll tell Christian it's live Wednesday!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Inès is delighted and tells Christian it'll be ready by Wednesday. It feels good to give a confident answer."
+       }
+      ]
+     },
+     {
+      "text": "\"Let me see how long the last three took. You'll have a date at the stand-up.\"",
+      "tag": "resisted",
+      "set": {
+       "estimate": "reference"
+      },
+      "stats": {
+       "trust": 1
+      },
+      "note": "Christian noticed the number. He notices everything.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "Ten minutes later",
+       "props": [
+        "calendar"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You check your history: the last three templates took 4, 5 and 4 days, each time because of tracking bugs. You say \"four days\" at the stand-up. Inès looks a little disappointed, but writes it down."
+       }
+      ]
+     },
+     {
+      "text": "\"A week. If it's done sooner, everyone will be pleasantly surprised.\"",
+      "tag": "mixed",
+      "set": {
+       "estimate": "padded"
+      },
+      "stats": {
+       "trust": -1
+      },
+      "note": "Christian will ask about that.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "x": 0.72,
+         "face": "surprised",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "ines",
+        "text": "A whole week? For one template?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A week feels safe. But it's a guess too, just in the other direction, and Inès has to push the campaign back."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "planning",
+    "title": "The planning fallacy",
+    "body": "When we estimate our own tasks, we imagine the steps going smoothly: the inside view. We rarely picture the interruptions, bugs and waiting that nearly always happen. So we underestimate, even when we've been wrong the same way many times before.",
+    "research": "In a study by Buehler, Griffin and Ross (1994), students estimated how long their thesis would take. On average they predicted about 34 days; it took about 56, and fewer than a third finished by the date they'd predicted. Even their \"worst case\" estimates were usually too optimistic.",
+    "bar": {
+     "a": "predicted (days)",
+     "av": 34,
+     "b": "actual (days)",
+     "bv": 56,
+     "max": 60
+    },
+    "better": "Use the outside view: look at how long similar tasks actually took you before (your reference class), start from that number, then adjust. Padding at random is still a guess."
+   },
+   "next": "vendor",
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "Christian wants your estimate in five minutes. How long did the last template take you, out of curiosity?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Two days, more or less.\"",
+       "answer": "Really? I thought it took you most of the week.",
+       "face": "surprised"
+      },
+      {
+       "text": "\"Honestly? Five days. Longer than I planned.\"",
+       "answer": "Same for me, every time. Good to know I'm not the only one.",
+       "face": "happy",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"Why, are you checking up on me?\"",
+       "answer": "Whoa, no. Just asking.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "Look around your desk",
+    "intro": "Inès wants a date. Something here knows better than your gut. You have time for three looks.",
+    "bg": "office",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.16,
+      "y": 0.62,
+      "name": "Old ticket",
+      "clue": "\"Template, autumn campaign. Estimated: 2 days. Done: 5 days.\"",
+      "good": true
+     },
+     {
+      "x": 0.38,
+      "y": 0.4,
+      "name": "Whiteboard",
+      "clue": "Somebody has drawn a very good cat.",
+      "good": false
+     },
+     {
+      "x": 0.58,
+      "y": 0.66,
+      "name": "Sticky note",
+      "clue": "\"Template, spring: planned 2, took 4. Tracking bug again!!\"",
+      "good": true
+     },
+     {
+      "x": 0.8,
+      "y": 0.52,
+      "name": "Calendar",
+      "clue": "Karim's birthday, underlined twice.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.76,
+      "name": "Coffee mug",
+      "clue": "World's Okayest Colleague.",
+      "good": false
+     }
+    ],
+    "win": "Two old templates, both planned at two days. They took four and five.",
+    "lose": "You didn't find both old tickets. The last two templates took four and five days.",
+    "stat": "trust"
+   },
+   "film": {
+    "bg": "cafe",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "chars": [],
+      "card": "Monday, 8:40",
+      "pan": [
+       0.12,
+       0.42
+      ],
+      "zoom": [
+       1.25,
+       1.08
+      ],
+      "score": "score_light",
+      "secs": 3.6,
+      "tr": "fade",
+      "grade": "morning",
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Quick one, before the stand-up."
+       }
+      ],
+      "who": "ines",
+      "pan": [
+       0.42,
+       0.5
+      ],
+      "grade": "morning"
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The new Black Friday template. With tracking. How long?"
+       }
+      ],
+      "who": "ines",
+      "tr": "cut",
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.7,
+      "score": "",
+      "grade": "morning"
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       },
+       {
+        "who": "ines",
+        "face": "thinking"
+       },
+       {
+        "who": "marc",
+        "face": "smug"
+       },
+       {
+        "who": "karim",
+        "face": "happy"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two days. Build it, add the tracking, test it. In my head, it goes smoothly."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "tr": "fade",
+      "grade": "morning"
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "chars": [],
+      "grade": "night",
+      "card": "The last template",
+      "pan": [
+       0.7,
+       0.55
+      ],
+      "secs": 2.6,
+      "tr": "whip",
+      "sfx": "whoosh"
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"Two days,\" you'd said then, too."
+       }
+      ],
+      "grade": "night",
+      "pan": [
+       0.55,
+       0.5
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It was finished on the fifth."
+       }
+      ],
+      "grade": "night",
+      "zoom": [
+       1,
+       1.12
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She needs a date."
+       }
+      ],
+      "over": "you",
+      "score": "score_think",
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "zoom": [
+       1,
+       1.14
+      ],
+      "grade": "morning"
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "face": "smug",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Perfect! I'll tell Christian it's live on Wednesday."
+        }
+       ],
+       "who": "ines",
+       "score": "score_light",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels good, giving a confident answer."
+        }
+       ],
+       "zoom": [
+        1,
+        1.08
+       ],
+       "grade": "morning"
+      },
+      {
+       "shot": "insert",
+       "bg": "cafe",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Inès → Christian",
+        "lines": [
+         "Black Friday template:",
+         "LIVE WEDNESDAY ✅"
+        ]
+       },
+       "secs": 3,
+       "score": "",
+       "sfx": "sting",
+       "grade": "morning",
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 2.4,
+       "zoom": [
+        1,
+        1.1
+       ],
+       "grade": "morning"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. I'll wait for you, then."
+        }
+       ],
+       "who": "ines",
+       "score": "score_think",
+       "grade": "morning"
+      },
+      {
+       "shot": "insert",
+       "bg": "office",
+       "chars": [],
+       "insert": {
+        "kind": "note",
+        "lines": [
+         "Spring template · 4 days",
+         "Summer template · 5 days",
+         "Autumn template · 4 days",
+         "tracking bug, tracking bug, tracking bug"
+        ],
+        "title": "Ten minutes later"
+       },
+       "secs": 4.4,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "grade": "morning",
+       "fx": [
+        [
+         "paper1",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral",
+         "x": 0.2,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.52,
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "face": "thinking",
+         "x": 0.83,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Four days."
+        }
+       ],
+       "who": "you",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "secs": 2,
+       "score": "",
+       "grade": "morning"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Inès looks a little disappointed. She writes it down.",
+         "fx": [
+          [
+           "pen",
+           38
+          ]
+         ]
+        }
+       ],
+       "grade": "morning"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A whole week? For one template?"
+        }
+       ],
+       "who": "ines",
+       "score": "",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels safe. It's still a guess, just in the other direction."
+        }
+       ],
+       "who": "you",
+       "thought": true,
+       "grade": "morning"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then I'll have to push the campaign back."
+        }
+       ],
+       "who": "ines",
+       "score": "score_think",
+       "grade": "morning"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vendor",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "marc",
+       "x": 0.28,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday, 14:00 · call with DataNova",
+     "say": {
+      "who": "marc",
+      "text": "For the full data licence, our price is €40,000 a year."
+     },
+     "props": [
+      "papers"
+     ]
+    },
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "surprised",
+       "look": 0
+      }
+     ],
+     "caption": "In your notes",
+     "props": [
+      "money"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Before the call you'd looked around: similar licences cost €15,000 to €20,000. But now €40,000 is in the air, and suddenly €30,000 sounds almost reasonable."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"Forty is high for us. If you can come down to €30,000, we have a deal.\"",
+      "tag": "fell",
+      "set": {
+       "vendor": "anchored"
+      },
+      "stats": {
+       "budget": 8
+      },
+      "note": "Marc heard €30,000.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.28,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "marc",
+        "text": "Let me see... €32,000, and we have a deal."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You close at €32,000. It feels like a win: €8,000 off! But it's still double what similar licences cost."
+       }
+      ]
+     },
+     {
+      "text": "\"Comparable licences are at €15,000 to €20,000. We planned €17,000.\"",
+      "tag": "resisted",
+      "set": {
+       "vendor": "own"
+      },
+      "stats": {
+       "budget": 22,
+       "trust": 1
+      },
+      "note": "Christian will see this number.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.28,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "marc",
+        "text": "Hmm. We could do €18,000 with a two-year term."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You put your own number on the table, backed by research. After some back and forth, you agree on €18,000."
+       }
+      ]
+     },
+     {
+      "text": "\"Before we talk numbers, can you break that price down for me?\"",
+      "tag": "mixed",
+      "set": {
+       "vendor": "breakdown"
+      },
+      "stats": {
+       "budget": 16
+      },
+      "note": "Marc has to justify his number.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.28,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "marc",
+        "text": "Well... the premium modules are optional, actually."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The breakdown shows €14,000 of optional modules. Without them, you settle at €24,000. Better, but you never said your own number."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "anchoring",
+    "title": "Anchoring",
+    "body": "The first number in a discussion pulls every later judgment towards it, even when we know it's arbitrary. We adjust away from the anchor, but not far enough.",
+    "research": "In a classic experiment (Tversky and Kahneman, 1974), people saw a wheel of fortune stop at 10 or 65, then estimated the share of African countries in the UN. The median answer was 25% after seeing 10, and 45% after seeing 65. In another study, experienced estate agents' valuations of the same house shifted with the listing price they were shown, though most said the price hadn't influenced them.",
+    "bar": {
+     "a": "estimate after seeing 10",
+     "av": 25,
+     "b": "estimate after seeing 65",
+     "bv": 45,
+     "max": 50
+    },
+    "better": "Do your research before the meeting and say your number first, with your reasons. If they anchor first, name it calmly (\"That's well above the market\") and go back to your own range."
+   },
+   "next": "abtest",
+   "talk": [
+    {
+     "who": "marc",
+     "line": [
+      {
+       "if": {},
+       "text": "Our clients usually go for the premium licence. Between us, what budget did you have in mind?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'd rather hear your price first.\"",
+       "answer": "Of course. Well, it starts at forty thousand.",
+       "face": "smug"
+      },
+      {
+       "text": "\"We've seen similar licences at fifteen to twenty thousand.\"",
+       "answer": "Ah. You've done your homework. Let's talk, then.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"We have a lot of budget this year.\"",
+       "answer": "Wonderful news!",
+       "face": "happy",
+       "stats": {
+        "trust": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "chars": [],
+      "card": "Tuesday, 14:00",
+      "pan": [
+       0.75,
+       0.5
+      ],
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "secs": 3.2,
+      "score": "score_tense",
+      "tr": "fade",
+      "grade": "cold",
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.75,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Thank you for making the time."
+       }
+      ],
+      "who": "marc",
+      "grade": "cold"
+     },
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So. For the full data licence..."
+       }
+      ],
+      "who": "marc",
+      "over": "you",
+      "grade": "cold"
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€40,000"
+       ],
+       "sub": "a year"
+      },
+      "secs": 2.8,
+      "sfx": "hit",
+      "score": "",
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.8,
+      "zoom": [
+       1.1,
+       1
+      ],
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I looked around this morning. €15,000. €20,000 at the very most."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "score": "score_tense",
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "secs": 1.5,
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So why does thirty suddenly sound almost reasonable?"
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "grade": "cold"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's stopped talking. He's very good at that."
+       }
+      ],
+      "zoom": [
+       1,
+       1.08
+      ],
+      "score": "",
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "zoom": [
+       1,
+       1.14
+      ],
+      "grade": "cold"
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Let me see..."
+        }
+       ],
+       "who": "marc",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "€32,000. And we have a deal."
+        }
+       ],
+       "who": "marc",
+       "score": "score_light",
+       "grade": "cold"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "happy",
+         "x": 0.3,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.72,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Eight thousand off! It feels like a win."
+        }
+       ],
+       "pan": [
+        0.5,
+        0.4
+       ],
+       "grade": "cold"
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The same licence costs others half as much."
+        }
+       ],
+       "grade": "night",
+       "pan": [
+        0.4,
+        0.55
+       ],
+       "tr": "dissolve",
+       "score": "",
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "worried"
+        }
+       ],
+       "secs": 2,
+       "score": "",
+       "grade": "cold"
+      },
+      {
+       "shot": "ots",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hmm. We could do €18,000. With a two-year term."
+        }
+       ],
+       "who": "marc",
+       "over": "you",
+       "score": "score_think",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your number was on the table first, this time."
+        }
+       ],
+       "zoom": [
+        1,
+        1.08
+       ],
+       "grade": "cold"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Well... the premium modules are optional, actually."
+        }
+       ],
+       "who": "marc",
+       "score": "score_think",
+       "grade": "cold"
+      },
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "chars": [],
+       "insert": {
+        "kind": "note",
+        "lines": [
+         "Licence · €26,000",
+         "Premium modules · €14,000",
+         "  \"optional, actually\""
+        ],
+        "title": "The breakdown"
+       },
+       "secs": 4,
+       "grade": "cold",
+       "fx": [
+        [
+         "paper1",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.75,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You settle at €24,000. Better. But you never said your own number."
+        }
+       ],
+       "grade": "cold"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "abtest",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "karim",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday, 10:15",
+     "say": {
+      "who": "karim",
+      "text": "First results of the A/B test! Your subject line is ahead: 21.4% vs 20.9%."
+     },
+     "props": [
+      "chart_up"
+     ]
+    },
+    {
+     "bg": "screen",
+     "chars": [],
+     "caption": "The dashboard",
+     "props": [
+      "chart_split"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "estimate": "optimistic"
+     },
+     "text": "It's your subject line against Inès's. Only 3,000 emails have been sent so far; 40,000 are planned. You'd really like yours to win."
+    },
+    {
+     "if": {},
+     "text": "It's your subject line against Inès's. Only 3,000 emails have been sent so far; 40,000 are planned. You'd really like yours to win, and with the template late, a win would help."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Tell the team channel your line is ahead. They'll be glad of some good news.",
+      "tag": "fell",
+      "set": {
+       "abtest": "announced"
+      },
+      "stats": {
+       "team": -2
+      },
+      "note": "Inès will remember that.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Thursday",
+       "say": {
+        "who": "ines",
+        "text": "Final results: mine won, 21.8% vs 20.6%. Just saying."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By Thursday all 40,000 emails are out, and the result flips: Inès's line wins clearly. Your message is still pinned in the channel."
+       }
+      ]
+     },
+     {
+      "text": "Ask Karim what result would prove you wrong, and wait for the full sample.",
+      "tag": "resisted",
+      "set": {
+       "abtest": "checked"
+      },
+      "stats": {
+       "team": 1,
+       "trust": 1
+      },
+      "note": "Karim appreciates that.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Thursday",
+       "say": {
+        "who": "karim",
+        "text": "Good call waiting. Inès's line won in the end."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By Thursday, with the full sample, Inès's line wins clearly. You congratulate her, and you've learned something about your audience."
+       }
+      ]
+     },
+     {
+      "text": "Look closer at the segments, to see where your line is winning and why.",
+      "tag": "fell",
+      "set": {
+       "abtest": "cherry"
+      },
+      "stats": {
+       "team": -1
+      },
+      "note": "Karim noticed what you filtered.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karim",
+        "text": "Mobile users over 45 in Belgium... that's 200 people."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You find a segment where yours leads by 3 points. It's 200 people. By Thursday, Inès's line wins overall, and Karim saw how you sliced the data."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "confirmation",
+    "title": "Confirmation bias",
+    "body": "Once we believe something, especially something we want to be true, we look for evidence that supports it and pay less attention to evidence against it. Early, small samples are especially easy to over-read.",
+    "research": "In Peter Wason's 2-4-6 task (1960), people had to discover a rule behind the numbers 2, 4, 6. Most only tested examples that fitted their own guess, like 8, 10, 12, so they never found out they were wrong; the real rule was simply \"any increasing numbers\". In A/B testing, checking results early and stopping when you like them is known to produce many false winners.",
+    "better": "Before looking at results, decide what would prove you wrong and how big the sample must be. Then actively look for that evidence."
+   },
+   "next": "dashboard",
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "Your subject line is ahead after 3,000 sends. Want me to call it and tell Christian?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes! Tell him now.\"",
+       "answer": "Okay... though it's still early.",
+       "face": "thinking"
+      },
+      {
+       "text": "\"What's the margin? Is 3,000 enough to be sure?\"",
+       "answer": "Good question. Honestly, not really. The gap is tiny.",
+       "face": "happy",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"Let's not tell Inès yet.\"",
+       "answer": "Hm. That's a bit sneaky, no?",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "title": "Evidence or not?",
+    "intro": "Karim reads out reasons to call it now. Which ones are evidence that your line is better?",
+    "left": "Just feels good",
+    "right": "Real evidence",
+    "items": [
+     {
+      "text": "It's ahead after 3,000 emails out of 40,000",
+      "side": 0
+     },
+     {
+      "text": "It wins in the group that got a random half of the full list",
+      "side": 1
+     },
+     {
+      "text": "Christian likes yours more",
+      "side": 0
+     },
+     {
+      "text": "It won in Lyon, among people over 60, on mobile",
+      "side": 0
+     },
+     {
+      "text": "The lead is still there once everything has been sent",
+      "side": 1
+     },
+     {
+      "text": "You worked on it all weekend",
+      "side": 0
+     }
+    ],
+    "win": "Early leads and tiny segments aren't evidence. The full random test is.",
+    "lose": "Early leads, small segments and effort all feel like evidence. Only the full test is.",
+    "seconds": 24,
+    "stat": "trust"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "chars": [],
+      "card": "Wednesday, 10:15",
+      "pan": [
+       0.2,
+       0.5
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "secs": 2.8,
+      "score": "score_light",
+      "tr": "fade",
+      "grade": "morning",
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "First results! Your subject line is ahead!"
+       }
+      ],
+      "who": "karim",
+      "tr": "whip",
+      "sfx": "whoosh",
+      "grade": "morning"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Open rate so far",
+       "lines": [
+        "Yours|21.4",
+        "Inès's|20.9"
+       ]
+      },
+      "secs": 3.4,
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I knew it."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "zoom": [
+       1,
+       1.08
+      ],
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "3,000 sent. 37,000 to go."
+       }
+      ],
+      "who": "karim",
+      "grade": "morning"
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "thinking",
+        "x": 0.5,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {
+         "estimate": "optimistic"
+        },
+        "text": "On the other side of the room, Inès is still waiting for your template."
+       },
+       {
+        "if": {},
+        "text": "On the other side of the room, Inès hasn't seen it yet."
+       }
+      ],
+      "pan": [
+       0.75,
+       0.85
+      ],
+      "score": "score_think",
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {
+         "estimate": "optimistic"
+        },
+        "text": "With the template late, I could really use a win."
+       },
+       {
+        "if": {},
+        "text": "I'd really like this one to be mine."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "zoom": [
+       1.02,
+       1.14
+      ],
+      "grade": "morning"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's waiting for a word from you."
+       }
+      ],
+      "over": "you",
+      "score": "",
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "zoom": [
+       1,
+       1.14
+      ],
+      "grade": "morning"
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "insert",
+       "bg": "office",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "#marketing-team",
+        "lines": [
+         "MY SUBJECT LINE WINS 🎉🎉",
+         "21.4 vs 20.9!!"
+        ]
+       },
+       "secs": 2.8,
+       "score": "score_light",
+       "grade": "morning",
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "chars": [],
+       "card": "Thursday",
+       "grade": "cold",
+       "pan": [
+        0.6,
+        0.5
+       ],
+       "secs": 2.4,
+       "tr": "fade",
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Final results. Mine won. 21.8 to 20.6."
+        }
+       ],
+       "who": "ines",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Just saying."
+        }
+       ],
+       "who": "ines",
+       "grade": "cold",
+       "tr": "hold"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your message is still pinned at the top of the channel."
+        }
+       ],
+       "grade": "cold",
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "What would prove you wrong? Hm. If hers wins once everything's sent."
+        }
+       ],
+       "who": "karim",
+       "score": "score_think",
+       "grade": "morning"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "chars": [],
+       "card": "Thursday",
+       "pan": [
+        0.4,
+        0.5
+       ],
+       "secs": 2.4,
+       "tr": "fade",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Good call, waiting. Inès's line won in the end."
+        }
+       ],
+       "who": "karim",
+       "grade": "morning"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Well done. Really."
+        }
+       ],
+       "who": "you",
+       "score": "score_light",
+       "grade": "morning"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thanks. Want to know why, though?"
+        }
+       ],
+       "who": "ines",
+       "grade": "morning"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Only mobile..."
+        }
+       ],
+       "who": "you",
+       "thought": true,
+       "grade": "night",
+       "zoom": [
+        1,
+        1.06
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...only over 45..."
+        }
+       ],
+       "who": "you",
+       "thought": true,
+       "grade": "night",
+       "tr": "hold"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...only Belgium. Three points ahead!"
+        }
+       ],
+       "who": "you",
+       "thought": true,
+       "grade": "night",
+       "zoom": [
+        1.16,
+        1.24
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's 200 people."
+        }
+       ],
+       "who": "karim",
+       "score": "",
+       "sfx": "sting",
+       "grade": "morning"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Thursday, Inès's line wins. Karim says nothing about Belgium. He doesn't need to."
+        }
+       ],
+       "grade": "morning"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dashboard",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 16:00 · one-to-one with Christian",
+     "say": {
+      "who": "christian",
+      "text": "The new marketing tool has a loyalty dashboard. Yours isn't finished. So?"
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Three months of work",
+     "props": [
+      "chart_flat"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "estimate": "optimistic"
+     },
+     "text": "You've spent three months on the loyalty dashboard. It's half done. The new tool's version does more, and Karim says it would take two weeks to set up. Your template is also late, so your week is already full."
+    },
+    {
+     "if": {},
+     "text": "You've spent three months on the loyalty dashboard. It's half done. The new tool's version does more, and Karim says it would take two weeks to set up."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell Christian?",
+    "options": [
+     {
+      "text": "\"We're halfway after three months. Finishing is the responsible thing.\"",
+      "tag": "fell",
+      "set": {
+       "dashboard": "continued"
+      },
+      "stats": {
+       "trust": -1
+      },
+      "note": "Christian wrote it down. He writes everything down.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Three more months. I want a weekly status. Every Monday."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian agrees, but now you send him a status every Monday, and he questions every line of it. Finishing will take three more months, for a dashboard that does less than the new tool's."
+       }
+      ]
+     },
+     {
+      "text": "\"Forget what we've spent. From today, which one gives us the better result?\"",
+      "tag": "resisted",
+      "set": {
+       "dashboard": "switched"
+      },
+      "stats": {
+       "trust": 2
+      },
+      "note": "Christian didn't smile. But he nodded.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Fine. Switch. Live in two weeks, not three."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You both agree the new tool wins from today. Your three months aren't wasted: what you learned about the data shapes the setup."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "\"Let's try the new tool for a week before anyone decides anything.\"",
+      "tag": "mixed",
+      "set": {
+       "dashboard": "tested"
+      },
+      "stats": {
+       "trust": 1
+      },
+      "note": "A week to decide.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "One week. A comparison table on my desk Friday, 9am."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A sensible step, but notice why it felt hard to just decide: three months of effort pulling on you."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "sunk",
+    "title": "The sunk cost effect",
+    "body": "Time, money and effort already spent can't be recovered, whatever we decide now. Yet we keep investing in something because of what we've already put in, to avoid \"wasting\" it.",
+    "research": "Arkes and Blumer (1985) found that about half of people chose a ski trip they'd enjoy less because it had cost more. In a field experiment at a theatre, people who had paid full price for a season ticket went to more plays in the first half of the season than those who had been given a discount, purely because they'd paid more.",
+    "better": "Ask: \"If I were starting from zero today, which option would I pick?\" Only future costs and benefits count. Past effort is a lesson, not a reason."
+   },
+   "next": "churn",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "Three months on that dashboard. I need to know today: keep going or not?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"We've invested too much to stop now.\"",
+       "answer": "That's not an answer. Is it the best option from here?",
+       "face": "angry"
+      },
+      {
+       "text": "\"Let me compare the next two weeks of each option, ignoring what we've already spent.\"",
+       "answer": "Fine. Fast.",
+       "face": "neutral",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"What do you prefer?\"",
+       "answer": "I prefer people who decide.",
+       "face": "angry",
+       "stats": {
+        "trust": -0.5
+       },
+       "trust": {
+        "christian": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "chars": [],
+      "card": "Thursday, 16:00",
+      "pan": [
+       0.3,
+       0.55
+      ],
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "secs": 3.4,
+      "tr": "fade",
+      "score": "score_tense",
+      "grade": "cold",
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.9,
+      "grade": "cold"
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The new marketing tool comes with a loyalty dashboard."
+       }
+      ],
+      "who": "christian",
+      "grade": "cold"
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yours isn't finished."
+       }
+      ],
+      "who": "christian",
+      "tr": "hold",
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So?"
+       }
+      ],
+      "who": "christian",
+      "score": "",
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.5,
+      "grade": "cold"
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Three months."
+       }
+      ],
+      "grade": "night",
+      "secs": 2,
+      "tr": "whip",
+      "sfx": "whoosh",
+      "pan": [
+       0.3,
+       0.36
+      ],
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "All those evenings."
+       }
+      ],
+      "grade": "night",
+      "secs": 2.2
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "chars": [],
+      "grade": "night",
+      "insert": {
+       "kind": "bars",
+       "title": "Your dashboard",
+       "lines": [
+        "Done|50"
+       ],
+       "max": 100
+      },
+      "secs": 2.8
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {
+         "estimate": "optimistic"
+        },
+        "text": "Theirs does more. It could be running in two weeks. And my week is already full."
+       },
+       {
+        "if": {},
+        "text": "Theirs does more. It could be running in two weeks."
+       }
+      ],
+      "who": "you",
+      "thought": true,
+      "zoom": [
+       1,
+       1.1
+      ],
+      "tr": "fade",
+      "grade": "cold"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He looks at his watch."
+       }
+      ],
+      "over": "you",
+      "score": "heartbeat",
+      "grade": "cold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "zoom": [
+       1,
+       1.16
+      ],
+      "grade": "cold"
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "secs": 1.8,
+       "score": "",
+       "grade": "cold"
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three more months, then. And a status. Every Monday."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "card": "Monday",
+       "secs": 1.1,
+       "sfx": "tick",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "card": "Monday",
+       "secs": 1.1,
+       "sfx": "tick",
+       "zoom": [
+        1.15,
+        1.2
+       ],
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "card": "Monday",
+       "secs": 1.4,
+       "sfx": "tick",
+       "zoom": [
+        1.35,
+        1.42
+       ],
+       "grade": "cold"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months, for a dashboard that does less than theirs."
+        }
+       ],
+       "grade": "night",
+       "score": "",
+       "sfx": "sting",
+       "tr": "dissolve"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "secs": 2.6,
+       "score": "",
+       "zoom": [
+        1,
+        1.08
+       ],
+       "grade": "cold"
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fine. Switch."
+        }
+       ],
+       "who": "christian",
+       "grade": "cold"
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Live in two weeks. Not three."
+        }
+       ],
+       "who": "christian",
+       "tr": "hold",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months. You walk out with everything they taught you.",
+         "fx": [
+          [
+           "steps_out",
+           18
+          ]
+         ]
+        }
+       ],
+       "score": "score_light",
+       "zoom": [
+        1,
+        1.08
+       ],
+       "grade": "cold"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One week."
+        }
+       ],
+       "who": "christian",
+       "score": "",
+       "grade": "cold"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A comparison table on my desk. Friday. Nine."
+        }
+       ],
+       "who": "christian",
+       "grade": "cold"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.75,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's sensible. And it was easier than deciding."
+        }
+       ],
+       "score": "score_think",
+       "grade": "cold"
+      }
+     ]
+    ],
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "churn",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.22,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "karim",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.8,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 9:30 · team meeting",
+     "say": {
+      "who": "christian",
+      "text": "600 loyal customers may leave after the price change. Two plans. I want a decision now."
+     },
+     "props": [
+      "whiteboard_plan"
+     ]
+    },
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "On the whiteboard",
+     "props": [
+      "whiteboard_plan"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Plan A: a personal call campaign. We will keep 200 of the 600 for sure. Plan B: a big discount offer. There's a one-in-three chance we keep all 600, and a two-in-three chance we keep none. Christian points at you first."
+    }
+   ],
+   "choice": {
+    "prompt": "Which plan do you back?",
+    "options": [
+     {
+      "text": "\"Plan A. 200 customers kept for sure. I don't gamble with clients.\"",
+      "tag": "mixed",
+      "set": {
+       "churn": "sure"
+      },
+      "stats": {},
+      "note": "Karim is about to rewrite the board.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "karim",
+        "text": "Or put another way: with Plan A, we lose 400 for sure."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Karim rewrites the plans as losses: \"A: 400 leave for sure. B: one-in-three chance nobody leaves.\" Half the room switches to B. Nothing about the plans changed, only the words."
+       }
+      ]
+     },
+     {
+      "text": "\"Plan B. It's the only plan that could keep all 600 of them.\"",
+      "tag": "mixed",
+      "set": {
+       "churn": "risky"
+      },
+      "stats": {},
+      "note": "Inès is about to rewrite the board.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "ines",
+        "text": "But Plan A means 200 people saved for sure..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Inès stresses \"200 saved for sure\" and half the room moves to A. Nothing about the plans changed, only the words."
+       }
+      ]
+     },
+     {
+      "text": "\"Can we write both plans as gains and as losses before we vote?\"",
+      "tag": "resisted",
+      "set": {
+       "churn": "both"
+      },
+      "stats": {
+       "trust": 1,
+       "team": 1
+      },
+      "note": "Christian will remember that.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.22,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.8,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Same result on average. So the question is risk. Fine."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Written both ways, the room sees the plans keep the same number of customers on average. The discussion becomes about the real question: how much risk Kolibo wants to take."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "framing",
+    "title": "The framing effect",
+    "body": "The same choice feels different depending on how it's described. Framed as gains (\"save 200\"), we prefer the sure thing. Framed as losses (\"lose 400\"), we're drawn to the gamble.",
+    "research": "In Tversky and Kahneman's \"Asian disease\" problem (1981), 72% chose the sure option when it was described as saving 200 of 600 people. When the very same options were described as 400 people dying, 78% chose the risky option. The effect has been repeated many times, including in large replication projects.",
+    "bar": {
+     "a": "chose the sure plan (\"save\")",
+     "av": 72,
+     "b": "chose the sure plan (\"die\")",
+     "bv": 22,
+     "max": 100
+    },
+    "better": "When a choice matters, restate it in both frames, gains and losses. If your preference flips, the frame was deciding for you."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "(whispering) Plan B sounds exciting, no? All 600 saved!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, let's go big.\"",
+       "answer": "Christian loves big.",
+       "face": "happy"
+      },
+      {
+       "text": "\"Wait. Let me reread both plans in terms of what we lose, not what we save.\"",
+       "answer": "Huh. Same numbers, different feeling.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"I'll just agree with whatever Christian wants.\"",
+       "answer": "Classic.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "chars": [],
+      "card": "Friday, 9:30",
+      "pan": [
+       0.2,
+       0.5
+      ],
+      "secs": 2.6,
+      "tr": "fade",
+      "score": "score_tense",
+      "grade": "morning"
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "karim",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "600 loyal customers may leave after the price change."
+       }
+      ],
+      "who": "christian",
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two plans. I want a decision now."
+       }
+      ],
+      "who": "christian",
+      "grade": "morning"
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "chars": [],
+      "insert": {
+       "kind": "board",
+       "lines": [
+        "PLAN A|Calls|We keep 200.\nFor sure.",
+        "PLAN B|Discount|1 in 3: we keep all 600.\n2 in 3: we keep none."
+       ]
+      },
+      "secs": 7,
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "thinking"
+       }
+      ],
+      "secs": 1,
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "worried"
+       }
+      ],
+      "secs": 1,
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "secs": 1,
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You first."
+       }
+      ],
+      "who": "christian",
+      "tr": "hold",
+      "score": "",
+      "sfx": "hit",
+      "grade": "morning"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "karim",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "thinking",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone's looking at you."
+       }
+      ],
+      "score": "heartbeat",
+      "pan": [
+       0.5,
+       0.45
+      ],
+      "grade": "morning"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "zoom": [
+       1,
+       1.18
+      ],
+      "grade": "morning"
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Or put it another way: with Plan A, we lose 400. For sure."
+        }
+       ],
+       "who": "karim",
+       "score": "",
+       "grade": "morning"
+      },
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "chars": [],
+       "insert": {
+        "kind": "board",
+        "lines": [
+         "PLAN A|Calls|We lose 400.\nFor sure.",
+         "PLAN B|Discount|1 in 3: we lose nobody.\n2 in 3: we lose all 600."
+        ]
+       },
+       "secs": 6,
+       "grade": "morning"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "face": "smug",
+         "x": 0.5,
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "face": "surprised",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Half the room changes sides. The numbers are the same. Only the words have moved."
+        }
+       ],
+       "score": "score_think",
+       "grade": "morning"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But with Plan A, 200 people are saved. For sure."
+        }
+       ],
+       "who": "ines",
+       "score": "",
+       "grade": "morning"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        },
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Half the room moves to Plan A."
+        }
+       ],
+       "score": "score_think",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The numbers are the same. Only the words have moved."
+        }
+       ],
+       "grade": "morning"
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "chars": [],
+       "insert": {
+        "kind": "board",
+        "lines": [
+         "PLAN A|Calls|Keep 200, lose 400.\nFor sure.",
+         "PLAN B|Discount|1 in 3: keep 600.\n2 in 3: lose 600."
+        ]
+       },
+       "secs": 6,
+       "score": "score_think",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "secs": 1.8,
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Same result, on average."
+        }
+       ],
+       "who": "christian",
+       "tr": "hold",
+       "grade": "morning"
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So the question is how much risk we want. Fine."
+        }
+       ],
+       "who": "christian",
+       "grade": "morning"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For once, the whole room is talking about the same thing."
+        }
+       ],
+       "score": "score_light",
+       "grade": "morning"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your template",
+   "text": [
+    {
+     "if": {
+      "estimate": "optimistic"
+     },
+     "text": "Wednesday came and went: the tracking bugs showed up, as they always do. You finished on Friday evening, two days late, and Inès had to move the campaign."
+    },
+    {
+     "if": {
+      "estimate": "reference"
+     },
+     "text": "The template went live on Thursday, exactly as you'd said. Inès planned around it, and nobody had to stay late."
+    },
+    {
+     "if": {},
+     "text": "The template was done on Wednesday, three days before your \"safe\" deadline. Christian asked, without a smile, why you'd needed a week. Now he checks your estimates."
+    }
+   ]
+  },
+  {
+   "title": "The DataNova deal",
+   "text": [
+    {
+     "if": {
+      "vendor": "anchored"
+     },
+     "text": "Finance approved €32,000. Later, in a forum, you see a competitor paying €16,000 for the same licence."
+    },
+    {
+     "if": {
+      "vendor": "own"
+     },
+     "text": "Finance approved €18,000. Christian forwarded the deal to the directors. With his name first."
+    },
+    {
+     "if": {},
+     "text": "Finance approved €24,000. A fair deal, though you'll wonder what would have happened if you'd said your number first."
+    }
+   ]
+  },
+  {
+   "title": "The team",
+   "text": [
+    {
+     "if": {
+      "abtest": "announced"
+     },
+     "text": "Inès is polite, but your \"My subject line wins!\" message gets quoted back to you, jokingly, twice."
+    },
+    {
+     "if": {
+      "abtest": "cherry"
+     },
+     "text": "Karim tells Inès you \"sliced the data until it agreed with you\". It's meant as a joke. Mostly."
+    },
+    {
+     "if": {},
+     "text": "Inès thanks you for waiting for the full results. Next time she asks you to review her test plan first."
+    }
+   ]
+  },
+  {
+   "title": "The dashboard",
+   "text": [
+    {
+     "if": {
+      "dashboard": "continued"
+     },
+     "text": "Your dashboard is still being built. The new tool's version is live in other teams."
+    },
+    {
+     "if": {
+      "dashboard": "tested"
+     },
+     "text": "A week later you have a comparison table. The decision is easier, though the week cost something too."
+    },
+    {
+     "if": {},
+     "text": "Two weeks later the new dashboard is live, built on your data model. You have three months of your life back."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next episode: Christian wants you to present the quarterly results to the directors. In French. On Monday.",
+ "cards": [
+  {
+   "id": 1001,
+   "title": "Your plans are too optimistic",
+   "ev": "Strong",
+   "idea": "When you estimate your own tasks, you imagine the smooth version. The fix isn't more confidence or random padding: it's looking at how long similar tasks actually took.",
+   "more": [
+    [
+     "Why it happens",
+     "Kahneman and Tversky called it the inside view: we build a story of the task from its steps, and stories leave out the interruptions, bugs and waiting that almost always happen. We also treat each project as unique, so past delays feel irrelevant."
+    ],
+    [
+     "The evidence",
+     "Buehler, Griffin and Ross (1994) found students' thesis estimates averaged about 34 days against about 56 actual; fewer than a third finished on time by their own estimate. The pattern holds for big public projects too: Bent Flyvbjerg's studies of large infrastructure projects found most run over budget and schedule."
+    ],
+    [
+     "How to use it",
+     "Before giving an estimate, find 3 similar past tasks and how long they really took. Start from that average and adjust for real differences. If you have no history, ask someone who has done it. Then give a range: \"4 to 5 days\"."
+    ]
+   ],
+   "keep": "Start from how long it took last time, not how long it should take.",
+   "src": "Buehler, Griffin and Ross, 1994; Kahneman and Lovallo, 1993",
+   "url": "https://doi.org/10.1037/0022-3514.67.3.366"
+  },
+  {
+   "id": 1002,
+   "title": "The first number wins",
+   "ev": "Strong",
+   "idea": "The first number on the table pulls everything after it, even when it's arbitrary, and even for experts. So put your own number down first, based on research.",
+   "more": [
+    [
+     "Why it happens",
+     "An anchor gives the mind a starting point. We then adjust away from it, but stop too early. The anchor also makes us search for reasons it might be right."
+    ],
+    [
+     "The evidence",
+     "In Tversky and Kahneman's 1974 experiment, a random wheel stopping at 10 or 65 shifted estimates of the share of African countries in the UN from about 25% to about 45%. Northcraft and Neale (1987) found estate agents' valuations moved with the listing price they saw, while most denied it played a role. Anchoring has replicated strongly in large replication projects."
+    ],
+    [
+     "How to use it",
+     "In any negotiation, research the range first and open with your number and your reason. If the other side anchors first, say so calmly and go back to your range. When estimating anything, ask: \"Would I give this number if I hadn't just heard theirs?\""
+    ]
+   ],
+   "keep": "Do your research, then say your number first.",
+   "src": "Tversky and Kahneman, 1974; Northcraft and Neale, 1987",
+   "url": "https://doi.org/10.1126/science.185.4157.1124"
+  },
+  {
+   "id": 1003,
+   "title": "You see what you hope to see",
+   "ev": "Strong",
+   "idea": "Once you want something to be true, you notice evidence for it and overlook evidence against it. Deciding in advance what would prove you wrong is the best protection.",
+   "more": [
+    [
+     "Why it happens",
+     "Being right feels good and being wrong feels like a threat, so the mind searches selectively. Small, early results are easy to over-read in the direction we hope."
+    ],
+    [
+     "The evidence",
+     "In Wason's 2-4-6 task (1960), most people only tested examples that fitted their guess and never discovered their rule was wrong. Later research found the same pattern in how people search for information, interpret ambiguous data and remember results."
+    ],
+    [
+     "How to use it",
+     "Before a test or a decision, write: \"I'll change my mind if I see X.\" Ask someone who disagrees to look at the data. In A/B tests, fix the sample size in advance and don't call a winner early."
+    ]
+   ],
+   "keep": "Decide what would prove you wrong before you look.",
+   "src": "Wason, 1960; Nickerson, 1998 (review)",
+   "url": "https://doi.org/10.1037/1089-2680.2.2.175"
+  },
+  {
+   "id": 1004,
+   "title": "What's spent is spent",
+   "ev": "Moderate",
+   "idea": "Money, time and effort already spent are gone whatever you decide now. Only what happens from here should guide the choice.",
+   "more": [
+    [
+     "Why it happens",
+     "Stopping feels like admitting the investment was wasted, and we hate losses. Continuing postpones that feeling, so we pour more in."
+    ],
+    [
+     "The evidence",
+     "Arkes and Blumer (1985) found people chose a less enjoyable trip because it cost more, and theatre-goers who had paid full price attended more plays early in the season than those given discounts. Effects in real organisations vary, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Ask: \"If I were starting from zero today, which option would I choose?\" Separate the lesson (what the past effort taught you) from the decision (what to do next)."
+    ]
+   ],
+   "keep": "Decide from today, not from what you've already spent.",
+   "src": "Arkes and Blumer, 1985",
+   "url": "https://doi.org/10.1016/0749-5978(85)90049-4"
+  },
+  {
+   "id": 1005,
+   "title": "Same facts, different choice",
+   "ev": "Strong",
+   "idea": "Describe a choice as gains and people play safe; describe the same choice as losses and they gamble. Restate important choices both ways.",
+   "more": [
+    [
+     "Why it happens",
+     "Losses feel stronger than equal gains. A \"sure gain\" is comforting; a \"sure loss\" feels unbearable, so we take risks to avoid it."
+    ],
+    [
+     "The evidence",
+     "In Tversky and Kahneman's 1981 study, 72% chose a sure option framed as saving 200 of 600 lives, but 78% rejected the identical option framed as 400 deaths. Framing effects like this are among the most reliably replicated findings in decision research."
+    ],
+    [
+     "How to use it",
+     "When you face or present an important choice, write it as gains and as losses. If your preference flips, the frame was deciding. When you present options to others, give both frames so they decide on substance."
+    ]
+   ],
+   "keep": "If the frame changes your choice, the frame was choosing.",
+   "src": "Tversky and Kahneman, 1981",
+   "url": "https://doi.org/10.1126/science.7455683"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You're asked how long a task will take. What is the best starting point?",
+   "options": [
+    "How long it should take if all goes well",
+    "How long similar tasks actually took you before",
+    "Your estimate, doubled to be safe"
+   ],
+   "answer": 1,
+   "why": "The outside view: start from your history with similar tasks, then adjust."
+  },
+  {
+   "q": "A supplier opens at €40,000. You know the market is €15,000 to €20,000. What protects you best?",
+   "options": [
+    "Counter at €30,000",
+    "State your own number with your research",
+    "Accept a 20% discount"
+   ],
+   "answer": 1,
+   "why": "Re-anchor with your own number and reasons, instead of adjusting from theirs."
+  },
+  {
+   "q": "Your idea leads an A/B test after 3,000 of 40,000 emails. What do you do?",
+   "options": [
+    "Announce the win",
+    "Look for segments where it wins more",
+    "Wait for the planned sample and decide in advance what would prove you wrong"
+   ],
+   "answer": 2,
+   "why": "Small early samples and searching for confirming segments are classic confirmation bias."
+  },
+  {
+   "q": "Which question best avoids the sunk cost trap?",
+   "options": [
+    "How much have we already invested?",
+    "If we started from zero today, which option would we pick?",
+    "How do we avoid wasting our past work?"
+   ],
+   "answer": 1,
+   "why": "Only future costs and benefits matter for the decision."
+  },
+  {
+   "q": "\"Save 200 of 600 for sure\" and \"lose 400 of 600 for sure\" are...",
+   "options": [
+    "The same outcome, framed differently",
+    "Different outcomes",
+    "Only the same if the risk is lower"
+   ],
+   "answer": 0,
+   "why": "Identical outcomes. People still choose differently, which is the framing effect."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "chars": [],
+    "grade": "evening",
+    "card": "A few weeks later",
+    "pan": [
+     0.2,
+     0.4
+    ],
+    "secs": 3.4,
+    "score": "score_think",
+    "tr": "fade"
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "if": {
+     "estimate": "optimistic"
+    },
+    "grade": "night",
+    "part": 0,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "wide",
+    "bg": "cafe",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "ines",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "if": {
+     "estimate": "reference"
+    },
+    "grade": "evening",
+    "part": 0,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "if": {
+     "estimate": "!optimistic|reference"
+    },
+    "grade": "evening",
+    "part": 0,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "chars": [
+     {
+      "who": "marc",
+      "face": "happy"
+     }
+    ],
+    "grade": "evening",
+    "part": 1,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "thinking"
+     }
+    ],
+    "if": {
+     "abtest": "announced"
+    },
+    "grade": "evening",
+    "part": 2,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "if": {
+     "abtest": "cherry"
+    },
+    "grade": "evening",
+    "part": 2,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "happy"
+     }
+    ],
+    "if": {
+     "abtest": "!announced|cherry"
+    },
+    "grade": "evening",
+    "part": 2,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "grade": "evening",
+    "part": 3,
+    "tr": "dissolve"
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Friday, 18:30. Five decisions. Nobody but you knows how close some of them were."
+     }
+    ],
+    "grade": "evening",
+    "pan": [
+     0.3,
+     0.2
+    ],
+    "tr": "dissolve"
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "chars": [],
+    "grade": "night",
+    "pan": [
+     0.2,
+     0.15
+    ],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit"
+   }
+  ]
+ }
+}

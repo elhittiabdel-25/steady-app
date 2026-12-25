@@ -1,0 +1,3905 @@
+{
+ "id": "s3e2",
+ "season": 3,
+ "number": 2,
+ "topic": "Other people",
+ "title": "The task force",
+ "intro": "Christian puts you on a cross-team task force: Lina from data, Julien from the Paris office, and you. Groups can be smarter than any one person, or much dumber. This episode shows the four classic ways groups go wrong, and what one person can do about each.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "team",
+   "name": "Team spirit",
+   "start": 5
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "vendor2",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "julien",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday, 10:00 · choosing an SMS provider",
+     "say": {
+      "who": "julien",
+      "text": "So we all agree: TextFlow is cheaper and faster. Let's go with TextFlow."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Everyone has repeated the same three facts about TextFlow: cheaper, faster, nice dashboard. But last month you saw something nobody else here knows: TextFlow had a two-day outage during a client's Black Friday, and their support never answered. It hasn't come up because nobody else knows it, and the meeting is almost over."
+    }
+   ],
+   "choice": {
+    "prompt": "The decision is about to be made.",
+    "options": [
+     {
+      "text": "Keep it to yourself. The team agrees, and one outage happens to anyone.",
+      "tag": "fell",
+      "set": {
+       "vendor2": "quiet"
+      },
+      "stats": {
+       "voice": -2,
+       "trust": -1
+      },
+      "note": "In November, TextFlow went down for six hours.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "November · Black Friday",
+       "say": {
+        "who": "christian",
+        "text": "Six hours without SMS. On Black Friday. Did nobody check this provider?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "TextFlow is chosen. In November, it goes down for six hours on the busiest day of the year. You knew."
+       }
+      ]
+     },
+     {
+      "text": "\"One thing I may be the only one to know: they had a two-day outage.\"",
+      "tag": "resisted",
+      "set": {
+       "vendor2": "shared"
+      },
+      "stats": {
+       "voice": 2,
+       "trust": 2,
+       "team": 1
+      },
+      "note": "Lina found two more outages. You chose the other provider.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "lina",
+        "text": "Wait, I'm checking... two more outages this year. Good catch."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The room goes quiet, then Lina searches and finds two more outages. The group changes its mind in five minutes. Julien says: \"Okay, what else do we each know that we haven't said?\""
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "Email Christian after the meeting, so nobody loses face in the room.",
+      "tag": "mixed",
+      "set": {
+       "vendor2": "email"
+      },
+      "stats": {
+       "voice": 0,
+       "trust": 1,
+       "team": -1
+      },
+      "note": "Christian reversed it. The team felt overruled.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday",
+       "say": {
+        "who": "julien",
+        "text": "So the decision we made together got cancelled by email?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian reverses the decision, which is the right outcome. But the team learns it was overruled behind its back, and Julien takes it badly."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "hiddenprofile",
+    "title": "Groups discuss what everyone already knows",
+    "body": "Meetings tend to circle around information everyone shares, because it's confirmed by others and feels safe to mention. The facts only one person knows, often the most useful ones, are rarely brought up. So groups can make worse decisions than their best-informed member.",
+    "research": "Stasser and Titus (1985) gave group members partly different information about candidates. The best candidate could only be identified by pooling the unique facts. Groups mostly discussed the shared facts and usually picked the wrong candidate. Many studies since have confirmed this \"hidden profile\" problem.",
+    "better": "Before a group decision, ask explicitly: \"What do you each know that the others might not?\" If you have unique information, say it, framed as information, not as criticism."
+   },
+   "next": "order",
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "Any objections before we sign? Going once..."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, looks good.\"",
+       "answer": "Going twice...",
+       "face": "happy",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"One thing, actually.\"",
+       "answer": "Go on.",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "Look at your notes and hesitate.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Tuesday, 10:00\nchoosing an SMS provider",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So we all agree: TextFlow is cheaper and faster. Let's go with TextFlow."
+       }
+      ],
+      "who": "julien",
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone has repeated the same three facts about TextFlow: cheaper, faster, nice dashboard."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       },
+       {
+        "who": "lina",
+        "face": "thinking"
+       },
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "ines",
+        "face": "smug"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But last month you saw something nobody else here knows:"
+       }
+      ],
+      "score": "",
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "TextFlow had a two-day outage during a client's Black Friday, and their support never answered."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "TextFlow",
+       "lines": [
+        "Cheaper",
+        "Faster",
+        "Nice dashboard",
+        "Two-day outage. Black Friday."
+       ]
+      },
+      "sfx": "sting",
+      "secs": 7.15,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It hasn't come up because nobody else knows it, and the meeting is almost over."
+       }
+      ],
+      "score": "score_tense"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "November\nBlack Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Six hours without SMS. On Black Friday. Did nobody check this provider?"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "TextFlow is chosen."
+        }
+       ],
+       "pan": [
+        0.72,
+        0.65
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In November, it goes down for six hours on the busiest day of the year."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You knew."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Wait, I'm checking... two more outages this year. Good catch."
+        }
+       ],
+       "who": "lina",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The room goes quiet, then Lina searches and finds two more outages."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.57
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The group changes its mind in five minutes."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay, what else do we each know that we haven't said?"
+        }
+       ],
+       "who": "julien"
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Wednesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So the decision we made together got cancelled by email?"
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian reverses the decision, which is the right outcome."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the team learns it was overruled behind its back, and Julien takes it badly."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 17:50",
+     "say": {
+      "who": "christian",
+      "text": "Add the unsubscribed customers to tomorrow's send. 80,000 of them. I take responsibility. Just do it."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Sending marketing emails to people who unsubscribed is against the law in France and against your company's rules. But Christian is your manager, he says he takes responsibility, it's late, and he's already walking away."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Send it. He's your manager, and he has taken responsibility for it.",
+      "tag": "fell",
+      "set": {
+       "order": "obeyed"
+      },
+      "stats": {
+       "trust": 0,
+       "voice": -3
+      },
+      "note": "Three complaints to the CNIL. Your name is on the send.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Monday",
+       "props": [
+        "msg_legal"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The send goes out. By Monday there are hundreds of angry replies and three complaints to the data protection authority. The send log shows who launched it: you."
+       }
+      ]
+     },
+     {
+      "text": "\"I can't send that, it's illegal. But I can build something tonight.\"",
+      "tag": "resisted",
+      "set": {
+       "order": "refused"
+      },
+      "stats": {
+       "trust": 1,
+       "voice": 3
+      },
+      "note": "Christian grumbled, then said: \"Do the other one, then.\"",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "...Fine. Do your other campaign. And send me the rule, I want to read it."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He stops. He's annoyed, mostly at the situation. You send him the rule; he reads it and says nothing more about it. The alternative campaign does reasonably well."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "Send it, and forward yourself his request, so that you're covered.",
+      "tag": "mixed",
+      "set": {
+       "order": "covered"
+      },
+      "stats": {
+       "voice": -1
+      },
+      "note": "You're covered. The 80,000 customers aren't.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You protect yourself, a little. But the customers still receive emails they refused, and \"I was told to\" doesn't make you feel any better about it."
+       }
+      ]
+     },
+     {
+      "text": "\"You know I won't. Same as with the 3.1%.\"",
+      "tag": "resisted",
+      "needs": {
+       "s2e4/numbers": "1"
+      },
+      "lock": "You'd have to have stood by the 3.1%",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He stops at the door. He remembers. He'd been furious for a day, and then the audit came, and your number was the only one that held. \"Fine,\" he says. \"What can we do that's legal?\" You build the re-permission campaign together, and he orders the pizza."
+       }
+      ],
+      "note": "He remembered the 3.1%.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Fine. What can we do that's legal?"
+       }
+      },
+      "trust": {
+       "christian": 2
+      },
+      "stats": {
+       "voice": 2
+      },
+      "set": {
+       "order": "refused"
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "obedience",
+    "title": "\"I take responsibility\" is a powerful sentence",
+    "body": "Ordinary people go much further than they'd expect when an authority figure tells them to and takes responsibility. We shift from \"is this right?\" to \"am I doing what I was asked?\". Time pressure and the authority walking away make it even easier.",
+    "research": "In Milgram's experiments (1963), about 65% of participants continued to give what they believed were dangerous electric shocks to another person, because an experimenter in a grey coat told them to and said he was responsible. Fewer obeyed when the authority was absent or when another participant refused. A partial replication by Burger (2009) found similar rates up to the point it was ethical to test.",
+    "better": "When an order feels wrong, ask: \"Would I do this if nobody had told me to?\" Refuse the act, not the person, and offer a legitimate way to reach their goal."
+   },
+   "next": "x_outage",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "Problem?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, no problem.\"",
+       "answer": "Good. Tomorrow 8 a.m.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Yes, actually. A legal one.\"",
+       "answer": "...What legal problem?",
+       "face": "surprised",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"Can I check something first?\"",
+       "answer": "Quickly.",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday, 17:50",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Add the unsubscribed customers to tomorrow's send. 80,000 of them. I take responsibility. Just do it."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "80,000"
+       ],
+       "sub": "people who said stop"
+      },
+      "sfx": "hit",
+      "secs": 3.3375
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Sending marketing emails to people who unsubscribed is against the law in France and against your company's rules."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.8,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.25,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But Christian is your manager, he says he takes responsibility, it's late, and he's already walking away."
+       }
+      ],
+      "score": "score_tense",
+      "pan": [
+       0.51,
+       0.44
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Monday",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.23,
+        0.45
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Legal · urgent",
+        "lines": [
+         "3 complaints to the CNIL about Friday's send.",
+         "Who launched it? Meeting at 9."
+        ]
+       },
+       "secs": 6.24375,
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The send goes out.",
+         "fx": [
+          [
+           "sent",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "By Monday there are hundreds of angry replies and three complaints to the data protection authority.",
+         "fx": [
+          [
+           "msgs",
+           32
+          ]
+         ]
+        }
+       ],
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "insert": {
+        "kind": "note",
+        "title": "Send log",
+        "lines": [
+         "Friday, 09:02",
+         "80,000 recipients",
+         "Launched by: YOU"
+        ]
+       },
+       "score": "",
+       "sfx": "sting",
+       "secs": 6.0875,
+       "fx": [
+        [
+         "paper1",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 2.0
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...Fine. Do your other campaign. And send me the rule, I want to read it."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He stops. He's annoyed, mostly at the situation."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.56
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You send him the rule; he reads it and says nothing more about it.",
+         "fx": [
+          [
+           "sent",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The alternative campaign does reasonably well."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You protect yourself, a little."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the customers still receive emails they refused, and \"I was told to\" doesn't make you feel any better about it."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.49
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fine. What can we do that's legal?"
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He stops at the door. He remembers."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He'd been furious for a day, and then the audit came, and your number was the only one that held."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Fine,\" he says."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"What can we do that's legal?\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You build the re-permission campaign together, and he orders the pizza."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_outage",
+   "echo": true,
+   "needs": {
+    "s3e2/vendor2": "0"
+   },
+   "because": "You kept quiet about TextFlow's outage.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Ten days later, 8:50",
+     "say": {
+      "who": "lina",
+      "text": "TextFlow's down. Since six. Their support line plays music. Did anybody check them before we signed?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "120,000 confirmation texts haven't gone out. People are standing at airport counters without a booking code. Lina is asking the room. Nobody else in the room knows that you knew."
+    }
+   ],
+   "choice": {
+    "prompt": "It's quiet. What do you do?",
+    "options": [
+     {
+      "text": "\"I knew. They had a two-day outage last year. I didn't say it.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nobody shouts, which is worse. Lina nods slowly. Later she sends you an empty list, titled \"Things we say out loud before we sign\". She wants you to go first."
+       }
+      ],
+      "note": "You go first on the list.",
+      "stats": {
+       "voice": 1
+      }
+     },
+     {
+      "text": "Keep quiet, and be the first to find a workaround.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "By eleven, you've moved the texts to the old provider. They call you a hero. You let them."
+       }
+      ],
+      "note": "They called you a hero.",
+      "stats": {
+       "voice": -1
+      }
+     },
+     {
+      "text": "Tell Lina only, in private.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She thanks you for telling her. Then she asks who else knows, and now she's keeping it quiet too."
+       }
+      ],
+      "note": "Now there are two of you keeping quiet."
+     }
+    ]
+   },
+   "next": "loafing",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Ten days later, 8:50",
+      "secs": 5.0375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You kept quiet about TextFlow's outage.",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "TextFlow's down. Since six. Their support line plays music. Did anybody check them before we signed?"
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.78,
+       0.71
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "120,000 confirmation texts haven't gone out."
+       }
+      ],
+      "pan": [
+       0.72,
+       0.65
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "People are standing at airport counters without a booking code."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina is asking the room. Nobody else in the room knows that you knew."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody shouts, which is worse. Lina nods slowly."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later she sends you an empty list, titled \"Things we say out loud before we sign\".",
+         "fx": [
+          [
+           "msg1",
+           10
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "She wants you to go first."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By eleven, you've moved the texts to the old provider."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "They call you a hero. You let them."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She thanks you for telling her."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then she asks who else knows, and now she's keeping it quiet too."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "loafing",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "julien",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Two weeks later",
+     "say": {
+      "who": "lina",
+      "text": "So... who wrote the test plan? We said \"the team\" would do it."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Three weeks ago, the team agreed \"we'll all contribute to the test plan\". Today it's due. Each of you assumed the others were doing most of it. The shared document has eleven lines."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you fix it from now on?",
+    "options": [
+     {
+      "text": "\"Next time, let's all make more of an effort. We're better than this.\"",
+      "tag": "fell",
+      "set": {
+       "loafing": "harder"
+      },
+      "stats": {
+       "team": -1
+      },
+      "note": "Next time, the document had fourteen lines.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Next sprint",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Everyone agrees, sincerely. Next sprint, the same thing happens. Good intentions don't fix a structure where nobody owns anything."
+       }
+      ]
+     },
+     {
+      "text": "Cut it into three parts, with one name and one date on each of them.",
+      "tag": "resisted",
+      "set": {
+       "loafing": "owners"
+      },
+      "stats": {
+       "team": 2,
+       "trust": 1
+      },
+      "note": "The plan was done by Friday. Christian asked who'd organised it.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Friday",
+       "say": {
+        "who": "julien",
+        "text": "Done. Honestly, it's easier when I know exactly what's mine."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Lina takes data, Julien takes Paris, you take the email part. With names next to tasks, the plan is complete by Friday."
+       }
+      ]
+     },
+     {
+      "text": "Finish it yourself tonight. It's faster than chasing three people.",
+      "tag": "mixed",
+      "set": {
+       "loafing": "alone"
+      },
+      "stats": {
+       "team": -1,
+       "trust": 1
+      },
+      "note": "Done by midnight. Nobody else learned anything.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "23:50",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The plan is ready, and you're exhausted. The team now quietly expects you to fill every gap."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "loafing",
+    "title": "Everyone's job is no one's job",
+    "body": "When individual contributions are invisible and pooled, people tend to put in less effort, usually without realising it. Not out of laziness, but because each person's part seems not to matter, and everyone assumes the others are covering it.",
+    "research": "Latané, Williams and Harkins (1979) asked people to clap and shout as loudly as possible. Groups of six produced far less noise per person than individuals did, even when people only believed others were shouting with them. A meta-analysis of 78 studies by Karau and Williams (1993) found the effect is reliable, and shrinks when individual contributions are identifiable.",
+    "better": "Give every shared task one named owner and a date. Make contributions visible. \"The team will do it\" means nobody will."
+   },
+   "next": "paris",
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "I thought Julien was writing the main part. Julien?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I thought it was you, Lina.\"",
+       "answer": "Great. So nobody.",
+       "face": "angry"
+      },
+      {
+       "text": "\"I think we all thought someone else was. My fault too.\"",
+       "answer": "Okay. At least we're honest.",
+       "face": "thinking",
+       "stats": {
+        "team": 0.5
+       }
+      },
+      {
+       "text": "\"Not my job, I did my part.\"",
+       "answer": "Which part?",
+       "face": "angry",
+       "stats": {
+        "team": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [],
+      "card": "Two weeks later",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.69,
+       0.47
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So... who wrote the test plan? We said \"the team\" would do it."
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.67,
+       0.6
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Three weeks ago, the team agreed \"we'll all contribute to the test plan\"."
+       }
+      ],
+      "pan": [
+       0.74,
+       0.67
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Today it's due. Each of you assumed the others were doing most of it."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The shared document has eleven lines."
+       }
+      ],
+      "pan": [
+       0.62,
+       0.55
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Next sprint",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.28,
+        0.5
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone agrees, sincerely. Next sprint, the same thing happens."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Good intentions don't fix a structure where nobody owns anything."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.15,
+        0.22
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.58,
+        0.36
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Done. Honestly, it's easier when I know exactly what's mine."
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lina takes data, Julien takes Paris, you take the email part."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.46
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "With names next to tasks, the plan is complete by Friday."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "23:50",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.33,
+        0.55
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The plan is ready, and you're exhausted."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The team now quietly expects you to fill every gap."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "paris",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "ines",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday · coffee break in Montpellier",
+     "say": {
+      "who": "ines",
+      "text": "The test failed because of Paris, obviously. They always mess things up up there."
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The first test send failed. Nobody knows why yet. In the Montpellier office, the story is already clear: it's Paris's fault. They're arrogant, slow, they \"don't get it\". You realise you've been nodding along to these stories for months, and you've barely met anyone from Paris except Julien, who's been great."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"Typical Paris.\" Everyone's tired, and it brings the team together.",
+      "tag": "fell",
+      "set": {
+       "paris": "joined"
+      },
+      "stats": {
+       "team": -2
+      },
+      "note": "The bug was in the Montpellier template. Julien heard about \"typical Paris\".",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Friday",
+       "say": {
+        "who": "julien",
+        "text": "The bug was in your template, by the way. I heard what was said about us."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Friday it turns out the bug was in a Montpellier template. Julien has heard what was said in the kitchen. He stays polite, and stops sharing early drafts with you."
+       }
+      ]
+     },
+     {
+      "text": "\"We don't know yet. Let's look at the logs before we blame anyone.\"",
+      "tag": "resisted",
+      "set": {
+       "paris": "fair"
+      },
+      "stats": {
+       "team": 2,
+       "voice": 1
+      },
+      "note": "The bug was in a Montpellier template. Julien helped fix it in an hour.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Friday",
+       "say": {
+        "who": "julien",
+        "text": "Found it. One line in the template. Want me to show you?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Inès shrugs. When the logs come in, the bug is in a Montpellier template. You call Julien, who finds the fix in an hour. The \"Paris\" stories go a bit quieter."
+       }
+      ]
+     },
+     {
+      "text": "Change the subject. It isn't worth an argument with your own team.",
+      "tag": "mixed",
+      "set": {
+       "paris": "silent"
+      },
+      "stats": {
+       "team": 0
+      },
+      "note": "The story about Paris kept growing.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't add to it, but you don't stop it either. By the time the real cause is found, nobody remembers to update the story."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "ingroup",
+    "title": "Us and them, out of almost nothing",
+    "body": "We favour our own group and see other groups as more alike and less competent, even when the groups are arbitrary. A different office, team or floor is enough. Then every failure confirms the story about \"them\", and every success of theirs is luck.",
+    "research": "In Tajfel's \"minimal group\" studies (1971), boys were split into groups on a trivial basis, supposedly whether they preferred paintings by Klee or Kandinsky. They still gave more rewards to members of their own group, even sacrificing total gains to keep an advantage over the other group. Many studies since have shown how little it takes to create \"us\" and \"them\".",
+    "better": "When you hear \"they always...\", ask for the specific case and the evidence. Get to know one person from the other group by name. Wait for the facts before assigning blame."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "You agree, right? You've seen how they work."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, typical.\"",
+       "answer": "See!",
+       "face": "smug",
+       "stats": {
+        "team": -0.5
+       }
+      },
+      {
+       "text": "\"Actually, Julien's been really good with me.\"",
+       "answer": "Julien's the exception.",
+       "face": "thinking",
+       "stats": {
+        "team": 0.5
+       }
+      },
+      {
+       "text": "\"I don't know them.\"",
+       "answer": "Lucky you.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "The logs",
+    "intro": "\"It's Paris,\" says everybody. You can open three files.",
+    "bg": "office",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.14,
+      "y": 0.52,
+      "name": "paris_test.log",
+      "clue": "All green. Sent at 14:02 by Julien.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.68,
+      "name": "emails.txt",
+      "clue": "\"Paris is slow AGAIN\" (four people agreed)",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "template_v7",
+      "clue": "Last change: 13:58, by... your own office.",
+      "good": true
+     },
+     {
+      "x": 0.74,
+      "y": 0.66,
+      "name": "lunch_order",
+      "clue": "Two margheritas, one with no olives.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "error 5512",
+      "clue": "\"Missing field in the template\"",
+      "good": true
+     }
+    ],
+    "win": "The template was changed at 13:58. By your office, not theirs.",
+    "lose": "The template was changed at 13:58, in your own office. Paris was green.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "cafe",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "card": "Wednesday\ncoffee break in Montpellier",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.35,
+       0.57
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The test failed because of Paris, obviously. They always mess things up up there."
+       }
+      ],
+      "who": "ines",
+      "pan": [
+       0.32,
+       0.39
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The first test send failed. Nobody knows why yet."
+       }
+      ],
+      "pan": [
+       0.39,
+       0.46
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In the Montpellier office, the story is already clear: it's Paris's fault."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "They're arrogant, slow, they \"don't get it\"."
+       }
+      ],
+      "pan": [
+       0.27,
+       0.49
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You realise you've been nodding along to these stories for months,"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "and you've barely met anyone from Paris except Julien, who's been great."
+       }
+      ],
+      "tr": "hold"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The bug was in your template, by the way. I heard what was said about us."
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Friday it turns out the bug was in a Montpellier template."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Julien has heard what was said in the kitchen."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He stays polite, and stops sharing early drafts with you."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Found it. One line in the template. Want me to show you?"
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Inès shrugs. When the logs come in, the bug is in a Montpellier template."
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You call Julien, who finds the fix in an hour."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The \"Paris\" stories go a bit quieter."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't add to it, but you don't stop it either."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "smug",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the time the real cause is found, nobody remembers to update the story."
+        }
+       ],
+       "pan": [
+        0.28,
+        0.35
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The provider",
+   "text": [
+    {
+     "if": {
+      "vendor2": "shared"
+     },
+     "text": "You switched providers. On Black Friday, everything worked. Nobody noticed, which is the best compliment."
+    },
+    {
+     "if": {
+      "vendor2": "quiet"
+     },
+     "text": "Six hours down on Black Friday. You knew, and said nothing."
+    },
+    {
+     "if": {},
+     "text": "The right provider, decided by email. Julien still mentions it."
+    }
+   ]
+  },
+  {
+   "title": "The unsubscribed",
+   "text": [
+    {
+     "if": {
+      "order": "obeyed"
+     },
+     "text": "Three complaints to the CNIL, and your name on the send log."
+    },
+    {
+     "if": {
+      "order": "refused"
+     },
+     "text": "You said no, and offered something better. Christian now asks \"is this allowed?\" before asking you to do things."
+    },
+    {
+     "if": {},
+     "text": "You're covered on paper. 80,000 people got an email they had refused."
+    }
+   ]
+  },
+  {
+   "title": "The team",
+   "text": [
+    {
+     "if": {
+      "loafing": "owners"
+     },
+     "text": "Names next to tasks, ten minutes on Mondays. The task force is now the one other teams copy."
+    },
+    {
+     "if": {
+      "loafing": "alone"
+     },
+     "text": "You did it alone, again. You're becoming the team's safety net."
+    },
+    {
+     "if": {},
+     "text": "\"Try harder\" didn't work twice."
+    }
+   ]
+  },
+  {
+   "title": "Paris",
+   "text": [
+    {
+     "if": {
+      "paris": "fair"
+     },
+     "text": "Julien calls you first now when something breaks. You're planning to visit Paris."
+    },
+    {
+     "if": {
+      "paris": "joined"
+     },
+     "text": "Julien is polite. Only polite."
+    },
+    {
+     "if": {},
+     "text": "The kitchen stories about Paris carry on."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: your building. A neighbour who asks for small favours that keep growing, a teenager with a speaker, and a sign you have to write for the bin room.",
+ "cards": [
+  {
+   "id": 1046,
+   "title": "Say what only you know",
+   "ev": "Strong",
+   "idea": "Groups mostly discuss information everyone already has, and miss the facts only one person knows. Ask for unique information explicitly.",
+   "more": [
+    [
+     "Why it happens",
+     "Shared facts get confirmed by others, so they feel safe and important. Unique facts have no one to back them up, so they're mentioned less and dropped."
+    ],
+    [
+     "The evidence",
+     "Stasser and Titus (1985) found groups usually chose the wrong option when the best one depended on pooling unique information. The \"hidden profile\" effect has been replicated many times."
+    ],
+    [
+     "How to use it",
+     "Ask in meetings: \"What does each of us know that the others might not?\" Share your unique facts as information: \"One thing I've seen...\"."
+    ]
+   ],
+   "keep": "What do you know that the room doesn't?",
+   "src": "Stasser and Titus, 1985",
+   "url": "https://doi.org/10.1037/0022-3514.48.6.1467"
+  },
+  {
+   "id": 1047,
+   "title": "Would I do this if nobody told me to?",
+   "ev": "Strong",
+   "idea": "Authority and \"I take responsibility\" make ordinary people do things they'd otherwise refuse. Judge the act, not who ordered it.",
+   "more": [
+    [
+     "Why it happens",
+     "With an authority present, we focus on doing the job well rather than whether the job is right. Responsibility feels transferred."
+    ],
+    [
+     "The evidence",
+     "Milgram (1963) found about 65% continued to the highest shock level when instructed. Obedience dropped when the authority was absent or a peer refused. Burger (2009) found similar rates in a partial, ethical replication."
+    ],
+    [
+     "How to use it",
+     "When an order feels wrong, refuse the act and offer a legitimate alternative that reaches the same goal. One refusal also helps others refuse."
+    ]
+   ],
+   "keep": "Refuse the act, offer another path.",
+   "src": "Milgram, 1963; Burger, 2009",
+   "url": "https://doi.org/10.1037/h0040525"
+  },
+  {
+   "id": 1048,
+   "title": "One task, one owner",
+   "ev": "Strong",
+   "idea": "When contributions are pooled and invisible, everyone puts in less. Give each task a named owner and a date.",
+   "more": [
+    [
+     "Why it happens",
+     "Individual effort seems not to matter in a group, and everyone assumes others are covering. It's usually unconscious."
+    ],
+    [
+     "The evidence",
+     "Latané, Williams and Harkins (1979) found people shouted less loudly in groups. Karau and Williams' meta-analysis (1993) of 78 studies confirmed social loafing and showed it shrinks when contributions are identifiable."
+    ],
+    [
+     "How to use it",
+     "In any shared project, write a name next to every task. Make progress visible with a short regular check-in."
+    ]
+   ],
+   "keep": "\"The team\" isn't an owner.",
+   "src": "Latané, Williams and Harkins, 1979; Karau and Williams, 1993",
+   "url": "https://doi.org/10.1037/0022-3514.65.4.681"
+  },
+  {
+   "id": 1049,
+   "title": "Check the \"they always\" story",
+   "ev": "Strong",
+   "idea": "We favour our own group and blame others, even when groups are arbitrary. Ask for the specific evidence before blaming \"them\".",
+   "more": [
+    [
+     "Why it happens",
+     "Belonging to a group feels good, and seeing others as worse makes our group feel better. Every failure of theirs confirms the story; ours get excused."
+    ],
+    [
+     "The evidence",
+     "Tajfel's minimal group studies (1971) showed favouritism between groups formed on trivial grounds. Decades of research on in-group bias confirm how easily it starts."
+    ],
+    [
+     "How to use it",
+     "When you hear \"they always\", ask for the case and the facts. Build one real relationship with someone from the other group."
+    ]
+   ],
+   "keep": "Facts first, then blame, if any.",
+   "src": "Tajfel et al., 1971",
+   "url": "https://doi.org/10.1002/ejsp.2420010202"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why do groups often miss the best option?",
+   "options": [
+    "People are lazy",
+    "They discuss shared facts and miss facts only one person knows",
+    "Too many opinions"
+   ],
+   "answer": 1,
+   "why": "Hidden profiles: unique information rarely gets pooled unless someone asks."
+  },
+  {
+   "q": "Your manager says \"I take responsibility, just do it\" for something illegal. What's the lesson from Milgram?",
+   "options": [
+    "Responsibility really moves to him",
+    "Judge the act itself and offer a legitimate alternative",
+    "Do it but keep proof"
+   ],
+   "answer": 1,
+   "why": "Authority shifts our focus. Refuse the act, not the person."
+  },
+  {
+   "q": "How do you reduce social loafing?",
+   "options": [
+    "Ask everyone to try harder",
+    "Give each task a named owner and a date",
+    "Make the team bigger"
+   ],
+   "answer": 1,
+   "why": "Loafing shrinks when individual contributions are visible."
+  },
+  {
+   "q": "In Tajfel's minimal group studies, what were the groups based on?",
+   "options": [
+    "Long-standing rivalries",
+    "A trivial preference, like a painter",
+    "Nationality"
+   ],
+   "answer": 1,
+   "why": "Even arbitrary groups produce favouritism."
+  },
+  {
+   "q": "Colleagues blame \"the other office\" before the facts are in. What's the best response?",
+   "options": [
+    "Join in to fit in",
+    "Ask to wait for the evidence, and mention a positive specific case",
+    "Stay quiet"
+   ],
+   "answer": 1,
+   "why": "Counter the story with facts and specific people."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "The end of the year",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You switched providers. On Black Friday, everything worked."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Nobody noticed, which is the best compliment."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Six hours down on Black Friday. You knew, and said nothing."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The right provider, decided by email. Julien still mentions it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three complaints to the CNIL, and your name on the send log."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You said no, and offered something better."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Christian now asks \"is this allowed?\" before asking you to do things."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.41,
+     0.63
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You're covered on paper. 80,000 people got an email they had refused."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Names next to tasks, ten minutes on Mondays."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The task force is now the one other teams copy."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.76,
+     0.54
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You did it alone, again. You're becoming the team's safety net."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Try harder\" didn't work twice."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Julien calls you first now when something breaks."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You're planning to visit Paris."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Julien is polite. Only polite."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The kitchen stories about Paris carry on."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.7,
+     0.48
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3712 @@
+{
+ "id": "s3e1",
+ "season": 3,
+ "number": 1,
+ "topic": "Other people",
+ "title": "The farewell",
+ "intro": "Yassine leaves for Montréal in three weeks, and tonight is his farewell dinner with twelve friends. This season is about how the people around you shape what you think, say and do, often without anyone noticing. Tonight: a group that agrees too easily, a quiz, an emergency, and a favour with strings attached.",
+ "stats": [
+  {
+   "key": "yassine",
+   "name": "You and Yassine",
+   "start": 7
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "venue",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "yassine",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 19:30 · the group chat, earlier",
+     "say": {
+      "who": "nabil",
+      "text": "So it's the all-you-can-eat buffet again? Everyone's fine with that, right?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Nobody objected in the chat, so here you all are, at the noisy buffet by the motorway. You hate this place. Looking around the table, you notice Yassine pushing food around his plate, and two friends checking their phones. Nobody says anything. Everyone seems fine with it."
+    }
+   ],
+   "choice": {
+    "prompt": "Yassine's last dinner. What do you do?",
+    "options": [
+     {
+      "text": "Say nothing. It's booked, nobody complained, and it's his evening.",
+      "tag": "fell",
+      "set": {
+       "venue": "silent"
+      },
+      "stats": {
+       "voice": -1
+      },
+      "note": "Later, five people admitted they hated it too.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "23:00 · the car park",
+       "say": {
+        "who": "yassine",
+        "text": "Honestly? I'd have preferred Mama Fatma's. But everyone wanted the buffet."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On the way out, Yassine admits he'd have preferred the little Moroccan place in town. So would you. So, it turns out, would five other people. Nobody wanted the buffet. Everybody thought everybody else did."
+       }
+      ]
+     },
+     {
+      "text": "Quietly, to Yassine: \"Honestly, is this where you wanted to be?\"",
+      "tag": "resisted",
+      "set": {
+       "venue": "asked"
+      },
+      "stats": {
+       "voice": 2,
+       "yassine": 1
+      },
+      "note": "Next Friday: Mama Fatma's, Yassine's choice.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "Honestly? No. Mama Fatma's. But I didn't want to make a fuss."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He laughs with relief: no, he wanted Mama Fatma's. You say it out loud to the table, and half of them say \"me too!\" You book a second farewell for next Friday, his choice this time."
+       }
+      ],
+      "trust": {
+       "yassine": 1
+      }
+     },
+     {
+      "text": "Say what everyone's thinking: this food is terrible. Loudly.",
+      "tag": "mixed",
+      "set": {
+       "venue": "complained"
+      },
+      "stats": {
+       "voice": 1,
+       "yassine": -1
+      },
+      "note": "You were right, and it still spoiled the mood.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nabil",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nabil",
+        "text": "Then why didn't you say so in the chat?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A few people agree, but Nabil, who organised it, feels attacked. You said what many thought, at a moment it couldn't change anything."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "pluralistic",
+    "title": "Everyone thinks everyone else agrees",
+    "body": "When nobody objects, we assume everyone agrees. But often everyone privately disagrees and stays silent because they think they're the only one. The silence of the group then looks like approval to every single member of it. This is called pluralistic ignorance.",
+    "research": "Prentice and Miller (1993) asked university students how comfortable they were with heavy drinking on campus, and how comfortable they thought the average student was. Most students were less comfortable than they believed others to be, so everyone went along with a norm few actually liked. Harvey's \"Abilene paradox\" describes the same thing in families and companies: a group making a choice none of its members wanted.",
+    "better": "When you suspect a group is silently unhappy, ask one person privately and honestly. Or say it first, gently: \"I might be the only one, but...\" You're rarely the only one."
+   },
+   "next": "quiz",
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "Great place, right? Unlimited food! Can't beat that."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Can't beat it.\"",
+       "answer": "Told you!",
+       "face": "happy"
+      },
+      {
+       "text": "\"It's... loud. Did everyone actually want this?\"",
+       "answer": "Nobody said no...",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"It's terrible.\"",
+       "answer": "Then why didn't you say?",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "Read the table",
+    "intro": "Nobody has complained. Nobody has said anything at all. Watch three people.",
+    "bg": "hall",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.15,
+      "y": 0.55,
+      "name": "Yassine",
+      "clue": "He's moved the same prawn four times.",
+      "good": true
+     },
+     {
+      "x": 0.35,
+      "y": 0.62,
+      "name": "Nabil",
+      "clue": "He's on his third plate, and very happy.",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "Two friends",
+      "clue": "They're looking up what else is open.",
+      "good": true
+     },
+     {
+      "x": 0.72,
+      "y": 0.64,
+      "name": "The waiter",
+      "clue": "He'd like to go home.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.54,
+      "name": "A cousin",
+      "clue": "He whispers: \"Who chose this place?\"",
+      "good": true
+     }
+    ],
+    "win": "Nobody wanted this. Everyone thinks that everyone else did.",
+    "lose": "You missed it: Yassine, a cousin and two friends would all rather be somewhere else.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "cafe",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, 19:30",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.39,
+       0.61
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So it's the all-you-can-eat buffet again? Everyone's fine with that, right?"
+       }
+      ],
+      "who": "nabil"
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "yassine",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nobody objected in the chat, so here you all are, at the noisy buffet by the motorway."
+       }
+      ],
+      "pan": [
+       0.34,
+       0.41
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       },
+       {
+        "who": "nabil",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       },
+       {
+        "who": "karim",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You hate this place."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Looking around the table, you notice Yassine pushing food around his plate, and two friends checking their phones.",
+        "fx": [
+         [
+          "eat",
+          53
+         ]
+        ]
+       }
+      ],
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nobody says anything. Everyone seems fine with it."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "card": "23:00\nthe car park",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Honestly? I'd have preferred Mama Fatma's. But everyone wanted the buffet."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way out, Yassine admits he'd have preferred the little Moroccan place in town."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.45
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So would you. So, it turns out, would five other people."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody wanted the buffet. Everybody thought everybody else did."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.14,
+        0.21
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Honestly? No. Mama Fatma's. But I didn't want to make a fuss."
+        }
+       ],
+       "who": "yassine",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He laughs with relief: no, he wanted Mama Fatma's.",
+         "fx": [
+          [
+           "laugh_m1",
+           3
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You say it out loud to the table, and half of them say \"me too!\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You book a second farewell for next Friday, his choice this time."
+        }
+       ],
+       "pan": [
+        0.69,
+        0.62
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then why didn't you say so in the chat?"
+        }
+       ],
+       "who": "nabil",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "smug",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A few people agree, but Nabil, who organised it, feels attacked."
+        }
+       ],
+       "pan": [
+        0.46,
+        0.53
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You said what many thought, at a moment it couldn't change anything."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "quiz",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "21:00 · the farewell quiz",
+     "say": {
+      "who": "nabil",
+      "text": "Capital of Australia? Easy. Sydney! Everyone agrees? Sydney."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Yassine has organised a quiz for the table, with a prize. It's Canberra. You're sure: you read it last month. But five people around you nod \"Sydney\", one after the other, confidently. For a second you wonder if you've remembered it wrong."
+    }
+   ],
+   "choice": {
+    "prompt": "Your team is writing \"Sydney\". What do you do?",
+    "options": [
+     {
+      "text": "Write \"Sydney\". If five people remember it, you're the one mixing it up.",
+      "tag": "fell",
+      "set": {
+       "quiz": "conformed"
+      },
+      "stats": {
+       "voice": -2
+      },
+      "note": "The answer was Canberra. You lost by one point.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "Canberra! Team two loses by one point!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's Canberra. Your team loses by one point. Two teammates say afterwards that they had a doubt too."
+       }
+      ]
+     },
+     {
+      "text": "\"I'm pretty sure it's Canberra. Can we put that instead?\"",
+      "tag": "resisted",
+      "set": {
+       "quiz": "spoke"
+      },
+      "stats": {
+       "voice": 2
+      },
+      "note": "Canberra. Your team won. Two people said: \"I thought so too.\"",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nabil",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nabil",
+        "text": "Wait... yeah, actually, Canberra. Go on."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A pause, then one teammate says \"Actually, I thought Canberra too.\" Once one person disagrees, it's easy for others. Your team wins the quiz."
+       }
+      ]
+     },
+     {
+      "text": "Let them write \"Sydney\", but whisper \"Canberra\" to your neighbour.",
+      "tag": "mixed",
+      "set": {
+       "quiz": "whispered"
+      },
+      "stats": {
+       "voice": 0
+      },
+      "note": "Right privately, wrong publicly.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You knew, and you told one person. Your team still writes Sydney and loses. Being right in a whisper doesn't count."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "conformity",
+    "title": "The pull of the group",
+    "body": "When everyone around us gives the same answer, we start doubting what we can see with our own eyes, or we go along to avoid standing out. But one single dissenting voice breaks the spell for everyone else.",
+    "research": "In Solomon Asch's experiments (1951, 1956), people judged which of three lines matched a reference line, after hearing several others (secretly working for the experimenter) give a clearly wrong answer. About three quarters of participants went along with the wrong answer at least once. When just one other person gave the right answer, conformity dropped sharply.",
+    "better": "When you're confident and the group isn't, say it once, simply: \"I think it's X, here's why.\" You give everyone who doubts silently permission to agree."
+   },
+   "next": "collapse",
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "You're quiet. Sydney, right? Obviously."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, obviously.\"",
+       "answer": "Writing it.",
+       "face": "happy",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"I'm not sure it's Sydney, actually.\"",
+       "answer": "No? What then?",
+       "face": "surprised",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "Shrug.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "cafe",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [],
+      "card": "21:00\nthe farewell quiz",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.18,
+       0.4
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Capital of Australia? Easy. Sydney! Everyone agrees? Sydney."
+       }
+      ],
+      "who": "nabil"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine has organised a quiz for the table, with a prize. It's Canberra."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're sure: you read it last month."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But five people around you nod \"Sydney\", one after the other, confidently."
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.43,
+       0.5
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "For a second you wonder if you've remembered it wrong."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Canberra! Team two loses by one point!"
+        }
+       ],
+       "who": "yassine",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's Canberra. Your team loses by one point."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two teammates say afterwards that they had a doubt too."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.36,
+        0.43
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Wait... yeah, actually, Canberra. Go on."
+        }
+       ],
+       "who": "nabil",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A pause, then one teammate says \"Actually, I thought Canberra too.\""
+        }
+       ],
+       "pan": [
+        0.46,
+        0.53
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Once one person disagrees, it's easy for others. Your team wins the quiz."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You knew, and you told one person."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your team still writes Sydney and loses."
+        }
+       ],
+       "pan": [
+        0.46,
+        0.68
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Being right in a whisper doesn't count."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "collapse",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "surprised",
+       "look": 0
+      }
+     ],
+     "caption": "22:40 · outside the restaurant"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "As you leave, a man in his sixties suddenly collapses on the pavement a few metres away. A dozen people stop and stare. Someone films. Everyone looks at everyone else. Nobody moves."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "timer": {
+     "seconds": 8,
+     "default": 0,
+     "note": "You waited for someone else. So did everyone."
+    },
+    "options": [
+     {
+      "text": "Stay back and give him air. Someone here must have called already.",
+      "tag": "fell",
+      "set": {
+       "collapse": "waited"
+      },
+      "stats": {
+       "voice": -2
+      },
+      "note": "Nobody had called. Three minutes lost.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "22:43",
+       "say": {
+        "who": "yassine",
+        "text": "Has anyone called? ...Anyone?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three minutes later, Yassine asks the crowd if anyone has called. Nobody has. Everyone assumed someone else had. He calls 15. The man is taken to hospital; the paramedics say the minutes matter."
+       }
+      ]
+     },
+     {
+      "text": "Go to him. \"You, in the blue jacket: call 15 and tell me when they answer.\"",
+      "tag": "resisted",
+      "set": {
+       "collapse": "acted"
+      },
+      "stats": {
+       "voice": 3,
+       "yassine": 1
+      },
+      "note": "The ambulance came in eight minutes. He was talking by then.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "22:41",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The man in the blue jacket calls straight away; once one person moves, three more help. The man is breathing and comes round. The ambulance arrives in eight minutes. Your hands shake for an hour afterwards, and you don't care."
+       }
+      ],
+      "trust": {
+       "yassine": 1
+      }
+     },
+     {
+      "text": "Shout to the whole crowd: \"Someone call an ambulance, quickly!\"",
+      "tag": "mixed",
+      "set": {
+       "collapse": "shouted"
+      },
+      "stats": {
+       "voice": 1
+      },
+      "note": "Four people called at once. One got through.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Better than waiting: people move. But \"someone\" means no one in particular, so there's a confused minute before several people call at once. One gets through."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "bystander",
+    "title": "The more witnesses, the less help",
+    "body": "In a crowd, responsibility is spread out: everyone assumes someone else will act, or already has. Everyone also looks at everyone else to see if it's serious, and sees calm faces. The result is that a person in trouble can be less likely to get help with many witnesses than with one.",
+    "research": "Darley and Latané (1968) had students hear someone apparently having a seizure over an intercom. When they thought they were the only listener, 85% went to help before the end of the fit. When they thought four others were listening, only 31% did. A 2011 meta-analysis by Fischer and colleagues found the effect is weaker in clearly dangerous emergencies, but it's real and robust.",
+    "better": "In an emergency, act first and assign tasks to named people: \"You, call 15. You, find a defibrillator.\" A specific person can't assume it's someone else's job."
+   },
+   "next": "x_told",
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "Oh my God. Is he okay? What do we do?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Someone will help. Wait.\"",
+       "answer": "(Nobody moves.)",
+       "face": "worried"
+      },
+      {
+       "text": "\"Stay with me. We're doing this.\"",
+       "answer": "Okay. Okay. Tell me what to do.",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       },
+       "trust": {
+        "yassine": 1
+       }
+      },
+      {
+       "text": "\"I don't know!\"",
+       "answer": "(Yassine looks around at the crowd.)",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "title": "Ten seconds",
+    "intro": "What helps this man right now?",
+    "left": "Doesn't help",
+    "right": "Helps",
+    "items": [
+     {
+      "text": "Filming, just in case",
+      "side": 0
+     },
+     {
+      "text": "Pointing at one person: \"You, call 15\"",
+      "side": 1
+     },
+     {
+      "text": "Waiting to see if he gets up",
+      "side": 0
+     },
+     {
+      "text": "Kneeling down and talking to him",
+      "side": 1
+     },
+     {
+      "text": "Asking the crowd in general",
+      "side": 0
+     },
+     {
+      "text": "Sending someone to the corner, to wave at the ambulance",
+      "side": 1
+     }
+    ],
+    "win": "One person, one task. A crowd can't answer, but a man in a blue jacket can.",
+    "lose": "A crowd doesn't answer. One person, with one task, does.",
+    "seconds": 18,
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "street",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "night",
+      "chars": [],
+      "card": "22:40\noutside the restaurant",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_street2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "As you leave, a man in his sixties suddenly collapses on the pavement a few metres away."
+       }
+      ],
+      "sfx": "hit"
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "night",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "A dozen people stop and stare. Someone films."
+       }
+      ],
+      "score": "score_tense",
+      "pan": [
+       0.66,
+       0.44
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone looks at everyone else. Nobody moves."
+       }
+      ],
+      "score": "heartbeat"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "secs": 2.0,
+       "score": "",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Has anyone called? ...Anyone?"
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three minutes later, Yassine asks the crowd if anyone has called."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody has. Everyone assumed someone else had. He calls 15.",
+         "fx": [
+          [
+           "phonetaps",
+           47
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The man is taken to hospital; the paramedics say the minutes matter."
+        }
+       ],
+       "score": "score_tense",
+       "sfx": "sting",
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.0,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You. In the blue jacket. Call 15."
+        }
+       ],
+       "who": "you"
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The man in the blue jacket calls straight away; once one person moves, three more help."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The man is breathing and comes round."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The ambulance arrives in eight minutes.",
+         "fx": [
+          [
+           "siren",
+           4
+          ]
+         ]
+        }
+       ],
+       "score": "score_light",
+       "pan": [
+        0.52,
+        0.3
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your hands shake for an hour afterwards, and you don't care."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Better than waiting: people move."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But \"someone\" means no one in particular, so there's a confused minute before several people call at once."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One gets through."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_told",
+   "echo": true,
+   "needs": {
+    "s1e5/talk": "0"
+   },
+   "because": "You told Yassine \"I told you so\" about the scam.",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "23:20, outside",
+     "say": {
+      "who": "yassine",
+      "text": "I sold the car, you know. For the scam. I didn't tell you, because I knew what you'd say."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You didn't know about the car. You'd noticed that he came by bus these last months, and you'd made a joke about it. He's leaving soon, and he's telling you now."
+    }
+   ],
+   "choice": {
+    "prompt": "He's not really asking for anything.",
+    "options": [
+     {
+      "text": "\"What would I have said?\" And let him say it.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He does your voice, quite well, and it isn't kind. You both laugh, and then you don't. \"Yeah,\" you say. \"I would have said that.\""
+       }
+      ],
+      "note": "He does a good impression of you.",
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "\"You should have told me. I could have helped.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"Maybe,\" he says. He says it gently, the way you say it to someone who hasn't understood."
+       }
+      ],
+      "note": "\"Maybe,\" he said.",
+      "trust": {
+       "yassine": -1
+      }
+     },
+     {
+      "text": "Offer to help him buy one in Montréal.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He's touched, and embarrassed, and he says no three times. He tells Nabil about it later. That's how you find out he almost cried."
+       }
+      ],
+      "note": "He said no three times.",
+      "trust": {
+       "yassine": 1
+      },
+      "stats": {}
+     }
+    ]
+   },
+   "next": "favour",
+   "film": {
+    "bg": "street",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "night",
+      "chars": [],
+      "card": "23:20, outside",
+      "secs": 5.6,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You told Yassine \"I told you so\" about the scam.",
+      "pan": [
+       0.42,
+       0.64
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I sold the car, you know. For the scam. I didn't tell you, because I knew what you'd say."
+       }
+      ],
+      "who": "yassine",
+      "pan": [
+       0.44,
+       0.51
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You didn't know about the car."
+       }
+      ],
+      "pan": [
+       0.38,
+       0.45
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd noticed that he came by bus these last months, and you'd made a joke about it.",
+        "fx": [
+         [
+          "car_pass",
+          22
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's leaving soon, and he's telling you now."
+       }
+      ],
+      "pan": [
+       0.14,
+       0.21
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He does your voice, quite well, and it isn't kind."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You both laugh, and then you don't.",
+         "fx": [
+          [
+           "laugh_m1",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Yeah,\" you say."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"I would have said that.\""
+        }
+       ],
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Maybe,\" he says."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He says it gently, the way you say it to someone who hasn't understood."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's touched, and embarrassed, and he says no three times."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He tells Nabil about it later. That's how you find out he almost cried."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "favour",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "23:30 · Nabil drives you home",
+     "say": {
+      "who": "nabil",
+      "text": "Hey, you know there's a job at your company? Could you recommend me? Tell them I'm great with data."
+     },
+     "props": [
+      "car"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Nabil paid for your dinner \"as a thank you for coming\" and insisted on driving you home. Now he's asking for a recommendation. You like Nabil, but you've never worked with him, and you have no idea if he's good with data."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"Of course! I'll tell them you're excellent.\" He's been so generous.",
+      "tag": "fell",
+      "set": {
+       "favour": "vouched"
+      },
+      "stats": {
+       "voice": -2
+      },
+      "note": "Your manager now asks: \"How do you know his work?\"",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "christian",
+        "text": "Your friend Nabil. You said excellent. On what project did you work with him?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You feel you owe him, so it's easy. Two weeks later, Christian asks which project you worked on with Nabil. You have no answer that's true."
+       }
+      ]
+     },
+     {
+      "text": "\"I'll pass on your CV as a friend, but I can't vouch for your work.\"",
+      "tag": "resisted",
+      "set": {
+       "favour": "honest"
+      },
+      "stats": {
+       "voice": 2
+      },
+      "note": "Nabil was a bit disappointed, then said it was fair.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "nabil",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nabil",
+        "text": "Yeah... fair enough. Pass it on, that's already great."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's uncomfortable for a few seconds. Then Nabil says it's fair. You pass on his CV with an honest note. Your recommendations keep their value, including for the next person who deserves one."
+       }
+      ]
+     },
+     {
+      "text": "\"Let me think about it.\" If you never mention it again, he'll understand.",
+      "tag": "mixed",
+      "set": {
+       "favour": "dodged"
+      },
+      "stats": {
+       "voice": -1
+      },
+      "note": "Nabil asked twice more. You avoided him at the airport.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "A week later",
+       "props": [
+        "msg_nabil"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoid lying, but also avoid answering. Nabil asks twice more by message. Avoiding him starts to feel worse than a clear answer would have."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reciprocity",
+    "title": "The pressure to give back",
+    "body": "When someone gives us something, even something small we didn't ask for, we feel a strong urge to repay it. That's usually a good thing between friends. But it means a free dinner can quietly turn into a recommendation, a purchase or a yes you wouldn't otherwise give.",
+    "research": "In a study by Regan (1971), participants who'd been given an unexpected can of Coke by another \"participant\" (secretly working with the researcher) later bought about twice as many of his raffle tickets as those who hadn't, whether or not they liked him. Cialdini describes reciprocity as one of the most powerful principles of influence.",
+    "better": "Separate gratitude from the decision: thank people warmly for what they gave, then decide the request on its own merits. You can repay a dinner with a dinner, not with your honesty."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "You're a good friend, you know that? Not everyone would come all this way."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Thanks, man. Of course.\"",
+       "answer": "So, about that job...",
+       "face": "happy"
+      },
+      {
+       "text": "\"Thanks for driving me, really.\"",
+       "answer": "Anytime! So, listen...",
+       "face": "happy"
+      },
+      {
+       "text": "\"What do you want, Nabil?\" (smiling)",
+       "answer": "Ha! Am I that obvious?",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "street",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "night",
+      "chars": [],
+      "card": "23:30\nNabil drives you home",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.42,
+       0.64
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_street3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hey, you know there's a job at your company? Could you recommend me? Tell them I'm great with data."
+       }
+      ],
+      "who": "nabil",
+      "pan": [
+       0.44,
+       0.51
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nabil paid for your dinner \"as a thank you for coming\" and insisted on driving you home.",
+        "fx": [
+         [
+          "car_away",
+          71
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.38,
+       0.45
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now he's asking for a recommendation."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You like Nabil, but you've never worked with him, and you have no idea if he's good with data."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your friend Nabil. You said excellent. On what project did you work with him?"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You feel you owe him, so it's easy."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.66
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two weeks later, Christian asks which project you worked on with Nabil."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You have no answer that's true."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yeah... fair enough. Pass it on, that's already great."
+        }
+       ],
+       "who": "nabil",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's uncomfortable for a few seconds. Then Nabil says it's fair."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You pass on his CV with an honest note."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your recommendations keep their value, including for the next person who deserves one."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.51,
+        0.29
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Nabil",
+        "lines": [
+         "Hey! Did you get a chance to talk to them about me?",
+         "No pressure haha",
+         "Just let me know 🙏"
+        ]
+       },
+       "secs": 7.30625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg7",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoid lying, but also avoid answering."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nabil asks twice more by message."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Avoiding him starts to feel worse than a clear answer would have."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The buffet",
+   "text": [
+    {
+     "if": {
+      "venue": "asked"
+     },
+     "text": "Next Friday, Mama Fatma's. Yassine chose. Everyone came, including the ones who \"didn't mind\" the buffet."
+    },
+    {
+     "if": {
+      "venue": "silent"
+     },
+     "text": "Yassine's last big dinner was in a place nobody liked, including him."
+    },
+    {
+     "if": {},
+     "text": "You were right about the buffet. Nabil still brings it up."
+    }
+   ]
+  },
+  {
+   "title": "The quiz",
+   "text": [
+    {
+     "if": {
+      "quiz": "spoke"
+     },
+     "text": "Canberra. Your team won a box of dates, and you won something better: you said it."
+    },
+    {
+     "if": {},
+     "text": "Sydney, one point short. You knew."
+    }
+   ]
+  },
+  {
+   "title": "The man on the pavement",
+   "text": [
+    {
+     "if": {
+      "collapse": "acted"
+     },
+     "text": "His name is Gérard. His daughter found Yassine's number and called to thank \"the man who pointed at people\"."
+    },
+    {
+     "if": {
+      "collapse": "waited"
+     },
+     "text": "He's recovering. The first three minutes were lost to a crowd waiting for someone else."
+    },
+    {
+     "if": {},
+     "text": "He's recovering. A messy minute, then help."
+    }
+   ]
+  },
+  {
+   "title": "Nabil",
+   "text": [
+    {
+     "if": {
+      "favour": "vouched"
+     },
+     "text": "Your recommendation for Nabil is in a file with \"on what project?\" written next to it."
+    },
+    {
+     "if": {
+      "favour": "honest"
+     },
+     "text": "Nabil got an interview on his own merits. You passed the CV on, honestly."
+    },
+    {
+     "if": {},
+     "text": "Nabil stopped asking. Things are a bit awkward."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Christian puts you on a new cross-team project. A meeting where everyone shares what they already know, an order you shouldn't follow, and a rivalry with the Paris office.",
+ "cards": [
+  {
+   "id": 1042,
+   "title": "Silence isn't agreement",
+   "ev": "Strong",
+   "idea": "When nobody objects, each person assumes the others agree. Often most people privately disagree. Ask privately, or speak first.",
+   "more": [
+    [
+     "Why it happens",
+     "We read others' silence as approval, while knowing our own silence hides doubt. Everyone makes the same mistake about everyone else."
+    ],
+    [
+     "The evidence",
+     "Prentice and Miller (1993) found most students were less comfortable with campus drinking norms than they believed their peers were. Similar patterns appear in workplaces and families (Harvey's Abilene paradox)."
+    ],
+    [
+     "How to use it",
+     "In meetings, ask people individually, or say: \"I might be the only one, but...\". Before a group plan, collect opinions privately first."
+    ]
+   ],
+   "keep": "The silent room may be full of doubters.",
+   "src": "Prentice and Miller, 1993; Harvey, 1974",
+   "url": "https://doi.org/10.1037/0022-3514.64.2.243"
+  },
+  {
+   "id": 1043,
+   "title": "One voice breaks the spell",
+   "ev": "Strong",
+   "idea": "A unanimous group pulls us into agreeing even when we're right. A single dissenter makes it much easier for others to speak up.",
+   "more": [
+    [
+     "Why it happens",
+     "We want to be right and to belong. Unanimity makes us doubt our own judgement and fear standing out."
+    ],
+    [
+     "The evidence",
+     "In Asch's line studies (1951, 1956), about three quarters of people conformed to a clearly wrong majority at least once. With one ally giving the right answer, conformity dropped sharply. Effects vary across cultures and eras, but remain."
+    ],
+    [
+     "How to use it",
+     "When you're confident, say it once, with your reason. You may be the ally someone else is waiting for. In French meetings too: one short sentence is enough."
+    ]
+   ],
+   "keep": "Be the first dissenter; others are waiting.",
+   "src": "Asch, 1956; Bond and Smith, 1996",
+   "url": "https://doi.org/10.1037/h0093718"
+  },
+  {
+   "id": 1044,
+   "title": "Point at one person",
+   "ev": "Strong",
+   "idea": "In a crowd, everyone waits for someone else. In an emergency, act, and give tasks to named people.",
+   "more": [
+    [
+     "Why it happens",
+     "Responsibility is diffused across the crowd, and everyone reads calm on others' faces as a sign it isn't serious."
+    ],
+    [
+     "The evidence",
+     "Darley and Latané (1968): 85% helped when alone, 31% when they thought four others could hear. Fischer and colleagues' 2011 meta-analysis found the effect is weaker in obvious danger but robust overall."
+    ],
+    [
+     "How to use it",
+     "In an emergency: \"You, call 15. You, look for a defibrillator.\" If you're the victim of a problem, ask one specific person for help, not the crowd."
+    ]
+   ],
+   "keep": "Name the person, name the task.",
+   "src": "Darley and Latané, 1968; Fischer et al., 2011",
+   "url": "https://doi.org/10.1037/h0025589"
+  },
+  {
+   "id": 1045,
+   "title": "Thank them, then decide",
+   "ev": "Strong",
+   "idea": "A gift creates pressure to give back. Repay kindness with kindness, not with decisions you wouldn't otherwise make.",
+   "more": [
+    [
+     "Why it happens",
+     "Reciprocity is a deep social rule: it holds relationships together. Salespeople and persuaders use it on purpose with free samples and small favours."
+    ],
+    [
+     "The evidence",
+     "Regan (1971) found an unexpected free drink roughly doubled raffle ticket purchases. Free samples and gifts reliably increase compliance across many studies (Cialdini, 1984)."
+    ],
+    [
+     "How to use it",
+     "When a favour comes before a request, say thank you sincerely, then ask: \"Would I agree if they hadn't given me anything?\""
+    ]
+   ],
+   "keep": "Repay a dinner with a dinner, not your honesty.",
+   "src": "Regan, 1971; Cialdini, 1984",
+   "url": "https://doi.org/10.1016/0022-1031(71)90025-4"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Nobody objected to the plan in the group chat. What's the most likely truth?",
+   "options": [
+    "Everyone loves the plan",
+    "Several people may privately dislike it, each thinking they're alone",
+    "Nobody cares"
+   ],
+   "answer": 1,
+   "why": "Pluralistic ignorance: silence looks like agreement to everyone."
+  },
+  {
+   "q": "In Asch's studies, what made conformity drop sharply?",
+   "options": [
+    "A larger group",
+    "One other person giving the right answer",
+    "A bigger reward"
+   ],
+   "answer": 1,
+   "why": "A single ally breaks the pressure of unanimity."
+  },
+  {
+   "q": "Someone collapses in a crowded street. What's most effective?",
+   "options": [
+    "Wait to see if someone helps",
+    "Shout for someone to call",
+    "Act and tell a specific person to call 15"
+   ],
+   "answer": 2,
+   "why": "The bystander effect spreads responsibility. Naming one person removes it."
+  },
+  {
+   "q": "In Darley and Latané's study, how many helped when they believed they were alone?",
+   "options": [
+    "About 31%",
+    "About 85%",
+    "About 50%"
+   ],
+   "answer": 1,
+   "why": "85% alone, 31% when they thought four others were listening."
+  },
+  {
+   "q": "A friend buys you dinner, then asks for a recommendation you can't honestly give. What do you do?",
+   "options": [
+    "Give it; you owe them",
+    "Thank them, then decide the request on its own merits",
+    "Avoid them"
+   ],
+   "answer": 1,
+   "why": "Reciprocity creates pressure. Separate gratitude from the decision."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "card": "A few weeks later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.76,
+     0.54
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Next Friday, Mama Fatma's. Yassine chose."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "venue": "asked"
+      },
+      {
+       "venue": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Everyone came, including the ones who \"didn't mind\" the buffet."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "venue": "asked"
+      },
+      {
+       "venue": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.76,
+     0.54
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine's last big dinner was in a place nobody liked, including him."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "venue": "asked"
+      },
+      {
+       "venue": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You were right about the buffet. Nabil still brings it up."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "venue": "asked"
+      },
+      {
+       "venue": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Canberra."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "quiz": "spoke"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your team won a box of dates, and you won something better: you said it."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "quiz": "spoke"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sydney, one point short. You knew."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "quiz": "spoke"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "His name is Gérard."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "collapse": "acted"
+      },
+      {
+       "collapse": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "His daughter found Yassine's number and called to thank \"the man who pointed at people\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "collapse": "acted"
+      },
+      {
+       "collapse": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He's recovering."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "collapse": "acted"
+      },
+      {
+       "collapse": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The first three minutes were lost to a crowd waiting for someone else."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "collapse": "acted"
+      },
+      {
+       "collapse": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.39,
+     0.61
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He's recovering. A messy minute, then help."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "collapse": "acted"
+      },
+      {
+       "collapse": "waited"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your recommendation for Nabil is in a file with \"on what project?\" written next to it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "favour": "vouched"
+      },
+      {
+       "favour": "honest"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Nabil got an interview on his own merits. You passed the CV on, honestly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "favour": "vouched"
+      },
+      {
+       "favour": "honest"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Nabil stopped asking. Things are a bit awkward."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "favour": "vouched"
+      },
+      {
+       "favour": "honest"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.39,
+     0.61
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

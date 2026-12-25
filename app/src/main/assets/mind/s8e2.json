@@ -1,0 +1,3112 @@
+{
+ "id": "s8e2",
+ "season": 8,
+ "number": 2,
+ "topic": "Your body",
+ "title": "One bad night",
+ "intro": "Sunday night: you slept four hours, replaying a conversation from Friday. Monday starts anyway. This episode follows one tired day, and shows how much of what you'll feel today is coming from the night, not from the world.",
+ "stats": [
+  {
+   "key": "body",
+   "name": "Your body",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "email",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Monday, 7:40",
+     "props": [
+      "msg_christian_short"
+     ]
+    },
+    {
+     "bg": "tram",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "angry",
+       "look": 0
+      }
+     ],
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "An email from Christian: \"Can we talk about the dashboard today? Need to discuss.\" That's it. On four hours of sleep, it reads like a threat. He's angry. You're in trouble. Maybe he's going to fire you. You've already drafted a long defensive reply in your head on the tram."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(next to you on the tram) You look like you want to punch your phone."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Christian is clearly furious with me.\"",
+       "answer": "From one line? Can I see?",
+       "face": "thinking",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"I slept four hours. Everything looks like an attack today.\"",
+       "answer": "Ha. Then maybe don't answer anything important before lunch.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the email?",
+    "options": [
+     {
+      "text": "Send your full explanation now, before he makes up his mind.",
+      "tag": "fell",
+      "set": {
+       "email": "defensive"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "He only wanted to add a filter. Now he's puzzled.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "9:30",
+       "say": {
+        "who": "christian",
+        "text": "I only wanted to add a filter. What was that email about?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian reads your three paragraphs, confused. He only wanted to add a country filter. Now he wonders what's going on with you, which is exactly what you were afraid of."
+       }
+      ]
+     },
+     {
+      "text": "\"Sure, 11:00?\" You're tired, so decide nothing big today.",
+      "tag": "resisted",
+      "set": {
+       "email": "neutral"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "It was about a filter. Five minutes.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "11:00",
+       "say": {
+        "who": "christian",
+        "text": "Just a country filter. Can you add it? Great."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "At 11:00 it takes five minutes: he wants a country filter. The threat existed only in a sleep-deprived brain. You're glad you kept the reply to three words."
+       }
+      ]
+     },
+     {
+      "text": "Don't answer, and stay out of his way until you've slept.",
+      "tag": "mixed",
+      "set": {
+       "email": "avoid"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "A day of dread over a filter.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You spend the day dreading it. At 17:00 he finds you: it's about a filter. You spent eight hours afraid of five minutes."
+       }
+      ]
+     },
+     {
+      "text": "Call him: \"I read your email tired. Is it something bad?\"",
+      "tag": "resisted",
+      "needs": {
+       "trust:christian": ">=4"
+      },
+      "lock": "Christian would have to trust you more",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"What? No! It's a country filter.\" He laughs. \"Do my emails always sound like that?\" You tell him the truth. The next one starts with \"Nothing serious:\", and so does every one after it."
+       }
+      ],
+      "note": "\"Nothing serious:\" is how they start now.",
+      "panel": {
+       "bg": "tram",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "trust": {
+       "christian": 1
+      },
+      "stats": {
+       "calm": 2
+      },
+      "set": {
+       "email": "neutral"
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "sleep_emotion",
+    "title": "A tired brain overreacts",
+    "body": "Sleep loss turns up the brain's emotional alarm and weakens the parts that keep it in check. After a bad night, neutral things look threatening, small irritations feel huge, and we react more strongly than usual. The world hasn't changed; our filter has.",
+    "research": "Yoo, Gujar, Hu, Jolesz and Walker (2007) kept healthy people awake for one night, then showed them emotionally negative images in a brain scanner. The amygdala, a key region for detecting threat, reacted about 60% more strongly than in rested people, and was less connected to the prefrontal regions that regulate it.",
+    "bar": {
+     "a": "amygdala reaction after a sleepless night (relative)",
+     "av": 160,
+     "b": "after normal sleep",
+     "bv": 100,
+     "max": 180
+    },
+    "better": "After a bad night, remind yourself that your alarms are louder than usual. Keep replies short and neutral, and postpone big decisions or difficult conversations when you can."
+   },
+   "next": "withdraw",
+   "game": {
+    "type": "sort",
+    "title": "Tired or true?",
+    "intro": "Four hours of sleep. Is it in his email, or is it in your head?",
+    "left": "In my head",
+    "right": "In the email",
+    "items": [
+     {
+      "text": "He's furious",
+      "side": 0
+     },
+     {
+      "text": "He wants to talk about the dashboard",
+      "side": 1
+     },
+     {
+      "text": "They're going to fire me",
+      "side": 0
+     },
+     {
+      "text": "He'd like to do it today",
+      "side": 1
+     },
+     {
+      "text": "He hates my work",
+      "side": 0
+     },
+     {
+      "text": "He didn't add a smiley, so it's bad",
+      "side": 0
+     }
+    ],
+    "win": "Two things are in the email: the dashboard, and today. The rest is lack of sleep.",
+    "lose": "He wrote: dashboard, today. Your tired brain wrote all the rest.",
+    "seconds": 20,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "tram",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 7:40",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "tram_doors",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Christian",
+       "lines": [
+        "Can we talk about the dashboard today?",
+        "Need to discuss."
+       ]
+      },
+      "secs": 5.5875,
+      "fx": [
+       [
+        "msg1",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "An email from Christian: \"Can we talk about the dashboard today? Need to discuss.\""
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "nadia",
+        "face": "happy"
+       },
+       {
+        "who": "karim",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "tense",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "That's it. On four hours of sleep, it reads like a threat. He's angry."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "tense",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're in trouble. Maybe he's going to fire you."
+       }
+      ],
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've already drafted a long defensive reply in your head on the tram."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "9:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.67,
+        0.45
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I only wanted to add a filter. What was that email about?"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian reads your three paragraphs, confused."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He only wanted to add a country filter."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Now he wonders what's going on with you, which is exactly what you were afraid of."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.59,
+        0.52
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "11:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.67,
+        0.45
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Just a country filter. Can you add it? Great."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At 11:00 it takes five minutes: he wants a country filter."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The threat existed only in a sleep-deprived brain."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're glad you kept the reply to three words."
+        }
+       ],
+       "pan": [
+        0.59,
+        0.52
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You spend the day dreading it. At 17:00 he finds you: it's about a filter."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You spent eight hours afraid of five minutes."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"What? No! It's a country filter.\""
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "tram",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He laughs.",
+         "fx": [
+          [
+           "laugh_m2",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.5,
+        0.28
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Do my emails always sound like that?\""
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "tram",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You tell him the truth."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next one starts with \"Nothing serious:\", and so does every one after it."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "withdraw",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "sad",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 12:30",
+     "say": {
+      "who": "nadia",
+      "text": "Lunch? Karim found a new Lebanese place."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You feel like being alone. Very alone. The idea of talking to anyone feels exhausting, and you're sure you'd be bad company. Eating at your desk sounds perfect."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "Come on, it's ten minutes away."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Not today, sorry. Bad night.\"",
+       "answer": "Okay. Feel better!",
+       "face": "neutral",
+       "stats": {
+        "body": -0.5
+       }
+      },
+      {
+       "text": "\"Bad night. I'll come, but I'll be quiet.\"",
+       "answer": "Quiet is fine. Karim talks enough for three.",
+       "face": "happy",
+       "stats": {
+        "body": 0.5
+       },
+       "trust": {
+        "nadia": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Lunch?",
+    "options": [
+     {
+      "text": "Eat at your desk. You'd be bad company, and they'd notice.",
+      "tag": "fell",
+      "set": {
+       "withdraw": "alone"
+      },
+      "stats": {
+       "calm": -1,
+       "body": -1
+      },
+      "note": "A sad sandwich and a heavier afternoon.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A sandwich in front of your screen. The afternoon feels long and grey, and you feel lonelier than this morning. Tiredness told you to pull away; pulling away made the day worse."
+       }
+      ]
+     },
+     {
+      "text": "Go, and tell them you slept badly and might be quiet.",
+      "tag": "resisted",
+      "set": {
+       "withdraw": "went"
+      },
+      "stats": {
+       "calm": 1,
+       "body": 1
+      },
+      "note": "Fresh air, falafel, and Karim's terrible jokes. Better.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.25,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        },
+        {
+         "who": "you",
+         "x": 0.78,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karim",
+        "text": "Bad night? I've got the cure: the worst joke you've ever heard."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nobody minds you being quiet. The walk and the daylight help; Karim's terrible joke helps more. You come back slightly less wrecked than you left."
+       }
+      ],
+      "trust": {
+       "nadia": 1
+      }
+     },
+     {
+      "text": "Go, but stay on your phone, so nobody expects you to talk.",
+      "tag": "mixed",
+      "set": {
+       "withdraw": "phone"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "There, but not there.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're physically there, scrolling. The others give up trying to include you. Half the benefit, at best."
+       }
+      ],
+      "trust": {
+       "nadia": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "sleep_social",
+    "title": "Tiredness makes us pull away",
+    "body": "Sleep loss doesn't just make us tired; it makes us less social. After a bad night, we want more distance from others, and we can come across as lonelier and less approachable. It can start a loop: tired, then withdrawn, then lonelier, then sleeping worse.",
+    "research": "Ben Simon and Walker (2018) found that after one night without sleep, people wanted to keep more physical distance from others approaching them, and brain regions involved in sensing social threat were more active. Observers who watched short videos of sleep-deprived people rated them as lonelier and less desirable to interact with, without knowing they had missed sleep.",
+    "better": "After a bad night, notice the urge to withdraw for what it is: tiredness, not information about people. Do one easy, low-effort social thing: a walk with a colleague, a quiet lunch."
+   },
+   "next": "afternoon",
+   "film": {
+    "bg": "office",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 12:30",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.67,
+       0.45
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lunch? Karim found a new Lebanese place."
+       }
+      ],
+      "who": "nadia",
+      "pan": [
+       0.69,
+       0.62
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You feel like being alone. Very alone."
+       }
+      ],
+      "pan": [
+       0.81,
+       0.74
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The idea of talking to anyone feels exhausting, and you're sure you'd be bad company."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Eating at your desk sounds perfect."
+       }
+      ],
+      "pan": [
+       0.59,
+       0.52
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A sandwich in front of your screen."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The afternoon feels long and grey, and you feel lonelier than this morning."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.49
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Tiredness told you to pull away; pulling away made the day worse."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Bad night? I've got the cure: the worst joke you've ever heard."
+        }
+       ],
+       "who": "karim",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody minds you being quiet."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The walk and the daylight help; Karim's terrible joke helps more.",
+         "fx": [
+          [
+           "laughs2",
+           40
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You come back slightly less wrecked than you left."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're physically there, scrolling."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.56,
+        0.49
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The others give up trying to include you. Half the benefit, at best."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "afternoon",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Monday, 16:30",
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "16:30. You're fading. Three hours to go, and you have to be sharp for a call at 18:00. The coffee machine is right there. A big coffee now would get you through. You'll still sleep fine tonight: you're exhausted."
+    }
+   ],
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "Coffee run, want one?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Large. The largest.\"",
+       "answer": "One bucket of coffee, coming up.",
+       "face": "happy",
+       "stats": {
+        "body": -0.5
+       }
+      },
+      {
+       "text": "\"I'll walk with you, but I'll take a herbal tea.\"",
+       "answer": "A herbal tea? Who are you?",
+       "face": "surprised",
+       "stats": {
+        "body": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you get through the afternoon?",
+    "options": [
+     {
+      "text": "A large coffee. You're so tired that you'll sleep tonight anyway.",
+      "tag": "fell",
+      "set": {
+       "afternoon": "coffee"
+      },
+      "stats": {
+       "body": -2
+      },
+      "note": "Awake for the call. Awake at 1 a.m. too.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 1:10",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Sharp for the call. Then you lie in bed, exhausted and wide awake, until after 1 a.m. Tomorrow will start with another short night. The cycle continues."
+       }
+      ]
+     },
+     {
+      "text": "Ten minutes outside, cold water, and only the short tasks.",
+      "tag": "resisted",
+      "set": {
+       "afternoon": "walk"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 1
+      },
+      "note": "A bit slower at 18:00. Asleep by 22:30.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "16:35"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The walk wakes you up enough. You're slightly slower on the 18:00 call, and nobody notices. You're asleep by 22:30 and wake up feeling human."
+       }
+      ]
+     },
+     {
+      "text": "A small coffee, and that's the last one of the day.",
+      "tag": "mixed",
+      "set": {
+       "afternoon": "small"
+      },
+      "stats": {
+       "body": 0
+      },
+      "note": "Better than a large one. Sleep still lighter.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Less damage than a large one, but your sleep is lighter than usual. Caffeine's effects last much longer than the buzz."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "late_caffeine",
+    "title": "Afternoon coffee steals tonight's sleep",
+    "body": "Caffeine stays active in the body for hours: its effects on sleep last far longer than the feeling of alertness. A late-afternoon coffee can shorten and lighten sleep, even when we feel tired enough to sleep anyway, and even when we don't notice the difference.",
+    "research": "Drake, Roehrs, Shambroom and Roth (2013) gave people 400 mg of caffeine (about two to three strong cups) at bedtime, 3 hours before, or 6 hours before, on different days. Even taken 6 hours before bed, caffeine reduced objectively measured total sleep by more than an hour, while participants mostly didn't notice the disruption.",
+    "better": "Set a caffeine cut-off around early afternoon, at least six hours before bed. For an afternoon slump, try a short walk outside, daylight, water or a brief nap before mid-afternoon."
+   },
+   "next": "awake",
+   "film": {
+    "bg": "office",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 16:30",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.34,
+       0.56
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.32,
+       0.39
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "16:30. You're fading."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Three hours to go, and you have to be sharp for a call at 18:00."
+       }
+      ],
+      "pan": [
+       0.46,
+       0.68
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The coffee machine is right there. A big coffee now would get you through.",
+        "fx": [
+         [
+          "cup2",
+          11
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'll still sleep fine tonight: you're exhausted."
+       }
+      ],
+      "pan": [
+       0.24,
+       0.31
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Monday, 1:10",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sharp for the call."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you lie in bed, exhausted and wide awake, until after 1 a.m. Tomorrow will start with another short night."
+        }
+       ],
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The cycle continues."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "16:35",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.12,
+        0.34
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The walk wakes you up enough.",
+         "fx": [
+          [
+           "steps_street",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You're slightly slower on the 18:00 call, and nobody notices."
+        }
+       ],
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're asleep by 22:30 and wake up feeling human."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Less damage than a large one, but your sleep is lighter than usual."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Caffeine's effects last much longer than the buzz."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "awake",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Monday, 2:15",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "afternoon": "coffee"
+     },
+     "text": "Despite everything, you're awake at 2:15. You've been lying here for 45 minutes, trying hard to sleep, checking the time, calculating: \"If I fall asleep now, I'll get 4 hours 45.\" Each calculation makes you more awake."
+    },
+    {
+     "if": {},
+     "text": "You fell asleep at 22:30, but woke at 2:15 with your mind racing about tomorrow. You've been lying here for 45 minutes, trying hard to sleep, checking the time, calculating: \"If I fall asleep now, I'll get 4 hours 45.\" Each calculation makes you more awake."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Stay in bed, close your eyes, and don't move. Rest is still rest.",
+      "tag": "fell",
+      "set": {
+       "awake": "force"
+      },
+      "stats": {
+       "calm": -1,
+       "body": -1
+      },
+      "note": "Two more hours of fighting your own brain.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "4:10",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Trying harder makes sleep further away. By 4:10 you're angry at your own brain, and the bed has become the place where you fight."
+       }
+      ]
+     },
+     {
+      "text": "Get up, dim light, a dull book. Go back when you're sleepy.",
+      "tag": "resisted",
+      "set": {
+       "awake": "getup"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 2
+      },
+      "note": "Twenty minutes of a dull book. Asleep by 2:50.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "2:30",
+       "props": [
+        "book"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "In the living room, with a lamp and a dull book about the history of shipping, the pressure goes away. At 2:45 your eyes start closing. Back in bed, you fall asleep in minutes."
+       }
+      ]
+     },
+     {
+      "text": "Scroll quietly in bed until your eyes get heavy.",
+      "tag": "mixed",
+      "set": {
+       "awake": "scroll"
+      },
+      "stats": {
+       "body": -1
+      },
+      "note": "Sleepy at 4. Bright screen, busy brain.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "3:50",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The phone distracts you from the clock, but it also keeps your brain busy and engaged. Sleepiness comes at almost 4."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "insomnia",
+    "title": "If you can't sleep, get up",
+    "body": "Lying in bed awake and trying hard to sleep teaches the brain that bed is a place of frustration and alertness. Sleep can't be forced: effort wakes us up. Getting up and doing something calm until sleepiness returns helps the brain re-learn that bed means sleep.",
+    "research": "This \"stimulus control\" technique (Bootzin, 1972) is a core part of cognitive behavioural therapy for insomnia (CBT-I). A meta-analysis by Trauer and colleagues (2015) found CBT-I substantially reduced the time it takes to fall asleep and time awake at night, with lasting effects. Medical guidelines (American College of Physicians, 2016) recommend CBT-I as the first-line treatment for chronic insomnia.",
+    "better": "If you've been awake for what feels like 20 minutes, get up, go somewhere dim and calm, do something boring, and return to bed only when sleepy. Hide the clock. For ongoing insomnia, ask a doctor about CBT-I."
+   },
+   "next": null,
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Monday, 2:15",
+      "score": "",
+      "sfx": "tick",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.35,
+       0.57
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Despite everything, you're awake at 2:15."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "2:15"
+       ],
+       "sub": "\"4 hours 45, if I fall asleep now\""
+      },
+      "sfx": "tick",
+      "secs": 3.275,
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been lying here for 45 minutes, trying hard to sleep, checking the time, calculating: \"If I fall asleep now, I'll get 4 hours 45.\"",
+        "fx": [
+         [
+          "clock",
+          61
+         ]
+        ]
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Each calculation makes you more awake."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You fell asleep at 22:30, but woke at 2:15 with your mind racing about tomorrow."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "2:15"
+       ],
+       "sub": "\"4 hours 45, if I fall asleep now\""
+      },
+      "sfx": "tick",
+      "secs": 3.275,
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been lying here for 45 minutes, trying hard to sleep, checking the time, calculating: \"If I fall asleep now, I'll get 4 hours 45.\"",
+        "fx": [
+         [
+          "clock",
+          61
+         ]
+        ]
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Each calculation makes you more awake."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "afternoon": "coffee"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "4:10",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Trying harder makes sleep further away."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By 4:10 you're angry at your own brain, and the bed has become the place where you fight."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.49,
+        0.56
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "2:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In the living room, with a lamp and a dull book about the history of shipping, the pressure goes away.",
+         "fx": [
+          [
+           "switch",
+           20
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At 2:45 your eyes start closing. Back in bed, you fall asleep in minutes."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "3:50",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The phone distracts you from the clock, but it also keeps your brain busy and engaged."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sleepiness comes at almost 4."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.56
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Monday",
+   "text": [
+    {
+     "if": {
+      "email": "neutral",
+      "withdraw": "went",
+      "afternoon": "walk"
+     },
+     "text": "A short neutral reply, a quiet lunch with friends, a walk instead of coffee. One bad night stayed one bad night."
+    },
+    {
+     "if": {},
+     "text": "Some of the day's reactions came from the night, not from the world."
+    }
+   ]
+  },
+  {
+   "title": "The email",
+   "text": [
+    {
+     "if": {
+      "email": "neutral"
+     },
+     "text": "Three words. It was about a filter."
+    },
+    {
+     "if": {
+      "email": "defensive"
+     },
+     "text": "Three defensive paragraphs about a filter."
+    },
+    {
+     "if": {},
+     "text": "A day of dread about five minutes."
+    }
+   ]
+  },
+  {
+   "title": "2:15 a.m.",
+   "text": [
+    {
+     "if": {
+      "awake": "getup"
+     },
+     "text": "A dull book in dim light, and sleep by 2:50."
+    },
+    {
+     "if": {
+      "awake": "force"
+     },
+     "text": "A long fight with your own brain."
+    },
+    {
+     "if": {},
+     "text": "A phone, a busy brain, sleep at four."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: you've paid for the gym again, you dread going, and Hamza hasn't left his flat in days. Your body has more say over your mood than you think.",
+ "cards": [
+  {
+   "id": 1146,
+   "title": "Tired brain, louder alarms",
+   "ev": "Strong",
+   "idea": "After a bad night, the brain's threat response is much stronger. Neutral things feel like attacks.",
+   "more": [
+    [
+     "Why it happens",
+     "Sleep loss boosts the amygdala and weakens its regulation by the prefrontal cortex."
+    ],
+    [
+     "The evidence",
+     "Yoo et al. (2007): after one sleepless night, amygdala reactions to negative images were about 60% stronger."
+    ],
+    [
+     "How to use it",
+     "After a bad night: short neutral replies, no big decisions, no hard conversations if you can delay them."
+    ]
+   ],
+   "keep": "It's the night talking.",
+   "src": "Yoo, Gujar, Hu, Jolesz and Walker, 2007",
+   "url": "https://doi.org/10.1016/j.cub.2007.08.007"
+  },
+  {
+   "id": 1147,
+   "title": "Tired isn't antisocial",
+   "ev": "Moderate",
+   "idea": "Sleep loss makes us want distance from people, which can make us lonelier. Do one easy social thing anyway.",
+   "more": [
+    [
+     "Why it happens",
+     "Sleep loss heightens social threat sensitivity and lowers the drive to approach others."
+    ],
+    [
+     "The evidence",
+     "Ben Simon and Walker (2018): after a sleepless night, people kept more distance from others and were seen as lonelier by observers."
+    ],
+    [
+     "How to use it",
+     "A quiet lunch, a short walk with someone. Say you slept badly; people understand."
+    ]
+   ],
+   "keep": "The urge to hide is tiredness, not truth.",
+   "src": "Ben Simon and Walker, 2018",
+   "url": "https://doi.org/10.1038/s41467-018-05377-0"
+  },
+  {
+   "id": 1148,
+   "title": "Caffeine cut-off",
+   "ev": "Strong",
+   "idea": "Caffeine six hours before bed still cut sleep by over an hour, often unnoticed.",
+   "more": [
+    [
+     "Why it happens",
+     "Caffeine's effect on sleep lasts much longer than its buzz."
+    ],
+    [
+     "The evidence",
+     "Drake et al. (2013): 400 mg taken 6 hours before bed reduced objectively measured sleep by more than an hour."
+    ],
+    [
+     "How to use it",
+     "No caffeine from early afternoon. For slumps: daylight, a walk, water."
+    ]
+   ],
+   "keep": "Today's coffee, tonight's sleep.",
+   "src": "Drake, Roehrs, Shambroom and Roth, 2013",
+   "url": "https://doi.org/10.5664/jcsm.3170"
+  },
+  {
+   "id": 1149,
+   "title": "Can't sleep? Get up",
+   "ev": "Strong",
+   "idea": "Trying harder to sleep keeps you awake. Get up, do something dull in dim light, return when sleepy.",
+   "more": [
+    [
+     "Why it happens",
+     "Lying awake trains the brain to link bed with frustration and alertness."
+    ],
+    [
+     "The evidence",
+     "Stimulus control (Bootzin, 1972) is core to CBT-I, which a meta-analysis (Trauer et al., 2015) found effective; guidelines recommend it first for chronic insomnia."
+    ],
+    [
+     "How to use it",
+     "Awake about 20 minutes? Get up. Hide the clock. Ask a doctor about CBT-I if it's ongoing."
+    ]
+   ],
+   "keep": "The bed is for sleeping, not for fighting.",
+   "src": "Trauer et al., 2015; Bootzin, 1972",
+   "url": "https://doi.org/10.7326/M14-2841"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "After one sleepless night, how did the amygdala respond to negative images?",
+   "options": [
+    "About the same",
+    "About 60% more strongly",
+    "Less strongly"
+   ],
+   "answer": 1,
+   "why": "Yoo et al. (2007)."
+  },
+  {
+   "q": "What does sleep loss tend to do socially?",
+   "options": [
+    "Makes people more outgoing",
+    "Makes people want more distance, and seem lonelier",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "Ben Simon and Walker (2018)."
+  },
+  {
+   "q": "Caffeine taken 6 hours before bed reduced sleep by...",
+   "options": [
+    "Nothing measurable",
+    "More than an hour",
+    "About 5 minutes"
+   ],
+   "answer": 1,
+   "why": "Drake et al. (2013), often without people noticing."
+  },
+  {
+   "q": "You've been awake in bed for a long time. What does CBT-I recommend?",
+   "options": [
+    "Try harder to sleep",
+    "Get up, do something calm, return when sleepy",
+    "Scroll your phone in bed"
+   ],
+   "answer": 1,
+   "why": "Stimulus control helps the brain re-associate bed with sleep."
+  },
+  {
+   "q": "A neutral email reads like a threat after a terrible night. Best move?",
+   "options": [
+    "Reply in detail immediately",
+    "Keep the reply short and neutral, decide nothing big today",
+    "Avoid the person all day"
+   ],
+   "answer": 1,
+   "why": "Your alarm system is louder than usual."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "card": "Tuesday morning",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.45,
+     0.67
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A short neutral reply, a quiet lunch with friends, a walk instead of coffee."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "email": "neutral",
+       "withdraw": "went",
+       "afternoon": "walk"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "One bad night stayed one bad night."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "email": "neutral",
+       "withdraw": "went",
+       "afternoon": "walk"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.44,
+     0.66
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some of the day's reactions came from the night, not from the world."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "email": "neutral",
+       "withdraw": "went",
+       "afternoon": "walk"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three words. It was about a filter."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "email": "neutral"
+      },
+      {
+       "email": "defensive"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "surprised"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three defensive paragraphs about a filter."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "email": "neutral"
+      },
+      {
+       "email": "defensive"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A day of dread about five minutes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "email": "neutral"
+      },
+      {
+       "email": "defensive"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A dull book in dim light, and sleep by 2:50.",
+      "fx": [
+       [
+        "page",
+        2
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "awake": "getup"
+      },
+      {
+       "awake": "force"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A long fight with your own brain."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "awake": "getup"
+      },
+      {
+       "awake": "force"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A phone, a busy brain, sleep at four."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "awake": "getup"
+      },
+      {
+       "awake": "force"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.34,
+     0.56
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

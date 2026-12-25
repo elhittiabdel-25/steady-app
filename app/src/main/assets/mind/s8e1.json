@@ -1,0 +1,2595 @@
+{
+ "id": "s8e1",
+ "season": 8,
+ "number": 1,
+ "topic": "Your body",
+ "title": "Racing heart",
+ "intro": "Anxiety isn't only in your head. It's a pounding heart, a tight chest, shaky hands, a dry mouth. This season is about the body: how it sends signals, how the mind misreads them, and what actually calms it down. Nothing here replaces a doctor: new or severe symptoms always deserve a check-up.",
+ "stats": [
+  {
+   "key": "body",
+   "name": "Your body",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "heart",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Monday, 9:52 · eight minutes before the client call",
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your heart is suddenly pounding. Your chest feels tight, your hands tingle. A thought arrives, fast: \"What if this is a heart attack? What if I faint on the call?\" The thought makes your heart beat even faster, which makes the thought louder. You've had this before, before big calls. Your doctor checked your heart last year: all normal."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(from the next desk) Hey, you look pale. Are you okay?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I think something's wrong with my heart.\"",
+       "answer": "Do you want me to call someone?",
+       "face": "worried",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"Nerves before the call. It'll pass in a few minutes.\"",
+       "answer": "Okay. Want some water?",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the pounding heart?",
+    "options": [
+     {
+      "text": "Look up the symptoms now. If it's serious, every minute matters.",
+      "tag": "fell",
+      "set": {
+       "heart": "google"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "Ten minutes of searching. The call started without you.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "10:03",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Each page makes it worse: heart attack, stroke, embolism. Your heart races faster with every result. You join the call three minutes late, shaking, and barely follow it."
+       }
+      ]
+     },
+     {
+      "text": "\"It's adrenaline. The doctor checked my heart.\" Let it be, and start.",
+      "tag": "resisted",
+      "set": {
+       "heart": "named"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "It faded within ten minutes, during the call.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "10:12",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't fight it; you just call it what it is. The pounding is still there when the call starts, and by minute ten you notice it's gone. You didn't make it go away. You stopped feeding it."
+       }
+      ]
+     },
+     {
+      "text": "Cancel the call and lie down until your heart is back to normal.",
+      "tag": "mixed",
+      "set": {
+       "heart": "cancel"
+      },
+      "stats": {
+       "calm": 0,
+       "body": -1
+      },
+      "note": "Relief now. More fear before the next call.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Monday afternoon"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The feeling passes, as it always does. But now your mind has learned that calls are dangerous and lying down saved you. Next week's call already feels scarier."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "misinterpretation",
+    "title": "The body's alarm, misread",
+    "body": "Anxiety produces real physical sensations: racing heart, tight chest, tingling, dizziness. The danger isn't the sensations themselves; it's reading them as a catastrophe (\"heart attack\", \"I'll faint\"), which creates more fear, which creates more sensations. Recognising the sensations as harmless adrenaline breaks the loop.",
+    "research": "David Clark's cognitive model of panic (1986) proposed that panic attacks come from catastrophically misinterpreting normal bodily sensations. Cognitive therapy built on this model, which helps people test and correct these interpretations, has proved one of the most effective treatments for panic disorder in clinical trials, including Clark and colleagues (1994).",
+    "better": "If a doctor has checked you, name the sensations for what they are (\"adrenaline, it peaks and passes\") and carry on, rather than searching, fleeing or fighting them. Any new, severe or different symptom, especially chest pain, deserves medical attention: when in doubt, get checked."
+   },
+   "next": "safety",
+   "game": {
+    "type": "steady",
+    "title": "112",
+    "intro": "Your heart is pounding and the call starts in three minutes. You don't have to stop it. Just ride it.",
+    "rounds": 4,
+    "win": "It peaked, and it's going down. Exactly the way adrenaline does.",
+    "lose": "It's still high. It will come down, even if you do nothing at all.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 9:52\neight minutes before the client call",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.21,
+       0.43
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your heart is suddenly pounding."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your chest feels tight, your hands tingle."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "nadia",
+        "face": "neutral"
+       },
+       {
+        "who": "christian",
+        "face": "neutral"
+       },
+       {
+        "who": "lea",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A thought arrives, fast: \"What if this is a heart attack? What if I faint on the call?\""
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The thought makes your heart beat even faster, which makes the thought louder."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've had this before, before big calls. Your doctor checked your heart last year: all normal."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "10:03",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Each page makes it worse: heart attack, stroke, embolism."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your heart races faster with every result."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You join the call three minutes late, shaking, and barely follow it."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 2.0,
+       "score": "heartbeat"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't fight it; you just call it what it is."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The pounding is still there when the call starts, and by minute ten you notice it's gone."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You didn't make it go away. You stopped feeding it."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Monday afternoon",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.46,
+        0.68
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The feeling passes, as it always does."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But now your mind has learned that calls are dangerous and lying down saved you."
+        }
+       ],
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Next week's call already feels scarier."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "safety",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday · team meeting, your update",
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your usual meeting routine: grip your notes so nobody sees your hands shake, read word for word, never look up, keep your jacket on so nobody sees you sweat, and speak fast to get it over with. It feels like these habits protect you. You've done them for years. Your anxiety hasn't got any smaller."
+    }
+   ],
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "Your update? Keep it short."
+      }
+     ],
+     "replies": [
+      {
+       "text": "(Read fast from the paper, eyes down.)",
+       "answer": "...Okay. Next.",
+       "face": "neutral",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"Sure.\" (Put the paper down, look at him.)",
+       "answer": "Go on.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you try today?",
+    "options": [
+     {
+      "text": "Keep your routine. It has got you through every meeting so far.",
+      "tag": "fell",
+      "set": {
+       "safety": "kept"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "You got through it. Again. And it'll be just as hard next time.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You get through it, eyes on the paper. Afterwards you think: \"Thank God I held the notes, otherwise they'd have seen.\" The habits get the credit, so you'll need them again next time."
+       }
+      ]
+     },
+     {
+      "text": "Put the notes down, look at people, and see what really happens.",
+      "tag": "resisted",
+      "set": {
+       "safety": "dropped"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "Your hands shook a little. Nobody noticed. Nobody.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Clear. Good. Lina, you're next."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your hands shake a little at first. You look at Christian, then Lina. Nobody stares, nobody frowns. Christian says \"clear, good\". Your prediction (\"they'll see and judge\") was tested, and it was wrong."
+       }
+      ]
+     },
+     {
+      "text": "Drop all of it today, and open with a joke about being nervous.",
+      "tag": "mixed",
+      "set": {
+       "safety": "all"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "Brave, a bit much at once.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "surprised",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "...Okay. The update?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Brave, but too much at once: your anxiety spikes and the joke lands awkwardly. Dropping safety habits works best step by step, like a series of small experiments."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "safety_behaviours",
+    "title": "Safety habits keep the fear alive",
+    "body": "In social anxiety, people use \"safety behaviours\": gripping notes, avoiding eye contact, rehearsing, hiding sweat. They feel protective, but they stop us from learning that the feared outcome wouldn't have happened anyway, and they can make us seem more distant. So the fear stays.",
+    "research": "Wells, Clark, Salkovskis and colleagues (1995) asked socially anxious patients to face a feared situation once, either as usual or while deliberately dropping their safety behaviours. Dropping safety behaviours led to bigger reductions in anxiety and in belief in the feared outcome. This idea is central to the cognitive therapy for social anxiety developed by Clark and Wells, one of the best-supported treatments for it.",
+    "better": "Pick one safety habit and drop it as an experiment. Before: write what you fear will happen. After: write what actually happened. Repeat with the next habit. A therapist trained in CBT can guide this properly."
+   },
+   "next": "breath",
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Wednesday\nyour update",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.29,
+       0.51
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "How to survive a meeting",
+       "lines": [
+        "Grip the notes",
+        "Read every word",
+        "Never look up",
+        "Keep the jacket on",
+        "Speak fast"
+       ]
+      },
+      "secs": 8.3375,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like these habits protect you. You've done them for years."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your anxiety hasn't got any smaller."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You get through it, eyes on the paper."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Afterwards you think: \"Thank God I held the notes, otherwise they'd have seen.\""
+        }
+       ],
+       "pan": [
+        0.63,
+        0.41
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The habits get the credit, so you'll need them again next time."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Clear. Good. Lina, you're next."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your hands shake a little at first. You look at Christian, then Lina."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.29
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody stares, nobody frowns. Christian says \"clear, good\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your prediction (\"they'll see and judge\") was tested, and it was wrong."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...Okay. The update?"
+        }
+       ],
+       "who": "christian",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "surprised",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Brave, but too much at once: your anxiety spikes and the joke lands awkwardly."
+        }
+       ],
+       "pan": [
+        0.63,
+        0.56
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dropping safety habits works best step by step, like a series of small experiments."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "breath",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Thursday, 17:50 · the stairwell, before the workshop"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "In ten minutes you lead your first workshop: twenty people. You've escaped to the stairwell. Your breathing is fast and shallow. You've heard a dozen breathing tricks and tried none of them seriously. You could also just scroll your phone until it's time."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(text) Good luck!! You've got this. Breathe!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Breathing doesn't work for me.\"",
+       "answer": "Have you actually tried? 😄",
+       "face": "thinking",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"Going to try the long-exhale thing now.\"",
+       "answer": "Yes! Report back.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Ten minutes. What do you do?",
+    "options": [
+     {
+      "text": "Scroll your phone. Ten minutes without thinking will do you good.",
+      "tag": "fell",
+      "set": {
+       "breath": "scroll"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Ten minutes of news. Same racing breath.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ten minutes of headlines, one of them alarming. You walk in with the same fast breathing, plus a bad news story in your head."
+       }
+      ]
+     },
+     {
+      "text": "Five minutes of slow sighs: in twice by the nose, long out by the mouth.",
+      "tag": "resisted",
+      "set": {
+       "breath": "sigh"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 2
+      },
+      "note": "Slower breath. Steadier start.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "17:57"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels silly for a minute. By the third minute your breathing has slowed and your shoulders have dropped a little. You're still nervous when you walk in, but your voice is steadier than you expected."
+       }
+      ]
+     },
+     {
+      "text": "Take big, deep, fast breaths, to get as much air in as you can.",
+      "tag": "mixed",
+      "set": {
+       "breath": "deep"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "A bit dizzy.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "surprised",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Big fast breaths make you slightly light-headed, which feels like more anxiety. The calming part is the slow, long exhale, not the size of the breath in."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "breathing",
+    "title": "Long, slow exhales calm the body",
+    "body": "Breathing is one of the few parts of the stress response we can control directly. Slow breathing with long exhalations tends to reduce physiological arousal and improve mood. It doesn't remove nerves, but it turns the volume down.",
+    "research": "Balban and colleagues (2023) randomly assigned 108 people to five minutes a day of one of three breathing exercises or mindfulness meditation, for a month. Breathing exercises, especially exhale-focused \"cyclic sighing\", improved mood and reduced breathing rate more than meditation. The study was small and remote, so results need confirming, but slow-breathing benefits are consistent with other research.",
+    "better": "Practise when calm, so it's ready when you need it: two short inhales through the nose, one long, slow exhale through the mouth, for a few minutes. Before a stressful moment, do it for two to five minutes."
+   },
+   "next": "coffee",
+   "game": {
+    "type": "steady",
+    "title": "Slow sighs",
+    "intro": "In the stairwell. A long breath out, every time. Longer than you think.",
+    "rounds": 5,
+    "win": "By the last one, your shoulders have dropped by a centimetre.",
+    "lose": "Too fast. It's the slow breath out that does it.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "building",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday, 17:50\nthe stairwell",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.62,
+       0.4
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_building",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In ten minutes you lead your first workshop: twenty people."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've escaped to the stairwell. Your breathing is fast and shallow."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've heard a dozen breathing tricks and tried none of them seriously."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You could also just scroll your phone until it's time."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten minutes of headlines, one of them alarming."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk in with the same fast breathing, plus a bad news story in your head.",
+         "fx": [
+          [
+           "steps_in",
+           0
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [],
+       "card": "17:57",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels silly for a minute."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "By the third minute your breathing has slowed and your shoulders have dropped a little."
+        }
+       ],
+       "pan": [
+        0.78,
+        0.56
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're still nervous when you walk in, but your voice is steadier than you expected.",
+         "fx": [
+          [
+           "steps_in",
+           26
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Big fast breaths make you slightly light-headed, which feels like more anxiety."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The calming part is the slow, long exhale, not the size of the breath in."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "coffee",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "lea",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 8:30",
+     "say": {
+      "who": "lea",
+      "text": "Your third double espresso? Big day?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Big day: the quarterly review at 10:00. You slept badly, so you've had two double espressos already and you're ordering a third. Your hands are shaking, your heart is fast, and you're more anxious than usual. You assume it's the review."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lea",
+     "line": [
+      {
+       "if": {},
+       "text": "Want me to make it a decaf? Nobody will know."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, I need the real thing today.\"",
+       "answer": "Okay! Triple trouble.",
+       "face": "neutral",
+       "stats": {
+        "body": -0.5
+       }
+      },
+      {
+       "text": "\"...Actually, yes. Decaf.\"",
+       "answer": "Secret's safe with me.",
+       "face": "happy",
+       "stats": {
+        "body": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What about the coffee?",
+    "options": [
+     {
+      "text": "The third one. You slept badly, and today you have to be sharp.",
+      "tag": "fell",
+      "set": {
+       "coffee": "more"
+      },
+      "stats": {
+       "body": -2,
+       "calm": -1
+      },
+      "note": "Sharp, and shaking all through the review.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "10:20",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're wide awake and jittery. Your heart races through the review, your hands shake on the slides, and you interpret all of it as \"I'm terrible at this\". Much of it was simply caffeine."
+       }
+      ]
+     },
+     {
+      "text": "Decaf or water from now on, and see if the shaking goes down.",
+      "tag": "resisted",
+      "set": {
+       "coffee": "cut"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 1
+      },
+      "note": "By 11:00, the shaking had mostly gone.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "11:00",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're still nervous for the review, but the tremor fades over the morning. It's a revelation: a good part of what you'd been calling anxiety on big days was simply too much coffee."
+       }
+      ]
+     },
+     {
+      "text": "Two energy drinks instead. They last longer than an espresso.",
+      "tag": "fell",
+      "set": {
+       "coffee": "energy"
+      },
+      "stats": {
+       "body": -2
+      },
+      "note": "Even more caffeine, plus sugar.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Different drink, same molecule, more of it. Your heart is racing by 9:30."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "caffeine",
+    "title": "Caffeine can look like anxiety",
+    "body": "Caffeine produces sensations that overlap with anxiety: fast heart, jitteriness, tension. At high doses it raises anxiety even in healthy people, and people prone to panic are especially sensitive. On stressful days, too much coffee can add fuel to the fire, and we blame ourselves instead of the cup.",
+    "research": "Klevebrant and Frick's (2022) meta-analysis found that high doses of caffeine (400 to 750 mg, roughly four or more cups of coffee) triggered panic attacks in about 54% of people with panic disorder, compared with about 2% of healthy controls. A 2024 meta-analysis of healthy people found anxiety rose with caffeine, especially above 400 mg. Lower doses affect people very differently.",
+    "bar": {
+     "a": "panic attacks after high-dose caffeine, panic disorder (%)",
+     "av": 54,
+     "b": "healthy controls (%)",
+     "bv": 2,
+     "max": 60
+    },
+    "better": "Notice your own threshold. On high-stress days or if you're prone to anxiety, try less caffeine, or switch to decaf after the first cup, and see whether the physical anxiety drops."
+   },
+   "next": null,
+   "film": {
+    "bg": "cafe",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "card": "Friday, 8:30",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.53,
+       0.31
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your third double espresso? Big day?"
+       }
+      ],
+      "who": "lea",
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Big day: the quarterly review at 10:00."
+       }
+      ],
+      "pan": [
+       0.57,
+       0.5
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You slept badly, so you've had two double espressos already and you're ordering a third."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Your hands are shaking, your heart is fast, and you're more anxious than usual."
+       }
+      ],
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You assume it's the review."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "10:20",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're wide awake and jittery."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your heart races through the review, your hands shake on the slides, and you interpret all of it as \"I'm terrible at this\"."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Much of it was simply caffeine."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "11:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.56,
+        0.34
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're still nervous for the review, but the tremor fades over the morning."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's a revelation: a good part of what you'd been calling anxiety on big days was simply too much coffee.",
+         "fx": [
+          [
+           "cup1",
+           89
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Different drink, same molecule, more of it. Your heart is racing by 9:30."
+        }
+       ],
+       "score": "score_tense"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your heart",
+   "text": [
+    {
+     "if": {
+      "heart": "named"
+     },
+     "text": "You named the adrenaline and stayed. It passed, as it always does."
+    },
+    {
+     "if": {
+      "heart": "cancel"
+     },
+     "text": "You fled the sensation, and the next call got scarier."
+    },
+    {
+     "if": {},
+     "text": "Ten minutes of searching that made everything worse."
+    }
+   ]
+  },
+  {
+   "title": "Your habits",
+   "text": [
+    {
+     "if": {
+      "safety": "dropped",
+      "breath": "sigh"
+     },
+     "text": "Notes on the table, eyes up, a long exhale before the workshop, and decaf on big days. Small experiments, real results."
+    },
+    {
+     "if": {},
+     "text": "Some old habits tested, some still in charge."
+    }
+   ]
+  },
+  {
+   "title": "Friday",
+   "text": [
+    {
+     "if": {
+      "coffee": "cut"
+     },
+     "text": "Decaf, and the discovery that half your shaking was coffee."
+    },
+    {
+     "if": {},
+     "text": "A jittery review, blamed on yourself instead of the cup."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: one terrible night of sleep, and the most ordinary email from Christian suddenly reads like a declaration of war.",
+ "cards": [
+  {
+   "id": 1142,
+   "title": "Name the adrenaline",
+   "ev": "Strong",
+   "idea": "Panic grows when we read harmless body sensations as danger. Naming them breaks the loop. New or severe symptoms still need a doctor.",
+   "more": [
+    [
+     "Why it happens",
+     "Fear of the sensation produces more sensation, in a spiral."
+    ],
+    [
+     "The evidence",
+     "Clark's (1986) cognitive model of panic; cognitive therapy based on it is among the most effective treatments for panic disorder in clinical trials (e.g. Clark et al., 1994)."
+    ],
+    [
+     "How to use it",
+     "\"This is adrenaline; it peaks and passes.\" Let it be there, carry on. Get any new chest pain checked."
+    ]
+   ],
+   "keep": "A loud alarm isn't a fire.",
+   "src": "Clark, 1986; Clark et al., 1994",
+   "url": "https://doi.org/10.1016/0005-7967(86)90011-2"
+  },
+  {
+   "id": 1143,
+   "title": "Drop one safety habit",
+   "ev": "Strong",
+   "idea": "Gripping notes, avoiding eyes, hiding sweat: safety habits keep social fear alive. Test dropping them.",
+   "more": [
+    [
+     "Why it happens",
+     "They stop us discovering that the feared outcome wouldn't have happened, and get the credit when nothing bad occurs."
+    ],
+    [
+     "The evidence",
+     "Wells, Clark, Salkovskis et al. (1995): dropping safety behaviours during exposure reduced anxiety and feared beliefs more than exposure alone."
+    ],
+    [
+     "How to use it",
+     "One habit at a time. Write the prediction before, the reality after."
+    ]
+   ],
+   "keep": "Let the experiment prove you wrong.",
+   "src": "Wells et al., 1995",
+   "url": "https://doi.org/10.1016/S0005-7894(05)80088-7"
+  },
+  {
+   "id": 1144,
+   "title": "Long, slow exhales",
+   "ev": "Moderate",
+   "idea": "Exhale-focused breathing for a few minutes lowers arousal and lifts mood.",
+   "more": [
+    [
+     "Why it happens",
+     "Slow breathing, especially long exhales, shifts the body away from the stress response."
+    ],
+    [
+     "The evidence",
+     "Balban et al. (2023): five minutes a day of cyclic sighing improved mood and lowered breathing rate more than mindfulness meditation over a month (108 people)."
+    ],
+    [
+     "How to use it",
+     "Two short inhales through the nose, one long exhale through the mouth, for 2 to 5 minutes. Practise when calm."
+    ]
+   ],
+   "keep": "Breathe out longer than you breathe in.",
+   "src": "Balban et al., 2023",
+   "url": "https://doi.org/10.1016/j.xcrm.2022.100895"
+  },
+  {
+   "id": 1145,
+   "title": "Check the cup",
+   "ev": "Strong",
+   "idea": "High doses of caffeine raise anxiety and can trigger panic in susceptible people. Some \"anxiety\" is coffee.",
+   "more": [
+    [
+     "Why it happens",
+     "Caffeine blocks adenosine and mimics the body's arousal, which anxious minds read as fear."
+    ],
+    [
+     "The evidence",
+     "Klevebrant and Frick (2022): 400 to 750 mg triggered panic attacks in about 54% of people with panic disorder vs about 2% of controls."
+    ],
+    [
+     "How to use it",
+     "Find your threshold. Decaf after the first cup on stressful days."
+    ]
+   ],
+   "keep": "Not all jitters are fear.",
+   "src": "Klevebrant and Frick, 2022",
+   "url": "https://doi.org/10.1016/j.genhosppsych.2021.11.005"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "According to Clark's model, what turns body sensations into panic?",
+   "options": [
+    "The sensations themselves",
+    "Interpreting them as a catastrophe",
+    "Caffeine only"
+   ],
+   "answer": 1,
+   "why": "Catastrophic misinterpretation fuels a spiral of fear and sensation."
+  },
+  {
+   "q": "What happened when socially anxious people dropped safety behaviours?",
+   "options": [
+    "Anxiety went up permanently",
+    "Anxiety and feared beliefs dropped more than with safety behaviours",
+    "No change"
+   ],
+   "answer": 1,
+   "why": "Wells et al. (1995)."
+  },
+  {
+   "q": "In Balban et al.'s study, which practice improved mood most?",
+   "options": [
+    "Mindfulness meditation",
+    "Exhale-focused cyclic sighing",
+    "Fast deep breathing"
+   ],
+   "answer": 1,
+   "why": "Long exhales were most effective."
+  },
+  {
+   "q": "High-dose caffeine triggered panic attacks in about what share of people with panic disorder?",
+   "options": [
+    "About 2%",
+    "About 54%",
+    "About 90%"
+   ],
+   "answer": 1,
+   "why": "Compared with about 2% of healthy controls (Klevebrant and Frick, 2022)."
+  },
+  {
+   "q": "Your heart races before a call, and you have a new chest pain you've never had. What's right?",
+   "options": [
+    "Name it as adrenaline and ignore it",
+    "Get it checked by a doctor",
+    "Drink more coffee"
+   ],
+   "answer": 1,
+   "why": "New or different symptoms always deserve medical attention."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "By the end of the month",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.8,
+     0.58
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You named the adrenaline and stayed. It passed, as it always does."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "heart": "named"
+      },
+      {
+       "heart": "cancel"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You fled the sensation, and the next call got scarier."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "heart": "named"
+      },
+      {
+       "heart": "cancel"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Ten minutes of searching that made everything worse."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "heart": "named"
+      },
+      {
+       "heart": "cancel"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Notes on the table, eyes up, a long exhale before the workshop, and decaf on big days.",
+      "fx": [
+       [
+        "breath",
+        29
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "safety": "dropped",
+       "breath": "sigh"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Small experiments, real results."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "safety": "dropped",
+       "breath": "sigh"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.55,
+     0.33
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some old habits tested, some still in charge."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "safety": "dropped",
+       "breath": "sigh"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Decaf, and the discovery that half your shaking was coffee.",
+      "fx": [
+       [
+        "cup2",
+        48
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "coffee": "cut"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A jittery review, blamed on yourself instead of the cup."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "coffee": "cut"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.53,
+     0.31
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

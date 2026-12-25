@@ -1,0 +1,3434 @@
+{
+ "id": "s3e3",
+ "season": 3,
+ "number": 3,
+ "topic": "Other people",
+ "title": "The building",
+ "intro": "Your building in Montpellier: twenty flats, one bin room, a neighbour whose requests keep growing, and a teenager with a very good speaker. This time you're on both sides of influence: you'll be persuaded, and you'll have to persuade.",
+ "stats": [
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  },
+  {
+   "key": "building",
+   "name": "Life in the building",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "roux",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "roux",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 19:00 · on the landing",
+     "say": {
+      "who": "roux",
+      "text": "You've been so kind with my plants and parcels... Could you keep Minou for my month in Brittany? Just a month."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It started with a parcel in September. Then watering her plants for a weekend. Then her post for a week. Each time it was small, and each time you said yes. Now it's her cat, for a month, in your studio. You're not even sure you like cats. But after all those yeses, a no feels impossible."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say to Madame Roux?",
+    "options": [
+     {
+      "text": "\"Of course.\" You've always helped her, and it's only for a month.",
+      "tag": "fell",
+      "set": {
+       "roux": "cat"
+      },
+      "stats": {
+       "voice": -2,
+       "building": 1
+      },
+      "note": "A month of a cat sleeping on your laptop.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Day 9",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Minou is sweet, sheds everywhere, and wakes you at 5 a.m. every day. You realise you agreed mostly because you'd agreed to everything before."
+       }
+      ]
+     },
+     {
+      "text": "\"A month is too much for me. I could visit the cat twice a week.\"",
+      "tag": "resisted",
+      "set": {
+       "roux": "limit"
+      },
+      "stats": {
+       "voice": 2,
+       "building": 1
+      },
+      "note": "Madame Roux found a sitter. She still brings you madeleines.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "roux",
+        "text": "Ah, you're right, it's a lot. A sitter, and you check twice a week? Perfect."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She's surprised for a second, then relieved: she hadn't realised how much she'd been asking. She hires a sitter, and you pop in twice a week. The madeleines keep coming."
+       }
+      ]
+     },
+     {
+      "text": "\"Sorry, I can't do any more favours.\" Better to end it cleanly.",
+      "tag": "mixed",
+      "set": {
+       "roux": "no"
+      },
+      "stats": {
+       "voice": 1,
+       "building": -2
+      },
+      "note": "She stopped saying hello for a while.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "roux",
+        "text": "Oh. I see. Excuse me for bothering you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A clear no, which you needed. But \"no more favours\" hits harder than \"not this one\", and Madame Roux is hurt. The landing feels colder for a few weeks."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "footdoor",
+    "title": "The foot in the door",
+    "body": "After agreeing to a small request, we're more likely to agree to a bigger one. Each yes changes how we see ourselves (\"I'm someone who helps her\"), so refusing the next request feels inconsistent. It works step by step, whether the other person plans it or not.",
+    "research": "Freedman and Fraser (1966) asked homeowners to put a large, ugly \"Drive Carefully\" sign in their front garden. Only about 17% agreed. But among those who, two weeks earlier, had agreed to put a small sticker in their window, about 76% agreed to the big sign.",
+    "bar": {
+     "a": "agreed to the big sign after a small first request (%)",
+     "av": 76,
+     "b": "agreed when asked directly (%)",
+     "bv": 17,
+     "max": 100
+    },
+    "better": "Judge each request on its own: \"Would I say yes if this were the first thing she'd asked?\" You can keep the relationship and still set a limit: say no to this, not to her."
+   },
+   "next": "coffee",
+   "talk": [
+    {
+     "who": "roux",
+     "line": [
+      {
+       "if": {},
+       "text": "You're such a kind young man. Not like the others in this building."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Thank you, madame.\"",
+       "answer": "So you'll keep Minou?",
+       "face": "happy"
+      },
+      {
+       "text": "\"That's kind. I like helping when I can.\"",
+       "answer": "When you can... of course.",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"What do the others do?\"",
+       "answer": "Nothing! They pretend not to see me.",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "building",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [],
+      "card": "Monday, 19:00\non the landing",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_building",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been so kind with my plants and parcels... Could you keep Minou for my month in Brittany? Just a month."
+       }
+      ],
+      "who": "roux"
+     },
+     {
+      "shot": "insert",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "This autumn",
+       "lines": [
+        "September: a parcel",
+        "October: the plants",
+        "November: the post",
+        "Now: the cat, for a month"
+       ]
+      },
+      "secs": 7.93125,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       },
+       {
+        "who": "theo",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Each time it was small, and each time you said yes."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now it's her cat, for a month, in your studio. You're not even sure you like cats.",
+        "fx": [
+         [
+          "cat",
+          4
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.4
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But after all those yeses, a no feels impossible."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Day 9",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.78,
+        0.56
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Minou is sweet, sheds everywhere, and wakes you at 5 a.m. every day.",
+         "fx": [
+          [
+           "cat",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You realise you agreed mostly because you'd agreed to everything before."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.65,
+        0.58
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ah, you're right, it's a lot. A sitter, and you check twice a week? Perfect."
+        }
+       ],
+       "who": "roux",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She's surprised for a second, then relieved: she hadn't realised how much she'd been asking."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.47
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She hires a sitter, and you pop in twice a week."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The madeleines keep coming."
+        }
+       ],
+       "pan": [
+        0.35,
+        0.42
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh. I see. Excuse me for bothering you."
+        }
+       ],
+       "who": "roux",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A clear no, which you needed."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But \"no more favours\" hits harder than \"not this one\", and Madame Roux is hurt."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The landing feels colder for a few weeks."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "coffee",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "theo",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "roux",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 10:00 · the courtyard",
+     "say": {
+      "who": "roux",
+      "text": "Coffee morning in the courtyard! Everyone's welcome! Come down!"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've lived here two years and know three names. A coffee morning means small talk, in French, with strangers. Your chest tightens just thinking about it. You could just wave from the window."
+    }
+   ],
+   "choice": {
+    "prompt": "Do you go down?",
+    "options": [
+     {
+      "text": "Wave from the window. You're tired, and there'll be another one.",
+      "tag": "fell",
+      "set": {
+       "coffee": "stayed"
+      },
+      "stats": {
+       "building": -1,
+       "voice": -1
+      },
+      "note": "Next time also became \"next time\".",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Relief, for an hour. Then you hear laughter from the courtyard. The building stays a place of strangers, and the next coffee morning feels even harder to join."
+       }
+      ]
+     },
+     {
+      "text": "Go down for twenty minutes, with one question ready to ask.",
+      "tag": "resisted",
+      "set": {
+       "coffee": "went"
+      },
+      "stats": {
+       "building": 3,
+       "voice": 1
+      },
+      "note": "Three weeks later, five neighbours call you by your name.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Three weeks later",
+       "say": {
+        "who": "roux",
+        "text": "Samir! Théo's dad was asking about you!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The first five minutes are awkward. Then a retired teacher tells you the history of the building. You say hello to the same people on the stairs all week. Three weeks later, the building feels different."
+       }
+      ]
+     },
+     {
+      "text": "Go down, stand near the door, and slip away after five minutes.",
+      "tag": "mixed",
+      "set": {
+       "coffee": "edge"
+      },
+      "stats": {
+       "building": 1
+      },
+      "note": "A start. A short one.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You go, which counts. But you leave before anyone really talks to you, and the story in your head stays the same: \"I'm bad at this.\""
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "proximity",
+    "title": "Familiarity builds liking",
+    "body": "We tend to like people more simply by seeing them often, especially when the encounters are neutral or friendly. Most friendships start from repeated, easy contact, not from one great conversation. Small, regular hellos do more than rare big efforts.",
+    "research": "Festinger, Schachter and Back (1950) studied a student housing complex and found friendships depended strongly on physical distance: neighbours next door were much more likely to become friends than those further down the hall. Moreland and Beach (1992) had women attend a lecture class 0, 5, 10 or 15 times without talking to anyone; students rated the ones they'd seen more often as more likeable.",
+    "better": "Show up regularly and briefly. Prepare one easy question. Say hello to the same people every time. Let familiarity do the slow work."
+   },
+   "next": "music",
+   "talk": [
+    {
+     "who": "roux",
+     "line": [
+      {
+       "if": {},
+       "text": "(shouting up from the courtyard) Monsieur! Come down! There are croissants!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "Pretend not to hear.",
+       "face": "neutral",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"Coming in five minutes!\"",
+       "answer": "Wonderful! I'll save you one!",
+       "face": "happy",
+       "stats": {
+        "building": 0.5
+       }
+      },
+      {
+       "text": "\"Maybe later!\"",
+       "answer": "There won't be any croissants later!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "building",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [],
+      "card": "Saturday, 10:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.52,
+       0.3
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_building",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Coffee morning in the courtyard! Everyone's welcome! Come down!"
+       }
+      ],
+      "who": "roux"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've lived here two years and know three names."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A coffee morning means small talk, in French, with strangers."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your chest tightens just thinking about it."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You could just wave from the window."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Relief, for an hour. Then you hear laughter from the courtyard.",
+         "fx": [
+          [
+           "laughs_far",
+           35
+          ]
+         ]
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The building stays a place of strangers, and the next coffee morning feels even harder to join."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.55,
+        0.48
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [],
+       "card": "Three weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.52,
+        0.3
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Samir! Théo's dad was asking about you!"
+        }
+       ],
+       "who": "roux"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first five minutes are awkward."
+        }
+       ],
+       "pan": [
+        0.57,
+        0.5
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then a retired teacher tells you the history of the building."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You say hello to the same people on the stairs all week.",
+         "fx": [
+          [
+           "steps_stairs",
+           33
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.79,
+        0.57
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three weeks later, the building feels different."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You go, which counts."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But you leave before anyone really talks to you, and the story in your head stays the same: \"I'm bad at this.\""
+        }
+       ],
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "music",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "theo",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "angry",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 23:15 · the floor above",
+     "say": {
+      "who": "theo",
+      "text": "It's not even that loud."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "coffee": "went"
+     },
+     "text": "Théo, the sixteen-year-old upstairs, plays music late every night. Since the coffee morning you know his dad a bit, and Théo knows your name. You've had two nights of bad sleep and an early meeting tomorrow."
+    },
+    {
+     "if": {},
+     "text": "Théo, the sixteen-year-old upstairs, plays music late every night. You've never spoken to him. You've had two nights of bad sleep and an early meeting tomorrow."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say to Théo?",
+    "options": [
+     {
+      "text": "\"The rule is no noise after ten. Next time I call the owner.\"",
+      "tag": "fell",
+      "set": {
+       "music": "ordered"
+      },
+      "stats": {
+       "building": -2
+      },
+      "note": "The next night, it was louder.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Friday, 23:30"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He shrugs. The next night, the music is louder. Being ordered around by a neighbour is now a matter of pride for a sixteen-year-old."
+       }
+      ]
+     },
+     {
+      "text": "\"I'm up early this week. What would work for you, after eleven?\"",
+      "tag": "resisted",
+      "set": {
+       "music": "choice"
+      },
+      "stats": {
+       "building": 2,
+       "voice": 1
+      },
+      "note": "Headphones after 11. He chose it, so he sticks to it.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "theo",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "theo",
+        "text": "Oh, it goes through? Okay. Headphones after 11, I guess."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He hadn't realised the bass went through the floor. He picks headphones after eleven. Because it was his choice, he actually sticks to it."
+       }
+      ]
+     },
+     {
+      "text": "Leave a note on the board, with no names: \"Some people need sleep!\"",
+      "tag": "mixed",
+      "set": {
+       "music": "note"
+      },
+      "stats": {
+       "building": -1
+      },
+      "note": "Three neighbours thought it was about them.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "roux",
+        "text": "Who's this note about? Is it my television?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Théo doesn't think it's about him. Madame Roux thinks it's about her television. The music continues."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reactance",
+    "title": "Orders create resistance",
+    "body": "When people feel their freedom is threatened, they push back, sometimes doing more of the very thing they were told not to. This is called reactance. Strong commands, threats and \"you must\" trigger it. Giving people an explanation and a choice between options lets them keep their freedom while changing their behaviour.",
+    "research": "Brehm (1966) described reactance theory. In a field study, Pennebaker and Sanders (1976) put signs in university toilets: \"Do not write on these walls under any circumstances\" led to more graffiti than the milder \"Please don't write on these walls\". Research on persuasion has repeatedly found that controlling language (\"you must\", \"you have to\") reduces compliance compared with offering choice.",
+    "better": "Explain the impact on you, then offer a choice: \"Which would work for you, A or B?\" People keep what they choose."
+   },
+   "next": "bins",
+   "talk": [
+    {
+     "who": "theo",
+     "line": [
+      {
+       "if": {},
+       "text": "What? Is there a problem?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes, a big problem.\"",
+       "answer": "Okay... what?",
+       "face": "angry"
+      },
+      {
+       "text": "\"A small one. Got a minute?\"",
+       "answer": "...Sure.",
+       "face": "neutral",
+       "stats": {
+        "building": 0.5
+       }
+      },
+      {
+       "text": "\"Your music.\"",
+       "answer": "What about it?",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "chat",
+    "title": "Third floor",
+    "intro": "Théo opens the door, one earphone in. You want to sleep, and you'd like him to still say hello tomorrow.",
+    "who": "theo",
+    "steps": [
+     {
+      "msgs": [
+       "What",
+       "It's not even loud"
+      ],
+      "replies": [
+       {
+        "text": "It's the bass, mostly. My ceiling hums.",
+        "good": true,
+        "answer": "...Really? The bass?"
+       },
+       {
+        "text": "It IS loud. Everyone says so.",
+        "good": false,
+        "answer": "Who's everyone"
+       },
+       {
+        "text": "Do you know what time it is?!",
+        "good": false,
+        "answer": "Yes"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "I need it to work",
+       "I've got exams"
+      ],
+      "replies": [
+       {
+        "text": "In my day we worked in silence.",
+        "good": false,
+        "answer": "Cool"
+       },
+       {
+        "text": "Then headphones. End of story.",
+        "good": false,
+        "answer": "Mine are broken"
+       },
+       {
+        "text": "What are you studying?",
+        "good": true,
+        "answer": "Maths. It's horrible"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "I could turn the box round, I guess"
+      ],
+      "replies": [
+       {
+        "text": "Do whatever you want.",
+        "good": false,
+        "answer": "Okay then"
+       },
+       {
+        "text": "Let's try it now. I'll knock if it still hums.",
+        "good": true,
+        "answer": "Deal. What's your name again?"
+       },
+       {
+        "text": "That won't change anything.",
+        "good": false,
+        "answer": "Then why did you ask"
+       }
+      ]
+     }
+    ],
+    "phone": false,
+    "win": "He suggested it himself. That's the kind of deal people keep.",
+    "lose": "He shut the door a little on every sentence that started with him.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "building",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Thursday, 23:15",
+      "score": "score_tense",
+      "sfx": "tick",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.38,
+       0.6
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.6
+     },
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [],
+      "secs": 1.6,
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "theo",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's not even that loud."
+       }
+      ],
+      "who": "theo"
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "theo",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Théo, the sixteen-year-old upstairs, plays music late every night.",
+        "fx": [
+         [
+          "neighbour",
+          37
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.4,
+       0.47
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "theo",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Since the coffee morning you know his dad a bit, and Théo knows your name."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "coffee": "went"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've had two nights of bad sleep and an early meeting tomorrow."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "coffee": "went"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've never spoken to him."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "coffee": "went"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "theo",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've had two nights of bad sleep and an early meeting tomorrow."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "coffee": "went"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.67,
+       0.6
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "theo",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Friday, 23:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He shrugs. The next night, the music is louder.",
+         "fx": [
+          [
+           "neighbour",
+           31
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Being ordered around by a neighbour is now a matter of pride for a sixteen-year-old."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "theo",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh, it goes through? Okay. Headphones after 11, I guess."
+        }
+       ],
+       "who": "theo",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "theo",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He hadn't realised the bass went through the floor."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.47
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He picks headphones after eleven."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "theo",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Because it was his choice, he actually sticks to it."
+        }
+       ],
+       "pan": [
+        0.35,
+        0.42
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Who's this note about? Is it my television?"
+        }
+       ],
+       "who": "roux",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "theo",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Théo doesn't think it's about him."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Madame Roux thinks it's about her television. The music continues.",
+         "fx": [
+          [
+           "neighbour",
+           50
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bins",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "roux",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday · the bin room",
+     "say": {
+      "who": "roux",
+      "text": "Look at this mess! You write well. Will you write the sign for the bin room?"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Cardboard on the floor, glass in the wrong bin, bags left outside. At the meeting, the building agreed someone should write a sign. Somehow it's you. You check the latest collection report: in fact, 15 of the 20 flats sort correctly. The mess comes from a few."
+    }
+   ],
+   "choice": {
+    "prompt": "What does your sign say?",
+    "options": [
+     {
+      "text": "\"Too many of you don't sort. This bin room is a disgrace!\"",
+      "tag": "fell",
+      "set": {
+       "bins": "shame"
+      },
+      "stats": {
+       "building": -1
+      },
+      "note": "The mess got worse.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "roux",
+        "text": "It's worse! Your sign didn't work!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The sign tells everyone that not sorting is normal here. The careless few feel like part of a majority. Two weeks later, it's worse."
+       }
+      ]
+     },
+     {
+      "text": "\"15 of our 20 flats already sort their rubbish correctly. Thank you!\"",
+      "tag": "resisted",
+      "set": {
+       "bins": "norm"
+      },
+      "stats": {
+       "building": 2
+      },
+      "note": "Two weeks later: the cleanest bin room in years.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "roux",
+        "text": "Clean! What did you write, magic?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The sign tells the few that they're the exception. Within two weeks, the bin room is the cleanest anyone remembers."
+       }
+      ]
+     },
+     {
+      "text": "\"Please sort your rubbish. It's good for the planet. Thank you!\"",
+      "tag": "mixed",
+      "set": {
+       "bins": "plain"
+      },
+      "stats": {
+       "building": 0
+      },
+      "note": "Polite, reasonable, ignored.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nothing wrong with it, and nothing much changes. People already know it's good for the planet."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "norms",
+    "title": "Tell people what most people do",
+    "body": "People are strongly guided by what they think others like them actually do. Messages that complain \"too many people do X\" accidentally tell everyone that X is normal. Messages that say \"most people here do Y\" make Y the norm to follow.",
+    "research": "Goldstein, Cialdini and Griskevicius (2008) tested hotel signs asking guests to reuse their towels. The standard environmental message led about 35% of guests to reuse. A sign saying most guests reused their towels raised it to about 44%, and \"most guests who stayed in this room\" did even better. Cialdini (2003) found that signs in a national park describing how many visitors stole wood increased theft.",
+    "bar": {
+     "a": "reused towels: \"most guests do\" sign (%)",
+     "av": 44,
+     "b": "reused towels: environmental sign (%)",
+     "bv": 35,
+     "max": 60
+    },
+    "better": "When most people already do the right thing, say so, specifically and locally: \"most people in this building\". Don't advertise the bad behaviour you want to stop."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "roux",
+     "line": [
+      {
+       "if": {},
+       "text": "Make it strong! Tell them they're disgusting!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Oh, I will.\"",
+       "answer": "Good!",
+       "face": "angry"
+      },
+      {
+       "text": "\"Most people sort, actually. It's a few.\"",
+       "answer": "Really? It doesn't look like it.",
+       "face": "surprised",
+       "stats": {
+        "building": 0.5
+       }
+      },
+      {
+       "text": "\"Why don't you write it?\"",
+       "answer": "My handwriting is terrible.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "building",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday\nthe bin room",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.75,
+       0.53
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_building",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Look at this mess! You write well. Will you write the sign for the bin room?",
+        "fx": [
+         [
+          "pen",
+          44
+         ]
+        ]
+       }
+      ],
+      "who": "roux"
+     },
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Cardboard on the floor, glass in the wrong bin, bags left outside."
+       }
+      ],
+      "pan": [
+       0.7,
+       0.48
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "At the meeting, the building agreed someone should write a sign. Somehow it's you."
+       }
+      ],
+      "pan": [
+       0.68,
+       0.61
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "The 20 flats",
+       "lines": [
+        "Sort correctly|15 flats",
+        "Don't|5 flats"
+       ],
+       "max": 20
+      },
+      "score": "score_think",
+      "secs": 5.025
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You check the latest collection report: in fact, 15 of the 20 flats sort correctly."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The mess comes from a few."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's worse! Your sign didn't work!"
+        }
+       ],
+       "who": "roux"
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The sign tells everyone that not sorting is normal here."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The careless few feel like part of a majority."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two weeks later, it's worse."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Clean! What did you write, magic?"
+        }
+       ],
+       "who": "roux"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The sign tells the few that they're the exception."
+        }
+       ],
+       "pan": [
+        0.33,
+        0.4
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Within two weeks, the bin room is the cleanest anyone remembers."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.74,
+        0.52
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nothing wrong with it, and nothing much changes."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "People already know it's good for the planet."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.63
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Madame Roux",
+   "text": [
+    {
+     "if": {
+      "roux": "limit"
+     },
+     "text": "A sitter for Minou, two visits a week, and madeleines. A good limit kept a good neighbour."
+    },
+    {
+     "if": {
+      "roux": "cat"
+     },
+     "text": "You looked after Minou for a month. Next spring, Madame Roux asks if you'd mind keeping her bird."
+    },
+    {
+     "if": {},
+     "text": "She says hello again now, a bit carefully."
+    }
+   ]
+  },
+  {
+   "title": "The courtyard",
+   "text": [
+    {
+     "if": {
+      "coffee": "went"
+     },
+     "text": "Five neighbours call you by your name. The retired teacher lends you books."
+    },
+    {
+     "if": {
+      "coffee": "stayed"
+     },
+     "text": "Still three names. The coffee mornings carry on without you."
+    },
+    {
+     "if": {},
+     "text": "You went once, to the edge. Next time, the middle."
+    }
+   ]
+  },
+  {
+   "title": "Théo",
+   "text": [
+    {
+     "if": {
+      "music": "choice"
+     },
+     "text": "Headphones after eleven, his choice. He nods at you on the stairs now."
+    },
+    {
+     "if": {
+      "music": "ordered"
+     },
+     "text": "A rule, a threat, and louder music."
+    },
+    {
+     "if": {},
+     "text": "The anonymous note is still on the board. The music isn't over."
+    }
+   ]
+  },
+  {
+   "title": "The bin room",
+   "text": [
+    {
+     "if": {
+      "bins": "norm"
+     },
+     "text": "\"15 of 20 flats.\" The cleanest bin room in years. The building asks you to write the next sign too."
+    },
+    {
+     "if": {
+      "bins": "shame"
+     },
+     "text": "\"Too many residents don't sort.\" Now even more don't."
+    },
+    {
+     "if": {},
+     "text": "A polite sign, politely ignored."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: your phone. Friends' perfect lives, an angry post going viral, a family WhatsApp forward that's everywhere, and a group chat that gets more extreme by the hour.",
+ "cards": [
+  {
+   "id": 1050,
+   "title": "Small yeses lead to big ones",
+   "ev": "Strong",
+   "idea": "Agreeing to a small request makes a bigger one harder to refuse. Judge each request as if it were the first.",
+   "more": [
+    [
+     "Why it happens",
+     "Each yes shapes our self-image (\"I'm someone who helps\"), and we want to stay consistent with it."
+    ],
+    [
+     "The evidence",
+     "Freedman and Fraser (1966) found about 76% agreed to a big garden sign after a small sticker request, versus about 17% asked directly. Meta-analyses find the effect reliable but smaller on average."
+    ],
+    [
+     "How to use it",
+     "Ask: \"Would I say yes if this were the first thing they'd asked?\" Refuse the request, not the person, and offer a smaller version you're comfortable with."
+    ]
+   ],
+   "keep": "Each request deserves its own answer.",
+   "src": "Freedman and Fraser, 1966",
+   "url": "https://doi.org/10.1037/h0023552"
+  },
+  {
+   "id": 1051,
+   "title": "Show up often, briefly",
+   "ev": "Strong",
+   "idea": "Repeated, easy contact builds liking and friendship more than rare big efforts.",
+   "more": [
+    [
+     "Why it happens",
+     "Familiarity feels safe, and repeated small encounters give relationships time to form without pressure."
+    ],
+    [
+     "The evidence",
+     "Festinger, Schachter and Back (1950) found friendships in student housing followed physical proximity. Moreland and Beach (1992) found students liked classmates more the more often they had simply seen them in class."
+    ],
+    [
+     "How to use it",
+     "For social anxiety, this is good news: you don't need a brilliant conversation. Show up regularly, say hello, ask one easy question, leave when you want."
+    ]
+   ],
+   "keep": "Familiar faces become friendly faces.",
+   "src": "Festinger, Schachter and Back, 1950; Moreland and Beach, 1992",
+   "url": "https://doi.org/10.1016/0022-1031(92)90055-O"
+  },
+  {
+   "id": 1052,
+   "title": "Offer a choice, not an order",
+   "ev": "Moderate",
+   "idea": "Commands threaten people's freedom and trigger resistance. Explain the impact and let them choose between options.",
+   "more": [
+    [
+     "Why it happens",
+     "Reactance: when we feel our freedom is threatened, we're motivated to restore it, sometimes by doing the forbidden thing."
+    ],
+    [
+     "The evidence",
+     "Brehm (1966) proposed reactance theory. Pennebaker and Sanders (1976) found a forceful \"do not write\" sign produced more graffiti than a polite one. Studies on controlling language consistently find it reduces compliance, though effect sizes vary."
+    ],
+    [
+     "How to use it",
+     "Say how it affects you, then ask: \"Would A or B work better for you?\" At work too, with colleagues and managers."
+    ]
+   ],
+   "keep": "People keep what they choose.",
+   "src": "Brehm, 1966; Pennebaker and Sanders, 1976",
+   "url": "https://doi.org/10.1177/014616727600200321"
+  },
+  {
+   "id": 1053,
+   "title": "Advertise the good majority",
+   "ev": "Strong",
+   "idea": "Saying \"too many people do the wrong thing\" makes it seem normal. Say what most people already do right.",
+   "more": [
+    [
+     "Why it happens",
+     "We take cues from what others like us do (descriptive norms). Complaints about widespread bad behaviour accidentally signal it's common."
+    ],
+    [
+     "The evidence",
+     "Goldstein, Cialdini and Griskevicius (2008) raised towel reuse from about 35% to 44% with a norm message. Cialdini (2003) found that describing widespread theft in a park increased theft."
+    ],
+    [
+     "How to use it",
+     "In emails, signs and team messages: \"Most of the team has already submitted...\" rather than \"Too many people haven't submitted\"."
+    ]
+   ],
+   "keep": "Make the good behaviour the visible norm.",
+   "src": "Goldstein, Cialdini and Griskevicius, 2008; Cialdini, 2003",
+   "url": "https://doi.org/10.1086/586910"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "After many small favours, a neighbour asks for a big one. What helps you decide fairly?",
+   "options": [
+    "Stay consistent: you always said yes",
+    "Ask whether you'd agree if it were the first request",
+    "Refuse all favours from now on"
+   ],
+   "answer": 1,
+   "why": "Foot in the door: earlier yeses push you towards the next one."
+  },
+  {
+   "q": "What does research on proximity suggest for making friends in a new place?",
+   "options": [
+    "Wait for one deep conversation",
+    "Show up regularly for short, easy contact",
+    "Only talk to people like you"
+   ],
+   "answer": 1,
+   "why": "Repeated exposure builds liking."
+  },
+  {
+   "q": "Which message is most likely to get a teenager to lower his music?",
+   "options": [
+    "\"You must stop, or I'll complain\"",
+    "\"It comes through my ceiling. Would headphones or moving the speaker work for you?\"",
+    "An anonymous note"
+   ],
+   "answer": 1,
+   "why": "Orders trigger reactance. Explanation plus choice preserves freedom."
+  },
+  {
+   "q": "Most residents sort their rubbish; a few don't. Which sign works best?",
+   "options": [
+    "\"Too many residents don't sort!\"",
+    "\"Most flats here sort correctly. Thank you!\"",
+    "\"Sorting is good for the planet\""
+   ],
+   "answer": 1,
+   "why": "Descriptive norms: show the good behaviour as the norm."
+  },
+  {
+   "q": "In the hotel towel study, which sign worked better than the environmental one?",
+   "options": [
+    "One about saving money",
+    "One saying most guests reuse their towels",
+    "One with a warning"
+   ],
+   "answer": 1,
+   "why": "Telling people what others do raised reuse from about 35% to 44%."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "card": "By spring",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A sitter for Minou, two visits a week, and madeleines."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "roux": "limit"
+      },
+      {
+       "roux": "cat"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "A good limit kept a good neighbour."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "roux": "limit"
+      },
+      {
+       "roux": "cat"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.26,
+     0.48
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You looked after Minou for a month.",
+      "fx": [
+       [
+        "cat",
+        4
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "roux": "limit"
+      },
+      {
+       "roux": "cat"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Next spring, Madame Roux asks if you'd mind keeping her bird."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "roux": "limit"
+      },
+      {
+       "roux": "cat"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.25,
+     0.47
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "She says hello again now, a bit carefully."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "roux": "limit"
+      },
+      {
+       "roux": "cat"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Five neighbours call you by your name."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "coffee": "went"
+      },
+      {
+       "coffee": "stayed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The retired teacher lends you books."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "coffee": "went"
+      },
+      {
+       "coffee": "stayed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.26,
+     0.48
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Still three names. The coffee mornings carry on without you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "coffee": "went"
+      },
+      {
+       "coffee": "stayed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You went once, to the edge. Next time, the middle."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "coffee": "went"
+      },
+      {
+       "coffee": "stayed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "theo",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Headphones after eleven, his choice. He nods at you on the stairs now.",
+      "fx": [
+       [
+        "steps_stairs",
+        52
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "music": "choice"
+      },
+      {
+       "music": "ordered"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "theo",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A rule, a threat, and louder music.",
+      "fx": [
+       [
+        "neighbour",
+        22
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "music": "choice"
+      },
+      {
+       "music": "ordered"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "theo",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The anonymous note is still on the board. The music isn't over."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "music": "choice"
+      },
+      {
+       "music": "ordered"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"15 of 20 flats.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bins": "norm"
+      },
+      {
+       "bins": "shame"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The cleanest bin room in years."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bins": "norm"
+      },
+      {
+       "bins": "shame"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.37,
+     0.59
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "roux",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The building asks you to write the next sign too."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bins": "norm"
+      },
+      {
+       "bins": "shame"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.37,
+     0.44
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Too many residents don't sort.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bins": "norm"
+      },
+      {
+       "bins": "shame"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Now even more don't."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bins": "norm"
+      },
+      {
+       "bins": "shame"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.36,
+     0.58
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A polite sign, politely ignored."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bins": "norm"
+      },
+      {
+       "bins": "shame"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.35,
+     0.57
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

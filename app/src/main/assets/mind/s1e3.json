@@ -1,0 +1,3649 @@
+{
+ "id": "s1e3",
+ "season": 1,
+ "number": 3,
+ "topic": "How you decide",
+ "title": "The car",
+ "intro": "Your old car finally dies on the way back from the coast. Yassine knows a dealer: \"Trust me, it's a great deal.\" A Saturday of buying and selling, with a salesman who's very good at his job. Whatever you spend here is gone for the rest of the season.",
+ "stats": [
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  },
+  {
+   "key": "yassine",
+   "name": "Friendship with Yassine",
+   "start": 7
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tradein",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Saturday, 8:55",
+     "props": [
+      "msg_christian"
+     ]
+    },
+    {
+     "bg": "showroom",
+     "chars": [
+      {
+       "who": "bruno",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 10:00 · the dealership",
+     "say": {
+      "who": "bruno",
+      "text": "For your old Clio, I can give you €2,500 against a new car."
+     },
+     "props": [
+      "car"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Christian's message is waiting: corrections to the quarterly deck by Monday 8am. You put the phone away. Your Clio has 210,000 km on it. Online, the same model in the same condition sells for €2,200 to €2,600. But it's your car: new tyres last year, the trip to Spain, ten years of memories. It feels worth at least €4,000."
+    }
+   ],
+   "choice": {
+    "prompt": "Bruno's offer is €2,500. What do you do?",
+    "options": [
+     {
+      "text": "\"No. It never let me down and I looked after it. It's worth €4,000.\"",
+      "tag": "fell",
+      "set": {
+       "tradein": "refused"
+      },
+      "stats": {
+       "savings": 0
+      },
+      "note": "Bruno has seen this a hundred times.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "Of course. Try selling it yourself, then."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You list it online at €4,000. Three weeks, two calls, no offers. You finally sell it for €2,300, and pay for buses in the meantime."
+       }
+      ]
+     },
+     {
+      "text": "\"€2,500 is inside the market price. You have a deal.\"",
+      "tag": "resisted",
+      "set": {
+       "tradein": "accepted"
+      },
+      "stats": {
+       "savings": 2.5
+      },
+      "note": "Done in two minutes.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "Done. That was quick!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A fair price, settled in two minutes. Leaving the keys feels strange, but the number matches the market."
+       }
+      ]
+     },
+     {
+      "text": "\"I'd rather sell it myself for €3,000. It only takes one buyer.\"",
+      "tag": "mixed",
+      "set": {
+       "tradein": "self"
+      },
+      "stats": {
+       "savings": 2.7
+      },
+      "note": "Two weekends of calls ahead.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Two weekends later",
+       "props": [
+        "msg_buyers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It takes two weekends of calls and visits. You get €2,700. A little more money, a lot more time."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "endowment",
+    "title": "The endowment effect",
+    "body": "We value things more once we own them. Selling feels like a loss, and losses weigh more than equal gains, so owners ask for much more than buyers will pay for the very same object.",
+    "research": "In a famous experiment by Kahneman, Knetsch and Thaler (1990), students who were given a university mug asked for about $7 to sell it, while students without one would only pay about $3 for the same mug.",
+    "bar": {
+     "a": "sellers asked ($)",
+     "av": 7.1,
+     "b": "buyers offered ($)",
+     "bv": 2.9,
+     "max": 8
+    },
+    "better": "Ask: \"If I didn't own this, what would I pay for it?\" Use the market price, not your memories."
+   },
+   "next": "decoy",
+   "talk": [
+    {
+     "who": "bruno",
+     "line": [
+      {
+       "if": {},
+       "text": "Lovely Clio. Lots of memories, I'm sure! What were you hoping to get for it?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"At least €4,000. It's been a great car.\"",
+       "answer": "Ha! Sentimental value, I see.",
+       "face": "smug"
+      },
+      {
+       "text": "\"The market says €2,200 to €2,600.\"",
+       "answer": "You've looked. Okay, let's be serious.",
+       "face": "thinking",
+       "stats": {
+        "savings": 0.1
+       }
+      },
+      {
+       "text": "\"Whatever you think is fair.\"",
+       "answer": "Then let's say €1,200.",
+       "face": "happy",
+       "stats": {
+        "savings": -0.1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "showroom",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday, 8:55",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.15,
+       0.37
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Christian",
+       "lines": [
+        "Corrections to the Q-review deck by Monday 8am.",
+        "Slide 4: wrong font. Slide 9: numbers not aligned.",
+        "Confirm you've seen this."
+       ]
+      },
+      "secs": 8.4625,
+      "fx": [
+       [
+        "msg1",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Christian's message is waiting: corrections to the quarterly deck by Monday 8am."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "smug"
+       },
+       {
+        "who": "yassine",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       },
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "card": "10:00\nthe dealership",
+      "tr": "whip",
+      "sfx": "whoosh",
+      "score": "score_light",
+      "secs": 3.0,
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "For your old Clio, I can give you €2,500 against a new car."
+       }
+      ],
+      "who": "bruno",
+      "pan": [
+       0.74,
+       0.67
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You put the phone away. Your Clio has 210,000 km on it.",
+        "fx": [
+         [
+          "phonedown",
+          4
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "The same Clio, online",
+       "lines": [
+        "Lowest|€2200",
+        "Highest|€2600"
+       ],
+       "max": 3000
+      },
+      "secs": 4.68125
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Online, the same model in the same condition sells for €2,200 to €2,600."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "showroom",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But it's your car: new tyres last year, the trip to Spain, ten years of memories."
+       }
+      ],
+      "tr": "dissolve"
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels worth at least €4,000."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 1.7,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Of course. Try selling it yourself, then."
+        }
+       ],
+       "who": "bruno",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You list it online at €4,000. Three weeks, two calls, no offers."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "smug",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You finally sell it for €2,300, and pay for buses in the meantime.",
+         "fx": [
+          [
+           "coins",
+           12
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.41,
+        0.48
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Done. That was quick!"
+        }
+       ],
+       "who": "bruno",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A fair price, settled in two minutes."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Leaving the keys feels strange, but the number matches the market.",
+         "fx": [
+          [
+           "keys2",
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Two weekends later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Leboncoin · Clio",
+        "lines": [
+         "Is the Clio still available?",
+         "Would you take €2,200?",
+         "> €2,800 minimum.",
+         "OK €2,700, I come tomorrow."
+        ]
+       },
+       "secs": 8.3375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It takes two weekends of calls and visits. You get €2,700."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A little more money, a lot more time."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "decoy",
+   "panels": [
+    {
+     "bg": "showroom",
+     "chars": [
+      {
+       "who": "bruno",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "yassine",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "10:30",
+     "say": {
+      "who": "bruno",
+      "text": "Three versions. Most people take the Plus. Look at the difference."
+     },
+     "props": [
+      "price_cards"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Basic: €14,000. Plus with a 5-year warranty: €17,500. Plus without the warranty: €17,400. Your budget was €15,000, and you mainly drive to work and to the coast. Next to the €17,400 version, the €17,500 one looks like an obvious bargain."
+    }
+   ],
+   "choice": {
+    "prompt": "Which do you choose?",
+    "options": [
+     {
+      "text": "The Plus with warranty. Five years of cover for only €100 more.",
+      "tag": "fell",
+      "set": {
+       "car": "plus"
+      },
+      "stats": {
+       "savings": -17.5
+      },
+      "note": "€2,500 over your budget.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "bruno",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "Told you! Great deal."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels smart. But the real comparison was never €17,400 versus €17,500. It was €14,000 versus €17,500, and you're €2,500 over your budget."
+       }
+      ]
+     },
+     {
+      "text": "The Basic. It does what you need and stays inside your budget.",
+      "tag": "resisted",
+      "set": {
+       "car": "basic"
+      },
+      "stats": {
+       "savings": -14
+      },
+      "note": "Bruno's smile tightened.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "The Basic. Very... sensible."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You ignore the middle option and compare what matters: do you need what the extra €3,500 buys? You don't."
+       }
+      ]
+     },
+     {
+      "text": "\"Could I have the Basic, with just the parking camera from the Plus?\"",
+      "tag": "mixed",
+      "set": {
+       "car": "custom"
+      },
+      "stats": {
+       "savings": -14.6
+      },
+      "note": "A small extra, chosen on purpose.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "That's €600. Fine."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You step outside the menu Bruno built and pay for the one feature you'll actually use."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "decoy",
+    "title": "The decoy effect",
+    "body": "Adding an option that nobody would choose (the decoy) makes a similar, slightly better option look like a bargain. We judge options against each other instead of against our needs and budget.",
+    "research": "Huber, Payne and Puto (1982) showed that adding a clearly inferior option, which they called asymmetrically dominated, increased the share of people choosing the option that beat it. Pricing pages, menus and car dealers use the same structure.",
+    "better": "Before looking at the options, write down what you need and your budget. Then ask of each option: \"Would I choose this if the others weren't there?\""
+   },
+   "next": "x_licence",
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "Bro, the €17,500 one is obviously the best deal. A whole warranty for €100!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True, it's a no-brainer.\"",
+       "answer": "Told you!",
+       "face": "happy"
+      },
+      {
+       "text": "\"Wait. Why is the middle option there at all? Compare it to my €15,000 budget.\"",
+       "answer": "Huh. Sneaky dealer.",
+       "face": "thinking"
+      },
+      {
+       "text": "\"Let's take the most expensive, it's probably best.\"",
+       "answer": "That's the spirit... I think.",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "showroom",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [],
+      "card": "10:30",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.23,
+       0.45
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_showroom",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Three versions. Most people take the Plus. Look at the difference."
+       }
+      ],
+      "who": "bruno",
+      "pan": [
+       0.26,
+       0.33
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "board",
+       "lines": [
+        "BASIC|€14,000|",
+        "PLUS|€17,400|No warranty",
+        "PLUS|€17,500|5-year warranty"
+       ]
+      },
+      "secs": 7.0
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your budget was €15,000, and you mainly drive to work and to the coast."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "smug"
+       }
+      ],
+      "secs": 1.6,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Next to the €17,400 version, the €17,500 one looks like an obvious bargain."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Told you! Great deal."
+        }
+       ],
+       "who": "yassine",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "bruno",
+         "face": "smug",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels smart. But the real comparison was never €17,400 versus €17,500."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It was €14,000 versus €17,500, and you're €2,500 over your budget."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The Basic. Very... sensible."
+        }
+       ],
+       "who": "bruno",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You ignore the middle option and compare what matters: do you need what the extra €3,500 buys?"
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's €600. Fine."
+        }
+       ],
+       "who": "bruno",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You step outside the menu Bruno built and pay for the one feature you'll actually use."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.34
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_licence",
+   "echo": true,
+   "needs": {
+    "s1e1/vendor": "0"
+   },
+   "because": "You offered DataNova €30,000.",
+   "panels": [
+    {
+     "bg": "showroom",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Saturday, 11:40",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your phone buzzes while Bruno prints the contract. It's Karim: \"Finance approved the DataNova licence at €30,000. To pay for it, they cut the team training. Lina's conference in Lisbon is gone. She doesn't know why yet.\" She'd been talking about Lisbon since March."
+    }
+   ],
+   "choice": {
+    "prompt": "Monday will come. What will you do about Lina?",
+    "options": [
+     {
+      "text": "Tell her it was your number.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Monday you tell her before anyone else does. She's quiet for a while. \"Thanks for saying it yourself.\" She doesn't have lunch with the team that day, or the next."
+       }
+      ],
+      "note": "Lina knows it was you, and that you told her."
+     },
+     {
+      "text": "Ask Marc to reopen the price.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Marc is charming, and sorry, and the contract is signed. He gives you a free workshop nobody asked for. Lina hears about the cut from the finance newsletter."
+       }
+      ],
+      "note": "You tried. The contract didn't move."
+     },
+     {
+      "text": "Say nothing, and hope finance changes its mind.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Finance doesn't. Lina finds out in the kitchen, from Karim, who thought you'd told her."
+       }
+      ],
+      "note": "Karim thought you had told her."
+     }
+    ]
+   },
+   "next": "contract",
+   "film": {
+    "bg": "showroom",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "card": "11:40",
+      "score": "score_think",
+      "secs": 4.4125,
+      "tr": "fade",
+      "because": "You offered DataNova €30,000.",
+      "pan": [
+       0.61,
+       0.39
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your phone buzzes while Bruno prints the contract.",
+        "fx": [
+         [
+          "msg1",
+          11
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Finance approved DataNova at €30,000. To pay for it, they cut the team training."
+       }
+      ],
+      "who": "karim",
+      "tr": "whip"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina's conference in Lisbon is gone. She doesn't know why yet."
+       }
+      ],
+      "who": "karim"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She'd been talking about Lisbon since March."
+       }
+      ],
+      "score": "",
+      "tr": "dissolve"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Monday you tell her before anyone else does. She's quiet for a while."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Thanks for saying it yourself.\""
+        }
+       ],
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't have lunch with the team that day, or the next."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Marc is charming, and sorry, and the contract is signed.",
+         "fx": [
+          [
+           "pen",
+           37
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He gives you a free workshop nobody asked for."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lina hears about the cut from the finance newsletter."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Finance doesn't."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Lina finds out in the kitchen, from Karim, who thought you'd told her."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.49
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "contract",
+   "panels": [
+    {
+     "bg": "showroom",
+     "chars": [
+      {
+       "who": "bruno",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "11:15 · the paperwork",
+     "say": {
+      "who": "bruno",
+      "text": "Standard contract. Just sign at the bottom."
+     },
+     "props": [
+      "contract"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Four pages. On page three, three boxes are already ticked: extended paint protection (€390), premium assistance (€240 a year) and a \"comfort pack\" for the tyres (€320). Yassine is checking his phone. Bruno is waiting with a pen."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Sign it. It's a standard contract, and he's been honest so far.",
+      "tag": "fell",
+      "set": {
+       "contract": "signed"
+      },
+      "stats": {
+       "savings": -0.95
+      },
+      "note": "€950 you didn't choose.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "Perfect!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You sign. Later, at home, you notice €950 of extras you never decided to buy."
+       }
+      ]
+     },
+     {
+      "text": "Read the ticked lines one by one, and untick what you didn't ask for.",
+      "tag": "resisted",
+      "set": {
+       "contract": "read"
+      },
+      "stats": {},
+      "note": "Bruno sighed, then unticked them.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "Most people keep them, you know."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Five minutes of reading. You untick all three. \"Most people keep them,\" says Bruno. That's exactly the point."
+       }
+      ]
+     },
+     {
+      "text": "\"Yassine, you've bought two cars. Does this look normal to you?\"",
+      "tag": "mixed",
+      "set": {
+       "contract": "asked"
+      },
+      "stats": {
+       "savings": -0.39
+      },
+      "note": "Yassine only glanced at it.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "The paint thing is useful, maybe? Keep that one."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Yassine glances and suggests keeping the paint protection. Better than signing blind, but you handed your decision to someone who hadn't read it either."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "default",
+    "title": "The power of defaults",
+    "body": "Whatever is pre-selected tends to stay selected. Changing it takes effort, and the default feels like a recommendation: \"most people keep it\". Whoever sets the default shapes the choice.",
+    "research": "Johnson and Goldstein (2003) compared organ donation across European countries. Where people had to opt in, consent rates were low (from about 4% to about 28%). Where people were donors by default and had to opt out, rates were above 85%. Same people, same question, different default.",
+    "bar": {
+     "a": "donors where you opt in (best case, %)",
+     "av": 28,
+     "b": "donors where you opt out (lowest, %)",
+     "bv": 86,
+     "max": 100
+    },
+    "better": "Treat every pre-ticked box as a question: \"Would I tick this myself?\" On contracts, subscriptions and cookie banners, look for what's already chosen for you."
+   },
+   "next": "tonight",
+   "talk": [
+    {
+     "who": "bruno",
+     "line": [
+      {
+       "if": {},
+       "text": "Just the standard options, all pre-selected for your convenience. Sign here, here and here."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Okay, standard is fine.\"",
+       "answer": "Perfect.",
+       "face": "happy",
+       "stats": {
+        "savings": -0.1
+       }
+      },
+      {
+       "text": "\"Let me read page three first. Which of these did I ask for?\"",
+       "answer": "Ah... none, technically. We can untick them.",
+       "face": "worried",
+       "stats": {
+        "savings": 0.1
+       }
+      },
+      {
+       "text": "\"Why are they already ticked?\"",
+       "answer": "Most clients want them!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "Page three",
+    "intro": "Bruno is holding out his pen. You can look at three things before he clears his throat.",
+    "bg": "showroom",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.2,
+      "y": 0.58,
+      "name": "Box 1, ticked",
+      "clue": "Paint protection: €390.",
+      "good": true
+     },
+     {
+      "x": 0.36,
+      "y": 0.74,
+      "name": "Total, in bold",
+      "clue": "The price you agreed on.",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.56,
+      "name": "Box 2, ticked",
+      "clue": "Premium assistance: €240 a year.",
+      "good": true
+     },
+     {
+      "x": 0.7,
+      "y": 0.72,
+      "name": "Colour",
+      "clue": "Pearl grey. You did say pearl grey.",
+      "good": false
+     },
+     {
+      "x": 0.86,
+      "y": 0.55,
+      "name": "Box 3, ticked",
+      "clue": "Tyre comfort pack: €320.",
+      "good": true
+     }
+    ],
+    "win": "€390, €240 a year and €320, all ticked for you.",
+    "lose": "Three boxes had been ticked for you: €390, €240 a year and €320.",
+    "stat": "yassine"
+   },
+   "film": {
+    "bg": "showroom",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "card": "11:15\nthe paperwork",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.61,
+       0.39
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Standard contract. Just sign at the bottom."
+       }
+      ],
+      "who": "bruno"
+     },
+     {
+      "shot": "insert",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "Page three",
+       "lines": [
+        "☑ Paint protection · €390",
+        "☑ Premium assistance · €240 a year",
+        "☑ Tyre comfort pack · €320"
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 7.30625,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Three boxes. Already ticked."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "bruno",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine is checking his phone. Bruno is waiting with a pen.",
+        "fx": [
+         [
+          "click",
+          48
+         ]
+        ]
+       }
+      ],
+      "score": "score_tense",
+      "pan": [
+       0.7,
+       0.63
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Perfect!"
+        }
+       ],
+       "who": "bruno",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You sign.",
+         "fx": [
+          [
+           "pen",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, at home, you notice €950 of extras you never decided to buy."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.41,
+        0.48
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Most people keep them, you know."
+        }
+       ],
+       "who": "bruno",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Five minutes of reading. You untick all three."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Most people keep them,\" says Bruno. That's exactly the point."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The paint thing is useful, maybe? Keep that one."
+        }
+       ],
+       "who": "yassine",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yassine glances and suggests keeping the paint protection."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Better than signing blind, but you handed your decision to someone who hadn't read it either."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tonight",
+   "panels": [
+    {
+     "bg": "showroom",
+     "chars": [
+      {
+       "who": "bruno",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "11:40 · just before you leave",
+     "say": {
+      "who": "bruno",
+      "text": "One more thing. A nearly new SUV: €19,000 elsewhere. For you, €16,000. But only today."
+     },
+     "props": [
+      "car"
+     ]
+    },
+    {
+     "bg": "showroom",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      }
+     ],
+     "say": {
+      "who": "yassine",
+      "text": "Bro. €3,000 off. Today only. Don't be stupid."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "car": "basic"
+     },
+     "text": "You came for a small car and you've already chosen one. But €3,000 off sounds huge, and the offer ends tonight. You have no idea what this SUV really sells for."
+    },
+    {
+     "if": {},
+     "text": "You've already chosen a car. But €3,000 off sounds huge, and the offer ends tonight. You have no idea what this SUV really sells for."
+    }
+   ],
+   "choice": {
+    "prompt": "Two traps at once. What do you do?",
+    "options": [
+     {
+      "text": "Take the SUV. A bigger car for €3,000 less won't come twice.",
+      "tag": "fell",
+      "set": {
+       "suv": "bought"
+      },
+      "stats": {
+       "savings": -2.0,
+       "yassine": 1
+      },
+      "note": "Yassine is thrilled.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Sunday",
+       "props": [
+        "msg_suv_price"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Sunday you look it up: the same SUV sells for €15,500 at two other dealers, all year round. The \"€19,000 elsewhere\" was never real, and neither was \"only today\"."
+       }
+      ]
+     },
+     {
+      "text": "\"I'll compare prices tonight. If it's still good tomorrow, I'll call.\"",
+      "tag": "resisted",
+      "set": {
+       "suv": "compared"
+      },
+      "stats": {
+       "yassine": -1
+      },
+      "note": "Yassine called you paranoid.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "You're paranoid, man."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Yassine rolls his eyes. That evening you find the same SUV at €15,500 elsewhere, any day of the week. You don't call back. On Monday, Bruno calls you: the \"today only\" price is still available."
+       }
+      ]
+     },
+     {
+      "text": "\"€15,000 and I sign right now.\" If he's in a hurry, use it.",
+      "tag": "mixed",
+      "set": {
+       "suv": "haggled"
+      },
+      "stats": {
+       "savings": -1.0
+      },
+      "note": "Still decided in his frame.",
+      "panel": {
+       "bg": "showroom",
+       "chars": [
+        {
+         "who": "bruno",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "bruno",
+        "text": "€15,500 and it's yours."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You get it for €15,500, the normal market price. Not a bad price, but you bought a car you didn't come for, decided in ten minutes inside Bruno's frame."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "scarcity",
+    "title": "Anchors and scarcity, together",
+    "body": "Two pressures were stacked. A fake anchor (\"€19,000 elsewhere\") made €16,000 feel cheap, and scarcity (\"only today\") made you feel you had to decide before you could check it. Each makes the other stronger: no time to check the anchor.",
+    "research": "In a classic study by Worchel, Lee and Adewole (1975), the same cookies were rated as more desirable when they came from a jar with 2 cookies than from one with 10. Anchoring (episode 1) shows how a first number pulls later judgments, even for experts.",
+    "better": "When an offer comes with a deadline, take the deadline as a signal to slow down. Real bargains rarely disappear overnight. Check the price somewhere else before you decide."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "bruno",
+     "line": [
+      {
+       "if": {},
+       "text": "Three thousand off, but only until tonight. After that, I can't promise anything."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Then I'd better decide now.\"",
+       "answer": "Wise man.",
+       "face": "happy"
+      },
+      {
+       "text": "\"If it's a good deal, it'll still be a decent deal next week.\"",
+       "answer": "...Maybe. I'd have to check.",
+       "face": "worried"
+      },
+      {
+       "text": "\"You're pressuring me.\"",
+       "answer": "Me? Never!",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "showroom",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "card": "11:40\njust before you leave",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.75,
+       0.53
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "One more thing. A nearly new SUV: €19,000 elsewhere. For you, €16,000. But only today."
+       }
+      ],
+      "who": "bruno"
+     },
+     {
+      "shot": "insert",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€16,000"
+       ],
+       "sub": "only today"
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 3.36875
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You came for a small car and you've already chosen one."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Bro. €3,000 off. Today only. Don't be stupid."
+       }
+      ],
+      "who": "yassine",
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But €3,000 off sounds huge, and the offer ends tonight."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have no idea what this SUV really sells for."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've already chosen a car."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Bro. €3,000 off. Today only. Don't be stupid."
+       }
+      ],
+      "who": "yassine",
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But €3,000 off sounds huge, and the offer ends tonight."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have no idea what this SUV really sells for."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "car": "basic"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "showroom",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Price comparison",
+        "lines": [
+         "Same SUV, same year:",
+         "Dealer A: €15,500",
+         "Dealer B: €15,450",
+         "Available all year."
+        ]
+       },
+       "secs": 7.68125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Sunday you look it up: the same SUV sells for €15,500 at two other dealers, all year round."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The \"€19,000 elsewhere\" was never real, and neither was \"only today\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're paranoid, man."
+        }
+       ],
+       "who": "yassine",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yassine rolls his eyes."
+        }
+       ],
+       "pan": [
+        0.58,
+        0.51
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That evening you find the same SUV at €15,500 elsewhere, any day of the week."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't call back."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Monday, Bruno calls you: the \"today only\" price is still available.",
+         "fx": [
+          [
+           "ring",
+           11
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "€15,500 and it's yours."
+        }
+       ],
+       "who": "bruno",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You get it for €15,500, the normal market price."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "showroom",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "bruno",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Not a bad price, but you bought a car you didn't come for, decided in ten minutes inside Bruno's frame."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your new car",
+   "text": [
+    {
+     "if": {
+      "suv": "bought"
+     },
+     "text": "You drive home in an SUV you didn't come for. Fuel costs more than you expected."
+    },
+    {
+     "if": {
+      "car": "basic"
+     },
+     "text": "A Basic, within budget. It does exactly what you need."
+    },
+    {
+     "if": {
+      "car": "custom"
+     },
+     "text": "A Basic with a parking camera. You use the camera every day."
+    },
+    {
+     "if": {},
+     "text": "The Plus. It's lovely. You think about the €2,500 when the trip to Morocco comes up."
+    }
+   ]
+  },
+  {
+   "title": "The old Clio",
+   "text": [
+    {
+     "if": {
+      "tradein": "refused"
+     },
+     "text": "Three weeks of buses and a lower price in the end. Your memories didn't raise its value."
+    },
+    {
+     "if": {
+      "tradein": "self"
+     },
+     "text": "Two weekends of buyers, a few hundred euros more."
+    },
+    {
+     "if": {},
+     "text": "Sold in two minutes at a fair price."
+    }
+   ]
+  },
+  {
+   "title": "Yassine",
+   "text": [
+    {
+     "if": {
+      "suv": "bought"
+     },
+     "text": "Yassine is proud of \"his\" deal. He tells everyone you got €3,000 off."
+    },
+    {
+     "if": {
+      "suv": "compared"
+     },
+     "text": "Yassine is a bit cold for a few days. Then he admits he paid too much for his own car last year."
+    },
+    {
+     "if": {},
+     "text": "Yassine says you're \"a tough one\". He means it as a compliment."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next episode: a family trip to Morocco with your mum and your sister Salma. Everyone has a different idea of a holiday. And a timer starts ticking.",
+ "cards": [
+  {
+   "id": 1010,
+   "title": "You overvalue what you own",
+   "ev": "Strong",
+   "idea": "Owning something makes it feel more valuable, so we ask too much when selling and keep things we'd never buy today. Use the market price, not your attachment.",
+   "more": [
+    [
+     "Why it happens",
+     "Giving something up registers as a loss, and losses feel about twice as strong as equal gains (loss aversion). Memories and effort make the object feel even more ours."
+    ],
+    [
+     "The evidence",
+     "Kahneman, Knetsch and Thaler (1990) found mug owners asked about twice as much to sell as non-owners would pay. Later studies found the effect is smaller for experienced traders and for goods bought to resell, which is a hint about how to reduce it."
+    ],
+    [
+     "How to use it",
+     "When selling, look up what similar items actually sell for, and set your price from that. When deciding whether to keep something, ask: \"Would I buy this today at its market price?\""
+    ]
+   ],
+   "keep": "Would you buy it today at that price?",
+   "src": "Kahneman, Knetsch and Thaler, 1990",
+   "url": "https://doi.org/10.1086/261737"
+  },
+  {
+   "id": 1011,
+   "title": "The option nobody picks",
+   "ev": "Moderate",
+   "idea": "A slightly worse option placed next to another makes it look like a bargain. Compare options with your needs and budget, not with each other.",
+   "more": [
+    [
+     "Why it happens",
+     "Absolute value is hard to judge, so we look for easy comparisons. A dominated option gives one choice a clear, easy win."
+    ],
+    [
+     "The evidence",
+     "Huber, Payne and Puto (1982) first showed the effect. It has been repeated many times, though later work found it is weaker when options are shown as pictures or when people know the products well, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Write your needs and budget before you see the menu. Remove options you'd never choose and look again. Watch for the middle-priced option that is \"only a little more\"."
+    ]
+   ],
+   "keep": "Would you choose it if the other options weren't there?",
+   "src": "Huber, Payne and Puto, 1982",
+   "url": "https://doi.org/10.1086/208899"
+  },
+  {
+   "id": 1012,
+   "title": "Pre-ticked boxes decide for you",
+   "ev": "Strong",
+   "idea": "Defaults are powerful: most people keep what's pre-selected. Every pre-ticked box is a decision someone else made for you.",
+   "more": [
+    [
+     "Why it happens",
+     "Changing a default takes effort and attention. A default also feels like a recommendation, and keeping it feels like the safe, normal choice."
+    ],
+    [
+     "The evidence",
+     "Johnson and Goldstein (2003) found organ donation rates above 85% in countries where donation is the default, versus about 4% to 28% where people must opt in. Defaults have strong effects on pension saving, energy contracts and privacy settings too."
+    ],
+    [
+     "How to use it",
+     "Before signing or subscribing, search for anything already ticked or chosen. Ask: \"Would I choose this myself?\" Use the power the other way: set good defaults for yourself, like automatic transfers to savings."
+    ]
+   ],
+   "keep": "Every pre-ticked box is someone else's choice.",
+   "src": "Johnson and Goldstein, 2003; Thaler and Sunstein, 2008",
+   "url": "https://doi.org/10.1126/science.1091721"
+  },
+  {
+   "id": 1013,
+   "title": "Deadlines are a reason to slow down",
+   "ev": "Moderate",
+   "idea": "\"Only today\" and \"only 2 left\" make things feel more valuable and stop you checking. A pressure deadline is a signal to compare before you decide.",
+   "more": [
+    [
+     "Why it happens",
+     "Scarcity signals that others want something, and losing an opportunity feels like a loss. Time pressure also pushes us to rely on quick impressions instead of checking."
+    ],
+    [
+     "The evidence",
+     "Worchel, Lee and Adewole (1975) found cookies from a nearly empty jar were rated more desirable. Robert Cialdini lists scarcity as one of the main principles of influence. Studies of time pressure find people rely more on shortcuts like first impressions and anchors."
+    ],
+    [
+     "How to use it",
+     "When you hear \"today only\", ask for the offer in writing and check the price elsewhere. If the deal disappears because you took a night to think, it probably wasn't one."
+    ]
+   ],
+   "keep": "Real bargains survive a night of thinking.",
+   "src": "Worchel, Lee and Adewole, 1975; Cialdini, 1984",
+   "url": "https://doi.org/10.1037/0022-3514.32.5.906"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You're selling your bike. You love it. How do you set the price?",
+   "options": [
+    "What it's worth to you",
+    "What similar bikes actually sell for",
+    "What you paid for it"
+   ],
+   "answer": 1,
+   "why": "The market price, not your attachment, which is the endowment effect."
+  },
+  {
+   "q": "A €17,400 option without warranty sits next to a €17,500 option with warranty. Your budget is €15,000. What is the real comparison?",
+   "options": [
+    "€17,400 vs €17,500",
+    "Each option against your needs and budget",
+    "The warranty length"
+   ],
+   "answer": 1,
+   "why": "The €17,400 option is a decoy. Compare with what you need."
+  },
+  {
+   "q": "A contract has three options already ticked. What's the best move?",
+   "options": [
+    "Keep them: they're standard",
+    "Ask yourself for each: would I tick this myself?",
+    "Untick everything without reading"
+   ],
+   "answer": 1,
+   "why": "Defaults are someone else's decision. Decide each one yourself."
+  },
+  {
+   "q": "\"€19,000 elsewhere, €16,000 for you, today only.\" What are the two pressures?",
+   "options": [
+    "Anchoring and scarcity",
+    "Halo and framing",
+    "Sunk cost and defaults"
+   ],
+   "answer": 0,
+   "why": "An anchor makes the price feel cheap; the deadline stops you checking."
+  },
+  {
+   "q": "What does a \"today only\" deadline tell you to do?",
+   "options": [
+    "Decide quickly",
+    "Slow down and compare",
+    "Negotiate immediately"
+   ],
+   "answer": 1,
+   "why": "A deadline is pressure; checking the market takes the pressure away."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [],
+    "card": "Two months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.46,
+     0.68
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You drive home in an SUV you didn't come for.",
+      "fx": [
+       [
+        "car_away",
+        4
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "car": "basic"
+      },
+      {
+       "car": "custom"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Fuel costs more than you expected."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "car": "basic"
+      },
+      {
+       "car": "custom"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.45,
+     0.67
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A Basic, within budget. It does exactly what you need."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "car": "basic"
+      },
+      {
+       "car": "custom"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A Basic with a parking camera. You use the camera every day."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "car": "basic"
+      },
+      {
+       "car": "custom"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The Plus. It's lovely."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "car": "basic"
+      },
+      {
+       "car": "custom"
+      },
+      {}
+     ],
+     "is": 3
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "showroom",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You think about the €2,500 when the trip to Morocco comes up."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "car": "basic"
+      },
+      {
+       "car": "custom"
+      },
+      {}
+     ],
+     "is": 3
+    },
+    "pan": [
+     0.47,
+     0.69
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three weeks of buses and a lower price in the end."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tradein": "refused"
+      },
+      {
+       "tradein": "self"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your memories didn't raise its value."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "tradein": "refused"
+      },
+      {
+       "tradein": "self"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.43,
+     0.65
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two weekends of buyers, a few hundred euros more."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tradein": "refused"
+      },
+      {
+       "tradein": "self"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sold in two minutes at a fair price."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tradein": "refused"
+      },
+      {
+       "tradein": "self"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine is proud of \"his\" deal. He tells everyone you got €3,000 off."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "suv": "compared"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine is a bit cold for a few days."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "suv": "compared"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Then he admits he paid too much for his own car last year."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "suv": "compared"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.37,
+     0.59
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine says you're \"a tough one\". He means it as a compliment."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "suv": "bought"
+      },
+      {
+       "suv": "compared"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.38,
+     0.6
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

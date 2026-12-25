@@ -1,0 +1,3302 @@
+{
+ "id": "s3e4",
+ "season": 3,
+ "number": 4,
+ "topic": "Other people",
+ "title": "Online",
+ "intro": "One Sunday, mostly on your phone. Everyone else's perfect week, a post that makes your blood boil, a health message Mum forwards to the whole family, and a group chat that gets angrier with every message. Other people, at the scale of a screen.",
+ "stats": [
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "family",
+   "name": "Family harmony",
+   "start": 6
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scroll",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday, 08:10 · still in bed",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Your feed",
+     "props": [
+      "feed_perfect"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "A former classmate's promotion in Dubai. Yassine's farewell photos. A cousin's new flat, all white and plants. An old university friend speaking at a conference. Forty minutes in, your own life feels small and slow, and you can't remember why you opened the app."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Keep going, and look up what your classmate earns. It may motivate you.",
+      "tag": "fell",
+      "set": {
+       "scroll": "kept"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "11:00. Still in bed. Feeling worse.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "11:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By eleven you've compared yourself to thirty people's best moments. Your Sunday is half gone, and you feel behind in a race you never signed up for."
+       }
+      ]
+     },
+     {
+      "text": "Notice you're comparing your Sunday to their best week. Close the app.",
+      "tag": "resisted",
+      "set": {
+       "scroll": "closed"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "You wrote: \"I said 'Bonne question, laissez-moi dix secondes.'\"",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "08:20",
+       "props": [
+        "coffee",
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {
+         "question": "paused"
+        },
+        "text": "You close it. You write down: \"I presented in French, and paused when I needed to.\" It doesn't look like much on a feed. It's huge for you."
+       },
+       {
+        "if": {},
+        "text": "You close it. You write down three things from this year. None would get many likes. All of them were hard for you."
+       }
+      ]
+     },
+     {
+      "text": "Post something good of your own. You've done things this year too.",
+      "tag": "mixed",
+      "set": {
+       "scroll": "posted"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "You checked the likes eleven times.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Your post · 14 likes",
+       "props": [
+        "feed_mine"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You find your best photo from Morocco and post it. Then you check the likes eleven times. The comparison continues, now with numbers."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "comparison",
+    "title": "Comparing your inside to their outside",
+    "body": "We judge ourselves by comparing with others. Social media makes it easy to compare with people's best moments, carefully selected: their highlights against your ordinary day. Upward comparisons like these, especially when passive and repeated, tend to lower mood and self-esteem.",
+    "research": "Festinger (1954) described social comparison theory. Vogel and colleagues (2014) found that people who used Facebook more had lower self-esteem, largely because of more upward comparisons, and in an experiment, viewing profiles of very active, successful people lowered self-esteem. Verduyn and colleagues (2015) found passive scrolling, not active use, predicted drops in well-being.",
+    "better": "Notice when you're comparing, and with what: their highlight reel, your behind-the-scenes. Compare with your own past self instead. Limit passive scrolling, especially first thing in the morning."
+   },
+   "next": "outrage",
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(message from Montréal) Bro, saw your story. You're up early. Everything good?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, just scrolling.\"",
+       "answer": "Same. Everyone's life looks perfect, huh.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Comparing myself to everyone. Not great.\"",
+       "answer": "Ha, same here. My feed makes me feel like a failure at 8 a.m.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "yassine": 1
+       }
+      },
+      {
+       "text": "\"Your farewell photos look amazing.\"",
+       "answer": "They were! Miss you.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Sunday, 08:10",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.2,
+       0.42
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.6
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Feed",
+       "lines": [
+        "🎉 Thrilled to announce my promotion, Dubai!",
+        "Last dinner before Montréal ❤️",
+        "New flat, new life 🌿",
+        "Honoured to speak at the summit today"
+       ]
+      },
+      "score": "score_light",
+      "secs": 9.4625,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       },
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "roux",
+        "face": "angry"
+       },
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A former classmate's promotion in Dubai. Yassine's farewell photos."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_light"
+     },
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "morning",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "A cousin's new flat, all white and plants."
+       }
+      ],
+      "pan": [
+       0.41,
+       0.63
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "day",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "An old university friend speaking at a conference."
+       }
+      ],
+      "pan": [
+       0.81,
+       0.59
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Forty minutes in, your own life feels small and slow, and you can't remember why you opened the app."
+       }
+      ],
+      "tr": "fade",
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "11:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.5,
+        0.72
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By eleven you've compared yourself to thirty people's best moments."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your Sunday is half gone, and you feel behind in a race you never signed up for."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.62,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "08:20",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You close it.",
+         "fx": [
+          [
+           "phonedown",
+           0
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "question": "paused"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You write down: \"I presented in French, and paused when I needed to.\"",
+         "fx": [
+          [
+           "pen",
+           0
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "question": "paused"
+         },
+         {}
+        ],
+        "is": 0
+       },
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It doesn't look like much on a feed. It's huge for you."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "question": "paused"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You close it. You write down three things from this year.",
+         "fx": [
+          [
+           "phonedown",
+           0
+          ],
+          [
+           "pen",
+           14
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "question": "paused"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "None would get many likes. All of them were hard for you."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "question": "paused"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.27,
+        0.34
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Your post\n14 likes",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Your post",
+        "lines": [
+         "> Throwback to Fès 🌅",
+         "14 likes",
+         "Salma: miss this!"
+        ]
+       },
+       "secs": 6.05625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You find your best photo from Morocco and post it."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you check the likes eleven times."
+        }
+       ],
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The comparison continues, now with numbers."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "outrage",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "A post with 40,000 shares",
+     "props": [
+      "post_outrage"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "angry",
+       "look": 0
+      }
+     ],
+     "caption": "10:00",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "A video: a restaurant owner refusing to serve a family, with the caption \"DISGUSTING. Share so everyone knows!\" The comments are furious, with his address and his daughter's name. You feel the heat rising. You've typed a reply: \"People like you should be ruined.\" Nobody seems to know what happened before the video started."
+    }
+   ],
+   "choice": {
+    "prompt": "Your reply is ready.",
+    "options": [
+     {
+      "text": "Post it and share the video. People like him shouldn't get away with it.",
+      "tag": "fell",
+      "set": {
+       "outrage": "shared"
+      },
+      "stats": {
+       "calm": -2,
+       "voice": -1
+      },
+      "note": "Two days later, the full video came out.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Tuesday",
+       "props": [
+        "post_update"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your reply gets 300 likes, and that feels good. On Tuesday the full video appears: the family had been threatening staff for twenty minutes before the clip starts. The owner's daughter is receiving threats at school."
+       }
+      ]
+     },
+     {
+      "text": "Delete it. What happened before the video started? Who gains from this?",
+      "tag": "resisted",
+      "set": {
+       "outrage": "paused"
+      },
+      "stats": {
+       "calm": 2,
+       "voice": 1
+      },
+      "note": "Two days later, the full video came out. You were glad you'd waited.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You put the phone down. On Tuesday the full video appears and tells a very different story. You weren't part of the mob, and you didn't need to apologise to anyone."
+       }
+      ]
+     },
+     {
+      "text": "Don't comment, just put it in your stories. People can judge for themselves.",
+      "tag": "mixed",
+      "set": {
+       "outrage": "story"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Smaller, but you still spread it.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Your story · 120 views",
+       "props": [
+        "post_outrage"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No insult from you, but 120 people saw the clip through you, without context. When the full video comes out, you quietly delete your story."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "outrage",
+    "title": "Outrage spreads faster than facts",
+    "body": "Content that triggers moral outrage spreads much further online, because anger is energising and sharing it signals which side we're on. Platforms reward it with likes and reach. The result: clips without context, judgments made in seconds, and real people harmed by crowds who meant well.",
+    "research": "Brady and colleagues (2017) analysed over 500,000 tweets on political topics and found each additional moral-emotional word (like \"disgusting\" or \"shameful\") increased retweets by about 20%. Brady and colleagues (2021) found that people who received more likes for outrage posts went on to express more outrage: the reward trains the behaviour. Vosoughi, Roy and Aral (2018) found false news spread further and faster than true news on Twitter.",
+    "better": "When a post makes you furious, pause before sharing. Ask: \"What happened before and after this clip? Who benefits from my anger?\" Waiting a day costs nothing; a mob can cost a family a lot."
+   },
+   "next": "forward",
+   "talk": [
+    {
+     "who": "you",
+     "line": [
+      {
+       "if": {},
+       "text": "(the voice in your head) Everyone's sharing it. If you say nothing, you're complicit."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True. Silence is complicity.\"",
+       "answer": "(Your thumb moves towards Post.)",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"I don't know what happened before the clip.\"",
+       "answer": "(The heat drops a little.)",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"Let me read the comments first.\"",
+       "answer": "(The comments make you angrier.)"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "Behind the video",
+    "intro": "Before you post: three things to look at.",
+    "bg": "street",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.16,
+      "y": 0.5,
+      "name": "0:00",
+      "clue": "It starts in the middle of a sentence.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.7,
+      "name": "Comments",
+      "clue": "11,000 people are furious.",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.48,
+      "name": "The account",
+      "clue": "It posts forty videos like this one a day. And it sells T-shirts.",
+      "good": true
+     },
+     {
+      "x": 0.72,
+      "y": 0.68,
+      "name": "The restaurant",
+      "clue": "It has a blue door.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.5,
+      "name": "First reply",
+      "clue": "\"I was there. They'd been closed for an hour.\"",
+      "good": true
+     }
+    ],
+    "win": "No beginning, a seller of T-shirts, and a witness who says they were closed.",
+    "lose": "It started mid-sentence, and someone who was there says they were already closed.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Trending",
+       "lines": [
+        "DISGUSTING. This owner refused to serve a family. Share so everyone knows!",
+        "40K shares · 12K comments",
+        "\"We know where he lives\""
+       ]
+      },
+      "tr": "fade",
+      "score": "score_tense",
+      "secs": 8.49375,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "10:00",
+      "secs": 3.0,
+      "pan": [
+       0.24,
+       0.46
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A video: a restaurant owner refusing to serve a family, with the caption \"DISGUSTING. Share so everyone knows!\""
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The comments are furious, with his address and his daughter's name."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You feel the heat rising."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "People like you should be ruined."
+       }
+      ],
+      "who": "you",
+      "thought": true
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nobody seems to know what happened before the video started."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.6,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.7,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Tuesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Trending · update",
+        "lines": [
+         "Full video: the family threatened staff for 20 minutes before the clip.",
+         "Owner's daughter receiving threats."
+        ]
+       },
+       "secs": 7.2125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your reply gets 300 likes, and that feels good."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On Tuesday the full video appears: the family had been threatening staff for twenty minutes before the clip starts."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The owner's daughter is receiving threats at school."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You put the phone down.",
+         "fx": [
+          [
+           "phonedown",
+           4
+          ]
+         ]
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On Tuesday the full video appears and tells a very different story."
+        }
+       ],
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You weren't part of the mob, and you didn't need to apologise to anyone."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Your story\n120 views",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Trending",
+        "lines": [
+         "DISGUSTING. This owner refused to serve a family. Share so everyone knows!",
+         "40K shares · 12K comments",
+         "\"We know where he lives\""
+        ]
+       },
+       "secs": 8.49375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No insult from you, but 120 people saw the clip through you, without context."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "When the full video comes out, you quietly delete your story."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "forward",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Family group · 14:20",
+     "props": [
+      "msg_forward"
+     ]
+    },
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Mum, on the phone",
+     "say": {
+      "who": "mum",
+      "text": "Everyone is sharing it! Aunt Khadija got it three times. It must be true."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "A forwarded message: \"Doctors confirm: lemon and hot water cures diabetes, stop your medication.\" It's been forwarded \"many times\". Mum has received it from four different people this week. Aunt Khadija, who is diabetic, has said she'll try it."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Let it pass. It's one of a hundred messages, and nobody listens to you.",
+      "tag": "fell",
+      "set": {
+       "forward": "ignored"
+      },
+      "stats": {
+       "family": -1,
+       "voice": -1
+      },
+      "note": "Aunt Khadija stopped her medication for a week.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Ten days later",
+       "say": {
+        "who": "mum",
+        "text": "Khadija was at the hospital. Her sugar was very high."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The message keeps circulating. Aunt Khadija stops her medication for a week and ends up at the hospital. She's fine now. It could have gone much worse."
+       }
+      ]
+     },
+     {
+      "text": "Call Mum and your aunt, kindly: hearing it often doesn't make it true.",
+      "tag": "resisted",
+      "set": {
+       "forward": "corrected"
+      },
+      "stats": {
+       "family": 2,
+       "voice": 2
+      },
+      "note": "Aunt Khadija asked her doctor. She's still on her medication.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "You're right. I'll tell Khadija to ask her doctor first."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mum listens, because you didn't make her feel stupid. Aunt Khadija asks her doctor, who is very clear. Your short correction in the group gets three thumbs up and one \"thank you, son\"."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Answer in the group: \"This is FAKE. How can anyone believe this?\"",
+      "tag": "mixed",
+      "set": {
+       "forward": "mocked"
+      },
+      "stats": {
+       "family": -2,
+       "voice": 1
+      },
+      "note": "You were right. Two uncles left the group.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Family group",
+       "props": [
+        "msg_fight"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're right, and it doesn't land. Your uncles feel insulted in front of the family and defend the message even harder. Aunt Khadija doesn't say what she's decided."
+       }
+      ],
+      "trust": {
+       "mum": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "illusorytruth",
+    "title": "Repetition feels like truth",
+    "body": "The more often we hear a claim, the more true it feels, because familiar things are easier to process, and ease feels like truth. This happens even when we know better, and even for claims that are labelled as disputed. Forwards from several relatives multiply the effect.",
+    "research": "Hasher, Goldstein and Toppino (1977) found people rated repeated statements as more likely to be true than new ones. Fazio and colleagues (2015) showed repetition increased belief even in statements that contradicted what participants already knew. Pennycook, Cannon and Rand (2018) found a single prior exposure to a fake news headline increased its perceived accuracy, even when it was flagged as disputed.",
+    "better": "Ask \"Is it true?\", not \"Have I heard it before?\". When correcting family, do it privately and kindly, acknowledge why it's convincing, lead with the true fact (not the myth), and give a source they trust, like their own doctor."
+   },
+   "next": "groupchat",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "You don't believe it? But everyone says it!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Everyone is wrong, Mum.\"",
+       "answer": "Now you know better than everyone?",
+       "face": "angry",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      },
+      {
+       "text": "\"I understand why it sounds true. Can we ask Khadija's doctor?\"",
+       "answer": "...Her doctor. Yes. That's sensible.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Maybe it's true.\"",
+       "answer": "See!",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "riad",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "14:20\nthe family group",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.31,
+       0.53
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Family ❤️",
+       "lines": [
+        "↪ Forwarded many times",
+        "DOCTORS CONFIRM: lemon + hot water CURES diabetes!! Stop your medication!!",
+        "Aunt Khadija: I'll try it 🙏"
+       ]
+      },
+      "secs": 8.49375,
+      "fx": [
+       [
+        "msg6",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A forwarded message: \"Doctors confirm: lemon and hot water cures diabetes, stop your medication.\""
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone is sharing it! Aunt Khadija got it three times. It must be true."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's been forwarded \"many times\". Mum has received it from four different people this week."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Aunt Khadija, who is diabetic, has said she'll try it."
+       }
+      ],
+      "score": "",
+      "sfx": "sting"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [],
+       "card": "Ten days later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.63,
+        0.41
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_riad",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Khadija was at the hospital. Her sugar was very high."
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The message keeps circulating."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Aunt Khadija stops her medication for a week and ends up at the hospital."
+        }
+       ],
+       "pan": [
+        0.52,
+        0.3
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She's fine now. It could have gone much worse."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're right. I'll tell Khadija to ask her doctor first."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum listens, because you didn't make her feel stupid."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Aunt Khadija asks her doctor, who is very clear."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your short correction in the group gets three thumbs up and one \"thank you, son\"."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Family group",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family ❤️",
+        "lines": [
+         "> This is FAKE NEWS, how can you believe this?!",
+         "Uncle Driss: Don't talk to us like that.",
+         "Uncle Driss left the group"
+        ]
+       },
+       "secs": 8.18125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're right, and it doesn't land."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your uncles feel insulted in front of the family and defend the message even harder."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Aunt Khadija doesn't say what she's decided."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "groupchat",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "\"Résidence Cézanne\" group · 21:00",
+     "props": [
+      "chat_polar"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The building's WhatsApp group is discussing the new owner of the corner shop, who has started opening late. At 18:00 people were mildly annoyed. By 21:00, after dozens of messages, they're talking about a petition to the mairie to close his shop and \"people like him\". Each message is a little more extreme than the last. Everyone seems to agree."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Put a thumbs up. They're your neighbours, and it's only a petition.",
+      "tag": "fell",
+      "set": {
+       "groupchat": "joined"
+      },
+      "stats": {
+       "voice": -2
+      },
+      "note": "The petition went out with your name on it.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "A week later · the corner shop"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The petition goes to the mairie with eighteen names, including yours. A week later you learn he opens late because his wife is in hospital. You can't look at him when you buy bread."
+       }
+      ]
+     },
+     {
+      "text": "\"Has anyone talked to him yet? I'll go tomorrow, and tell you.\"",
+      "tag": "resisted",
+      "set": {
+       "groupchat": "slowed"
+      },
+      "stats": {
+       "voice": 3
+      },
+      "note": "His wife is in hospital. The group sent flowers.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Monday · the corner shop"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A few people react with a shrug. The next day you ask him. His wife is in hospital; he opens when he gets back from visiting. You report back. The petition dies, and someone suggests flowers."
+       }
+      ]
+     },
+     {
+      "text": "Mute the group. You've got better things to do on a Sunday night.",
+      "tag": "mixed",
+      "set": {
+       "groupchat": "muted"
+      },
+      "stats": {
+       "calm": 1
+      },
+      "note": "Calm for you. The petition went out anyway.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Peace and quiet. The petition goes to the mairie without you. You weren't part of it, and you didn't stop it either."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "polarisation",
+    "title": "Groups make opinions more extreme",
+    "body": "When like-minded people discuss an issue, the group usually ends up more extreme than its members were at the start. Each person hears new arguments on the same side and wants to be seen as a good member, so they shift a little further. Online, with no faces and constant messages, it happens fast.",
+    "research": "Moscovici and Zavalloni (1969) found French students' attitudes towards de Gaulle (positive) and towards Americans (negative) both became more extreme after group discussion. Myers and Lamm (1976) reviewed many studies showing this \"group polarisation\". Sunstein (2009) describes how like-minded online groups can move to extremes.",
+    "better": "When a group is escalating, slow it down with a factual question and an offer: \"Has anyone checked? I'll find out.\" Bring in the missing view. One calm voice can stop the drift."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "roux",
+     "line": [
+      {
+       "if": {},
+       "text": "(in the group) Monsieur, you're quiet! Are you with us?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Of course!\"",
+       "answer": "Wonderful! Name on the petition then!",
+       "face": "happy",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"I'm thinking. I'd like to understand first.\"",
+       "answer": "Understand what? He's always closed!",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "Leave it on read.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "21:00\nthe building's group",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Résidence Cézanne",
+       "lines": [
+        "18:02 The shop opens late again 🙄",
+        "19:40 Unacceptable. Typical.",
+        "20:15 We should report him",
+        "21:00 Petition to the mairie to close it! Who's in?"
+       ]
+      },
+      "secs": 9.7125,
+      "fx": [
+       [
+        "msgs",
+        0.3
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The building's WhatsApp group is discussing the new owner of the corner shop, who has started opening late."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "At 18:00 people were mildly annoyed."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "By 21:00, after dozens of messages, they're talking about a petition to the mairie to close his shop and \"people like him\"."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Each message is a little more extreme than the last."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone seems to agree."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "A week later\nthe corner shop",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The petition goes to the mairie with eighteen names, including yours."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A week later you learn he opens late because his wife is in hospital."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You can't look at him when you buy bread.",
+         "fx": [
+          [
+           "coins",
+           31
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Monday\nthe corner shop",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A few people react with a shrug. The next day you ask him."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "His wife is in hospital; he opens when he gets back from visiting."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You report back. The petition dies, and someone suggests flowers."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Peace and quiet. The petition goes to the mairie without you."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You weren't part of it, and you didn't stop it either."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your morning",
+   "text": [
+    {
+     "if": {
+      "scroll": "closed"
+     },
+     "text": "You closed the app at 08:20 and kept the list. It's on your fridge."
+    },
+    {
+     "if": {
+      "scroll": "kept"
+     },
+     "text": "Three hours of other people's best weeks. Your Sunday started at 11."
+    },
+    {
+     "if": {},
+     "text": "Fourteen likes, eleven checks."
+    }
+   ]
+  },
+  {
+   "title": "The restaurant video",
+   "text": [
+    {
+     "if": {
+      "outrage": "shared"
+     },
+     "text": "You shared it. Your comment is still there, under a video everyone now knows was cut."
+    },
+    {
+     "if": {
+      "outrage": "paused"
+     },
+     "text": "You waited. You were glad."
+    },
+    {
+     "if": {},
+     "text": "You deleted your story on Tuesday. 120 people had seen it."
+    }
+   ]
+  },
+  {
+   "title": "Aunt Khadija",
+   "text": [
+    {
+     "if": {
+      "forward": "corrected"
+     },
+     "text": "Still on her medication. She now forwards you messages first and asks: \"Is this one true?\""
+    },
+    {
+     "if": {
+      "forward": "ignored"
+     },
+     "text": "A week without medication, a night at the hospital. She's fine now."
+    },
+    {
+     "if": {},
+     "text": "You were right in the group, and two uncles left it."
+    }
+   ]
+  },
+  {
+   "title": "The corner shop",
+   "text": [
+    {
+     "if": {
+      "groupchat": "slowed"
+     },
+     "text": "Flowers instead of a petition. He gives you an extra baguette sometimes, and you pretend not to notice."
+    },
+    {
+     "if": {
+      "groupchat": "joined"
+     },
+     "text": "Your name is on a petition against a man whose wife was in hospital."
+    },
+    {
+     "if": {},
+     "text": "The petition went without you. You didn't stop it either."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: Yassine's last weekend in France. A crowd guessing, a speech you didn't plan to give, a smooth talker at the airport, and a promise to keep a friendship alive across an ocean.",
+ "cards": [
+  {
+   "id": 1054,
+   "title": "Their highlights, your ordinary day",
+   "ev": "Moderate",
+   "idea": "Social media invites comparing your everyday life with others' best moments. Notice it, and compare with your past self instead.",
+   "more": [
+    [
+     "Why it happens",
+     "We evaluate ourselves by comparison (Festinger, 1954). Feeds show selected highlights, so most comparisons are upward and unfair."
+    ],
+    [
+     "The evidence",
+     "Vogel and colleagues (2014) linked Facebook use to lower self-esteem via upward comparison. Verduyn and colleagues (2015) found passive scrolling reduced well-being. Effects across studies are small to moderate, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Avoid passive scrolling first thing in the morning. When you notice comparison, write down one thing you've done that was hard for you."
+    ]
+   ],
+   "keep": "Compare with who you were, not with their feed.",
+   "src": "Festinger, 1954; Vogel et al., 2014; Verduyn et al., 2015",
+   "url": "https://doi.org/10.1037/ppm0000047"
+  },
+  {
+   "id": 1055,
+   "title": "Wait a day before joining the outrage",
+   "ev": "Moderate",
+   "idea": "Outrage spreads faster than facts online, and likes reward it. Ask what's missing from the clip before you share.",
+   "more": [
+    [
+     "Why it happens",
+     "Moral anger is energising and shows which side we're on. Platforms amplify it."
+    ],
+    [
+     "The evidence",
+     "Brady and colleagues (2017) found each moral-emotional word raised retweets by about 20%. Brady and colleagues (2021) found likes increased later outrage. Vosoughi, Roy and Aral (2018) found false news spread further than true news."
+    ],
+    [
+     "How to use it",
+     "Before sharing angry content: what happened before and after? Who benefits from my anger? Waiting a day costs nothing."
+    ]
+   ],
+   "keep": "Anger shares fast; context arrives late.",
+   "src": "Brady et al., 2017; Brady et al., 2021; Vosoughi, Roy and Aral, 2018",
+   "url": "https://doi.org/10.1073/pnas.1618923114"
+  },
+  {
+   "id": 1056,
+   "title": "Heard often isn't true",
+   "ev": "Strong",
+   "idea": "Repeated claims feel truer, even when we know better. Ask whether it's true, not whether it's familiar, and correct family gently.",
+   "more": [
+    [
+     "Why it happens",
+     "Familiar statements are easier to process, and the brain treats ease as a sign of truth."
+    ],
+    [
+     "The evidence",
+     "Hasher, Goldstein and Toppino (1977) found repetition increased rated truth. Fazio and colleagues (2015) found it worked even against prior knowledge. Pennycook, Cannon and Rand (2018) found it for fake news flagged as disputed."
+    ],
+    [
+     "How to use it",
+     "Correct privately and kindly; lead with the true fact; cite a source the person trusts. For health claims, point to their own doctor."
+    ]
+   ],
+   "keep": "Familiar is not the same as true.",
+   "src": "Hasher, Goldstein and Toppino, 1977; Fazio et al., 2015",
+   "url": "https://doi.org/10.1037/xge0000098"
+  },
+  {
+   "id": 1057,
+   "title": "Slow the drift",
+   "ev": "Strong",
+   "idea": "Like-minded groups become more extreme as they talk. A factual question and an offer to check can stop the drift.",
+   "more": [
+    [
+     "Why it happens",
+     "Members hear more arguments on the same side and want to be good group members, so each shifts further."
+    ],
+    [
+     "The evidence",
+     "Moscovici and Zavalloni (1969) found group discussion made French students' attitudes more extreme. Myers and Lamm (1976) reviewed many studies confirming group polarisation."
+    ],
+    [
+     "How to use it",
+     "In heated chats or meetings: \"Has anyone checked? I'll find out.\" Bring in the view nobody has mentioned."
+    ]
+   ],
+   "keep": "One calm question can stop a crowd.",
+   "src": "Moscovici and Zavalloni, 1969; Myers and Lamm, 1976",
+   "url": "https://doi.org/10.1037/h0027568"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does scrolling friends' posts often make us feel worse?",
+   "options": [
+    "We compare our ordinary days with their highlights",
+    "Screens are bad for the eyes",
+    "Our friends are showing off on purpose"
+   ],
+   "answer": 0,
+   "why": "Upward social comparison against a selected highlight reel."
+  },
+  {
+   "q": "What did Brady and colleagues find about moral-emotional words in tweets?",
+   "options": [
+    "They reduced sharing",
+    "Each one increased retweets by about 20%",
+    "They had no effect"
+   ],
+   "answer": 1,
+   "why": "Outrage spreads, and likes reward it."
+  },
+  {
+   "q": "Mum has received the same health claim from four people. What makes it feel true?",
+   "options": [
+    "Repetition makes it familiar, and familiar feels true",
+    "Four people checked it",
+    "It's from doctors"
+   ],
+   "answer": 0,
+   "why": "The illusory truth effect."
+  },
+  {
+   "q": "What's the best way to correct a relative's false belief?",
+   "options": [
+    "Publicly, so everyone learns",
+    "Privately and kindly, with the true fact and a trusted source",
+    "Mock it so they remember"
+   ],
+   "answer": 1,
+   "why": "Public shaming makes people defend the belief harder."
+  },
+  {
+   "q": "A group chat is getting more extreme with every message. What helps?",
+   "options": [
+    "Mute it",
+    "A factual question and an offer to check",
+    "Agree to avoid conflict"
+   ],
+   "answer": 1,
+   "why": "Group polarisation drifts; one calm, factual voice slows it."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "A few weeks later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You closed the app at 08:20 and kept the list. It's on your fridge."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "scroll": "closed"
+      },
+      {
+       "scroll": "kept"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three hours of other people's best weeks. Your Sunday started at 11."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "scroll": "closed"
+      },
+      {
+       "scroll": "kept"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fourteen likes, eleven checks."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "scroll": "closed"
+      },
+      {
+       "scroll": "kept"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You shared it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "outrage": "shared"
+      },
+      {
+       "outrage": "paused"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your comment is still there, under a video everyone now knows was cut."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "outrage": "shared"
+      },
+      {
+       "outrage": "paused"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.75,
+     0.53
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You waited. You were glad."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "outrage": "shared"
+      },
+      {
+       "outrage": "paused"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You deleted your story on Tuesday. 120 people had seen it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "outrage": "shared"
+      },
+      {
+       "outrage": "paused"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "khadija",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Still on her medication."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forward": "corrected"
+      },
+      {
+       "forward": "ignored"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "She now forwards you messages first and asks: \"Is this one true?\""
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forward": "corrected"
+      },
+      {
+       "forward": "ignored"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.5,
+     0.72
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "khadija",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A week without medication, a night at the hospital. She's fine now."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forward": "corrected"
+      },
+      {
+       "forward": "ignored"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You were right in the group, and two uncles left it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forward": "corrected"
+      },
+      {
+       "forward": "ignored"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Flowers instead of a petition."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "groupchat": "slowed"
+      },
+      {
+       "groupchat": "joined"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He gives you an extra baguette sometimes, and you pretend not to notice."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "groupchat": "slowed"
+      },
+      {
+       "groupchat": "joined"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.18,
+     0.4
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your name is on a petition against a man whose wife was in hospital."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "groupchat": "slowed"
+      },
+      {
+       "groupchat": "joined"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The petition went without you. You didn't stop it either."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "groupchat": "slowed"
+      },
+      {
+       "groupchat": "joined"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.16,
+     0.38
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

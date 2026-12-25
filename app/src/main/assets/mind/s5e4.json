@@ -1,0 +1,3229 @@
+{
+ "id": "s5e4",
+ "season": 5,
+ "number": 4,
+ "topic": "Your memory",
+ "title": "Obvious",
+ "intro": "The spring campaign has flopped. Within an hour, everyone remembers having had doubts. This episode is about how knowing the ending rewrites our memory of the beginning, how it makes us judge decisions unfairly, and how it makes us terrible at explaining things.",
+ "stats": [
+  {
+   "key": "memory",
+   "name": "Your memory",
+   "start": 5
+  },
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "team",
+   "name": "Team spirit",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "flop",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 09:00 · the post-mortem",
+     "say": {
+      "who": "christian",
+      "text": "A 0.4% conversion. It was obvious from the start. Honestly, who thought this would work?"
+     },
+     "props": [
+      "chart_conv"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Six weeks ago, everyone in this room approved the campaign, including Christian, who called it \"strong\". Now, knowing it failed, the signs all seem obvious: wrong audience, wrong timing, wrong offer. You feel it too, the sense that you knew. Did you?"
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "(whispering) I kind of knew it wouldn't work. Didn't you?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Totally. I had a bad feeling from day one.\"",
+       "answer": "Same. We should've said something.",
+       "face": "worried",
+       "stats": {
+        "memory": -0.5
+       }
+      },
+      {
+       "text": "\"I feel like I did. But I voted for it. Let me check what I actually wrote.\"",
+       "answer": "...Hm. Me too, actually. Voted yes.",
+       "face": "thinking",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"Nobody knew. Stop.\"",
+       "answer": "Okay, okay.",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Christian looks at you.",
+    "options": [
+     {
+      "text": "\"To be honest, I had doubts about it from the very beginning.\"",
+      "tag": "fell",
+      "set": {
+       "flop": "knew"
+      },
+      "stats": {
+       "memory": -1,
+       "trust": -1
+      },
+      "note": "Christian: \"Then why didn't you say so?\"",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Then why didn't you say so six weeks ago?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It sounds wise for a second. Then Christian asks why you didn't speak up, and there's no good answer, because you didn't have those doubts then. You have them now."
+       }
+      ],
+      "trust": {
+       "christian": -1
+      }
+     },
+     {
+      "text": "Open the launch notes: \"We all predicted 2%. Let's see why.\"",
+      "tag": "resisted",
+      "set": {
+       "flop": "notes"
+      },
+      "stats": {
+       "memory": 2,
+       "trust": 2,
+       "team": 1
+      },
+      "note": "The meeting turned from blame into learning.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "...We all said 2%. Okay. So what did we get wrong? Audience first."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The room goes quiet. The notes show everyone expected success, for reasons that looked good then. The meeting changes from \"who should have known\" to \"what did we learn\". Two real causes come out."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "Stay silent, and let Christian look for someone else to blame.",
+      "tag": "mixed",
+      "set": {
+       "flop": "silent"
+      },
+      "stats": {
+       "team": -1
+      },
+      "note": "Inès got the blame. She'd voted the same as you.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "props": [
+        "chart_conv"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian settles on Inès, who wrote the brief. She voted the same way as everyone else. The team learns nothing, except to keep quiet."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "hindsight",
+    "title": "\"I knew it all along\"",
+    "body": "Once we know how something turned out, our memory of what we expected beforehand shifts towards the outcome. The result feels predictable, even inevitable, and we believe we saw it coming. This makes us blame others for not foreseeing it, and learn the wrong lessons.",
+    "research": "Fischhoff and Beyth (1975) asked people before Nixon's trips to China and the USSR how likely various outcomes were. After the trips, they asked people to recall their original predictions. People remembered having given higher probabilities to the events that actually happened. Fischhoff (1975) found that being told an outcome made people judge it as much more predictable.",
+    "better": "Write down predictions and reasons before decisions (a short \"decision note\"). Afterwards, compare with what you actually wrote, not with what you remember thinking."
+   },
+   "next": "outcome",
+   "game": {
+    "type": "search",
+    "title": "Six weeks ago",
+    "intro": "Everyone remembers having had doubts. Three looks at what was really written down.",
+    "bg": "office",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.15,
+      "y": 0.52,
+      "name": "Launch notes",
+      "clue": "\"Prediction: +2%. Agreed by all.\" Your initials are there.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.68,
+      "name": "Chat, that day",
+      "clue": "\"Strong!!\" said Christian. Eleven thumbs up. One of them is yours.",
+      "good": true
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "Cake photo",
+      "clue": "It was carrot cake.",
+      "good": false
+     },
+     {
+      "x": 0.74,
+      "y": 0.66,
+      "name": "Your notebook",
+      "clue": "\"Great campaign. Lunch with Karim?\"",
+      "good": true
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "Whiteboard",
+      "clue": "Somebody has drawn that cat again.",
+      "good": false
+     }
+    ],
+    "win": "Your initials, your thumb, and your own handwriting. Nobody had doubts.",
+    "lose": "It's all in writing: +2%, agreed by all. Including you.",
+    "stat": "memory"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Monday, 09:00\nthe post-mortem",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A 0.4% conversion. It was obvious from the start. Honestly, who thought this would work?"
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "0.4%"
+       ],
+       "sub": "conversion"
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 3.275
+     },
+     {
+      "shot": "title",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "lina",
+        "face": "thinking"
+       },
+       {
+        "who": "julien",
+        "face": "worried"
+       },
+       {
+        "who": "ines",
+        "face": "sad"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Six weeks ago, everyone in this room approved the campaign, including Christian, who called it \"strong\"."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_light"
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.2,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "worried",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now, knowing it failed, the signs all seem obvious: wrong audience, wrong timing, wrong offer."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.56,
+       0.49
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You feel it too, the sense that you knew. Did you?"
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then why didn't you say so six weeks ago?"
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It sounds wise for a second."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then Christian asks why you didn't speak up, and there's no good answer, because you didn't have those doubts then."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You have them now."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...We all said 2%. Okay. So what did we get wrong? Audience first."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The room goes quiet."
+        }
+       ],
+       "pan": [
+        0.24,
+        0.31
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The notes show everyone expected success, for reasons that looked good then."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The meeting changes from \"who should have known\" to \"what did we learn\"."
+        }
+       ],
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two real causes come out."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian settles on Inès, who wrote the brief."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She voted the same way as everyone else."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The team learns nothing, except to keep quiet."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.69
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "outcome",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Friday · annual reviews",
+     "say": {
+      "who": "christian",
+      "text": "Lina's test made us 80k. Julien's lost 20k. Easy. Lina gets the bonus. Agree?"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You know both tests well. Julien's was carefully designed, checked with data, small and reversible, and failed because a competitor launched a huge sale the same week. Lina's was rushed, with no control group, and happened to land in a good week. Christian wants your opinion as their team lead on the task force."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "(earlier, at the coffee machine) I keep replaying it. Was my test stupid?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Well, it lost money...\"",
+       "answer": "Yeah. I know.",
+       "face": "sad",
+       "stats": {
+        "team": -0.5
+       }
+      },
+      {
+       "text": "\"No. The design was good. The timing was bad luck.\"",
+       "answer": "Thanks. I needed to hear that.",
+       "face": "happy",
+       "stats": {
+        "team": 0.5
+       }
+      },
+      {
+       "text": "\"Don't think about it.\"",
+       "answer": "Easy for you to say.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell Christian?",
+    "options": [
+     {
+      "text": "\"Agreed. One worked and one didn't. Results are results.\"",
+      "tag": "fell",
+      "set": {
+       "outcome": "results"
+      },
+      "stats": {
+       "team": -2
+      },
+      "note": "Next quarter, Julien only ran safe, tiny tests.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Next quarter",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Lina gets the bonus. Julien gets the message: careful work doesn't count, luck does. Next quarter he only runs tiny, safe tests, and Lina repeats her rushed method."
+       }
+      ]
+     },
+     {
+      "text": "\"Julien's test was solid and unlucky. Lina's was the other way round.\"",
+      "tag": "resisted",
+      "set": {
+       "outcome": "process"
+      },
+      "stats": {
+       "team": 2,
+       "trust": 1
+      },
+      "note": "Christian added \"quality of the decision\" to the review grid.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Hm. So I'd be rewarding a coin toss. Fine. Show me both test designs."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian frowns, then asks to see both designs. He gives the bonus to both, smaller each, and adds \"quality of the decision\" to the review criteria. Lina, to her credit, asks Julien to help design her next test."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "\"They're both friends of mine. I'd rather not give an opinion.\"",
+      "tag": "mixed",
+      "set": {
+       "outcome": "abstain"
+      },
+      "stats": {
+       "trust": -1
+      },
+      "note": "Christian decided alone, by the numbers.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Then why do I ask you?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian decides by the numbers, and is annoyed you dodged. You had the information that could have made it fair."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "outcomebias",
+    "title": "Judge the decision, not the dice",
+    "body": "We tend to judge a decision by how it turned out, even though outcomes depend partly on luck. A good decision can end badly, and a bad decision can end well. Rewarding outcomes alone teaches people to be lucky, not good, and punishes careful risk-taking.",
+    "research": "Baron and Hershey (1988) gave people descriptions of medical and financial decisions that were identical except for their outcome. People rated the same decision as wiser and the decision-maker as more competent when the outcome was good, even though they had exactly the same information when deciding. Psychologists call this outcome bias.",
+    "better": "When reviewing a decision, ask: given what was known at the time, was it a good decision? Separate the quality of the process from the luck of the result, for others and for yourself."
+   },
+   "next": "premortem",
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday\nannual reviews",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.16,
+       0.38
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina's test made us 80k. Julien's lost 20k. Easy. Lina gets the bonus. Agree?"
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "The two tests",
+       "lines": [
+        "Lina|€80000",
+        "Julien, lost|€20000"
+       ]
+      },
+      "secs": 4.8375
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You know both tests well."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Julien's was carefully designed, checked with data, small and reversible,"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "and failed because a competitor launched a huge sale the same week."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina's was rushed, with no control group, and happened to land in a good week."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Christian wants your opinion as their team lead on the task force."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Next quarter",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lina gets the bonus."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Julien gets the message: careful work doesn't count, luck does."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Next quarter he only runs tiny, safe tests, and Lina repeats her rushed method."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hm. So I'd be rewarding a coin toss. Fine. Show me both test designs."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian frowns, then asks to see both designs."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He gives the bonus to both, smaller each, and adds \"quality of the decision\" to the review criteria."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lina, to her credit, asks Julien to help design her next test."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then why do I ask you?"
+        }
+       ],
+       "who": "christian",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian decides by the numbers, and is annoyed you dodged."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You had the information that could have made it fair."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "premortem",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "julien",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "lina",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Two weeks later · the relaunch kick-off",
+     "say": {
+      "who": "lina",
+      "text": "Everyone's excited about the relaunch! Let's just go. What could go wrong?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The team is energised and wants to move fast. Everyone is nodding. Nobody wants to be the negative one after the last flop. You remember how confident everyone felt the first time."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "You've got that face. Something bothering you?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, no. All good.\"",
+       "answer": "Okay. Let's go then.",
+       "face": "happy"
+      },
+      {
+       "text": "\"Just thinking: last time we were this sure too.\"",
+       "answer": "...Yeah. That's true. Got an idea?",
+       "face": "thinking",
+       "stats": {
+        "team": 0.5
+       }
+      },
+      {
+       "text": "\"This will fail like the last one.\"",
+       "answer": "Wow. Thanks for the energy.",
+       "face": "angry",
+       "stats": {
+        "team": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you suggest?",
+    "options": [
+     {
+      "text": "Keep the mood. After that flop, the team needs to believe in it.",
+      "tag": "fell",
+      "set": {
+       "premortem": "none"
+      },
+      "stats": {
+       "team": 0,
+       "memory": -1
+      },
+      "note": "The relaunch hit a problem nobody had mentioned.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Launch week",
+       "say": {
+        "who": "christian",
+        "text": "The landing page wasn't translated for Belgium? Nobody thought of this?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Launch week: the Belgian page is still in French from France, with the wrong prices. Two people admit afterwards they'd wondered about it but didn't want to sound negative."
+       }
+      ]
+     },
+     {
+      "text": "\"Imagine it's March, and this has failed. Let's each write down why.\"",
+      "tag": "resisted",
+      "set": {
+       "premortem": "done"
+      },
+      "stats": {
+       "team": 2,
+       "memory": 2,
+       "trust": 1
+      },
+      "note": "Eleven reasons on the board. Three were fixed before launch.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "lina",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "lina",
+        "text": "Oh no. I wrote \"Belgian page not localised\"... is it?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels odd for a minute, then the pens start moving. Eleven reasons. Three are real and fixable, including the Belgian page. The mood is better than before, because the worries are out in the open."
+       }
+      ]
+     },
+     {
+      "text": "Send Christian a private list of your worries, after the meeting.",
+      "tag": "mixed",
+      "set": {
+       "premortem": "email"
+      },
+      "stats": {
+       "trust": 1,
+       "team": -1
+      },
+      "note": "Your worries, but not the team's.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian reads it and fixes one issue. But the team never shares its own worries, and the Belgian page problem, which only Lina had spotted, stays hidden."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "premortem",
+    "title": "Imagine the failure before it happens",
+    "body": "Before a project, people are optimistic and reluctant to criticise. A pre-mortem turns hindsight around: everyone imagines the project has already failed and explains why. Because the failure is presented as certain, it becomes easier and safer to come up with real risks.",
+    "research": "Mitchell, Russo and Pennington (1989) found that imagining an event had already happened (\"prospective hindsight\") increased people's ability to correctly identify reasons for future outcomes by about 30%. Gary Klein (2007) turned this into the pre-mortem technique used by many teams. Evidence for pre-mortems specifically comes from a small number of studies, but they consistently reduce overconfidence.",
+    "better": "At the start of any important project: \"It's six months from now and this has failed. Write down why.\" Collect the answers, then fix the ones you can."
+   },
+   "next": "curse",
+   "film": {
+    "bg": "meeting",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [],
+      "card": "Two weeks later\nthe relaunch kick-off",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone's excited about the relaunch! Let's just go. What could go wrong?"
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.24,
+       0.31
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The team is energised and wants to move fast. Everyone is nodding."
+       }
+      ],
+      "pan": [
+       0.12,
+       0.19
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nobody wants to be the negative one after the last flop."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You remember how confident everyone felt the first time."
+       }
+      ],
+      "pan": [
+       0.36,
+       0.43
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Launch week",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The landing page wasn't translated for Belgium? Nobody thought of this?"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Launch week: the Belgian page is still in French from France, with the wrong prices."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two people admit afterwards they'd wondered about it but didn't want to sound negative."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.24,
+        0.31
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh no. I wrote \"Belgian page not localised\"... is it?"
+        }
+       ],
+       "who": "lina",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "lina",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels odd for a minute, then the pens start moving. Eleven reasons."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.45
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three are real and fixable, including the Belgian page."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "lina",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The mood is better than before, because the worries are out in the open."
+        }
+       ],
+       "pan": [
+        0.43,
+        0.5
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian reads it and fixes one issue."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the team never shares its own worries, and the Belgian page problem, which only Lina had spotted, stays hidden."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "curse",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday · video call with Salma",
+     "say": {
+      "who": "salma",
+      "text": "So my new boss wants me to \"segment the client list\" for an email campaign. You do this every day! Explain?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've done segmentation hundreds of times. It's so obvious to you that you can't remember what it was like not to know it. Salma has never worked with a customer database."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Keep it simple, please. I'm already panicking."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It's easy, you'll see.\"",
+       "answer": "Everyone says that before it isn't.",
+       "face": "worried"
+      },
+      {
+       "text": "\"Okay. First, tell me what you already know about the list.\"",
+       "answer": "Not much. It's an Excel file with names and... dates?",
+       "face": "thinking"
+      },
+      {
+       "text": "\"Don't panic, it's basic.\"",
+       "answer": "Basic for you!",
+       "face": "worried",
+       "trust": {
+        "salma": -1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you explain it?",
+    "options": [
+     {
+      "text": "\"Segment on RFM, then exclude unsubscribed and bounced. That's all.\"",
+      "tag": "fell",
+      "set": {
+       "curse": "jargon"
+      },
+      "stats": {
+       "family": -1
+      },
+      "note": "Salma: \"...Okay. Thanks.\" She understood nothing.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Okay... RF what? Thanks. I'll figure it out."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's crystal clear to you. Salma nods politely, says thanks, and hangs up more lost than before. She doesn't call back to ask, because she feels stupid."
+       }
+      ]
+     },
+     {
+      "text": "\"Picture a wedding: family, friends and colleagues get different invitations.\"",
+      "tag": "resisted",
+      "set": {
+       "curse": "example"
+      },
+      "stats": {
+       "family": 2
+      },
+      "note": "Salma built her first segment in twenty minutes.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Oh! So \"bought in the last 3 months\" is like close family! Okay, I get it!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She laughs at the wedding example, and it clicks. You do one segment together, slowly, letting her click. Twenty minutes later she builds the second one alone."
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "\"Send me the file and I'll do it. It'll take me five minutes.\"",
+      "tag": "mixed",
+      "set": {
+       "curse": "didit"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "Done in five minutes. Next week, she needed you again.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "The next Sunday",
+       "say": {
+        "who": "salma",
+        "text": "It's me again... he wants another one!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Kind and fast, and it solves today. Next week, her boss asks for another segmentation, and she's exactly where she started."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "curse",
+    "title": "Once you know, you can't un-know",
+    "body": "When we know something well, we find it very hard to imagine not knowing it. We skip steps, use jargon, and overestimate how clear we are. It's hindsight for knowledge: the answer feels obvious once you have it, so you forget others don't.",
+    "research": "Newton (1990) asked people to tap the rhythm of well-known songs on a table and predict how many listeners would recognise them. Tappers predicted about 50%. Listeners recognised about 2.5%: the tappers could hear the melody in their heads; the listeners only heard knocking. Camerer, Loewenstein and Weber (1989) named the \"curse of knowledge\" after finding that better-informed people couldn't ignore their own knowledge when predicting others' judgments.",
+    "better": "Before explaining, ask what the other person already knows. Use an example from their world, avoid jargon, and let them do a step themselves. If they understand straight away, you probably explained well; if they nod politely, you probably didn't."
+   },
+   "next": null,
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday\nvideo call with Salma",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So my new boss wants me to \"segment the client list\" for an email campaign. You do this every day! Explain?"
+       }
+      ],
+      "who": "salma",
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've done segmentation hundreds of times."
+       }
+      ],
+      "pan": [
+       0.55,
+       0.48
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's so obvious to you that you can't remember what it was like not to know it."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma has never worked with a customer database."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay... RF what? Thanks. I'll figure it out."
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's crystal clear to you."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma nods politely, says thanks, and hangs up more lost than before.",
+         "fx": [
+          [
+           "hangup",
+           38
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't call back to ask, because she feels stupid."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh! So \"bought in the last 3 months\" is like close family! Okay, I get it!"
+        }
+       ],
+       "who": "salma",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She laughs at the wedding example, and it clicks.",
+         "fx": [
+          [
+           "laugh_f2",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.65,
+        0.58
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You do one segment together, slowly, letting her click."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twenty minutes later she builds the second one alone."
+        }
+       ],
+       "pan": [
+        0.79,
+        0.72
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "The next Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.71,
+        0.49
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's me again... he wants another one!"
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Kind and fast, and it solves today."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Next week, her boss asks for another segmentation, and she's exactly where she started."
+        }
+       ],
+       "pan": [
+        0.79,
+        0.72
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The post-mortem",
+   "text": [
+    {
+     "if": {
+      "flop": "notes"
+     },
+     "text": "The launch notes saved the meeting. Christian now asks for a written prediction before every campaign."
+    },
+    {
+     "if": {
+      "flop": "knew"
+     },
+     "text": "\"I had doubts from the start.\" Except you didn't, and Christian noticed."
+    },
+    {
+     "if": {},
+     "text": "Inès took the blame for a decision everyone made."
+    }
+   ]
+  },
+  {
+   "title": "The bonuses",
+   "text": [
+    {
+     "if": {
+      "outcome": "process"
+     },
+     "text": "\"Quality of the decision\" is now on the review grid. Julien still runs bold, careful tests."
+    },
+    {
+     "if": {
+      "outcome": "results"
+     },
+     "text": "Luck got the bonus. Julien runs only tiny, safe tests now."
+    },
+    {
+     "if": {},
+     "text": "You stayed out of it, and the numbers decided."
+    }
+   ]
+  },
+  {
+   "title": "The relaunch",
+   "text": [
+    {
+     "if": {
+      "premortem": "done"
+     },
+     "text": "Eleven reasons on a whiteboard, three fixes before launch, a clean launch week."
+    },
+    {
+     "if": {
+      "premortem": "none"
+     },
+     "text": "A Belgian page in French from France, and two people who'd wondered."
+    },
+    {
+     "if": {},
+     "text": "One worry fixed by email, others never said."
+    }
+   ]
+  },
+  {
+   "title": "Salma",
+   "text": [
+    {
+     "if": {
+      "curse": "example"
+     },
+     "text": "\"The wedding method\". Salma now explains segmentation to her colleagues with it."
+    },
+    {
+     "if": {
+      "curse": "jargon"
+     },
+     "text": "RF-what? She figured it out alone, slowly, without calling you."
+    },
+    {
+     "if": {},
+     "text": "You did it for her. Twice. Then three times."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: Mum turns sixty. The whole family in Tangier, a phone full of photos, news nobody expected, and a gift that has nothing to do with money.",
+ "cards": [
+  {
+   "id": 1094,
+   "title": "Write your prediction down",
+   "ev": "Strong",
+   "idea": "After the outcome, we remember having predicted it. Write predictions and reasons before deciding, and compare honestly after.",
+   "more": [
+    [
+     "Why it happens",
+     "Knowing the outcome reorganises memory around it, so the result feels obvious and our past selves seem to have known."
+    ],
+    [
+     "The evidence",
+     "Fischhoff and Beyth (1975) found people misremembered their predictions about Nixon's trips as closer to what happened. Fischhoff (1975) found outcome knowledge made events seem far more predictable."
+    ],
+    [
+     "How to use it",
+     "Before campaigns, projects or big personal choices, write two lines: what you expect and why. Review them afterwards."
+    ]
+   ],
+   "keep": "Compare with what you wrote, not what you remember.",
+   "src": "Fischhoff and Beyth, 1975; Fischhoff, 1975",
+   "url": "https://doi.org/10.1037/0096-1523.1.3.288"
+  },
+  {
+   "id": 1095,
+   "title": "Judge the decision, not the dice",
+   "ev": "Strong",
+   "idea": "Outcomes mix decision quality and luck. Judge decisions by what was known at the time, or you reward luck and punish careful risk.",
+   "more": [
+    [
+     "Why it happens",
+     "Outcomes are vivid and easy to judge; the information available at the time is harder to reconstruct."
+    ],
+    [
+     "The evidence",
+     "Baron and Hershey (1988) found identical decisions rated as better when outcomes were good."
+    ],
+    [
+     "How to use it",
+     "In reviews (others' or your own): \"Given what we knew, was this a good decision?\" Separate process from result."
+    ]
+   ],
+   "keep": "Good decisions can end badly.",
+   "src": "Baron and Hershey, 1988",
+   "url": "https://doi.org/10.1037/0022-3514.54.4.569"
+  },
+  {
+   "id": 1096,
+   "title": "Run a pre-mortem",
+   "ev": "Moderate",
+   "idea": "Imagine your project has already failed and list why. It surfaces risks people otherwise keep quiet about.",
+   "more": [
+    [
+     "Why it happens",
+     "Treating failure as certain makes it safe to name problems and engages our talent for explaining past events."
+    ],
+    [
+     "The evidence",
+     "Mitchell, Russo and Pennington (1989) found prospective hindsight increased correct identification of reasons by about 30%. Klein (2007) developed the pre-mortem; direct studies are few, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "At project kick-off: \"It's six months from now and it failed. Why?\" Everyone writes, then share and fix."
+    ]
+   ],
+   "keep": "Fail on paper first.",
+   "src": "Mitchell, Russo and Pennington, 1989; Klein, 2007",
+   "url": "https://doi.org/10.1002/bdm.3960020103"
+  },
+  {
+   "id": 1097,
+   "title": "Explain from their world",
+   "ev": "Strong",
+   "idea": "Experts can't imagine not knowing. Ask what the other person knows, use their examples, avoid jargon, let them try a step.",
+   "more": [
+    [
+     "Why it happens",
+     "The curse of knowledge: our own understanding fills in the gaps in our explanation, so we don't notice them."
+    ],
+    [
+     "The evidence",
+     "Newton (1990): tappers predicted 50% of listeners would recognise songs; about 2.5% did. Camerer, Loewenstein and Weber (1989) showed informed people can't ignore their knowledge."
+    ],
+    [
+     "How to use it",
+     "In meetings and with family: start from what they know, give an example from their life, check understanding by asking them to do or say it back."
+    ]
+   ],
+   "keep": "If they nod politely, try again.",
+   "src": "Newton, 1990; Camerer, Loewenstein and Weber, 1989",
+   "url": "https://doi.org/10.1086/261651"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "After a project fails, everyone \"knew it all along\". What's happening?",
+   "options": [
+    "They really knew",
+    "Hindsight bias: knowing the outcome changes memory of earlier expectations",
+    "They're lying"
+   ],
+   "answer": 1,
+   "why": "Fischhoff found people misremember predictions as closer to outcomes."
+  },
+  {
+   "q": "A careful test lost money because of bad luck; a sloppy one made money. What's outcome bias?",
+   "options": [
+    "Judging the decisions by their results alone",
+    "Ignoring results",
+    "Rewarding both equally"
+   ],
+   "answer": 0,
+   "why": "Baron and Hershey found identical decisions judged better when outcomes were good."
+  },
+  {
+   "q": "What is a pre-mortem?",
+   "options": [
+    "Reviewing a project after it fails",
+    "Imagining a project has failed before it starts, and listing why",
+    "A risk register"
+   ],
+   "answer": 1,
+   "why": "Prospective hindsight improves identification of reasons."
+  },
+  {
+   "q": "In Newton's tapping study, how many listeners recognised the songs?",
+   "options": [
+    "About 50%, as tappers predicted",
+    "About 2.5%",
+    "About 25%"
+   ],
+   "answer": 1,
+   "why": "The curse of knowledge: tappers heard the melody; listeners heard knocking."
+  },
+  {
+   "q": "What's the best way to explain your expertise to a beginner?",
+   "options": [
+    "Use precise jargon",
+    "Start from what they know, use an example from their world, let them try",
+    "Do it for them"
+   ],
+   "answer": 1,
+   "why": "Avoid the curse of knowledge."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "card": "The quarter after",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.56,
+     0.34
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The launch notes saved the meeting."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "flop": "notes"
+      },
+      {
+       "flop": "knew"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Christian now asks for a written prediction before every campaign."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "flop": "notes"
+      },
+      {
+       "flop": "knew"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.56,
+     0.34
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"I had doubts from the start.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "flop": "notes"
+      },
+      {
+       "flop": "knew"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Except you didn't, and Christian noticed."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "flop": "notes"
+      },
+      {
+       "flop": "knew"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.57,
+     0.35
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Inès took the blame for a decision everyone made."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "flop": "notes"
+      },
+      {
+       "flop": "knew"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Quality of the decision\" is now on the review grid."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "outcome": "process"
+      },
+      {
+       "outcome": "results"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Julien still runs bold, careful tests."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "outcome": "process"
+      },
+      {
+       "outcome": "results"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.5,
+     0.28
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Luck got the bonus. Julien runs only tiny, safe tests now."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "outcome": "process"
+      },
+      {
+       "outcome": "results"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You stayed out of it, and the numbers decided."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "outcome": "process"
+      },
+      {
+       "outcome": "results"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Eleven reasons on a whiteboard, three fixes before launch, a clean launch week."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "premortem": "done"
+      },
+      {
+       "premortem": "none"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A Belgian page in French from France, and two people who'd wondered."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "premortem": "done"
+      },
+      {
+       "premortem": "none"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "One worry fixed by email, others never said."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "premortem": "done"
+      },
+      {
+       "premortem": "none"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"The wedding method\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "curse": "example"
+      },
+      {
+       "curse": "jargon"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma now explains segmentation to her colleagues with it."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "curse": "example"
+      },
+      {
+       "curse": "jargon"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "RF-what? She figured it out alone, slowly, without calling you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "curse": "example"
+      },
+      {
+       "curse": "jargon"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You did it for her. Twice. Then three times."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "curse": "example"
+      },
+      {
+       "curse": "jargon"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.23,
+     0.45
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

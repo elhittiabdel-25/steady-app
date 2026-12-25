@@ -1,0 +1,3042 @@
+{
+ "id": "s7e2",
+ "season": 7,
+ "number": 2,
+ "topic": "Your conversations",
+ "title": "Questions",
+ "intro": "Nadia invites you to dinner with her friends from Lyon who are visiting. You've prepared three interesting stories and a list of topics in your notes app, in case of silences. But the best conversationalists don't perform. They do something much simpler.",
+ "stats": [
+  {
+   "key": "connection",
+   "name": "Your connections",
+   "start": 5
+  },
+  {
+   "key": "courage",
+   "name": "Your courage",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "stories",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.25,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "ines",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      },
+      {
+       "who": "you",
+       "x": 0.78,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 20:30 · a rooftop restaurant",
+     "say": {
+      "who": "ines",
+      "text": "So I just quit my job to retrain as a nurse. Everyone thinks I'm crazy."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Nadia's friend from Lyon turns out to be Inès from marketing: they grew up on the same street. Small world. She's just said something big. In your head, your prepared story about the time you met a famous footballer at the airport is ready to go. It's a good story."
+    }
+   ],
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "Anyway. What's new with you?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "Launch into the footballer story.",
+       "answer": "Ha! Wow. Okay.",
+       "face": "neutral",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"Wait, I want to hear more about the nursing first.\"",
+       "answer": "Really? Okay...",
+       "face": "surprised",
+       "stats": {
+        "connection": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you keep the conversation going?",
+    "options": [
+     {
+      "text": "Tell the one about the footballer. It always makes people laugh.",
+      "tag": "fell",
+      "set": {
+       "stories": "perform"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Great stories. Inès talked to Nadia for the rest of the night.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "ines",
+        "text": "Ha. Wow. Okay. ...Nadia, did you see the menu?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your stories land fine, and the footballer one gets a laugh. But Inès drifts towards Nadia for the rest of the evening. You were entertaining. You weren't interested."
+       }
+      ]
+     },
+     {
+      "text": "Stay with what she said: \"What made you decide? What was the moment?\"",
+      "tag": "resisted",
+      "set": {
+       "stories": "followup"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "Inès: \"You're the first person who asked why.\"",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "ines",
+        "text": "You're the first person who asked why instead of saying I'm crazy."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She tells you about her grandmother's hospital stay and a nurse who changed everything. You ask one more question, then another. An hour passes. At the end, she says you were the best part of her evening, and you've barely talked about yourself."
+       }
+      ]
+     },
+     {
+      "text": "Ask her about everything: the job, her holidays, Lyon, films.",
+      "tag": "mixed",
+      "set": {
+       "stories": "switch"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Friendly, a bit like an interview.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "ines",
+        "text": "Films? Er... I don't really watch films."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Lots of questions, but each one changes the subject, so it feels like a questionnaire. Questions help most when they follow what the other person just said."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "followup",
+    "title": "Follow-up questions make people like you",
+    "body": "We think being liked depends on being interesting. It depends much more on being interested. Asking questions, especially follow-up questions that build on what the other person just said, shows you're listening and caring, and people reliably like question-askers more. Yet we rarely predict this.",
+    "research": "Huang, Yeomans, Brooks, Minson and Gino (2017) analysed live conversations between strangers and speed dates. People who asked more questions were better liked, and follow-up questions drove the effect. Speed daters who asked more follow-ups got more second dates. Participants didn't anticipate that asking questions would make them more likeable.",
+    "better": "When someone tells you something, ask about that before moving on: \"How did that happen?\", \"What was that like?\", \"Why that choice?\". Save your own stories for when they ask."
+   },
+   "next": "deep",
+   "game": {
+    "type": "chat",
+    "title": "Inès, at lunch",
+    "intro": "She's just told you she nearly left everything last year. Stay with her.",
+    "who": "ines",
+    "steps": [
+     {
+      "msgs": [
+       "I had the ticket and everything",
+       "One way"
+      ],
+      "replies": [
+       {
+        "text": "I missed a flight once! Funny story...",
+        "good": false,
+        "answer": "Oh, yes?"
+       },
+       {
+        "text": "One way. Where to?",
+        "good": true,
+        "answer": "Lisbon. I didn't tell anybody."
+       },
+       {
+        "text": "Do you like travelling?",
+        "good": false,
+        "answer": "...Yes, I guess"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "I was at the gate, and I turned round"
+      ],
+      "replies": [
+       {
+        "text": "What made you turn round?",
+        "good": true,
+        "answer": "Nobody's ever asked me that."
+       },
+       {
+        "text": "Good decision!",
+        "good": false,
+        "answer": "Hm. Maybe."
+       },
+       {
+        "text": "Was it expensive?",
+        "good": false,
+        "answer": "...I don't remember"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "I think I wanted someone to notice"
+      ],
+      "replies": [
+       {
+        "text": "I know someone who did the same!",
+        "good": false,
+        "answer": "Right."
+       },
+       {
+        "text": "And did anyone?",
+        "good": true,
+        "answer": "You. Just now. A year late 🙂"
+       },
+       {
+        "text": "So, what are you having for dessert?",
+        "good": false,
+        "answer": "Just a coffee, thanks"
+       }
+      ]
+     }
+    ],
+    "phone": false,
+    "win": "Three questions, and she told you something she'd never told anyone.",
+    "lose": "She opened a door three times. Every time, you walked past it.",
+    "stat": "courage"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "Saturday, 20:30\na rooftop restaurant",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So I just quit my job to retrain as a nurse. Everyone thinks I'm crazy."
+       }
+      ],
+      "who": "ines",
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nadia's friend from Lyon turns out to be Inès from marketing: they grew up on the same street."
+       }
+      ],
+      "pan": [
+       0.63,
+       0.56
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       },
+       {
+        "who": "ines",
+        "face": "happy"
+       },
+       {
+        "who": "hamza",
+        "face": "angry"
+       },
+       {
+        "who": "lina",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Small world. She's just said something big."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "In your head, your prepared story about the time you met a famous footballer at the airport is ready to go."
+       }
+      ],
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's a good story."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ha. Wow. Okay. ...Nadia, did you see the menu?"
+        }
+       ],
+       "who": "ines",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your stories land fine, and the footballer one gets a laugh.",
+         "fx": [
+          [
+           "laughs1",
+           47
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But Inès drifts towards Nadia for the rest of the evening."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You were entertaining. You weren't interested."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're the first person who asked why instead of saying I'm crazy."
+        }
+       ],
+       "who": "ines",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She tells you about her grandmother's hospital stay and a nurse who changed everything."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You ask one more question, then another. An hour passes."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At the end, she says you were the best part of her evening, and you've barely talked about yourself."
+        }
+       ],
+       "pan": [
+        0.28,
+        0.35
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Films? Er... I don't really watch films."
+        }
+       ],
+       "who": "ines",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lots of questions, but each one changes the subject, so it feels like a questionnaire."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.46
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Questions help most when they follow what the other person just said."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "deep",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "22:30 · the others have gone to pay",
+     "say": {
+      "who": "nadia",
+      "text": "So... are you happy? Like, with your life. Not the job. The whole thing."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It's suddenly just you and Nadia at the table. She's asked a real question, the kind you'd normally deflect with a joke. The honest answer is complicated: mostly yes, but you've been lonely since Yassine left for Canada, and the anxiety still gets in the way more than you admit."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "Sorry, too deep for a Saturday? You can say \"next question\"."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Next question!\" (laugh)",
+       "answer": "Ha. Fair.",
+       "face": "neutral",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"No, it's a good question. Give me a second.\"",
+       "answer": "Take your time.",
+       "face": "happy",
+       "stats": {
+        "connection": 0.5
+       },
+       "trust": {
+        "nadia": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you answer?",
+    "options": [
+     {
+      "text": "\"All good, can't complain!\" It's a nice lunch. Don't make it heavy.",
+      "tag": "fell",
+      "set": {
+       "deep": "shallow"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Safe. She didn't ask again.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Okay! The tiramisu, then."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She smiles and lets it go. The evening ends pleasantly. On the tram home, you feel a little empty: she had offered a real conversation, and you returned small talk."
+       }
+      ],
+      "trust": {
+       "nadia": -1
+      }
+     },
+     {
+      "text": "\"Mostly. I've been lonelier since my best friend left. And you?\"",
+      "tag": "resisted",
+      "set": {
+       "deep": "honest"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 2
+      },
+      "note": "She's lonely too, since moving here.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Honestly? Same. I moved here for the job and I don't know anyone. Except you now."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She goes quiet, then tells you she's lonely too since moving from Lyon. The conversation that follows is the best you've had in months. It wasn't awkward. It was a relief."
+       }
+      ],
+      "trust": {
+       "nadia": 2
+      }
+     },
+     {
+      "text": "Tell her what the research says about happiness. It's fascinating.",
+      "tag": "mixed",
+      "set": {
+       "deep": "abstract"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Interesting, and not about you at all.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Interesting. But you didn't answer, you know."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You talk about studies on happiness for ten minutes. She listens politely and notices you avoided the question. A deep topic isn't the same as a deep conversation."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "deep",
+    "title": "Deep conversations go better than we fear",
+    "body": "We stick to small talk because we expect deeper conversations with new people to be awkward, and the other person to be uninterested in our real answers. Both expectations are usually wrong: people care more than we think, and deeper conversations tend to leave both people happier and more connected.",
+    "research": "Kardas, Kumar and Epley (2022) ran twelve experiments with over 1,800 participants, pairing mostly strangers to discuss either shallow questions (\"best TV show this month?\") or deep ones (\"something you're grateful for, and why?\"). Deep conversations were less awkward and more enjoyable than expected, and people underestimated how interested their partners would be. Expectations were miscalibrated most for deep talk.",
+    "better": "When someone opens a door to a real conversation, step through it a little: one honest sentence, then a question back. You can also open the door yourself with a deeper question."
+   },
+   "next": "listen",
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "22:30",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.19,
+       0.41
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's suddenly just you and Nadia at the table."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So... are you happy? Like, with your life. Not the job. The whole thing."
+       }
+      ],
+      "who": "nadia",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's asked a real question, the kind you'd normally deflect with a joke."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The honest answer is complicated: mostly yes, but you've been lonely since Yassine left for Canada,"
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "and the anxiety still gets in the way more than you admit."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 1.8,
+      "tr": "fade",
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay! The tiramisu, then."
+        }
+       ],
+       "who": "nadia",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She smiles and lets it go. The evening ends pleasantly."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.46
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the tram home, you feel a little empty: she had offered a real conversation, and you returned small talk."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Honestly? Same. I moved here for the job and I don't know anyone. Except you now."
+        }
+       ],
+       "who": "nadia",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She goes quiet, then tells you she's lonely too since moving from Lyon."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The conversation that follows is the best you've had in months."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It wasn't awkward. It was a relief."
+        }
+       ],
+       "pan": [
+        0.28,
+        0.35
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Interesting. But you didn't answer, you know."
+        }
+       ],
+       "who": "nadia",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You talk about studies on happiness for ten minutes."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She listens politely and notices you avoided the question."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A deep topic isn't the same as a deep conversation."
+        }
+       ],
+       "pan": [
+        0.28,
+        0.35
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "listen",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Monday, 21:00",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza calls, upset. His food truck application in Montpellier was rejected, and he's ranting about the town hall, about bureaucracy, about how nothing ever works for him. You have a dozen useful ideas. You also know some of what he's saying isn't quite fair."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "...and they want ANOTHER form! Are they doing it on purpose? Tell me I'm right."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Well, the form is pretty standard, to be fair...\"",
+       "answer": "Oh great. You're on their side.",
+       "face": "angry",
+       "stats": {
+        "connection": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      },
+      {
+       "text": "\"That sounds exhausting. Tell me what happened today.\"",
+       "answer": "...It was exhausting. Okay, so this morning...",
+       "face": "sad",
+       "stats": {
+        "connection": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you respond to Hamza?",
+    "options": [
+     {
+      "text": "Give him your five best ideas now. He needs solutions, not pity.",
+      "tag": "fell",
+      "set": {
+       "listen": "fix"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Good ideas. He hung up more frustrated.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your ideas are good. He rejects all five, getting more defensive with each one. He hangs up more frustrated than he called. He needed to be heard before he could hear anything."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     },
+     {
+      "text": "\"So you did all they asked, and still got a no?\" Then wait.",
+      "tag": "resisted",
+      "set": {
+       "listen": "listened"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "After 20 minutes, he came up with the solution himself.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "Twenty minutes later",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You mostly say \"mm\", \"and then?\", and \"so you felt...\". After twenty minutes he calms down, then says: \"Actually, maybe I should just call them and ask what was missing.\" His idea, not yours, so he'll actually do it."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Agree with all of it. When he's like this, he needs an ally.",
+      "tag": "mixed",
+      "set": {
+       "listen": "agree"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Calmer, and more convinced it's all their fault.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He calms down, and leaves more certain than ever that the town hall is out to get him. Listening isn't agreeing: it's understanding, which leaves room for him to think."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "listening",
+    "title": "Being listened to changes how people think",
+    "body": "When someone is upset, we rush to advise or argue. But being really listened to (attention, no interruptions, questions, reflecting back) reduces defensiveness. People who feel heard become calmer, more open to nuance, and better at finding their own solutions.",
+    "research": "Itzchakov, Kluger and Castro (2017) had people talk about a personal topic to a listener trained to listen well, or to a distracted listener. Speakers with good listeners reported less social anxiety, more self-awareness, and held less extreme, more nuanced attitudes afterwards. Later studies by Itzchakov and colleagues found similar effects at work.",
+    "better": "Before advising, listen: let them finish, ask \"and then?\", reflect what you heard, and ask \"do you want ideas, or do you want to vent?\". Often, they'll find the answer themselves."
+   },
+   "next": "compliment",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Monday, 21:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.46,
+       0.68
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza calls, upset.",
+        "fx": [
+         [
+          "ring",
+          0
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "His food truck application in Montpellier was rejected, and he's ranting about the town hall,"
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "about bureaucracy, about how nothing ever works for him."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have a dozen useful ideas."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You also know some of what he's saying isn't quite fair."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your ideas are good."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He rejects all five, getting more defensive with each one."
+        }
+       ],
+       "pan": [
+        0.5,
+        0.28
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He hangs up more frustrated than he called.",
+         "fx": [
+          [
+           "hangup",
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He needed to be heard before he could hear anything."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.64,
+        0.57
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You mostly say \"mm\", \"and then?\", and \"so you felt...\"."
+        }
+       ],
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "After twenty minutes he calms down, then says: \"Actually, maybe I should just call them and ask what was missing.\""
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "His idea, not yours, so he'll actually do it."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He calms down, and leaves more certain than ever that the town hall is out to get him."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Listening isn't agreeing: it's understanding, which leaves room for him to think."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.47
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "compliment",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday · after Lina's presentation"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Lina just presented her churn analysis to the directors. It was brilliant: clear, honest about the uncertainty, and her chart explained in ten seconds what you'd failed to explain for months. You thought so the whole time. Now she's packing up, alone. Saying so feels a bit weird. She probably knows anyway."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "(packing up) Phew. Glad that's over."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yeah, long meeting.\"",
+       "answer": "Very.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Lina, that chart. Seriously.\"",
+       "answer": "...Really? I was so nervous.",
+       "face": "surprised",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Do you tell her?",
+    "options": [
+     {
+      "text": "Leave it. She knows it went well, and it might sound strange.",
+      "tag": "fell",
+      "set": {
+       "compliment": "silent"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "She spent the evening sure she'd bored everyone.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "That evening"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You find out later that she spent the evening convinced the directors were bored, because nobody said anything. She almost didn't volunteer for the next presentation."
+       }
+      ]
+     },
+     {
+      "text": "\"That chart said in ten seconds what I've failed to say for months.\"",
+      "tag": "resisted",
+      "set": {
+       "compliment": "specific"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 1
+      },
+      "note": "She saved your message. She told you months later.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "lina",
+        "text": "Thank you. Really. I thought it was a disaster."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Her face changes completely. She thought it went badly. Months later, she tells you she wrote your sentence down and reads it before every presentation. It took you eight seconds."
+       }
+      ]
+     },
+     {
+      "text": "\"Nice presentation!\" as you pass her desk on the way out.",
+      "tag": "mixed",
+      "set": {
+       "compliment": "vague"
+      },
+      "stats": {
+       "connection": 1
+      },
+      "note": "Kind. Easy to dismiss as politeness.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "lina",
+        "text": "Oh, thanks. You're nice."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She smiles politely. A general compliment is easy to dismiss as politeness. A specific one would have told her what exactly worked."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "compliment",
+    "title": "Compliments mean more than we think",
+    "body": "We hold back genuine compliments because we worry about finding the right words, or think the other person already knows, or that it'll be awkward. People on the receiving end feel much better, and much less awkward, than givers expect. Specific compliments work best.",
+    "research": "Zhao and Epley (2021) ran nine experiments in which people wrote genuine compliments to someone they knew. Givers consistently underestimated how positive recipients would feel, and overestimated how awkward they'd feel. A large part of the reason: givers worried about saying it well, while recipients focused on the warmth.",
+    "better": "When you think something nice and true about someone, say it, specifically: what they did and why it mattered. Don't wait for the perfect words."
+   },
+   "next": null,
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Tuesday\nafter Lina's presentation",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.7,
+       0.48
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina just presented her churn analysis to the directors."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It was brilliant: clear, honest about the uncertainty, and her chart explained in ten seconds what you'd failed to explain for months."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You thought so the whole time. Now she's packing up, alone."
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Saying so feels a bit weird. She probably knows anyway."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "That evening",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You find out later that she spent the evening convinced the directors were bored, because nobody said anything."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She almost didn't volunteer for the next presentation."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.45,
+        0.52
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thank you. Really. I thought it was a disaster."
+        }
+       ],
+       "who": "lina",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Her face changes completely. She thought it went badly."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.57
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Months later, she tells you she wrote your sentence down and reads it before every presentation."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It took you eight seconds."
+        }
+       ],
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh, thanks. You're nice."
+        }
+       ],
+       "who": "lina",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She smiles politely."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A general compliment is easy to dismiss as politeness."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A specific one would have told her what exactly worked."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The dinner",
+   "text": [
+    {
+     "if": {
+      "stories": "followup",
+      "deep": "honest"
+     },
+     "text": "Follow-up questions and one honest answer. Inès called it the best part of her evening, and Nadia became a real friend."
+    },
+    {
+     "if": {
+      "stories": "followup"
+     },
+     "text": "You asked about her, and the evening went better than any story would have."
+    },
+    {
+     "if": {},
+     "text": "Good stories, polite smiles, and a feeling that the real conversation happened somewhere else."
+    }
+   ]
+  },
+  {
+   "title": "Hamza",
+   "text": [
+    {
+     "if": {
+      "listen": "listened"
+     },
+     "text": "You listened for twenty minutes, and he found his own solution."
+    },
+    {
+     "if": {
+      "listen": "fix"
+     },
+     "text": "Five good ideas, none of them heard."
+    },
+    {
+     "if": {},
+     "text": "He felt agreed with. Not quite the same as heard."
+    }
+   ]
+  },
+  {
+   "title": "Lina",
+   "text": [
+    {
+     "if": {
+      "compliment": "specific"
+     },
+     "text": "Eight seconds, one specific compliment, and a colleague who reads it before every presentation."
+    },
+    {
+     "if": {
+      "compliment": "silent"
+     },
+     "text": "She thought she'd failed. Nobody told her otherwise."
+    },
+    {
+     "if": {},
+     "text": "A friendly \"nice presentation\"."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Christian wants a volunteer for the weekend event, Inès's birthday clashes with your only free Saturday, and every message you send seems to land wrong. The art of saying no.",
+ "cards": [
+  {
+   "id": 1126,
+   "title": "Be interested, not interesting",
+   "ev": "Strong",
+   "idea": "People who ask questions, especially follow-ups, are liked more. We don't expect it.",
+   "more": [
+    [
+     "Why it happens",
+     "Follow-up questions show you listened and care: what researchers call responsiveness."
+    ],
+    [
+     "The evidence",
+     "Huang et al. (2017): in chats and speed dates, people who asked more follow-up questions were better liked and got more second dates."
+    ],
+    [
+     "How to use it",
+     "Ask about what they just said before changing the subject. \"How did that happen?\" \"What was that like?\""
+    ]
+   ],
+   "keep": "Follow the thread.",
+   "src": "Huang, Yeomans, Brooks, Minson and Gino, 2017",
+   "url": "https://doi.org/10.1037/pspi0000097"
+  },
+  {
+   "id": 1127,
+   "title": "Go one level deeper",
+   "ev": "Strong",
+   "idea": "Deep conversations with new people are less awkward and more enjoyable than we expect.",
+   "more": [
+    [
+     "Why it happens",
+     "We underestimate how much others care about our real answers."
+    ],
+    [
+     "The evidence",
+     "Kardas, Kumar and Epley (2022): across twelve experiments, deep talk between strangers was less awkward and more connecting than predicted."
+    ],
+    [
+     "How to use it",
+     "Answer one real question honestly, then ask one back. Or open with something deeper than the weather."
+    ]
+   ],
+   "keep": "They care more than you think.",
+   "src": "Kardas, Kumar and Epley, 2022",
+   "url": "https://doi.org/10.1037/pspa0000281"
+  },
+  {
+   "id": 1128,
+   "title": "Listen before you fix",
+   "ev": "Moderate",
+   "idea": "Being truly listened to lowers defensiveness and anxiety, and helps people find their own answers.",
+   "more": [
+    [
+     "Why it happens",
+     "When people feel heard, they no longer need to defend their position, so they can think."
+    ],
+    [
+     "The evidence",
+     "Itzchakov, Kluger and Castro (2017): speakers with good listeners felt less social anxiety and held more nuanced attitudes than with distracted listeners."
+    ],
+    [
+     "How to use it",
+     "Let them finish, ask \"and then?\", reflect what you heard, and ask whether they want ideas."
+    ]
+   ],
+   "keep": "Heard first, helped second.",
+   "src": "Itzchakov, Kluger and Castro, 2017",
+   "url": "https://doi.org/10.1177/0146167216675339"
+  },
+  {
+   "id": 1129,
+   "title": "Say the compliment",
+   "ev": "Strong",
+   "idea": "Recipients feel much better, and less awkward, than givers expect. Be specific.",
+   "more": [
+    [
+     "Why it happens",
+     "Givers worry about wording; recipients notice the warmth."
+    ],
+    [
+     "The evidence",
+     "Zhao and Epley (2021): across nine experiments, givers underestimated recipients' positive feelings and overestimated their awkwardness."
+    ],
+    [
+     "How to use it",
+     "What they did, and why it mattered. Now, not later."
+    ]
+   ],
+   "keep": "Eight seconds can last for months.",
+   "src": "Zhao and Epley, 2021",
+   "url": "https://doi.org/10.1037/pspa0000277"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Huang et al.'s research, what made people better liked in conversations?",
+   "options": [
+    "Telling impressive stories",
+    "Asking questions, especially follow-ups",
+    "Talking about popular topics"
+   ],
+   "answer": 1,
+   "why": "Follow-up questions show responsiveness."
+  },
+  {
+   "q": "How do deep conversations with strangers usually go, compared with expectations?",
+   "options": [
+    "More awkward than expected",
+    "Less awkward and more enjoyable than expected",
+    "Exactly as expected"
+   ],
+   "answer": 1,
+   "why": "Kardas, Kumar and Epley (2022)."
+  },
+  {
+   "q": "Someone is upset and venting. What tends to help most first?",
+   "options": [
+    "Immediate solutions",
+    "Agreeing with everything",
+    "Listening well: questions, reflecting back, then asking if they want ideas"
+   ],
+   "answer": 2,
+   "why": "Feeling heard reduces defensiveness (Itzchakov et al., 2017)."
+  },
+  {
+   "q": "What do compliment-givers usually get wrong?",
+   "options": [
+    "They overestimate how good it feels to receive",
+    "They underestimate how good it feels and overestimate the awkwardness",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "Zhao and Epley (2021)."
+  },
+  {
+   "q": "Which compliment is most useful?",
+   "options": [
+    "\"Nice presentation!\"",
+    "\"Your chart made the point in ten seconds, and naming the uncertainty was brave.\"",
+    "None, they already know"
+   ],
+   "answer": 1,
+   "why": "Specific compliments tell people what worked."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "card": "Later that year",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.63,
+     0.41
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Follow-up questions and one honest answer."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "stories": "followup",
+       "deep": "honest"
+      },
+      {
+       "stories": "followup"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Inès called it the best part of her evening, and Nadia became a real friend."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "stories": "followup",
+       "deep": "honest"
+      },
+      {
+       "stories": "followup"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You asked about her, and the evening went better than any story would have."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "stories": "followup",
+       "deep": "honest"
+      },
+      {
+       "stories": "followup"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Good stories, polite smiles, and a feeling that the real conversation happened somewhere else."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "stories": "followup",
+       "deep": "honest"
+      },
+      {
+       "stories": "followup"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You listened for twenty minutes, and he found his own solution."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "listen": "listened"
+      },
+      {
+       "listen": "fix"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Five good ideas, none of them heard."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "listen": "listened"
+      },
+      {
+       "listen": "fix"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He felt agreed with. Not quite the same as heard."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "listen": "listened"
+      },
+      {
+       "listen": "fix"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Eight seconds, one specific compliment, and a colleague who reads it before every presentation."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "compliment": "specific"
+      },
+      {
+       "compliment": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "She thought she'd failed. Nobody told her otherwise."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "compliment": "specific"
+      },
+      {
+       "compliment": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A friendly \"nice presentation\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "compliment": "specific"
+      },
+      {
+       "compliment": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.17,
+     0.39
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

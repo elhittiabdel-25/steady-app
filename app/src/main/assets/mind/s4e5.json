@@ -1,0 +1,3208 @@
+{
+ "id": "s4e5",
+ "season": 4,
+ "number": 5,
+ "topic": "Your habits",
+ "title": "Thirty days",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "Season finale. You've signed up for a 30-day challenge with Lina and Julien: one Spanish conversation a day, out loud, with a real person, in person or by video. Your fear, every single day. Four days of the thirty, four decisions, one timed. No debriefs until the end.",
+ "stats": [
+  {
+   "key": "habits",
+   "name": "Your habits",
+   "start": 4
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "identity",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "julien",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Day 1 · the challenge group",
+     "say": {
+      "who": "julien",
+      "text": "Okay, everyone introduces themselves. In Spanish. Why are you doing this?"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Six people around a table, all learners. When it's your turn, your heart races. How you describe yourself here will stay in your head for thirty days."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "(whispering) You okay? You look like you're about to run."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'm fine.\" (You're not.)",
+       "answer": "Okay... breathe.",
+       "face": "worried"
+      },
+      {
+       "text": "\"Nervous. But I'm excited, actually.\"",
+       "answer": "Same! Excited-nervous. Let's go.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"Can I go last?\"",
+       "answer": "Sure. But then you'll be nervous longer.",
+       "face": "thinking"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say about yourself?",
+    "options": [
+     {
+      "text": "\"Estoy intentando, pero soy muy malo.\" (I'm trying, but I'm very bad.)",
+      "tag": "fell",
+      "set": {
+       "identity": "bad"
+      },
+      "stats": {
+       "voice": -1,
+       "habits": -1
+      },
+      "note": "\"Very bad\" followed you all month.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Day 8",
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Everyone is kind. But for the next week, every hesitation confirms the label you gave yourself on day one: \"I'm bad at this.\""
+       }
+      ]
+     },
+     {
+      "text": "\"Soy alguien que habla español cada día.\" (I speak Spanish every day.)",
+      "tag": "resisted",
+      "set": {
+       "identity": "speaker"
+      },
+      "stats": {
+       "voice": 2,
+       "habits": 2
+      },
+      "note": "\"Someone who speaks every day.\" You repeated it on hard days.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "julien",
+        "text": "¡Muy bien! That's the spirit of the challenge."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels a bit too big when you say it. But on the hard days, it's a question you can answer: does someone who speaks every day skip today? No. So you don't."
+       }
+      ]
+     },
+     {
+      "text": "\"Me gusta el español.\" (I like Spanish.) Short, and nothing to defend.",
+      "tag": "mixed",
+      "set": {
+       "identity": "vague"
+      },
+      "stats": {
+       "voice": 0
+      },
+      "note": "True, and it didn't help on the hard days.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Safe and true. But \"I like Spanish\" doesn't say anything about what you'll do on a tired Tuesday."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "identity",
+    "title": "Who you say you are shapes what you do",
+    "body": "How we describe ourselves matters. \"I'm trying, but I'm bad at it\" predicts quitting; \"I'm someone who does this\" gives you a standard to live up to on hard days. Describing an action as part of who you are can make it more motivating than describing it as a task.",
+    "research": "Bryan and colleagues (2011) asked people either how important it was \"to vote\" or \"to be a voter\" before an election. The \"be a voter\" wording increased turnout in their studies. Later, larger replications found much smaller effects (Gerber and colleagues, 2016), so this is a promising idea rather than a proven one. Research on self-concept and habits suggests that behaviours tied to identity tend to be more stable.",
+    "better": "Describe yourself by the behaviour you're building, honestly: \"I'm someone who speaks up in meetings, even nervously.\" Use it as a question on hard days: \"What would someone like that do today?\""
+   },
+   "next": "gradient",
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Day 1\nthe challenge group",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Okay, everyone introduces themselves. In Spanish. Why are you doing this?"
+       }
+      ],
+      "who": "julien",
+      "pan": [
+       0.55,
+       0.48
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Six people around a table, all learners."
+       }
+      ],
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       },
+       {
+        "who": "lina",
+        "face": "happy"
+       },
+       {
+        "who": "christian",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "When it's your turn, your heart races."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "How you describe yourself here will stay in your head for thirty days."
+       }
+      ],
+      "pan": [
+       0.8,
+       0.73
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "card": "Day 8",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.79,
+        0.57
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone is kind."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But for the next week, every hesitation confirms the label you gave yourself on day one: \"I'm bad at this.\""
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.67,
+        0.6
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "¡Muy bien! That's the spirit of the challenge."
+        }
+       ],
+       "who": "julien",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels a bit too big when you say it."
+        }
+       ],
+       "pan": [
+        0.43,
+        0.5
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But on the hard days, it's a question you can answer: does someone who speaks every day skip today?"
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No. So you don't."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Safe and true."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But \"I like Spanish\" doesn't say anything about what you'll do on a tired Tuesday."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.48
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gradient",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Day 14",
+     "props": [
+      "calendar_crosses"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Halfway. Fourteen crosses, and a long empty stretch ahead. The middle of anything is the hardest part: the excitement of the start is gone and the finish line is invisible. Lina sends the group a message about how to keep going."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "(group message) Middle-of-challenge slump, anyone? How are you all counting your progress?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"16 days left. It feels like forever.\"",
+       "answer": "Ugh, don't say it like that 😅",
+       "face": "worried",
+       "stats": {
+        "habits": -0.5
+       }
+      },
+      {
+       "text": "\"14 done! Almost halfway... wait, past halfway.\"",
+       "answer": "Yes!! That's the way to count it.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       }
+      },
+      {
+       "text": "\"Not counting. Just doing it.\"",
+       "answer": "Respect. I need numbers though.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you look at the rest of the challenge?",
+    "options": [
+     {
+      "text": "Count what's left: sixteen days. Knowing the distance keeps you honest.",
+      "tag": "fell",
+      "set": {
+       "gradient": "left"
+      },
+      "stats": {
+       "habits": -1,
+       "calm": -1
+      },
+      "note": "Days 15 to 20 felt like a sentence.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Day 18",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Every day you subtract one from a big number, and it barely moves. You miss day 18, \"just one\"."
+       }
+      ]
+     },
+     {
+      "text": "Four days at a time. Cross off each block, and look at what's done.",
+      "tag": "resisted",
+      "set": {
+       "gradient": "blocks"
+      },
+      "stats": {
+       "habits": 2
+      },
+      "note": "Blocks made the middle short. You sped up after day 20.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Day 22",
+       "props": [
+        "calendar_crosses"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Four days at a time, the middle stops feeling endless. After day 20 you notice yourself speeding up: the finish line pulls you towards it."
+       }
+      ]
+     },
+     {
+      "text": "Two conversations a day from now on. The sooner it's over, the better.",
+      "tag": "mixed",
+      "set": {
+       "gradient": "double"
+      },
+      "stats": {
+       "habits": 0,
+       "calm": -1
+      },
+      "note": "Exhausted by day 19.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Day 19"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ambitious, and exhausting. By day 19, Spanish feels like a second job."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "gradient",
+    "title": "The closer the goal, the faster we go",
+    "body": "Motivation rises as a goal gets closer, so the middle of a long goal is where we're most likely to slip. Breaking a long goal into shorter sub-goals creates more \"near the finish\" moments. Looking at progress made early on, and what's left near the end, also helps.",
+    "research": "Kivetz, Urminsky and Zheng (2006) gave café customers loyalty cards: some needed 10 stamps, others 12 stamps with 2 already filled in. Both needed 10 purchases, but those with the head start completed the card faster, and customers bought coffee more often as they got closer to the reward. Koo and Fishbach (2012) found that focusing on progress made helps at the start, while focusing on what's left helps near the end.",
+    "better": "Split long goals into short blocks with their own finish lines. In the first half, look at how far you've come; in the second half, at how little is left."
+   },
+   "next": "exception",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Day 14",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.2,
+       0.42
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.14,
+       0.21
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Halfway. Fourteen crosses, and a long empty stretch ahead."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "The middle of anything is the hardest part: the excitement of the start is gone and the finish line is invisible."
+       }
+      ],
+      "pan": [
+       0.27,
+       0.49
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lina sends the group a message about how to keep going."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Day 18",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.57,
+        0.35
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Every day you subtract one from a big number, and it barely moves."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You miss day 18, \"just one\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.53,
+        0.46
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Day 22",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Four days at a time, the middle stops feeling endless."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "After day 20 you notice yourself speeding up: the finish line pulls you towards it."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Day 19",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ambitious, and exhausting. By day 19, Spanish feels like a second job."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exception",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Day 26, 21:40",
+     "props": [
+      "msg_excuse"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "21:45",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Day 26. Your conversation partner just cancelled. You're tired, it's late, and nobody would know if you skipped. The thought arrives, perfectly reasonable: \"Just this once. It doesn't matter.\" The group's video call is open until 22:00."
+    }
+   ],
+   "choice": {
+    "prompt": "The video room closes at 22:00.",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "You hesitated until 22:00. The room closed."
+    },
+    "options": [
+     {
+      "text": "\"Just this once.\" You've done 25 days, and tonight wasn't your fault.",
+      "tag": "fell",
+      "set": {
+       "exception": "skipped"
+      },
+      "stats": {
+       "habits": -2
+      },
+      "note": "\"Just this once\" happened again on day 28.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Day 28",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Day 26 skipped. On day 28, it's easier to skip again: the rule is already broken. \"Just this once\" was really \"the first time\"."
+       }
+      ]
+     },
+     {
+      "text": "\"Would I say this every time I'm tired?\" Join the call for ten minutes.",
+      "tag": "resisted",
+      "set": {
+       "exception": "joined"
+      },
+      "stats": {
+       "habits": 2,
+       "voice": 1
+      },
+      "note": "Ten minutes with Julien, mostly laughing at your accent.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "21:55",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You join. Julien is there, also tired. Ten minutes of slow, silly Spanish about your dinners. Day 26: done."
+       }
+      ]
+     },
+     {
+      "text": "Do a lesson in the app instead. It's still Spanish, and it still counts.",
+      "tag": "mixed",
+      "set": {
+       "exception": "app"
+      },
+      "stats": {
+       "habits": 0
+      },
+      "note": "Easier, safer, and not what scares you.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "22:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You keep the streak in spirit. But the challenge was speaking out loud, and the easy substitute avoids exactly the part that scares you."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "exception",
+    "title": "\"Just this once\" is a pattern in disguise",
+    "body": "Each exception feels like a single, harmless choice. But we rarely make choices only once: tonight's reasoning (\"I'm tired, it doesn't matter\") will be just as true next time. Seeing choices as a series rather than one by one makes it easier to keep a rule.",
+    "research": "Rachlin (2000) and Ainslie (2001) argued that seeing individual choices as part of a pattern (\"choice bundling\") helps self-control. In experiments, people offered a series of choices at once chose larger later rewards more often than when they chose one at a time. Clear personal rules, \"bright lines\", are easier to keep than case-by-case decisions.",
+    "better": "When you hear \"just this once\", ask: \"Am I willing to make this choice every time this situation comes up?\" If not, do a tiny version instead of skipping."
+   },
+   "next": "after",
+   "game": {
+    "type": "chat",
+    "title": "21:41",
+    "intro": "Your partner has cancelled. Lina is online in the group. Your thumb is looking for a way out.",
+    "who": "lina",
+    "steps": [
+     {
+      "msgs": [
+       "Room's still open!",
+       "Are you coming?"
+      ],
+      "replies": [
+       {
+        "text": "Not tonight, I'm dead.",
+        "good": false,
+        "answer": "Same 😴 maybe I'll skip too then"
+       },
+       {
+        "text": "Ten minutes. Then I'm asleep.",
+        "good": true,
+        "answer": "Ten minutes is a conversation!"
+       },
+       {
+        "text": "Is anyone even there?",
+        "good": false,
+        "answer": "Three of us. Why?"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "¿Qué has comido hoy?"
+      ],
+      "replies": [
+       {
+        "text": "What?",
+        "good": false,
+        "answer": "In Spanish 😄"
+       },
+       {
+        "text": "Pasta. Fría. En la calle.",
+        "good": true,
+        "answer": "Jajaja, ¿por qué fría?"
+       },
+       {
+        "text": "(send a sticker)",
+        "good": false,
+        "answer": "Stickers don't count!"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "¿Y mañana?"
+      ],
+      "replies": [
+       {
+        "text": "Mañana, lo mismo. A las nueve.",
+        "good": true,
+        "answer": "¡A las nueve! Buenas noches"
+       },
+       {
+        "text": "Mañana... we'll see",
+        "good": false,
+        "answer": "Hm. We'll see 👀"
+       },
+       {
+        "text": "I have to go, sorry",
+        "good": false,
+        "answer": "Okay! Bye"
+       }
+      ]
+     }
+    ],
+    "phone": true,
+    "win": "It took you six minutes, on your worst day.",
+    "lose": "You slid out of it, one message at a time. It's always one message at a time.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Day 26, 21:40",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Carmen (Spanish partner)",
+       "lines": [
+        "Lo siento! Can't tonight, so tired 😴",
+        "Mañana?"
+       ]
+      },
+      "score": "",
+      "secs": 5.24375,
+      "fx": [
+       [
+        "msg7",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Day 26. Your conversation partner just cancelled."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're tired, it's late, and nobody would know if you skipped."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Just this once. It doesn't matter."
+       }
+      ],
+      "who": "you",
+      "thought": true
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "22:00"
+       ],
+       "sub": "the room closes"
+      },
+      "sfx": "tick",
+      "secs": 3.30625
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "score": "heartbeat",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Day 28",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.28,
+        0.5
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Day 26 skipped."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On day 28, it's easier to skip again: the rule is already broken."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Just this once\" was really \"the first time\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:55",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You join. Julien is there, also tired."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten minutes of slow, silly Spanish about your dinners. Day 26: done."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "22:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You keep the streak in spirit."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the challenge was speaking out loud, and the easy substitute avoids exactly the part that scares you."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "after",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "julien",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Day 30 · the last meet-up",
+     "say": {
+      "who": "lina",
+      "text": "Thirty days! We did it! So... now what?"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "exception": "joined"
+     },
+     "text": "Thirty days. You speak more fluently, and more importantly, the fear before speaking has shrunk. Everyone's celebrating. The challenge is officially over."
+    },
+    {
+     "if": {},
+     "text": "Thirty days, more or less. You speak more fluently, and the fear before speaking has shrunk. Everyone's celebrating. The challenge is officially over."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "Personally I'm taking a month off. I've earned it, no?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Totally. Me too.\"",
+       "answer": "Cheers to that!",
+       "face": "happy"
+      },
+      {
+       "text": "\"I'm scared I'll lose it if I stop now.\"",
+       "answer": "Hm. Good point actually. It doesn't feel automatic yet, does it?",
+       "face": "thinking",
+       "stats": {
+        "habits": 0.5
+       }
+      },
+      {
+       "text": "\"Let's see.\"",
+       "answer": "Very mysterious.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do after day 30?",
+    "options": [
+     {
+      "text": "Celebrate, and let it run by itself. After thirty days, it's a habit.",
+      "tag": "fell",
+      "set": {
+       "after": "stopped"
+      },
+      "stats": {
+       "habits": -2,
+       "voice": -1
+      },
+      "note": "Three weeks later, the fear was back to day 1.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Three weeks later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "For a week you feel great. Three weeks later, you freeze in a French meeting just like before the challenge. Thirty days wasn't the end of building it; it was the middle."
+       }
+      ]
+     },
+     {
+      "text": "Carry on, but lighter: three a week, tracked, until it's automatic.",
+      "tag": "resisted",
+      "set": {
+       "after": "continued"
+      },
+      "stats": {
+       "habits": 3,
+       "voice": 2
+      },
+      "note": "Two months later, speaking up feels almost normal.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "x": 0.72,
+         "face": "surprised",
+         "look": -1
+        }
+       ],
+       "caption": "Two months later",
+       "say": {
+        "who": "you",
+        "text": "J'aimerais ajouter quelque chose, si vous permettez."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Lighter, sustainable, still tracked. Two months later, in a French meeting, you hear yourself say \"I'd like to add something\" before you've had time to be afraid. Christian looks surprised. So do you."
+       }
+      ]
+     },
+     {
+      "text": "Go straight into sixty days, twice as hard, while you're on fire.",
+      "tag": "mixed",
+      "set": {
+       "after": "harder"
+      },
+      "stats": {
+       "habits": 0,
+       "calm": -1
+      },
+      "note": "Burnt out on day 12.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Day 12 of 60"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "All in, again. On day 12 of 60 you're exhausted and drop the whole thing, including the parts that were working."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "66days",
+    "title": "Thirty days isn't the finish line",
+    "body": "The idea that habits form in 21 or 30 days is a myth. Automaticity builds gradually, and for many habits it takes two months or more, with huge differences between people and behaviours. Stopping right after a challenge often loses what was gained. Keeping a lighter, sustainable version going is what turns a challenge into a habit.",
+    "research": "Lally and colleagues (2010) found habits took a median of 66 days to reach near-automaticity, ranging from 18 to 254 days depending on the person and the behaviour. For anxiety, the benefits of exposure also depend on continued practice: avoiding feared situations again after treatment is linked to the return of fear (Craske and colleagues, 2014).",
+    "better": "After a challenge, step down, not off: keep a lighter version going and track it until it feels automatic. Then decide what's next."
+   },
+   "next": null,
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Day 30\nthe last meet-up",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.39,
+       0.61
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Thirty days! We did it! So... now what?"
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.46,
+       0.53
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Thirty days."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "exception": "joined"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.34,
+       0.41
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You speak more fluently, and more importantly, the fear before speaking has shrunk."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "exception": "joined"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone's celebrating. The challenge is officially over."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "exception": "joined"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.14,
+       0.21
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Thirty days, more or less."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "exception": "joined"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.21,
+       0.28
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You speak more fluently, and the fear before speaking has shrunk."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "exception": "joined"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone's celebrating. The challenge is officially over."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "exception": "joined"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.24,
+       0.31
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "Three weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For a week you feel great."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Three weeks later, you freeze in a French meeting just like before the challenge."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty days wasn't the end of building it; it was the middle."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Two months later",
+       "tr": "fade",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.58,
+        0.36
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "J'aimerais ajouter quelque chose, si vous permettez."
+        }
+       ],
+       "who": "you"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two months later, in a French meeting, you hear yourself say \"I'd like to add something\" before you've had time to be afraid."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian looks surprised. So do you."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.63
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lighter, sustainable, still tracked."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Day 12 of 60",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.57,
+        0.35
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "All in, again."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On day 12 of 60 you're exhausted and drop the whole thing, including the parts that were working."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.46
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Who you are",
+   "text": [
+    {
+     "if": {
+      "identity": "speaker"
+     },
+     "text": "\"Someone who speaks Spanish every day, even with mistakes.\" You still say it, and now it's mostly true."
+    },
+    {
+     "if": {
+      "identity": "bad"
+     },
+     "text": "\"I'm very bad.\" It stuck longer than it should have."
+    },
+    {
+     "if": {},
+     "text": "\"I like Spanish.\" True, and not much help."
+    }
+   ]
+  },
+  {
+   "title": "The middle",
+   "text": [
+    {
+     "if": {
+      "gradient": "blocks"
+     },
+     "text": "Four-day blocks. The middle stopped feeling endless."
+    },
+    {
+     "if": {
+      "gradient": "left"
+     },
+     "text": "Sixteen long days, counted down one at a time."
+    },
+    {
+     "if": {},
+     "text": "Double sessions, double exhaustion."
+    }
+   ]
+  },
+  {
+   "title": "Day 26",
+   "text": [
+    {
+     "if": {
+      "exception": "joined"
+     },
+     "text": "Ten minutes with Julien at 21:55. You never made an exception."
+    },
+    {
+     "if": {
+      "exception": "skipped"
+     },
+     "text": "\"Just this once\", then twice."
+    },
+    {
+     "if": {},
+     "text": "An app lesson instead of a conversation."
+    }
+   ]
+  },
+  {
+   "title": "After",
+   "text": [
+    {
+     "if": {
+      "after": "continued"
+     },
+     "text": "Three conversations a week, and a French meeting where you spoke first. That sentence was the real finish line."
+    },
+    {
+     "if": {
+      "after": "stopped"
+     },
+     "text": "You stopped on day 30. The fear came back by day 51."
+    },
+    {
+     "if": {},
+     "text": "A 60-day challenge that ended on day 12."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season 5 is in the works. Until then: Case of the day every morning, replays to find the endings you haven't seen, and your achievements to complete.",
+ "cards": [
+  {
+   "id": 1078,
+   "title": "Say who you're becoming",
+   "ev": "Moderate",
+   "idea": "Describing yourself by the behaviour you're building (\"I'm someone who speaks up\") gives you a standard for hard days.",
+   "more": [
+    [
+     "Why it happens",
+     "Identity-based statements link actions to self-image, which we want to stay consistent with."
+    ],
+    [
+     "The evidence",
+     "Bryan and colleagues (2011) found \"be a voter\" wording increased turnout; larger replications (Gerber et al., 2016) found much smaller effects, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Use an honest identity statement and ask on hard days: \"What would someone like that do today?\""
+    ]
+   ],
+   "keep": "What would someone like that do today?",
+   "src": "Bryan et al., 2011; Gerber et al., 2016",
+   "url": "https://doi.org/10.1073/pnas.1103343108"
+  },
+  {
+   "id": 1079,
+   "title": "Shorten the middle",
+   "ev": "Strong",
+   "idea": "Motivation rises near the finish line. Break long goals into short blocks, and watch progress early and what's left late.",
+   "more": [
+    [
+     "Why it happens",
+     "The goal-gradient effect: the closer a goal looks, the harder we work. The middle of a long goal is where effort sags."
+    ],
+    [
+     "The evidence",
+     "Kivetz, Urminsky and Zheng (2006) found customers with a head start on a loyalty card finished faster and sped up near the end. Koo and Fishbach (2012) found focusing on progress helps early, on what's left helps late."
+    ],
+    [
+     "How to use it",
+     "Make sub-goals with their own finish lines. Celebrate each block."
+    ]
+   ],
+   "keep": "Many short finish lines beat one far one.",
+   "src": "Kivetz, Urminsky and Zheng, 2006; Koo and Fishbach, 2012",
+   "url": "https://doi.org/10.1509/jmkr.43.1.39"
+  },
+  {
+   "id": 1080,
+   "title": "\"Just this once\" is a pattern",
+   "ev": "Moderate",
+   "idea": "Today's excuse will be just as true next time. See choices as a series, and keep a bright-line rule.",
+   "more": [
+    [
+     "Why it happens",
+     "Each exception, seen alone, looks harmless. Seen as a pattern, it's the habit you're actually building."
+    ],
+    [
+     "The evidence",
+     "Rachlin (2000) and Ainslie (2001) showed that bundling choices into a series increases choices of larger later rewards. Evidence comes mostly from lab studies, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Ask: \"Will I make this choice every time this situation comes up?\" If not, do a tiny version instead."
+    ]
+   ],
+   "keep": "Choose for every time, not this time.",
+   "src": "Rachlin, 2000; Ainslie, 2001"
+  },
+  {
+   "id": 1081,
+   "title": "Step down, not off",
+   "ev": "Strong",
+   "idea": "Habits often take two months or more. After a challenge, keep a lighter version going until it's automatic.",
+   "more": [
+    [
+     "Why it happens",
+     "Automaticity grows slowly. Stopping abruptly, especially avoiding feared situations again, lets the old pattern return."
+    ],
+    [
+     "The evidence",
+     "Lally and colleagues (2010) found a median of 66 days to automaticity (18 to 254). Craske and colleagues (2014) describe how renewed avoidance contributes to the return of fear after exposure."
+    ],
+    [
+     "How to use it",
+     "After any challenge, keep a sustainable version and track it. For anxiety: keep facing the situations regularly, even briefly."
+    ]
+   ],
+   "keep": "The challenge ends; the practice doesn't.",
+   "src": "Lally et al., 2010; Craske et al., 2014",
+   "url": "https://doi.org/10.1016/j.brat.2014.04.006"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which self-description is most helpful on hard days?",
+   "options": [
+    "\"I'm trying, but I'm bad at it\"",
+    "\"I'm someone who practises every day, even with mistakes\"",
+    "\"I like it\""
+   ],
+   "answer": 1,
+   "why": "Identity statements give a standard to act on, though research effects are modest."
+  },
+  {
+   "q": "Customers with 2 free stamps on a 12-stamp card...",
+   "options": [
+    "Finished as fast as the 10-stamp group",
+    "Finished faster",
+    "Gave up more"
+   ],
+   "answer": 1,
+   "why": "The goal-gradient effect: a feeling of progress speeds us up."
+  },
+  {
+   "q": "You're tempted to skip \"just this once\". What question helps?",
+   "options": [
+    "Will anyone notice?",
+    "Am I willing to make this choice every time this comes up?",
+    "Did I do well yesterday?"
+   ],
+   "answer": 1,
+   "why": "Choices are a pattern; bundle them."
+  },
+  {
+   "q": "How long did habits take to become automatic in Lally's study?",
+   "options": [
+    "21 days",
+    "30 days",
+    "A median of 66 days, from 18 to 254"
+   ],
+   "answer": 2,
+   "why": "30 days is usually the middle, not the end."
+  },
+  {
+   "q": "After a 30-day challenge, what's the best next step?",
+   "options": [
+    "Stop and celebrate",
+    "Keep a lighter version going and track it",
+    "Double the challenge"
+   ],
+   "answer": 1,
+   "why": "Step down, not off."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "card": "After the thirty days",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.21,
+     0.43
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Someone who speaks Spanish every day, even with mistakes.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "identity": "speaker"
+      },
+      {
+       "identity": "bad"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You still say it, and now it's mostly true."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "identity": "speaker"
+      },
+      {
+       "identity": "bad"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.2,
+     0.42
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"I'm very bad.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "identity": "speaker"
+      },
+      {
+       "identity": "bad"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It stuck longer than it should have."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "identity": "speaker"
+      },
+      {
+       "identity": "bad"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.19,
+     0.41
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"I like Spanish.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "identity": "speaker"
+      },
+      {
+       "identity": "bad"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "True, and not much help."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "identity": "speaker"
+      },
+      {
+       "identity": "bad"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.19,
+     0.41
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Four-day blocks. The middle stopped feeling endless."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gradient": "blocks"
+      },
+      {
+       "gradient": "left"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sixteen long days, counted down one at a time."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gradient": "blocks"
+      },
+      {
+       "gradient": "left"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Double sessions, double exhaustion."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gradient": "blocks"
+      },
+      {
+       "gradient": "left"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Ten minutes with Julien at 21:55. You never made an exception."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "exception": "joined"
+      },
+      {
+       "exception": "skipped"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Just this once\", then twice."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "exception": "joined"
+      },
+      {
+       "exception": "skipped"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "An app lesson instead of a conversation."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "exception": "joined"
+      },
+      {
+       "exception": "skipped"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Three conversations a week, and a French meeting where you spoke first."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "after": "continued"
+      },
+      {
+       "after": "stopped"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "That sentence was the real finish line."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "after": "continued"
+      },
+      {
+       "after": "stopped"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.81,
+     0.59
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You stopped on day 30. The fear came back by day 51."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "after": "continued"
+      },
+      {
+       "after": "stopped"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A 60-day challenge that ended on day 12."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "after": "continued"
+      },
+      {
+       "after": "stopped"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.67,
+     0.45
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

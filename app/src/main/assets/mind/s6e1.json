@@ -1,0 +1,2934 @@
+{
+ "id": "s6e1",
+ "season": 6,
+ "number": 1,
+ "topic": "Your money",
+ "title": "Payday",
+ "intro": "Your first bonus lands: €2,400, more money at once than you've ever had spare. Money feels like simple arithmetic. This season shows it's psychology: the same euro feels different depending on where it came from, how you pay it, and who it's for.",
+ "stats": [
+  {
+   "key": "money",
+   "name": "Your money",
+   "start": 5
+  },
+  {
+   "key": "values",
+   "name": "What matters",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "bonus",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "ines",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 17:05 · payday",
+     "say": {
+      "who": "ines",
+      "text": "Bonuses are in! Mine's already gone in my head. A weekend in Lisbon. What about you?"
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_bonus"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "€2,400, on top of your salary. Your rent is paid, you have a little savings, and there's that €900 left on the loan for your laptop. But this money feels different. It didn't come from your normal pay. It feels like a gift, like it doesn't really count."
+    }
+   ],
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "Come on, it's free money! You worked for it, you deserve a treat."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"You're right, it's bonus money. It's for fun.\"",
+       "answer": "That's the spirit!",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"It's still my money. Same as my salary.\"",
+       "answer": "Wow, so serious. But... fair.",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"I haven't decided yet.\"",
+       "answer": "Don't think too long, it'll disappear anyway!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What happens to the €2,400?",
+    "options": [
+     {
+      "text": "A good watch and a nice dinner. That's what a bonus is for.",
+      "tag": "fell",
+      "set": {
+       "bonus": "spent"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "Two weeks later, the laptop loan was still charging 19%.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday night"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The watch is beautiful and the dinner is great. And the laptop loan, at 19% interest, keeps running, paid from your \"serious\" money. A euro of bonus and a euro of salary pay off exactly the same debt."
+       }
+      ]
+     },
+     {
+      "text": "Treat it like salary: the loan, some savings, €500 for a real wish.",
+      "tag": "resisted",
+      "set": {
+       "bonus": "planned"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "Loan closed. €1,000 saved. €500 for you.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Friday, 18:30",
+       "props": [
+        "msg_bonus_plan"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ten minutes in the banking app. The loan is gone, a savings pot says €1,000, and the €500 is yours with no guilt at all. Strangely, it feels more like a reward than spending all of it would have."
+       }
+      ]
+     },
+     {
+      "text": "Leave it where it is for now. You'll know what to do with it later.",
+      "tag": "mixed",
+      "set": {
+       "bonus": "drift"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "By the end of the month, €1,700 had melted into small purchases.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "End of the month",
+       "props": [
+        "msg_drift"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No big mistake, just dozens of small ones: takeaways, a jacket, an upgrade. By the end of the month, €1,700 is gone, and you can't name most of it."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "mental_accounting",
+    "title": "Money has no label, but your mind adds one",
+    "body": "We sort money into mental accounts: salary, savings, \"bonus\", \"fun money\". Money that arrives unexpectedly tends to go into an account labelled \"free\", and gets spent more easily, even when it could clear an expensive debt. But money is interchangeable: a euro from a bonus pays the same bill as a euro from your salary.",
+    "research": "Richard Thaler (1985, 1999) described this \"mental accounting\": people treat money differently depending on its source and the account they assign it to. Arkes and colleagues (1994) found that people given an unexpected windfall spent it more readily, in a gamble or on purchases, than people who had expected the money as part of their pay.",
+    "better": "When unexpected money arrives, give it a plan before you touch it, as if it were salary: expensive debt first, then savings, then a deliberate treat. Planning the treat makes it feel better, not worse."
+   },
+   "next": "card",
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 17:05\npayday",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Bonuses are in! Mine's already gone in my head. A weekend in Lisbon. What about you?"
+       }
+      ],
+      "who": "ines"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Bank",
+       "lines": [
+        "Salary · €2,350",
+        "Annual bonus · €2,400",
+        "Balance · €3,912"
+       ]
+      },
+      "secs": 6.275,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       },
+       {
+        "who": "salma",
+        "face": "happy"
+       },
+       {
+        "who": "hamza",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "€2,400, on top of your salary."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your rent is paid, you have a little savings, and there's that €900 left on the loan for your laptop."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But this money feels different. It didn't come from your normal pay."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like a gift, like it doesn't really count."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Saturday night",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The watch is beautiful and the dinner is great."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "And the laptop loan, at 19% interest, keeps running, paid from your \"serious\" money."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A euro of bonus and a euro of salary pay off exactly the same debt."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Friday, 18:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank",
+        "lines": [
+         "> Laptop loan · repaid €900 ✓",
+         "> Savings pot · €1,000",
+         "> Treat pot · €500"
+        ]
+       },
+       "secs": 6.80625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten minutes in the banking app."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The loan is gone, a savings pot says €1,000, and the €500 is yours with no guilt at all."
+        }
+       ],
+       "pan": [
+        0.78,
+        0.56
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Strangely, it feels more like a reward than spending all of it would have."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "End of the month",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank · this month",
+        "lines": [
+         "Deliveroo · €23",
+         "Zara · €69",
+         "Uber · €14",
+         "App upgrade · €9.99",
+         "...and 41 more"
+        ]
+       },
+       "secs": 8.275,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No big mistake, just dozens of small ones: takeaways, a jacket, an upgrade."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "By the end of the month, €1,700 is gone, and you can't name most of it."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "card",
+   "panels": [
+    {
+     "bg": "mall",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Saturday afternoon · the mall"
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "bonus": "spent"
+     },
+     "text": "A shop you like has a sale. The trainers are €180. You'd taken €100 in cash for the weekend, and the rest of the bonus is \"for you\", so why not? Your phone is in your hand. One tap and it's done."
+    },
+    {
+     "if": {},
+     "text": "A shop you like has a sale. The trainers are €180. Your €500 \"treat\" money is sitting in its own pot. Your phone is in your hand. One tap and it's done."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(voice note) Are you at the mall?? Send me pics of what you buy!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Too late, already bought three things.\"",
+       "answer": "Hahaha, rich now?",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"Just looking. I'll decide at home.\"",
+       "answer": "Boring! But smart.",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "Send her a photo of the trainers.",
+       "answer": "OMG yes. Buy them.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "At the till, the total is €260 with a jacket. How do you pay?",
+    "options": [
+     {
+      "text": "Tap the phone. It's on sale, and you planned to treat yourself.",
+      "tag": "fell",
+      "set": {
+       "card": "tapped"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "€260, and you hardly noticed it leave.",
+      "panel": {
+       "bg": "mall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Beep. Nothing leaves your hand, nothing gets lighter. On the way out you add a coffee and a phone case: €274 in all, and the afternoon felt free."
+       }
+      ]
+     },
+     {
+      "text": "Look at the total, put the jacket back, and pay for the trainers.",
+      "tag": "resisted",
+      "set": {
+       "card": "aware"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "€180, chosen on purpose.",
+      "panel": {
+       "bg": "mall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You say the number in your head: \"one hundred and eighty euros\". The jacket goes back on the rail. You walk out with one bag and you still really like what's in it."
+       }
+      ]
+     },
+     {
+      "text": "Pay what you can in cash, and put the rest of it on the card.",
+      "tag": "mixed",
+      "set": {
+       "card": "cash"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "The cash part hurt. The card part didn't.",
+      "panel": {
+       "bg": "mall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Handing over the €100 notes stings a little. The other €160 on the card doesn't sting at all, though it's the bigger part."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "pain_of_paying",
+    "title": "Cards make spending painless",
+    "body": "Paying hurts a little, and that small pain is a useful brake. Cash makes it visible: you see the money leave. Cards and phones separate the pleasure of buying from the cost, so the brake weakens and people spend more, often without noticing.",
+    "research": "Prelec and Simester (2001) ran a real auction for sold-out Boston Celtics tickets with MBA students. Half were told they'd pay in cash, half by credit card. The average credit card bid was about $61, against about $29 for cash: more than double for the same tickets. Later studies of the \"pain of paying\" find the effect is often smaller, but consistently in the same direction.",
+    "bar": {
+     "a": "average bid paying by card ($)",
+     "av": 61,
+     "b": "average bid paying cash ($)",
+     "bv": 29,
+     "max": 70
+    },
+    "better": "Add friction where it helps: look at the total and say it out loud before tapping, keep a separate pot for spending, or wait a day for anything over an amount you choose."
+   },
+   "next": "gym",
+   "game": {
+    "type": "gauge",
+    "title": "At the till",
+    "intro": "Trainers €180. Jacket €80. In your head you've already put them on.",
+    "q": "How many days of your normal spending is that, at €20 a day?",
+    "min": 1,
+    "max": 30,
+    "answer": 13,
+    "tol": 1,
+    "unit": "days",
+    "win": "Thirteen days. It feels different, counted like that.",
+    "lose": "Thirteen days. The tap doesn't tell you that.",
+    "stat": "money"
+   },
+   "film": {
+    "bg": "mall",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday afternoon",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.43,
+       0.65
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_mall",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "SALE"
+       ],
+       "sub": "Trainers, €180"
+      },
+      "secs": 3.275
+     },
+     {
+      "shot": "close",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A shop you like has a sale. The trainers are €180."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd taken €100 in cash for the weekend, and the rest of the bonus is \"for you\", so why not?"
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bonus": "spent"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your phone is in your hand. One tap and it's done."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "bonus": "spent"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your €500 \"treat\" money is sitting in its own pot."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bonus": "spent"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your phone is in your hand. One tap and it's done."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "bonus": "spent"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "mall",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Beep. Nothing leaves your hand, nothing gets lighter.",
+         "fx": [
+          [
+           "pay",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way out you add a coffee and a phone case: €274 in all, and the afternoon felt free.",
+         "fx": [
+          [
+           "pay",
+           19
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.19,
+        0.26
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You say the number in your head: \"one hundred and eighty euros\"."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The jacket goes back on the rail.",
+         "fx": [
+          [
+           "cloth",
+           11
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk out with one bag and you still really like what's in it."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Handing over the €100 notes stings a little.",
+         "fx": [
+          [
+           "paper1",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "mall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The other €160 on the card doesn't sting at all, though it's the bigger part."
+        }
+       ],
+       "pan": [
+        0.19,
+        0.26
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gym",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday morning · bank statement",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_gym"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Going through your statement, you find it: FitClub, €39 a month, every month since January. You've been twice in four months. You signed up full of motivation. Cancelling feels like admitting you've given up."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) Your gym? Bro, I pay for one too. Haven't been since Ramadan. It's motivation, it's there when you need it."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Same. Next month I'll start properly.\"",
+       "answer": "Exactly! We'll be strong in summer, inshallah.",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"How much is it costing you per visit, though?\"",
+       "answer": "...Don't do the maths. Please.",
+       "face": "worried",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "Laugh it off.",
+       "answer": "Haha. Anyway.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do about FitClub?",
+    "options": [
+     {
+      "text": "Keep it. If you cancel, you'll never go. Paying keeps you serious.",
+      "tag": "fell",
+      "set": {
+       "gym": "kept"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "Three more months, one more visit.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Three months later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three months and €117 later, you've been once. The payment never motivated you; it just made you feel guilty on the way past."
+       }
+      ]
+     },
+     {
+      "text": "Cancel, buy ten entries, and put two fixed slots in your calendar.",
+      "tag": "resisted",
+      "set": {
+       "gym": "switched"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "You pay for visits now, not intentions.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Tuesday, 19:00"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It costs more per visit, less per month, and only when you actually go. With two fixed slots, you go six times the first month, more than in the last four together."
+       }
+      ]
+     },
+     {
+      "text": "Take the premium plan with classes. This time you'll really commit.",
+      "tag": "fell",
+      "set": {
+       "gym": "upgraded"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "€59 a month for a better version of not going.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_gym"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You go to two classes in the first week, then life gets busy again. Now you're paying €59 a month to not go."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "subscription",
+    "title": "Paying for the person you plan to be",
+    "body": "We buy subscriptions for our future, more motivated selves, and that person tends not to show up. Then monthly payments run quietly in the background, and cancelling feels like admitting defeat. A subscription is a bet on your future behaviour; check it against your actual behaviour.",
+    "research": "DellaVigna and Malmendier (2006) studied nearly 8,000 members of three US health clubs. Members on a monthly contract of over $70 went on average 4.3 times a month, so they paid more than $17 per visit, when a $10 per-visit pass was available. Monthly members were also more likely to stay enrolled beyond a year than annual members, despite paying for the option to cancel.",
+    "bar": {
+     "a": "actual cost per visit, monthly members ($)",
+     "av": 17,
+     "b": "price of a single visit ($)",
+     "bv": 10,
+     "max": 20
+    },
+    "better": "Once every few months, list your subscriptions and divide each price by how often you actually used it. Pay for what you do, not for what you intend; use the calendar, not the contract, for motivation."
+   },
+   "next": "gift",
+   "game": {
+    "type": "gauge",
+    "title": "FitClub, honestly",
+    "intro": "€39 a month, for four months. You've been twice.",
+    "q": "What did each visit cost you?",
+    "min": 5,
+    "max": 120,
+    "answer": 78,
+    "tol": 8,
+    "unit": "€",
+    "win": "€78 a visit. The best shower in town.",
+    "lose": "€78 a visit: €156, divided by two.",
+    "stat": "money"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday morning",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.66,
+       0.44
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Bank · direct debits",
+       "lines": [
+        "FitClub · €39 · Jan",
+        "FitClub · €39 · Feb",
+        "FitClub · €39 · Mar",
+        "FitClub · €39 · Apr",
+        "> Visits: 2"
+       ]
+      },
+      "score": "",
+      "secs": 8.86875,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Going through your statement, you find it: FitClub, €39 a month, every month since January."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "gym",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been twice in four months. You signed up full of motivation."
+       }
+      ],
+      "tr": "dissolve"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Cancelling feels like admitting you've given up."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "day",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.4,
+        0.62
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_gym",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months and €117 later, you've been once."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "gym",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The payment never motivated you; it just made you feel guilty on the way past."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.35,
+        0.42
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [],
+       "card": "Tuesday, 19:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.4,
+        0.62
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It costs more per visit, less per month, and only when you actually go."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "With two fixed slots, you go six times the first month, more than in the last four together."
+        }
+       ],
+       "pan": [
+        0.35,
+        0.42
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank · direct debits",
+        "lines": [
+         "FitClub · €39 · Jan",
+         "FitClub · €39 · Feb",
+         "FitClub · €39 · Mar",
+         "FitClub · €39 · Apr",
+         "> Visits: 2"
+        ]
+       },
+       "secs": 8.86875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_tense",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You go to two classes in the first week, then life gets busy again."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Now you're paying €59 a month to not go."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gift",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Sunday evening",
+     "props": [
+      "msg_salma_move"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "bonus": "planned"
+     },
+     "text": "Salma moves into her first flat on her own next week. She's stressed, and short of money after the deposit. You still have your €500 treat money. You'd been eyeing new headphones."
+    },
+    {
+     "if": {},
+     "text": "Salma moves into her first flat on her own next week. She's stressed, and short of money after the deposit. You have a bit left from the bonus, maybe €300. You'd been eyeing new headphones."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Honestly I'm fine. Just no sofa, no curtains, and I eat on a box. It's very artistic."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Hahaha. You'll manage!\"",
+       "answer": "Yeah... I'll manage.",
+       "face": "sad",
+       "trust": {
+        "salma": -1
+       }
+      },
+      {
+       "text": "\"What do you need most?\"",
+       "answer": "...A table? And a lamp. Don't buy me anything though!",
+       "face": "surprised",
+       "stats": {
+        "values": 0.5
+       }
+      },
+      {
+       "text": "\"Want me to come help on Saturday?\"",
+       "answer": "Really? That would be amazing.",
+       "face": "happy",
+       "stats": {
+        "values": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the money?",
+    "options": [
+     {
+      "text": "Buy the headphones. You worked for this money, and she'll manage.",
+      "tag": "fell",
+      "set": {
+       "gift": "self"
+      },
+      "stats": {
+       "values": -1
+      },
+      "note": "Great sound. You thought of the box table every time you put them on.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "A week later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The headphones are excellent. After a week they're just your headphones. You keep thinking about Salma eating on a cardboard box."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     },
+     {
+      "text": "Buy her a table and a lamp, and spend Saturday helping her move.",
+      "tag": "resisted",
+      "set": {
+       "gift": "salma"
+      },
+      "stats": {
+       "values": 2,
+       "money": 0
+      },
+      "note": "€120 of furniture and the best Saturday in weeks.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday · Salma's flat",
+       "say": {
+        "who": "salma",
+        "text": "A real table! I'm a real adult now."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You assemble the table together, swearing at the instructions. She sends a photo of her first dinner on it to the family group. You still have money left, and you feel richer than after the trainers."
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "Send her €200 \"for the flat\". She knows what she needs better than you.",
+      "tag": "mixed",
+      "set": {
+       "gift": "transfer"
+      },
+      "stats": {
+       "values": 1
+      },
+      "note": "Generous, and a bit distant.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_salma_thanks"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Kind and useful. She thanks you warmly. But a transfer is quick to forget; the help, the time together, would have stayed with you both longer."
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "prosocial",
+    "title": "Spending on others makes us happier",
+    "body": "We expect money spent on ourselves to make us happiest. Studies keep finding the opposite: spending even small amounts on other people tends to make us feel better than spending the same on ourselves, especially when we see the effect and feel connected to the person.",
+    "research": "Dunn, Aknin and Norton (2008) gave people $5 or $20 in the morning and asked them to spend it by evening, either on themselves or on someone else. Those who spent on others reported being happier at the end of the day, and the amount didn't matter. Aknin and colleagues (2013) found the same pattern in surveys across many countries, rich and poor.",
+    "better": "When you want money to feel good, consider spending a part of it on someone you care about, ideally in a way that involves you: a meal together, help with something real. Small amounts count."
+   },
+   "next": null,
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Sunday evening",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.24,
+       0.46
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Salma",
+       "lines": [
+        "Keys collected!! 🔑",
+        "No sofa, no table, no curtains 😂",
+        "Eating on a box tonight"
+       ]
+      },
+      "secs": 6.93125,
+      "fx": [
+       [
+        "msg4",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma moves into her first flat on her own next week."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's stressed, and short of money after the deposit."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You still have your €500 treat money. You'd been eyeing new headphones."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have a bit left from the bonus, maybe €300."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd been eyeing new headphones."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The headphones are excellent. After a week they're just your headphones."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You keep thinking about Salma eating on a cardboard box."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Saturday\nSalma's flat",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A real table! I'm a real adult now."
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You assemble the table together, swearing at the instructions.",
+         "fx": [
+          [
+           "build",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.79,
+        0.72
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She sends a photo of her first dinner on it to the family group.",
+         "fx": [
+          [
+           "msg4",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You still have money left, and you feel richer than after the trainers."
+        }
+       ],
+       "pan": [
+        0.56,
+        0.49
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Salma",
+        "lines": [
+         "You sent me €200??",
+         "Thank you so much ❤️",
+         "Buying a lamp tomorrow"
+        ]
+       },
+       "secs": 6.525,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg4",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Kind and useful. She thanks you warmly."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But a transfer is quick to forget; the help, the time together, would have stayed with you both longer."
+        }
+       ],
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The bonus",
+   "text": [
+    {
+     "if": {
+      "bonus": "planned"
+     },
+     "text": "A plan before the spending: the loan closed, €1,000 saved, and a treat you enjoyed without guilt."
+    },
+    {
+     "if": {
+      "bonus": "spent"
+     },
+     "text": "A watch, a dinner, and the 19% loan still running underneath."
+    },
+    {
+     "if": {},
+     "text": "No plan, and €1,700 melted into things you can't name."
+    }
+   ]
+  },
+  {
+   "title": "Small leaks",
+   "text": [
+    {
+     "if": {
+      "card": "aware",
+      "gym": "switched"
+     },
+     "text": "You looked at the totals and paid for visits, not intentions."
+    },
+    {
+     "if": {
+      "card": "tapped",
+      "gym": "kept"
+     },
+     "text": "Painless taps and a gym you pay not to go to."
+    },
+    {
+     "if": {},
+     "text": "Some leaks fixed, some still running."
+    }
+   ]
+  },
+  {
+   "title": "Salma's flat",
+   "text": [
+    {
+     "if": {
+      "gift": "salma"
+     },
+     "text": "A table, a lamp, and a Saturday together. The best money of the month."
+    },
+    {
+     "if": {
+      "gift": "self"
+     },
+     "text": "Headphones, and a cardboard box you kept thinking about."
+    },
+    {
+     "if": {},
+     "text": "A kind transfer. She was grateful."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a salary spreadsheet appears on the shared drive by mistake, Hamza arrives in a brand-new car, and you find out exactly how much comparing costs.",
+ "cards": [
+  {
+   "id": 1102,
+   "title": "Bonus money is still money",
+   "ev": "Strong",
+   "idea": "We label money by where it came from, and spend \"free\" money more easily. Give a windfall a plan before you touch it.",
+   "more": [
+    [
+     "Why it happens",
+     "Mental accounting: we keep separate mental budgets, and unexpected money lands in a looser one."
+    ],
+    [
+     "The evidence",
+     "Thaler (1985, 1999) described mental accounting. Arkes and colleagues (1994) found windfall money was spent more readily than expected money."
+    ],
+    [
+     "How to use it",
+     "For any windfall (bonus, refund, gift): expensive debt first, then savings, then a planned treat. Decide before it arrives if you can."
+    ]
+   ],
+   "keep": "A euro doesn't know where it came from.",
+   "src": "Thaler, 1999; Arkes et al., 1994",
+   "url": "https://doi.org/10.1002/(SICI)1099-0771(199909)12:3%3C183::AID-BDM318%3E3.0.CO;2-F"
+  },
+  {
+   "id": 1103,
+   "title": "Feel the payment",
+   "ev": "Moderate",
+   "idea": "Cards and phones remove the small pain of paying, so we spend more. Add a little friction back on purpose.",
+   "more": [
+    [
+     "Why it happens",
+     "Paying by card separates the pleasure of buying from the cost, which arrives later and blurred into a statement."
+    ],
+    [
+     "The evidence",
+     "Prelec and Simester (2001): average bids for the same Celtics tickets were about $61 by card versus $29 in cash. Later studies find smaller but consistent effects."
+    ],
+    [
+     "How to use it",
+     "Look at the total and say it before you tap. Use a separate spending pot. Wait a day above an amount you set."
+    ]
+   ],
+   "keep": "Say the number before you tap.",
+   "src": "Prelec and Simester, 2001",
+   "url": "https://doi.org/10.1023/A:1008196717017"
+  },
+  {
+   "id": 1104,
+   "title": "Pay for what you do, not what you plan",
+   "ev": "Strong",
+   "idea": "Subscriptions bet on our future, motivated self. Check them against what you actually do.",
+   "more": [
+    [
+     "Why it happens",
+     "We overestimate our future self-control, and cancelling feels like admitting failure."
+    ],
+    [
+     "The evidence",
+     "DellaVigna and Malmendier (2006): gym members paying over $70 a month went 4.3 times a month, more than $17 a visit, when a $10 single visit was available."
+    ],
+    [
+     "How to use it",
+     "Every few months, divide each subscription by how often you used it. Use the calendar, not the contract, for motivation."
+    ]
+   ],
+   "keep": "Price per use, not price per month.",
+   "src": "DellaVigna and Malmendier, 2006",
+   "url": "https://doi.org/10.1257/aer.96.3.694"
+  },
+  {
+   "id": 1105,
+   "title": "Spend some on others",
+   "ev": "Strong",
+   "idea": "Spending on other people tends to make us happier than spending the same amount on ourselves. Small amounts count.",
+   "more": [
+    [
+     "Why it happens",
+     "Prosocial spending creates connection and a sense of making a difference, which last longer than the pleasure of an object."
+    ],
+    [
+     "The evidence",
+     "Dunn, Aknin and Norton (2008): people told to spend $5 or $20 on others were happier by evening than those who spent it on themselves. Aknin et al. (2013) found the pattern across many countries."
+    ],
+    [
+     "How to use it",
+     "Set aside a little for others, and spend it in a way that involves you: time, a meal, real help."
+    ]
+   ],
+   "keep": "The best money is often spent on someone else.",
+   "src": "Dunn, Aknin and Norton, 2008",
+   "url": "https://doi.org/10.1126/science.1150952"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You get an unexpected €1,000 and have a loan at 19%. What does mental accounting make people likely to do?",
+   "options": [
+    "Pay off the loan first",
+    "Spend it as \"free money\" while the loan keeps running",
+    "Ignore it"
+   ],
+   "answer": 1,
+   "why": "Windfalls go into a looser mental account, even though a euro pays the same debt wherever it came from."
+  },
+  {
+   "q": "In Prelec and Simester's auction, how did paying by card affect bids?",
+   "options": [
+    "No difference",
+    "Card bids were about double the cash bids",
+    "Card bids were lower"
+   ],
+   "answer": 1,
+   "why": "About $61 by card versus $29 in cash for the same tickets."
+  },
+  {
+   "q": "Gym members on a $70+ monthly plan went about 4.3 times a month. What did each visit really cost them?",
+   "options": [
+    "About $5",
+    "About $10",
+    "More than $17"
+   ],
+   "answer": 2,
+   "why": "More than $17, when a single visit cost $10 (DellaVigna and Malmendier, 2006)."
+  },
+  {
+   "q": "What's a good way to keep the brake that paying provides?",
+   "options": [
+    "Use contactless for everything",
+    "Look at the total and say it before tapping, or wait a day for bigger amounts",
+    "Never check your statement"
+   ],
+   "answer": 1,
+   "why": "Small friction restores the pain of paying that cards remove."
+  },
+  {
+   "q": "In Dunn, Aknin and Norton's study, who was happiest by evening?",
+   "options": [
+    "People who spent $20 on themselves",
+    "People who spent money on someone else, whatever the amount",
+    "People who saved the money"
+   ],
+   "answer": 1,
+   "why": "Spending on others made people happier, and $5 worked as well as $20."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "One month later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.58,
+     0.36
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A plan before the spending: the loan closed, €1,000 saved, and a treat you enjoyed without guilt."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bonus": "planned"
+      },
+      {
+       "bonus": "spent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A watch, a dinner, and the 19% loan still running underneath."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bonus": "planned"
+      },
+      {
+       "bonus": "spent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No plan, and €1,700 melted into things you can't name."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bonus": "planned"
+      },
+      {
+       "bonus": "spent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You looked at the totals and paid for visits, not intentions."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "card": "aware",
+       "gym": "switched"
+      },
+      {
+       "card": "tapped",
+       "gym": "kept"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Painless taps and a gym you pay not to go to."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "card": "aware",
+       "gym": "switched"
+      },
+      {
+       "card": "tapped",
+       "gym": "kept"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some leaks fixed, some still running."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "card": "aware",
+       "gym": "switched"
+      },
+      {
+       "card": "tapped",
+       "gym": "kept"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A table, a lamp, and a Saturday together. The best money of the month."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "salma"
+      },
+      {
+       "gift": "self"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Headphones, and a cardboard box you kept thinking about."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "salma"
+      },
+      {
+       "gift": "self"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A kind transfer. She was grateful."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "salma"
+      },
+      {
+       "gift": "self"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.49,
+     0.71
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

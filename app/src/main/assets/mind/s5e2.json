@@ -1,0 +1,3427 @@
+{
+ "id": "s5e2",
+ "season": 5,
+ "number": 2,
+ "topic": "Your memory",
+ "title": "The box of photos",
+ "intro": "A long weekend in Tangier with Mum, Hamza and Salma. Mum has found a shoebox of old photos, and with it come the old stories. Some of them, it turns out, didn't happen the way anyone remembers.",
+ "stats": [
+  {
+   "key": "memory",
+   "name": "Your memory",
+   "start": 5
+  },
+  {
+   "key": "family",
+   "name": "Family harmony",
+   "start": 6
+  },
+  {
+   "key": "hamza",
+   "name": "You and Hamza",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tv",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "angry",
+       "look": -1
+      }
+     ],
+     "caption": "Friday night · the family flat in Tangier",
+     "say": {
+      "who": "hamza",
+      "text": "The TV in 1999? YOU broke it. With the football. Everyone knows that."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You remember it perfectly: Hamza kicked the ball, the screen cracked, and you took the blame because Mum was already cross with him. You can see the crack, hear Mum shouting. Hamza remembers it just as perfectly, the other way round. You're both completely sure."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Here we go again. Every single year, the TV."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Because he lies every single year.\"",
+       "answer": "Okay, okay, I'm leaving the room.",
+       "face": "worried",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      },
+      {
+       "text": "\"Ha. Maybe we both remember it wrong.\"",
+       "answer": "Finally, a mature brother.",
+       "face": "happy",
+       "stats": {
+        "family": 0.5
+       }
+      },
+      {
+       "text": "\"Salma, you were there. Who was it?\"",
+       "answer": "I was four! I remember the ice cream after, that's all.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Stand your ground. You can still see the crack, so you can't be wrong.",
+      "tag": "fell",
+      "set": {
+       "tv": "argued"
+      },
+      "stats": {
+       "hamza": -2,
+       "family": -1
+      },
+      "note": "Forty minutes. Nobody admitted anything.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "40 minutes later",
+       "say": {
+        "who": "mum",
+        "text": "Enough! It was 27 years ago! I don't even remember who broke it!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Forty minutes of \"I can SEE it\". Mum ends it: she doesn't remember who did it either. The vividness that convinced you convinced him just as much."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     },
+     {
+      "text": "\"We were kids, and we're both sure. Maybe we're both partly wrong.\"",
+      "tag": "resisted",
+      "set": {
+       "tv": "both"
+      },
+      "stats": {
+       "hamza": 2,
+       "memory": 2
+      },
+      "note": "Hamza laughed: \"Okay. Fifty-fifty TV.\"",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Fifty-fifty TV. I'll take that."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He's surprised, then laughs. Mum digs out a photo: the TV is intact in a picture dated 2001, two years after you both remember it breaking. You're both wrong about the year at least."
+       }
+      ],
+      "trust": {
+       "hamza": 1,
+       "salma": 1
+      }
+     },
+     {
+      "text": "Let him win, and keep it to yourself. It's only a television.",
+      "tag": "mixed",
+      "set": {
+       "tv": "dropped"
+      },
+      "stats": {
+       "hamza": 0
+      },
+      "note": "Peace outside, grumbling inside.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No fight, but you spend the evening replaying your version, which gets a little more vivid each time."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reconstruction",
+    "title": "Vivid isn't the same as accurate",
+    "body": "Every time we remember something, we rebuild it from fragments, filling gaps with what makes sense, what others have said, and who we are now. Each retelling can change it. Vividness and confidence feel like proof, but they're poor guides to accuracy for old memories.",
+    "research": "Bartlett (1932) asked people to retell an unfamiliar folk tale several times. Their versions became shorter and changed to fit their own culture, without them noticing. Neisser and Harsch (1992) found that students' memories of hearing about the Challenger disaster changed a lot over 2.5 years, yet they remained highly confident in the new versions.",
+    "better": "When two people remember the same event differently, assume both memories may be partly rebuilt. Look for outside evidence (a photo, a message, a date) instead of arguing about whose picture is clearer."
+   },
+   "next": "beach",
+   "game": {
+    "type": "catch",
+    "title": "The case of the TV",
+    "intro": "Hamza tells it his way. One detail can't be true.",
+    "who": "hamza",
+    "face": "angry",
+    "fact": "You've both always said it was the summer of 1999. In the photos from that summer, Hamza has his arm in plaster.",
+    "lines": [
+     "It was hot, all the windows were open.",
+     "Mum was in the kitchen, making bread.",
+     "I was in goal. I caught the ball with both hands.",
+     "And you kicked it. I can still see it."
+    ],
+    "wrong": 2,
+    "win": "Both hands, in the summer of the plaster. He laughs. Then he says: \"What have YOU got wrong, then?\"",
+    "lose": "With an arm in plaster, he didn't catch anything with both hands. You've probably got one like that too.",
+    "stat": "memory"
+   },
+   "film": {
+    "bg": "riad",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Friday night\nthe family flat, Tangier",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.7,
+       0.48
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The TV in 1999? YOU broke it. With the football. Everyone knows that.",
+        "fx": [
+         [
+          "shatter",
+          16
+         ]
+        ]
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.4,
+      "score": ""
+     },
+     {
+      "shot": "title",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug"
+       },
+       {
+        "who": "mum",
+        "face": "thinking"
+       },
+       {
+        "who": "khadija",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You remember it perfectly: Hamza kicked the ball, the screen cracked, and you took the blame because Mum was already cross with him."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You can see the crack, hear Mum shouting."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza remembers it just as perfectly, the other way round."
+       }
+      ],
+      "tr": "fade"
+     },
+     {
+      "shot": "wide",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're both completely sure."
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.54,
+       0.47
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [],
+       "card": "40 minutes later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Enough! It was 27 years ago! I don't even remember who broke it!"
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Forty minutes of \"I can SEE it\"."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum ends it: she doesn't remember who did it either."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The vividness that convinced you convinced him just as much."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fifty-fifty TV. I'll take that."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's surprised, then laughs.",
+         "fx": [
+          [
+           "laugh_m1",
+           16
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum digs out a photo: the TV is intact in a picture dated 2001, two years after you both remember it breaking."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're both wrong about the year at least."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No fight, but you spend the evening replaying your version, which gets a little more vivid each time."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "beach",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday morning",
+     "say": {
+      "who": "mum",
+      "text": "That's not you, my son. That's your cousin Anas, in Agadir. You had chickenpox that summer, you stayed with your aunt."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "A photo: a little boy on a beach in Agadir, holding a red bucket. You remember that day. The sand, the wind, the ice cream that fell. You've told the story at dinners. Mum says you weren't there."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "You've always said you remembered Agadir. I never wanted to correct you."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Mum, I remember it. The red bucket, the ice cream.\"",
+       "answer": "You've seen this photo a hundred times, habibi.",
+       "face": "worried"
+      },
+      {
+       "text": "\"Wait. Really? I was so sure.\"",
+       "answer": "Sure, yes. You've always been sure.",
+       "face": "happy",
+       "stats": {
+        "memory": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Why didn't you ever tell me?\"",
+       "answer": "It made you happy. What's the harm?",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you take it?",
+    "options": [
+     {
+      "text": "\"No, I was there, I remember the bucket. You're mixing up two summers.\"",
+      "tag": "fell",
+      "set": {
+       "beach": "insisted"
+      },
+      "stats": {
+       "memory": -2,
+       "family": -1
+      },
+      "note": "Aunt Khadija confirmed it: chickenpox, 1997.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "khadija",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Later, on the phone",
+       "say": {
+        "who": "khadija",
+        "text": "Chickenpox! You were covered in spots, poor thing! You stayed with me!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Aunt Khadija remembers the chickenpox in detail, and has the dates. Your beach memory is clear, emotional and almost certainly built from a photo and other people's stories."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "\"So I built it out of a photo and your stories. It feels so real.\"",
+      "tag": "resisted",
+      "set": {
+       "beach": "accepted"
+      },
+      "stats": {
+       "memory": 2,
+       "family": 1
+      },
+      "note": "Mum laughed. You kept the photo anyway.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "surprised",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Keep it anyway. It's a nice memory, even if it's Anas's."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's unsettling, and fascinating. If this memory can be borrowed, how many others are? Mum laughs and gives you the photo anyway."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "Say nothing, and pick up the next photo. She must be tired.",
+      "tag": "mixed",
+      "set": {
+       "beach": "silent"
+      },
+      "stats": {
+       "memory": 0
+      },
+      "note": "You'll probably tell the Agadir story again.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You put the photo back. Part of you decides Mum must be wrong. You'll probably tell the Agadir story again."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "falsememory",
+    "title": "Whole memories can be built from scratch",
+    "body": "It's possible to remember, sincerely and in detail, events that never happened to us, especially childhood events suggested by family stories or photos. Repeated imagining and retelling make them feel more and more real.",
+    "research": "Loftus and Pickrell (1995) gave adults booklets with real childhood stories from their relatives plus one invented one: getting lost in a shopping mall. About a quarter came to remember the false event, at least partly. Wade and colleagues (2002) showed people a doctored photo of themselves as children in a hot-air balloon; after a few interviews, around half reported some memory of the ride.",
+    "better": "Hold your oldest memories a little more lightly, especially ones you've seen in photos or heard told many times. They can still be precious stories; just not proof."
+   },
+   "next": "nostalgia",
+   "film": {
+    "bg": "riad",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [],
+      "card": "Saturday morning",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "park",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "A photo: a little boy on a beach in Agadir, holding a red bucket."
+       }
+      ],
+      "tr": "dissolve",
+      "pan": [
+       0.2,
+       0.42
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You remember that day. The sand, the wind, the ice cream that fell.",
+        "fx": [
+         [
+          "waves",
+          23
+         ]
+        ]
+       }
+      ],
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've told the story at dinners. Mum says you weren't there."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "That's not you, my son. That's your cousin Anas, in Agadir. You had chickenpox that summer, you stayed with your aunt."
+       }
+      ],
+      "who": "mum",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "sfx": "sting"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [],
+       "card": "Later, on the phone",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "khadija",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Chickenpox! You were covered in spots, poor thing! You stayed with me!"
+        }
+       ],
+       "who": "khadija"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "khadija",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Aunt Khadija remembers the chickenpox in detail, and has the dates."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your beach memory is clear, emotional and almost certainly built from a photo and other people's stories."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Keep it anyway. It's a nice memory, even if it's Anas's."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "surprised",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's unsettling, and fascinating."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.59
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "If this memory can be borrowed, how many others are?"
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum laughs and gives you the photo anyway.",
+         "fx": [
+          [
+           "laugh_f3",
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You put the photo back. Part of you decides Mum must be wrong."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You'll probably tell the Agadir story again."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nostalgia",
+   "panels": [
+    {
+     "bg": "medina",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday afternoon · the old neighbourhood",
+     "say": {
+      "who": "hamza",
+      "text": "I'm moving the food truck here. Remember how everyone knew everyone? The best years! People here will love it."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "loan": "plan"
+     },
+     "text": "Since his plan last spring, the food truck is doing okay in Rabat. Now Hamza wants to move it to your childhood neighbourhood. Walking around, you notice half the shops you remember are gone, and the street is quieter than in your memories. But Hamza is glowing."
+    },
+    {
+     "if": {},
+     "text": "Hamza's food truck is finally running in Rabat. Now he wants to move it to your childhood neighbourhood. Walking around, you notice half the shops you remember are gone, and the street is quieter than in your memories. But Hamza is glowing."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Tell me those weren't the best years of our lives."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"They were. Everything was better.\"",
+       "answer": "Exactly! That's why I'm coming back.",
+       "face": "happy"
+      },
+      {
+       "text": "\"Some of it, yes. We also complained about everything, remember?\"",
+       "answer": "Ha. True. School was hell.",
+       "face": "thinking",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"You were miserable half the time.\"",
+       "answer": "That's not how I remember it.",
+       "face": "angry",
+       "stats": {
+        "hamza": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell Hamza about the move?",
+    "options": [
+     {
+      "text": "\"Do it! It's our street. People will come just for the memories.\"",
+      "tag": "fell",
+      "set": {
+       "nostalgia2": "encouraged"
+      },
+      "stats": {
+       "hamza": 1,
+       "memory": -1
+      },
+      "note": "Three months later: half the customers, double the rent.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Three months later",
+       "props": [
+        "msg_hamza_truck"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He moves. The neighbourhood isn't the one in your memories: fewer people, older residents, higher rent. Three months later, he's thinking of moving back."
+       }
+      ]
+     },
+     {
+      "text": "\"I love it. First, let's count who walks past at lunch for a few days.\"",
+      "tag": "resisted",
+      "set": {
+       "nostalgia2": "checked"
+      },
+      "stats": {
+       "hamza": 2,
+       "memory": 1
+      },
+      "note": "Hamza counted. He kept Rabat, and added Saturdays here.",
+      "panel": {
+       "bg": "medina",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Monday, 13:00",
+       "say": {
+        "who": "hamza",
+        "text": "Forty people in an hour. In Rabat it's two hundred. Okay... maybe just Saturdays here."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He counts for three lunchtimes, grumbling. The numbers are a fraction of Rabat's. He keeps Rabat and comes to the old neighbourhood on Saturdays, for the joy of it."
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "\"Bad idea. That street is dead, and nostalgia doesn't pay rent.\"",
+      "tag": "mixed",
+      "set": {
+       "nostalgia2": "dismissed"
+      },
+      "stats": {
+       "hamza": -2
+      },
+      "note": "Right about the numbers. Wrong about the tone.",
+      "panel": {
+       "bg": "medina",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Stupid? Thanks for the support, brother."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're probably right about the business, but calling his feelings stupid closes the conversation. He decides on his own, and doesn't tell you."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "rosy",
+    "title": "The past looks better than it was",
+    "body": "We tend to remember past experiences more positively than we felt them at the time: the boring and stressful parts fade, the highlights stay. Nostalgia is a lovely feeling, but as information for decisions about the future, rosy memories can mislead.",
+    "research": "Mitchell and colleagues (1997) studied people on a trip to Europe, a Thanksgiving holiday and a cycling trip. They rated the experiences less positively during them than they did beforehand, and remembered them more positively afterwards than they'd felt at the time. The researchers called it \"rosy retrospection\".",
+    "better": "Enjoy the memories, and check them against present facts before deciding. Ask: \"What was it really like at the time? What is it like now?\""
+   },
+   "next": "lastnight",
+   "film": {
+    "bg": "medina",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [],
+      "card": "Saturday afternoon\nthe old neighbourhood",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.62,
+       0.4
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_medina",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'm moving the food truck here. Remember how everyone knew everyone? The best years! People here will love it."
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Since his plan last spring, the food truck is doing okay in Rabat. Now Hamza wants to move it to your childhood neighbourhood."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "loan": "plan"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "medina",
+      "grade": "cold",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Walking around, you notice half the shops you remember are gone, and the street is quieter than in your memories."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "loan": "plan"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.55,
+       0.33
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But Hamza is glowing."
+       }
+      ],
+      "tr": "fade",
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "loan": "plan"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza's food truck is finally running in Rabat. Now he wants to move it to your childhood neighbourhood."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "loan": "plan"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "medina",
+      "grade": "cold",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Walking around, you notice half the shops you remember are gone, and the street is quieter than in your memories."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "loan": "plan"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But Hamza is glowing."
+       }
+      ],
+      "tr": "fade",
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "loan": "plan"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Hamza",
+        "lines": [
+         "Half the customers of Rabat 😕",
+         "And the rent went up.",
+         "Thinking of going back..."
+        ]
+       },
+       "secs": 6.99375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg3",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He moves."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The neighbourhood isn't the one in your memories: fewer people, older residents, higher rent."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.53
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months later, he's thinking of moving back."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [],
+       "card": "Monday, 13:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.67,
+        0.45
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_medina",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Forty people in an hour. In Rabat it's two hundred. Okay... maybe just Saturdays here."
+        }
+       ],
+       "who": "hamza"
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He counts for three lunchtimes, grumbling."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The numbers are a fraction of Rabat's."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He keeps Rabat and comes to the old neighbourhood on Saturdays, for the joy of it."
+        }
+       ],
+       "pan": [
+        0.59,
+        0.52
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Stupid? Thanks for the support, brother."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're probably right about the business, but calling his feelings stupid closes the conversation."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He decides on his own, and doesn't tell you."
+        }
+       ],
+       "pan": [
+        0.17,
+        0.24
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lastnight",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday night · the last evening",
+     "props": [
+      "papers",
+      "lamp"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Tomorrow everyone leaves: you to Montpellier, Hamza to Rabat, Salma to her husband's family. Mum is quiet, putting the photos back in the box one by one. You can see she's sad. Everyone is on their phone."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "It goes so fast. The weekend, the years. You were all so small."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Don't be sad, Mum. We'll come back soon.\"",
+       "answer": "Yes. Soon.",
+       "face": "sad"
+      },
+      {
+       "text": "\"Which photo is your favourite?\"",
+       "answer": "This one. All three of you, on the roof. Look at Hamza's face!",
+       "face": "happy",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Mum, don't start.\"",
+       "answer": "I'm not starting anything.",
+       "face": "sad",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with the last evening?",
+    "options": [
+     {
+      "text": "Help her put the box away before she gets sadder. It's an early start.",
+      "tag": "fell",
+      "set": {
+       "lastnight": "away"
+      },
+      "stats": {
+       "family": -1
+      },
+      "note": "Box closed. Mum went to bed early, alone.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "22:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You meant well: less sadness. But the box goes back in the cupboard, everyone goes to their rooms, and the last evening ends at ten."
+       }
+      ]
+     },
+     {
+      "text": "\"Phones away, everyone. Mum, tell us the story behind each photo.\"",
+      "tag": "resisted",
+      "set": {
+       "lastnight": "stories"
+      },
+      "stats": {
+       "family": 3,
+       "hamza": 1
+      },
+      "note": "Until one in the morning, laughing. Even Hamza.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "00:40",
+       "say": {
+        "who": "mum",
+        "text": "And THIS is the day your father tried to fix the roof himself..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Hamza groans, then puts his phone down. Two hours of stories, half of them probably exaggerated, all of them shared. Mum is glowing. Nobody wants to go to bed."
+       }
+      ],
+      "trust": {
+       "mum": 2,
+       "hamza": 1
+      }
+     },
+     {
+      "text": "Post the best photos online, with a few words about her. She'll love it.",
+      "tag": "mixed",
+      "set": {
+       "lastnight": "posted"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "62 likes. Mum still alone with the box.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "22:30",
+       "props": [
+        "feed_mine"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The photos get 62 likes and lovely comments from cousins. Meanwhile, in the next room, Mum puts the lid on the box by herself."
+       }
+      ]
+     },
+     {
+      "text": "Cook the old harira with Hamza, and make Mum sit down.",
+      "tag": "resisted",
+      "needs": {
+       "trust:hamza": ">=4"
+      },
+      "lock": "Hamza would have to be on your side",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You burn the onions. Hamza does Dad's voice, and Mum laughs so hard she has to put down the photo she's holding. Then she tells you about the photo. Then about all of them. Nobody looks at a phone until two in the morning."
+       }
+      ],
+      "note": "He did Dad's voice.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.25,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.52,
+         "face": "happy",
+         "look": 0
+        },
+        {
+         "who": "you",
+         "x": 0.8,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "22:30"
+      },
+      "trust": {
+       "mum": 2,
+       "hamza": 1
+      },
+      "set": {
+       "lastnight": "stories"
+      },
+      "stats": {
+       "family": 3,
+       "hamza": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "nostalgia",
+    "title": "Shared nostalgia brings people together",
+    "body": "Nostalgia isn't only about the past. Remembering meaningful moments together, especially ones involving people we love, tends to increase feelings of connection, meaning and warmth in the present. It works best shared, out loud.",
+    "research": "Wildschut and colleagues (2006) found that nostalgic memories usually feature the self with close others and tend to move from sadness to warmth. Inducing nostalgia increased people's sense of social connectedness, self-esteem and positive mood. Later studies found nostalgia can counter loneliness by reminding people of their relationships.",
+    "better": "When family or friends are together and the moment feels sad, invite stories: \"Tell us about this photo.\" Use rosy memories for connection; check them before using them for decisions."
+   },
+   "next": null,
+   "film": {
+    "bg": "riad",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Sunday night\nthe last evening",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tomorrow everyone leaves: you to Montpellier, Hamza to Rabat, Salma to her husband's family."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum is quiet, putting the photos back in the box one by one.",
+        "fx": [
+         [
+          "paper2",
+          14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You can see she's sad. Everyone is on their phone."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [],
+       "card": "22:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You meant well: less sadness."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But the box goes back in the cupboard, everyone goes to their rooms, and the last evening ends at ten.",
+         "fx": [
+          [
+           "drawer",
+           4
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.43,
+        0.5
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [],
+       "card": "00:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.59,
+        0.37
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "And THIS is the day your father tried to fix the roof himself..."
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza groans, then puts his phone down.",
+         "fx": [
+          [
+           "phonedown",
+           19
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.54,
+        0.47
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two hours of stories, half of them probably exaggerated, all of them shared."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum is glowing. Nobody wants to go to bed."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "22:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.63,
+        0.41
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Your post",
+        "lines": [
+         "> Throwback to Fès 🌅",
+         "14 likes",
+         "Salma: miss this!"
+        ]
+       },
+       "secs": 6.05625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The photos get 62 likes and lovely comments from cousins."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Meanwhile, in the next room, Mum puts the lid on the box by herself.",
+         "fx": [
+          [
+           "box",
+           33
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "22:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You burn the onions."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.63
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza does Dad's voice, and Mum laughs so hard she has to put down the photo she's holding.",
+         "fx": [
+          [
+           "laugh_f3",
+           28
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then she tells you about the photo. Then about all of them."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody looks at a phone until two in the morning."
+        }
+       ],
+       "pan": [
+        0.58,
+        0.51
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The TV",
+   "text": [
+    {
+     "if": {
+      "tv": "both"
+     },
+     "text": "\"Fifty-fifty TV.\" And a photo from 2001 proving you were both wrong about the year."
+    },
+    {
+     "if": {
+      "tv": "argued"
+     },
+     "text": "Forty minutes of \"I can SEE it\". Mum doesn't remember either."
+    },
+    {
+     "if": {},
+     "text": "You let him have it. Your version is getting more vivid every year."
+    }
+   ]
+  },
+  {
+   "title": "Agadir",
+   "text": [
+    {
+     "if": {
+      "beach": "accepted"
+     },
+     "text": "The photo of Anas with a red bucket is on your fridge, labelled \"my favourite memory that never happened\"."
+    },
+    {
+     "if": {
+      "beach": "insisted"
+     },
+     "text": "You still insist you were there. Aunt Khadija still remembers the chickenpox."
+    },
+    {
+     "if": {},
+     "text": "You'll tell the Agadir story again, probably."
+    }
+   ]
+  },
+  {
+   "title": "Hamza's truck",
+   "text": [
+    {
+     "if": {
+      "nostalgia2": "checked"
+     },
+     "text": "Rabat on weekdays, the old neighbourhood on Saturdays, for the joy of it."
+    },
+    {
+     "if": {
+      "nostalgia2": "encouraged"
+     },
+     "text": "He moved back to the old days. The old days had moved on."
+    },
+    {
+     "if": {},
+     "text": "He decided alone, after \"nostalgia is stupid\"."
+    }
+   ]
+  },
+  {
+   "title": "The last evening",
+   "text": [
+    {
+     "if": {
+      "lastnight": "stories"
+     },
+     "text": "Stories until one in the morning. Mum calls it \"the photo night\" and wants one every year."
+    },
+    {
+     "if": {
+      "lastnight": "away"
+     },
+     "text": "The box went back early, and so did everyone."
+    },
+    {
+     "if": {},
+     "text": "62 likes, and Mum alone with the box."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: the Spanish exam is in three weeks, and you're about to study the way almost everyone does: in the way that feels best and works worst.",
+ "cards": [
+  {
+   "id": 1086,
+   "title": "Vivid isn't accurate",
+   "ev": "Strong",
+   "idea": "Memories are rebuilt each time we recall them. Vividness and confidence are poor guides to accuracy for old memories. Look for outside evidence.",
+   "more": [
+    [
+     "Why it happens",
+     "Recall fills gaps with expectations, later information and retellings. Each rebuild can change details while feeling just as real."
+    ],
+    [
+     "The evidence",
+     "Bartlett (1932) found retold stories changed to fit people's expectations. Neisser and Harsch (1992) found Challenger memories changed over 2.5 years with high confidence."
+    ],
+    [
+     "How to use it",
+     "In disagreements about the past (at home or at work), check messages, emails, photos or dates rather than arguing about whose memory is clearer."
+    ]
+   ],
+   "keep": "Check the photo, not the feeling.",
+   "src": "Bartlett, 1932; Neisser and Harsch, 1992"
+  },
+  {
+   "id": 1087,
+   "title": "Memories can be borrowed",
+   "ev": "Strong",
+   "idea": "We can sincerely remember events that never happened, especially childhood events suggested by photos or stories.",
+   "more": [
+    [
+     "Why it happens",
+     "Imagining and hearing about an event creates images that later feel like memories; the source gets forgotten."
+    ],
+    [
+     "The evidence",
+     "Loftus and Pickrell (1995): about a quarter came to remember being lost in a mall as children. Wade and colleagues (2002): around half reported some memory of a balloon ride shown in a doctored photo."
+    ],
+    [
+     "How to use it",
+     "Treat very old memories as stories, especially if you've seen photos or heard them told often. Be careful pressing others to \"remember\" something."
+    ]
+   ],
+   "keep": "A real feeling isn't a real event.",
+   "src": "Loftus and Pickrell, 1995; Wade et al., 2002",
+   "url": "https://doi.org/10.3758/BF03196323"
+  },
+  {
+   "id": 1088,
+   "title": "Check the rosy past",
+   "ev": "Moderate",
+   "idea": "We remember experiences more positively than we felt them at the time. Enjoy nostalgia, but check facts before deciding.",
+   "more": [
+    [
+     "Why it happens",
+     "Boring and stressful details fade faster than highlights, and we reconstruct the past to fit a good story."
+    ],
+    [
+     "The evidence",
+     "Mitchell and colleagues (1997) found people rated trips more positively before and after than during them. Studies are small, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Before acting on \"things were better before\", ask what it was really like then, and what it's like now. Get present-day data."
+    ]
+   ],
+   "keep": "The past had boring days too.",
+   "src": "Mitchell et al., 1997",
+   "url": "https://doi.org/10.1006/jesp.1997.1333"
+  },
+  {
+   "id": 1089,
+   "title": "Share the old stories",
+   "ev": "Moderate",
+   "idea": "Remembering meaningful moments together increases connection and warmth. Invite stories when people are together.",
+   "more": [
+    [
+     "Why it happens",
+     "Nostalgic memories centre on close relationships, and sharing them reminds everyone of those bonds."
+    ],
+    [
+     "The evidence",
+     "Wildschut and colleagues (2006) found inducing nostalgia increased social connectedness, self-esteem and positive mood. Most studies are lab-based, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "At family gatherings or farewells: \"Tell us the story behind this photo.\" Phones away."
+    ]
+   ],
+   "keep": "Old photos, out loud, together.",
+   "src": "Wildschut et al., 2006",
+   "url": "https://doi.org/10.1037/0022-3514.91.5.975"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You and your brother remember the same event in opposite ways, both vividly. What's most likely?",
+   "options": [
+    "One of you is lying",
+    "Both memories may be partly rebuilt",
+    "The more vivid one is right"
+   ],
+   "answer": 1,
+   "why": "Memories are reconstructed; vividness isn't accuracy."
+  },
+  {
+   "q": "In Loftus and Pickrell's study, how many adults came to remember a false childhood event?",
+   "options": [
+    "None",
+    "About a quarter",
+    "Almost all"
+   ],
+   "answer": 1,
+   "why": "About 25% remembered being lost in a mall, at least partly."
+  },
+  {
+   "q": "What is rosy retrospection?",
+   "options": [
+    "Remembering the past more positively than it felt",
+    "Forgetting bad events completely",
+    "Predicting a rosy future"
+   ],
+   "answer": 0,
+   "why": "Mitchell and colleagues found trips remembered better than they were experienced."
+  },
+  {
+   "q": "Before acting on \"it was better back then\", what should you do?",
+   "options": [
+    "Trust the feeling",
+    "Check what it's really like now, with facts",
+    "Ignore the past"
+   ],
+   "answer": 1,
+   "why": "Nostalgia is warm, but rosy as information."
+  },
+  {
+   "q": "What did Wildschut and colleagues find about nostalgia?",
+   "options": [
+    "It makes people lonelier",
+    "It increased feelings of social connectedness",
+    "It has no effect"
+   ],
+   "answer": 1,
+   "why": "Shared nostalgia brings people together."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "card": "Back home",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.33,
+     0.55
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Fifty-fifty TV.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tv": "both"
+      },
+      {
+       "tv": "argued"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "And a photo from 2001 proving you were both wrong about the year."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "tv": "both"
+      },
+      {
+       "tv": "argued"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.33,
+     0.55
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Forty minutes of \"I can SEE it\". Mum doesn't remember either."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tv": "both"
+      },
+      {
+       "tv": "argued"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You let him have it. Your version is getting more vivid every year."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tv": "both"
+      },
+      {
+       "tv": "argued"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The photo of Anas with a red bucket is on your fridge, labelled \"my favourite memory that never happened\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "beach": "accepted"
+      },
+      {
+       "beach": "insisted"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You still insist you were there."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "beach": "accepted"
+      },
+      {
+       "beach": "insisted"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "khadija",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Aunt Khadija still remembers the chickenpox."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "beach": "accepted"
+      },
+      {
+       "beach": "insisted"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You'll tell the Agadir story again, probably."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "beach": "accepted"
+      },
+      {
+       "beach": "insisted"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Rabat on weekdays, the old neighbourhood on Saturdays, for the joy of it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "nostalgia2": "checked"
+      },
+      {
+       "nostalgia2": "encouraged"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He moved back to the old days. The old days had moved on."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "nostalgia2": "checked"
+      },
+      {
+       "nostalgia2": "encouraged"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He decided alone, after \"nostalgia is stupid\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "nostalgia2": "checked"
+      },
+      {
+       "nostalgia2": "encouraged"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Stories until one in the morning."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "lastnight": "stories"
+      },
+      {
+       "lastnight": "away"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum calls it \"the photo night\" and wants one every year."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "lastnight": "stories"
+      },
+      {
+       "lastnight": "away"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.15,
+     0.37
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The box went back early, and so did everyone.",
+      "fx": [
+       [
+        "drawer",
+        4
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "lastnight": "stories"
+      },
+      {
+       "lastnight": "away"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "62 likes, and Mum alone with the box."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "lastnight": "stories"
+      },
+      {
+       "lastnight": "away"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.16,
+     0.38
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

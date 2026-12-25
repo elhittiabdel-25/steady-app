@@ -1,0 +1,2365 @@
+{
+ "id": "s9e2",
+ "season": 9,
+ "number": 2,
+ "topic": "Your information",
+ "title": "The channel",
+ "intro": "Since his food-truck plans fell through, Hamza has been spending his nights on a YouTube channel called \"The Real Story\". Slick editing, dramatic music, a confident host. You can't fact-check every video. But manipulation tends to use the same few tricks, and once you've seen them, they're hard to unsee.",
+ "stats": [
+  {
+   "key": "sharp",
+   "name": "Your judgement",
+   "start": 5
+  },
+  {
+   "key": "bond",
+   "name": "Your people",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "emotion",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Wednesday, 1:14",
+     "props": [
+      "msg_hamza_video"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday · Hamza's flat",
+     "say": {
+      "who": "hamza",
+      "text": "Watch this. Just watch. They're DESTROYING small businesses and NOBODY is talking about it."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The video is about new rules for food trucks. The host never says exactly what the rules are. Instead: \"devastating\", \"they're crushing you\", \"a disgusting attack on honest workers\", ominous music, slow-motion footage of a closed shutter. You feel your own pulse rising, and you're not even in the food business."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Tell me that doesn't make you furious."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It does. This is outrageous.\"",
+       "answer": "FINALLY someone gets it.",
+       "face": "happy",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"It does. Which is weird, because I still don't know what the rules say.\"",
+       "answer": "...What do you mean?",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you notice?",
+    "options": [
+     {
+      "text": "Trust the anger. If you both feel it this strongly, it's serious.",
+      "tag": "fell",
+      "set": {
+       "emotion": "angry"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Two hours of videos. Still no idea what the rules are.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "caption": "Two hours later",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two hours and nine videos later, you're both furious, and neither of you could explain the actual rule."
+       }
+      ]
+     },
+     {
+      "text": "\"Lots of big words, no facts.\" Look up the actual rule together.",
+      "tag": "resisted",
+      "set": {
+       "emotion": "named"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "The rule: a hygiene certificate renewal. Annoying, not a war.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "A certificate? That's it? He made it sound like they were shutting us all down."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The actual rule: food trucks must renew their hygiene certificate every two years instead of five. Annoying, a bit expensive, nothing like \"crushing honest workers\". Hamza stares at the screen. \"He made it sound like a war.\""
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "\"This channel is garbage, Hamza. You should stop watching it.\"",
+      "tag": "mixed",
+      "set": {
+       "emotion": "garbage"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "He watched alone, later.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Of course. Everything I like is garbage."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He gets defensive and changes the subject. He'll watch it again tonight, alone."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "manip_emotion",
+    "title": "Emotional language is a technique",
+    "body": "Manipulative content often relies on emotionally charged words (\"devastating\", \"disgusting\", \"terrifying\") to make you feel before you think. Strong emotional language isn't proof something is false, but it's a cue to look for the actual facts underneath.",
+    "research": "Roozenbeek, van der Linden and colleagues (2022) made short animated videos, each explaining one manipulation technique: emotional language, false dilemmas, scapegoating, incoherence and personal attacks. Across six experiments with over 6,000 people, watching a video helped people recognise the technique in new posts. In a field study, the videos ran as YouTube ads to about a million viewers, and viewers were better than others at recognising the technique afterwards. This \"prebunking\" works like a vaccine: a small, weakened dose of the trick builds resistance.",
+    "better": "When content makes you feel a lot, ask: what exactly is the claim? Strip out the adjectives and the music. If nothing concrete is left, that's your answer."
+   },
+   "next": "dilemma",
+   "game": {
+    "type": "sort",
+    "title": "Fact or fuel?",
+    "intro": "Play the video again. Is there something to check in that sentence, or is it only there to heat you up?",
+    "left": "Fuel",
+    "right": "Can be checked",
+    "items": [
+     {
+      "text": "\"They're CRUSHING honest workers\"",
+      "side": 0
+     },
+     {
+      "text": "\"The certificate now lasts two years\"",
+      "side": 1
+     },
+     {
+      "text": "\"A disgusting attack\"",
+      "side": 0
+     },
+     {
+      "text": "\"Before, it lasted five\"",
+      "side": 1
+     },
+     {
+      "text": "\"Wake up, people\"",
+      "side": 0
+     },
+     {
+      "text": "\"Nobody dares to talk about it\"",
+      "side": 0
+     }
+    ],
+    "win": "Two facts in nine minutes, and both are about a certificate.",
+    "lose": "Only two sentences could be checked. Both were about a certificate.",
+    "seconds": 22,
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Wednesday, 1:14",
+      "score": "",
+      "sfx": "tick",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Hamza",
+       "lines": [
+        "WATCH THIS 🔥🔥",
+        "youtube · The Real Story · They're DESTROYING us",
+        "Nobody is talking about this"
+       ]
+      },
+      "secs": 7.43125,
+      "fx": [
+       [
+        "msg3",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday\nHamza's flat",
+      "tr": "fade",
+      "score": "score_tense",
+      "secs": 3.0,
+      "pan": [
+       0.17,
+       0.39
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       },
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Watch this. Just watch. They're DESTROYING small businesses and NOBODY is talking about it."
+       }
+      ],
+      "who": "hamza",
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The video is about new rules for food trucks. The host never says exactly what the rules are."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Instead: \"devastating\", \"they're crushing you\", \"a disgusting attack on honest workers\","
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ominous music, slow-motion footage of a closed shutter."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You feel your own pulse rising, and you're not even in the food business."
+       }
+      ],
+      "score": "heartbeat"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Two hours later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two hours and nine videos later, you're both furious, and neither of you could explain the actual rule."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.59,
+        0.52
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A certificate? That's it? He made it sound like they were shutting us all down."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The actual rule: food trucks must renew their hygiene certificate every two years instead of five."
+        }
+       ],
+       "pan": [
+        0.26,
+        0.33
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Annoying, a bit expensive, nothing like \"crushing honest workers\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza stares at the screen."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"He made it sound like a war.\""
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Of course. Everything I like is garbage."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He gets defensive and changes the subject."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He'll watch it again tonight, alone."
+        }
+       ],
+       "pan": [
+        0.78,
+        0.71
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dilemma",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, later",
+     "say": {
+      "who": "hamza",
+      "text": "Okay, but this one. \"Either you fight back, or you accept being a slave.\" He's right, no?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The next video: \"Either you join the movement, or you're helping them destroy us.\" And who is \"them\"? The host blames it all on one group: \"the big franchises and the officials they've bought\". Everything that's gone wrong for small businesses (rent, prices, the rules, the bad season) is their fault."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "It does explain a lot, though. My truck. My cousin's shop."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It does. It's all them.\"",
+       "answer": "Exactly. It's all connected.",
+       "face": "angry",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"It explains things very simply. Maybe too simply?\"",
+       "answer": "Hm.",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you respond?",
+    "options": [
+     {
+      "text": "\"He has a point. Either we fight them, or we end up with nothing.\"",
+      "tag": "fell",
+      "set": {
+       "dilemma": "agree"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Hamza joined the channel's paid group. €9.99 a month.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Sunday",
+       "props": [
+        "msg_hamza_join"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Sunday, Hamza joins the channel's paid \"resistance\" group: €9.99 a month for more videos about who to blame."
+       }
+      ]
+     },
+     {
+      "text": "\"Why only two options? And why would it all be one group's fault?\"",
+      "tag": "resisted",
+      "set": {
+       "dilemma": "named"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "Hamza listed six other options. One was a cooperative.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "So, other options... I could share a kitchen with Rachid. Or the cooperative thing at the market."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Once you name them, Hamza starts listing other options himself: a shared kitchen with his cousin, the market cooperative, a smaller truck. The problem is real and complicated. The video made it simple, and useless."
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "\"The franchises create jobs too, you know. It's not that simple.\"",
+      "tag": "mixed",
+      "set": {
+       "dilemma": "argue"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "Now you're \"one of them\".",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "So you're on their side."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You've just stepped into the dilemma yourself: now there are two sides, and you're on the other one."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "manip_dilemma",
+    "title": "Two options, one villain",
+    "body": "Two classic manipulation techniques: the false dilemma (presenting only two options, when there are more) and scapegoating (blaming one group for complex problems with many causes). They feel satisfying because they make the world simple. They also leave people angrier and with fewer real options.",
+    "research": "False dilemmas and scapegoating were two of the five techniques in the prebunking videos tested by Roozenbeek and colleagues (2022). Short videos explaining each trick improved people's ability to recognise it in new content. The effects were consistent across political views.",
+    "better": "When you hear \"either... or...\", ask: what are the other options? When one group is blamed for everything, ask: what else contributes to this problem?"
+   },
+   "next": "talk",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, later",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.61,
+       0.39
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Okay, but this one. \"Either you fight back, or you accept being a slave.\" He's right, no?"
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.59,
+       0.52
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The next video: \"Either you join the movement, or you're helping them destroy us.\""
+       }
+      ],
+      "pan": [
+       0.47,
+       0.54
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "And who is \"them\"?"
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "The host blames it all on one group: \"the big franchises and the officials they've bought\"."
+       }
+      ],
+      "pan": [
+       0.71,
+       0.49
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everything that's gone wrong for small businesses (rent, prices, the rules, the bad season) is their fault."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Hamza",
+        "lines": [
+         "Joined the Resistance group 💪",
+         "9.99 a month but it's worth it",
+         "Finally people who get it"
+        ]
+       },
+       "secs": 7.275,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg3",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Sunday, Hamza joins the channel's paid \"resistance\" group: €9.99 a month for more videos about who to blame."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So, other options... I could share a kitchen with Rachid. Or the cooperative thing at the market."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Once you name them, Hamza starts listing other options himself: a shared kitchen with his cousin, the market cooperative, a smaller truck."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.38
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The problem is real and complicated."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The video made it simple, and useless."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.52
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So you're on their side."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've just stepped into the dilemma yourself: now there are two sides, and you're on the other one."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "talk",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Two weeks later",
+     "say": {
+      "who": "hamza",
+      "text": "The new video says the hygiene rule was paid for by the franchises. Secret meetings. It's all planned."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Two weeks later, Hamza has gone further: according to the channel, the new rules were secretly written by the franchises in a coordinated plan to wipe out independent food sellers. He shows you \"evidence\": a photo of an official shaking hands with a franchise owner. You've heard that you can't argue people out of conspiracy theories, that facts don't matter to them."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "You think I'm crazy."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"A bit, honestly.\"",
+       "answer": "Thanks.",
+       "face": "sad",
+       "stats": {
+        "bond": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      },
+      {
+       "text": "\"No. I think you've had a rough year and this explains it. Can we look at it together?\"",
+       "answer": "...Okay.",
+       "face": "thinking",
+       "stats": {
+        "bond": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you try?",
+    "options": [
+     {
+      "text": "Talk about football. Facts don't work on people who believe this.",
+      "tag": "fell",
+      "set": {
+       "talk": "giveup"
+      },
+      "stats": {
+       "bond": -1,
+       "sharp": -1
+      },
+      "note": "He went deeper. Alone.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Weeks later",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You talk about football instead. Hamza goes deeper, with nobody offering another view."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     },
+     {
+      "text": "\"Show me what convinces you most.\" Then check it with him.",
+      "tag": "resisted",
+      "set": {
+       "talk": "evidence"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 2
+      },
+      "note": "The photo was from a charity event. The rule was a European standard.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "A European standard? From 2021? So it's not about us at all."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You let him lay out everything. Then you check each piece together: the handshake photo is from a charity football match in 2019; the hygiene rule copies a European standard adopted years earlier, for every food business, big or small. He's quiet for a long time. \"So it's not about us at all.\" He's not fully convinced, but he's much less sure."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Send him six good articles that take the channel apart.",
+      "tag": "mixed",
+      "set": {
+       "talk": "links"
+      },
+      "stats": {
+       "sharp": 1
+      },
+      "note": "He didn't open them.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_links"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A list of general debunking links. He doesn't open them; they don't address his evidence, his worries."
+       }
+      ]
+     },
+     {
+      "text": "\"Let's ask the town hall. Right now. I'll come with you.\"",
+      "tag": "resisted",
+      "needs": {
+       "trust:hamza": ">=6"
+      },
+      "lock": "Hamza would have to be close to you",
+      "outcome": [
+       {
+        "if": {},
+        "text": "A bored woman at the counter prints the rule for you: a European standard, four years old, the same for every kitchen in the country. Hamza reads it twice. \"So nobody was after me,\" he says on the steps. It sounds as if he's a little sad about it."
+       }
+      ],
+      "note": "\"So nobody was after me.\"",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "So nobody was after me."
+       }
+      },
+      "trust": {
+       "hamza": 2
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 2
+      },
+      "set": {
+       "talk": "evidence"
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "conspiracy",
+    "title": "Evidence can change minds",
+    "body": "It's often said that conspiracy beliefs fill deep psychological needs, so evidence can't touch them. Recent research suggests otherwise: when people get counter-evidence that addresses their own specific reasons, many of them do change their minds. Generic debunking doesn't do that. A patient, personal conversation can.",
+    "research": "Costello, Pennycook and Rand (2024) had more than 2,000 people who believed a conspiracy theory explain their reasons, then talk for about 8 minutes with an AI that answered their specific evidence. Belief in their conspiracy theory fell by about 20% on average, and about one in four stopped believing it. The effect lasted at least two months. The key ingredient seemed to be tailored, factual counter-evidence, delivered without judgement.",
+    "better": "Don't give up, and don't mock. Ask what convinces them, take their evidence seriously, and check it together, piece by piece. Expect doubt, not instant conversion."
+   },
+   "next": null,
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Two weeks later",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The new video says the hygiene rule was paid for by the franchises. Secret meetings. It's all planned."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.58,
+       0.51
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two weeks later, Hamza has gone further: according to the channel,"
+       }
+      ],
+      "pan": [
+       0.48,
+       0.55
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "the new rules were secretly written by the franchises in a coordinated plan to wipe out independent food sellers."
+       }
+      ],
+      "tr": "hold",
+      "pan": [
+       0.54,
+       0.47
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He shows you \"evidence\": a photo of an official shaking hands with a franchise owner."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've heard that you can't argue people out of conspiracy theories, that facts don't matter to them."
+       }
+      ],
+      "pan": [
+       0.68,
+       0.61
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You talk about football instead."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza goes deeper, with nobody offering another view."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A European standard? From 2021? So it's not about us at all."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You let him lay out everything."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.66
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you check each piece together: the handshake photo is from a charity football match in 2019;"
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "the hygiene rule copies a European standard adopted years earlier, for every food business, big or small."
+        }
+       ],
+       "tr": "hold"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He's quiet for a long time."
+        }
+       ],
+       "pan": [
+        0.56,
+        0.34
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"So it's not about us at all.\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's not fully convinced, but he's much less sure."
+        }
+       ],
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.38,
+        0.6
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Hamza",
+        "lines": [
+         "> Here are 6 articles about that channel",
+         "> link · link · link · link · link · link",
+         "👍"
+        ]
+       },
+       "secs": 7.2125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A list of general debunking links."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He doesn't open them; they don't address his evidence, his worries."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A bored woman at the counter prints the rule for you: a European standard, four years old, the same for every kitchen in the country."
+        }
+       ],
+       "score": "score_light",
+       "pan": [
+        0.65,
+        0.58
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza reads it twice."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"So nobody was after me,\" he says on the steps."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It sounds as if he's a little sad about it."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.69
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Hamza",
+   "text": [
+    {
+     "if": {
+      "emotion": "named",
+      "dilemma": "named",
+      "talk": "evidence"
+     },
+     "text": "You named the tricks, listed other options, and checked his evidence with him. He's less sure. That's a start."
+    },
+    {
+     "if": {},
+     "text": "The channel is still on in his flat at night."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a headline says coffee raises your risk by 50%. Salma's doctor says her test is \"90% accurate\". Numbers are where misinformation hides best.",
+ "cards": [
+  {
+   "id": 1166,
+   "title": "Strip out the adjectives",
+   "ev": "Strong",
+   "idea": "Learning a manipulation technique in advance (prebunking) helps people recognise it later.",
+   "more": [
+    [
+     "Why it happens",
+     "Seeing a weakened dose of the trick builds resistance, like a vaccine."
+    ],
+    [
+     "The evidence",
+     "Roozenbeek et al. (2022): short videos on emotional language and other tricks improved recognition in six experiments and a YouTube field study."
+    ],
+    [
+     "How to use it",
+     "Ask: what exactly is the claim? Ignore the music and the adjectives."
+    ]
+   ],
+   "keep": "Feel less, find the claim.",
+   "src": "Roozenbeek et al., 2022",
+   "url": "https://doi.org/10.1126/sciadv.abo6254"
+  },
+  {
+   "id": 1167,
+   "title": "More than two options",
+   "ev": "Moderate",
+   "idea": "False dilemmas and scapegoats make complex problems simple, and solutions disappear.",
+   "more": [
+    [
+     "Why it happens",
+     "Simple stories with a villain feel satisfying and give anger a target."
+    ],
+    [
+     "The evidence",
+     "Both techniques were in Roozenbeek et al.'s (2022) prebunking videos, which improved recognition across political views."
+    ],
+    [
+     "How to use it",
+     "\"Either... or...\"? List the other options. One villain? List the other causes."
+    ]
+   ],
+   "keep": "Real problems have many causes.",
+   "src": "Roozenbeek et al., 2022",
+   "url": "https://doi.org/10.1126/sciadv.abo6254"
+  },
+  {
+   "id": 1168,
+   "title": "Answer their evidence",
+   "ev": "Moderate",
+   "idea": "Tailored counter-evidence reduced conspiracy belief by about 20%, lasting two months.",
+   "more": [
+    [
+     "Why it happens",
+     "Many believers simply haven't seen evidence that addresses their specific reasons."
+    ],
+    [
+     "The evidence",
+     "Costello, Pennycook and Rand (2024): 2,000+ believers; about a quarter abandoned the belief after a personalised, factual dialogue."
+    ],
+    [
+     "How to use it",
+     "Ask what convinces them. Check it together. No mocking."
+    ]
+   ],
+   "keep": "Their reasons, your patience.",
+   "src": "Costello, Pennycook and Rand, 2024",
+   "url": "https://doi.org/10.1126/science.adq1814"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is \"prebunking\"?",
+   "options": [
+    "Correcting a myth after it spreads",
+    "Learning a manipulation technique in advance so you recognise it",
+    "Deleting false posts"
+   ],
+   "answer": 1,
+   "why": "Like a vaccine against manipulation (Roozenbeek et al., 2022)."
+  },
+  {
+   "q": "\"Either you join us, or you're helping them destroy us\" is an example of...",
+   "options": [
+    "A false dilemma",
+    "Lateral reading",
+    "Natural frequencies"
+   ],
+   "answer": 0,
+   "why": "Only two options are offered when many exist."
+  },
+  {
+   "q": "Blaming one group for problems with many causes is called...",
+   "options": [
+    "Scapegoating",
+    "Prebunking",
+    "Anchoring"
+   ],
+   "answer": 0,
+   "why": "One of the five techniques in the prebunking videos."
+  },
+  {
+   "q": "In Costello et al. (2024), tailored counter-evidence reduced conspiracy belief by about...",
+   "options": [
+    "0%",
+    "20%",
+    "90%"
+   ],
+   "answer": 1,
+   "why": "And about a quarter of believers abandoned the theory."
+  },
+  {
+   "q": "Hamza shows you his \"evidence\". Best move?",
+   "options": [
+    "Mock it",
+    "Change the subject",
+    "Ask what convinces him and check it together"
+   ],
+   "answer": 2,
+   "why": "Specific, respectful counter-evidence works better than general debunking."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "card": "At the end of the summer",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.51,
+     0.29
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You named the tricks, listed other options, and checked his evidence with him."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "emotion": "named",
+       "dilemma": "named",
+       "talk": "evidence"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He's less sure. That's a start."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "emotion": "named",
+       "dilemma": "named",
+       "talk": "evidence"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.63,
+     0.41
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "night",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The channel is still on in his flat at night."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "emotion": "named",
+       "dilemma": "named",
+       "talk": "evidence"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.33,
+     0.55
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

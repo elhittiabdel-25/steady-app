@@ -1,0 +1,3194 @@
+{
+ "id": "s8e3",
+ "season": 8,
+ "number": 3,
+ "topic": "Your body",
+ "title": "Move",
+ "intro": "You know exercise is good for you. Everyone knows. And yet the gym bag sits by the door, untouched. This episode isn't about fitness: it's about what moving does to an anxious, tired, ruminating mind, and why we keep predicting we'll hate it.",
+ "stats": [
+  {
+   "key": "body",
+   "name": "Your body",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "gym",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 18:45",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You planned to go to the gym tonight. Now that it's time, all you can picture is the first five minutes: cold changing room, heavy legs, everyone fitter than you. It's going to be horrible. The sofa looks very comfortable."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(voice note) Bro, did you go? Send proof 💪"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Not tonight. I'd hate every minute.\"",
+       "answer": "Every minute? Or just the first five? 😏",
+       "face": "smug",
+       "stats": {
+        "body": -0.5
+       }
+      },
+      {
+       "text": "\"Going now. If I hate it, it's your fault.\"",
+       "answer": "Deal. Report back.",
+       "face": "happy",
+       "stats": {
+        "body": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Gym or sofa?",
+    "options": [
+     {
+      "text": "The sofa. If you go in this mood, you'll hate every minute.",
+      "tag": "fell",
+      "set": {
+       "gym": "sofa"
+      },
+      "stats": {
+       "body": -1,
+       "calm": -1
+      },
+      "note": "A restless evening. Guilt at 23:00.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "22:30",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three hours of scrolling. You don't feel rested, you feel restless, and a bit guilty. The evening you protected wasn't very nice either."
+       }
+      ]
+     },
+     {
+      "text": "Picture the middle and the shower after, not the start. Then go.",
+      "tag": "resisted",
+      "set": {
+       "gym": "went"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 2
+      },
+      "note": "Horrible for five minutes. Good for fifty.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "19:40"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The first five minutes are exactly as unpleasant as predicted. Then your body warms up, the music helps, and by the end you feel clear-headed and oddly proud. You sleep well. The prediction was right about five minutes and wrong about fifty."
+       }
+      ]
+     },
+     {
+      "text": "Get dressed, and only go if you feel like it at that point.",
+      "tag": "mixed",
+      "set": {
+       "gym": "maybe"
+      },
+      "stats": {
+       "body": 0
+      },
+      "note": "You never feel like it when dressed.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Dressed, you still don't feel like it, because the feeling usually arrives after starting, not before."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "exercise_forecast",
+    "title": "We predict the worst part of exercise",
+    "body": "When we imagine exercising, we focus on the unpleasant beginning (cold, heavy, awkward) and forget the more enjoyable middle and the good feeling after. So we consistently underestimate how much we'll enjoy it, and skip it.",
+    "research": "Ruby, Dunn, Perrino, Gillis and Viel (2011) asked people to predict how much they'd enjoy a workout, then measured how much they actually did. People significantly underestimated their enjoyment across many kinds of exercise, because they focused on the unpleasant start. Asking them to think about the whole session, or starting with the most enjoyable part, increased expected enjoyment and intention to exercise.",
+    "better": "When you're deciding whether to go, picture the whole session and how you'll feel afterwards. Make the start easier: pack the bag in advance, start with the part you like."
+   },
+   "next": "park",
+   "game": {
+    "type": "gauge",
+    "title": "Remember last time",
+    "intro": "You'd dreaded it then as well. Afterwards you gave the session a mark out of ten.",
+    "q": "What did you give it?",
+    "min": 0,
+    "max": 10,
+    "answer": 8,
+    "tol": 1,
+    "unit": "/10",
+    "win": "Eight. You'd even written \"why don't I do this more often\".",
+    "lose": "Eight out of ten. Before going, you always guess lower.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Tuesday, 18:45",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.13,
+       0.35
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You planned to go to the gym tonight."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "gym",
+      "grade": "cold",
+      "chars": [],
+      "secs": 1.4,
+      "tr": "whip",
+      "sfx": "whoosh",
+      "pan": [
+       0.46,
+       0.68
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       },
+       {
+        "who": "nadia",
+        "face": "happy"
+       },
+       {
+        "who": "yassine",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "gym",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now that it's time, all you can picture is the first five minutes: cold changing room, heavy legs, everyone fitter than you."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's going to be horrible. The sofa looks very comfortable."
+       }
+      ],
+      "tr": "fade",
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "22:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three hours of scrolling."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't feel rested, you feel restless, and a bit guilty."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The evening you protected wasn't very nice either."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [],
+       "card": "19:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.71,
+        0.49
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_gym",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first five minutes are exactly as unpleasant as predicted."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then your body warms up, the music helps, and by the end you feel clear-headed and oddly proud.",
+         "fx": [
+          [
+           "weights",
+           5
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.74,
+        0.52
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You sleep well."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The prediction was right about five minutes and wrong about fifty."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dressed, you still don't feel like it, because the feeling usually arrives after starting, not before."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "park",
+   "panels": [
+    {
+     "bg": "park",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 10:00",
+     "say": {
+      "who": "nadia",
+      "text": "Walk? The park or along the main road, you choose."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've been ruminating all week about a comment from a client: replaying it, rewording your answer, again and again. Nadia suggests a long walk to clear your head. You could walk along the busy avenue to the shops (you need things anyway) or take the longer route through the park and the hills."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "You're doing the thing again. The replaying."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I can't stop thinking about what I should have said.\"",
+       "answer": "Then let's walk somewhere with trees.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"I'm fine.\"",
+       "answer": "Mm-hm.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Which walk?",
+    "options": [
+     {
+      "text": "The avenue. You get your walk, and the shopping done as well.",
+      "tag": "mixed",
+      "set": {
+       "park": "street"
+      },
+      "stats": {
+       "body": 1,
+       "calm": 0
+      },
+      "note": "Useful errands. The client comment came too.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "props": [
+        "car"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Traffic, crowds, shop windows. You get everything on the list, and the client's comment walks with you the whole way."
+       }
+      ]
+     },
+     {
+      "text": "The park and the hills, with both phones in your pockets.",
+      "tag": "resisted",
+      "set": {
+       "park": "nature"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 2
+      },
+      "note": "Somewhere on the hill, you stopped replaying.",
+      "panel": {
+       "bg": "park",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "11:30",
+       "say": {
+        "who": "nadia",
+        "text": "You've stopped frowning. First time this week."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Trees, birds, the view over the bay. Somewhere on the way up, you notice you haven't thought about the client for twenty minutes. Nadia points it out before you do."
+       }
+      ]
+     },
+     {
+      "text": "Neither. Stay home and think, until you've worked this out.",
+      "tag": "fell",
+      "set": {
+       "park": "home"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "It never got resolved. It got bigger.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday afternoon"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You think it through for three hours. Rumination doesn't resolve things; it repeats them. By the afternoon, the comment feels bigger than it did in the morning."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "nature",
+    "title": "Green walks quiet the replaying mind",
+    "body": "Rumination (repetitive negative thinking about ourselves and our problems) feeds anxiety and low mood. Walking in natural environments seems to reduce it more than walking in busy urban settings, giving the mind a break from the loop.",
+    "research": "Bratman, Hamilton, Hahn, Daily and Gross (2015) sent participants on a 90-minute walk either through a natural area or along a busy road. Those who walked in nature reported less rumination afterwards and showed reduced activity in a brain region (the subgenual prefrontal cortex) linked to rumination. Urban walkers showed no such change. The study was small, but broader research links time in nature with better mood.",
+    "better": "When you're stuck in a loop, take the walk somewhere green, even a small park, and leave the phone in your pocket. Movement plus nature works better than trying to think your way out."
+   },
+   "next": "little",
+   "film": {
+    "bg": "park",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [],
+      "card": "Saturday, 10:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.23,
+       0.45
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_park",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Walk? The park or along the main road, you choose."
+       }
+      ],
+      "who": "nadia"
+     },
+     {
+      "shot": "close",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been ruminating all week about a comment from a client: replaying it, rewording your answer, again and again."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nadia suggests a long walk to clear your head."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "secs": 1.6,
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [],
+      "secs": 1.6,
+      "pan": [
+       0.37,
+       0.59
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You could walk along the busy avenue to the shops (you need things anyway) or take the longer route through the park and the hills."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "park",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Traffic, crowds, shop windows."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.82,
+        0.75
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You get everything on the list, and the client's comment walks with you the whole way."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "park",
+       "grade": "morning",
+       "chars": [],
+       "card": "11:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.67,
+        0.45
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "park",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've stopped frowning. First time this week."
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "wide",
+       "bg": "park",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Trees, birds, the view over the bay."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "park",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Somewhere on the way up, you notice you haven't thought about the client for twenty minutes."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "park",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nadia points it out before you do."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Saturday afternoon",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You think it through for three hours."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Rumination doesn't resolve things; it repeats them."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the afternoon, the comment feels bigger than it did in the morning."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "little",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "karim",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday",
+     "say": {
+      "who": "karim",
+      "text": "The guidelines say 150 minutes a week. Who has 150 minutes?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Karim has read that adults should do 150 minutes of moderate activity a week. You've done about 20 minutes this week. 150 feels impossible with your schedule, so it feels pointless to try at all. All or nothing."
+    }
+   ],
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "So I've decided to start in January. Properly."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Same. No point doing it half.\"",
+       "answer": "Exactly. January.",
+       "face": "happy",
+       "stats": {
+        "body": -0.5
+       }
+      },
+      {
+       "text": "\"What if half is better than nothing?\"",
+       "answer": "...Is it?",
+       "face": "thinking",
+       "stats": {
+        "body": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you decide?",
+    "options": [
+     {
+      "text": "Wait for January, and do it properly: the full 150 minutes.",
+      "tag": "fell",
+      "set": {
+       "little": "wait"
+      },
+      "stats": {
+       "body": -1
+      },
+      "note": "January came. So did February.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "February",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "January arrives with its own deadlines. 150 minutes still feels impossible, so you still do nothing. All-or-nothing usually ends as nothing."
+       }
+      ]
+     },
+     {
+      "text": "Get off the tram one stop early every day, and walk the rest.",
+      "tag": "resisted",
+      "set": {
+       "little": "walk"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 1
+      },
+      "note": "75 minutes a week, almost without trying.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Every morning"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Fifteen minutes each way, built into your commute. It adds up to more than an hour a week without a single gym visit. You arrive at work slightly more awake."
+       }
+      ]
+     },
+     {
+      "text": "One long run every Sunday, to make up for the whole week.",
+      "tag": "mixed",
+      "set": {
+       "little": "sunday"
+      },
+      "stats": {
+       "body": 1
+      },
+      "note": "Exhausting, and easy to skip.",
+      "panel": {
+       "bg": "park",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Sunday"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Some weeks it happens, some weeks it rains. One big effort is harder to keep up than a small daily habit."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "dose",
+    "title": "Half is far better than none",
+    "body": "Guidelines like 150 minutes a week can make anything less seem pointless. But for mental health, the biggest difference seems to come from going from nothing to a little. Small, regular amounts of activity matter.",
+    "research": "Pearce and colleagues (2022) combined 15 long-term studies covering over 2 million person-years. Adults doing half the recommended amount of activity (about 75 minutes of brisk walking a week) had an 18% lower risk of depression than inactive adults; those reaching the full amount had 25% lower risk. The steepest benefit came at the low end. These are associations, not proof of cause, but the pattern is consistent.",
+    "bar": {
+     "a": "lower depression risk, half the recommended activity (%)",
+     "av": 18,
+     "b": "lower risk, full recommended activity (%)",
+     "bv": 25,
+     "max": 30
+    },
+    "better": "Forget all-or-nothing. Build small amounts into what you already do: a stop early off the tram, stairs, a walk at lunch. Something, regularly, beats a perfect plan that never starts."
+   },
+   "next": "x_door",
+   "game": {
+    "type": "gauge",
+    "title": "One stop early",
+    "intro": "Seven minutes on foot in the morning, seven in the evening, five days a week.",
+    "q": "How many minutes a week is that?",
+    "min": 10,
+    "max": 150,
+    "answer": 70,
+    "tol": 8,
+    "unit": "min",
+    "win": "70 minutes. Nearly half of the 150, and you haven't even changed your shoes.",
+    "lose": "70 minutes: nearly half of the 150.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Wednesday",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.31,
+       0.53
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The guidelines say 150 minutes a week. Who has 150 minutes?"
+       }
+      ],
+      "who": "karim",
+      "pan": [
+       0.38,
+       0.45
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Karim has read that adults should do 150 minutes of moderate activity a week."
+       }
+      ],
+      "pan": [
+       0.44,
+       0.51
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've done about 20 minutes this week."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "150 feels impossible with your schedule, so it feels pointless to try at all."
+       }
+      ],
+      "pan": [
+       0.22,
+       0.44
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "All or nothing."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "February",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.58,
+        0.36
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "January arrives with its own deadlines."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "150 minutes still feels impossible, so you still do nothing."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "All-or-nothing usually ends as nothing."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [],
+       "card": "Every morning",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fifteen minutes each way, built into your commute."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It adds up to more than an hour a week without a single gym visit."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You arrive at work slightly more awake."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "park",
+       "grade": "day",
+       "chars": [],
+       "card": "Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_park",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "park",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Some weeks it happens, some weeks it rains."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "park",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One big effort is harder to keep up than a small daily habit."
+        }
+       ],
+       "pan": [
+        0.17,
+        0.24
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_door",
+   "echo": true,
+   "needs": {
+    "trust:hamza": "<=-4"
+   },
+   "because": "Hamza doesn't talk to you any more.",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Thursday evening · Hamza's door"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum says he hasn't been out in five days. You ring twice. You hear steps, and then the steps stop, very close, on the other side. The little light in the spyhole goes dark. He knows it's you."
+    }
+   ],
+   "choice": {
+    "prompt": "He doesn't open. What do you do?",
+    "options": [
+     {
+      "text": "Sit down with your back against the door, and stay.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "After forty minutes, something slides down the other side of the door. You don't talk. At eleven, a hand pushes half a sandwich through the gap, and the door closes again. You go home. You've booked the doctor for Tuesday, and slipped the time under the door. On Tuesday, he's there."
+       }
+      ],
+      "note": "Half a sandwich, through the gap.",
+      "trust": {
+       "hamza": 4
+      }
+     },
+     {
+      "text": "Leave the shopping, and a note with the doctor's number.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "The bag is gone the next morning. So is the note. He texts Mum that he's fine, and thanks her for the shopping. She says it wasn't her."
+       }
+      ],
+      "note": "\"It wasn't me,\" said Mum.",
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Tell Mum to come. He'll open for her.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He does. You wait downstairs in the car for two hours, with the radio off. She comes back with red eyes, and says he'll see the doctor. She doesn't say what he said about you."
+       }
+      ],
+      "note": "She didn't say what he'd said about you.",
+      "trust": {
+       "mum": 1
+      }
+     }
+    ]
+   },
+   "next": "hamza",
+   "film": {
+    "bg": "building",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "night",
+      "chars": [],
+      "card": "Thursday evening\nHamza's door",
+      "score": "score_think",
+      "secs": 4.7875,
+      "tr": "fade",
+      "because": "Hamza doesn't talk to you any more.",
+      "pan": [
+       0.78,
+       0.56
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum says he hasn't been out in five days. You ring twice.",
+        "fx": [
+         [
+          "doorbell",
+          46
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "night",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You hear steps, and then the steps stop, very close, on the other side.",
+        "fx": [
+         [
+          "steps_in",
+          4
+         ]
+        ]
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.2
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The little light in the spyhole goes dark. He knows it's you."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "After forty minutes, something slides down the other side of the door.",
+         "fx": [
+          [
+           "cloth",
+           31
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't talk."
+        }
+       ],
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At eleven, a hand pushes half a sandwich through the gap, and the door closes again.",
+         "fx": [
+          [
+           "paper2",
+           25
+          ],
+          [
+           "door_close",
+           66
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You go home."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.6
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've booked the doctor for Tuesday, and slipped the time under the door.",
+         "fx": [
+          [
+           "paper1",
+           42
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On Tuesday, he's there."
+        }
+       ],
+       "pan": [
+        0.15,
+        0.37
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The bag is gone the next morning. So is the note."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He texts Mum that he's fine, and thanks her for the shopping."
+        }
+       ],
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She says it wasn't her."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He does. You wait downstairs in the car for two hours, with the radio off.",
+         "fx": [
+          [
+           "car_door",
+           29
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "She comes back with red eyes, and says he'll see the doctor."
+        }
+       ],
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't say what he said about you."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hamza",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Thursday",
+     "props": [
+      "msg_hamza_low"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday evening · Hamza's flat",
+     "say": {
+      "who": "hamza",
+      "text": "I haven't been out in five days. I don't see the point."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza's food truck plans fell through again. He's been on the sofa for days, curtains closed, sleeping badly, saying everything is pointless. He refuses to \"see someone\": he says he's just tired. You're worried. You also know you're not a doctor."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "Don't tell me to go jogging. I'm not one of your cards."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"You should really jog, it helps.\"",
+       "answer": "See. You're one of those now.",
+       "face": "angry",
+       "stats": {
+        "calm": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      },
+      {
+       "text": "\"I won't. I just came to sit with you.\"",
+       "answer": "...Okay.",
+       "face": "sad",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you help Hamza?",
+    "options": [
+     {
+      "text": "Make him a plan: a run every morning, the gym three times a week.",
+      "tag": "fell",
+      "set": {
+       "hamza": "plan"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Too much, too fast. He shut down.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "Thanks, coach. You can go now."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A plan like that feels impossible from a sofa. He hears \"you're failing\", and closes the conversation."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     },
+     {
+      "text": "A short walk with you, now. And if it lasts, the doctor, together.",
+      "tag": "resisted",
+      "set": {
+       "hamza": "walk"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "Fifteen minutes in the street. And a doctor's appointment, next week.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "caption": "Thursday, 20:00",
+       "say": {
+        "who": "hamza",
+        "text": "Okay. The doctor thing. If you come."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He grumbles, then puts on shoes. Fifteen minutes around the block, mostly in silence. Outside, he says: \"Okay. The doctor thing. If you come.\" You book it together, for Tuesday."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Let him rest. He knows himself, and it'll pass, it always does.",
+      "tag": "mixed",
+      "set": {
+       "hamza": "rest"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "Kind, and nothing changed.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He thanks you. The curtains stay closed for another week. Rest alone rarely lifts this kind of low."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "activity_mood",
+    "title": "Movement helps mood, alongside proper care",
+    "body": "Physical activity is one of the best-supported ways to reduce symptoms of depression and anxiety. It's not a replacement for professional help when someone is struggling, but it's a powerful addition, and small steps count, especially when done together.",
+    "research": "Singh and colleagues (2023) pooled 97 reviews covering over 1,000 trials. Physical activity reduced symptoms of depression, anxiety and psychological distress across many groups of people, with walking and many other activities all effective. Behavioural activation, a therapy built partly on gradually increasing activity, is also an established treatment for depression.",
+    "better": "For someone low: suggest one tiny, shared step (a short walk together), not a plan. If low mood lasts more than two weeks, or there are thoughts of harm, encourage a doctor or mental health professional, and offer to go with them."
+   },
+   "next": null,
+   "needs": {
+    "trust:hamza": ">=-3"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.21,
+       0.43
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_street2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Hamza",
+       "lines": [
+        "Food truck's off. Again.",
+        "Not going out this week.",
+        "Don't come. I'm fine."
+       ]
+      },
+      "secs": 6.80625,
+      "fx": [
+       [
+        "msg3",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza's food truck plans fell through again."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "night",
+      "chars": [],
+      "card": "Hamza's flat",
+      "tr": "fade",
+      "score": "score_think",
+      "secs": 3.0,
+      "pan": [
+       0.68,
+       0.46
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I haven't been out in five days. I don't see the point."
+       }
+      ],
+      "who": "hamza",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's been on the sofa for days, curtains closed, sleeping badly, saying everything is pointless."
+       }
+      ],
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He refuses to \"see someone\": he says he's just tired. You're worried."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You also know you're not a doctor."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thanks, coach. You can go now."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A plan like that feels impossible from a sofa."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He hears \"you're failing\", and closes the conversation."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.3,
+        0.37
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.6,
+       "score": ""
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He grumbles, then puts on shoes."
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Fifteen minutes around the block, mostly in silence.",
+         "fx": [
+          [
+           "steps_street",
+           16
+          ]
+         ]
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.67,
+        0.45
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. The doctor thing. If you come."
+        }
+       ],
+       "who": "hamza"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You book it together, for Tuesday."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He thanks you. The curtains stay closed for another week."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Rest alone rarely lifts this kind of low."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your body",
+   "text": [
+    {
+     "if": {
+      "gym": "went",
+      "little": "walk",
+      "park": "nature"
+     },
+     "text": "A gym session you predicted you'd hate, a walk one stop early every morning, and a hill that quieted your head."
+    },
+    {
+     "if": {},
+     "text": "Some movement, some sofa. The body keeps the score either way."
+    }
+   ]
+  },
+  {
+   "title": "Hamza",
+   "text": [
+    {
+     "if": {
+      "hamza": "walk"
+     },
+     "text": "Fifteen minutes around the block, and a doctor's appointment you'll go to together."
+    },
+    {
+     "if": {
+      "hamza": "plan"
+     },
+     "text": "A plan that was too big for a sofa."
+    },
+    {
+     "if": {},
+     "text": "Kind words, closed curtains."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a headache, a search engine, and by midnight you're sure it's something terrible. Then Mum reads her new medicine's side-effect leaflet. Twice.",
+ "cards": [
+  {
+   "id": 1150,
+   "title": "Picture the whole workout",
+   "ev": "Moderate",
+   "idea": "We underestimate how much we'll enjoy exercise because we focus on the unpleasant start.",
+   "more": [
+    [
+     "Why it happens",
+     "\"Forecasting myopia\": the first minutes dominate the prediction."
+    ],
+    [
+     "The evidence",
+     "Ruby et al. (2011): people consistently underestimated their enjoyment of exercise; thinking about the whole session raised expected enjoyment."
+    ],
+    [
+     "How to use it",
+     "Imagine the middle and the after. Make the start easy and pleasant."
+    ]
+   ],
+   "keep": "The first five minutes lie.",
+   "src": "Ruby, Dunn, Perrino, Gillis and Viel, 2011",
+   "url": "https://doi.org/10.1037/a0021859"
+  },
+  {
+   "id": 1151,
+   "title": "Walk somewhere green",
+   "ev": "Moderate",
+   "idea": "A walk in nature reduced rumination more than a walk along a busy road.",
+   "more": [
+    [
+     "Why it happens",
+     "Natural settings seem to give the mind a break from self-focused loops."
+    ],
+    [
+     "The evidence",
+     "Bratman et al. (2015): after a 90-minute nature walk, people reported less rumination and showed lower activity in a brain region linked to it; urban walkers didn't."
+    ],
+    [
+     "How to use it",
+     "Stuck in a loop? Walk, somewhere green, phone in pocket."
+    ]
+   ],
+   "keep": "Trees beat thinking harder.",
+   "src": "Bratman, Hamilton, Hahn, Daily and Gross, 2015",
+   "url": "https://doi.org/10.1073/pnas.1510459112"
+  },
+  {
+   "id": 1152,
+   "title": "A little beats nothing",
+   "ev": "Strong",
+   "idea": "Half the recommended activity was linked to 18% lower depression risk. Start small.",
+   "more": [
+    [
+     "Why it happens",
+     "The biggest change comes from moving from nothing to something."
+    ],
+    [
+     "The evidence",
+     "Pearce et al. (2022): across 15 studies and 2 million person-years, half the recommended activity was associated with 18% lower depression risk; the full amount with 25%."
+    ],
+    [
+     "How to use it",
+     "Build it into your day: a stop early, stairs, a lunch walk."
+    ]
+   ],
+   "keep": "Something, regularly.",
+   "src": "Pearce et al., 2022",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2022.0609"
+  },
+  {
+   "id": 1153,
+   "title": "Move together, get help together",
+   "ev": "Strong",
+   "idea": "Physical activity reliably reduces depression and anxiety symptoms, as an addition to professional care when needed.",
+   "more": [
+    [
+     "Why it happens",
+     "Activity affects mood, sleep, stress and a sense of achievement."
+    ],
+    [
+     "The evidence",
+     "Singh et al. (2023): across 97 reviews and 1,000+ trials, physical activity reduced depression, anxiety and distress."
+    ],
+    [
+     "How to use it",
+     "For someone low: one small shared walk, not a plan. Lasting low mood or thoughts of harm mean a professional should be involved."
+    ]
+   ],
+   "keep": "Small steps, side by side.",
+   "src": "Singh et al., 2023",
+   "url": "https://doi.org/10.1136/bjsports-2022-106195"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why do people underestimate how much they'll enjoy exercise?",
+   "options": [
+    "They focus on the unpleasant beginning",
+    "Exercise is never enjoyable",
+    "They overestimate their fitness"
+   ],
+   "answer": 0,
+   "why": "Forecasting myopia (Ruby et al., 2011)."
+  },
+  {
+   "q": "In Bratman et al.'s study, which walk reduced rumination?",
+   "options": [
+    "Along a busy road",
+    "Through nature",
+    "Both equally"
+   ],
+   "answer": 1,
+   "why": "Only the nature walkers showed reduced rumination."
+  },
+  {
+   "q": "Half the recommended weekly activity was associated with...",
+   "options": [
+    "No benefit",
+    "About 18% lower depression risk",
+    "Higher depression risk"
+   ],
+   "answer": 1,
+   "why": "Pearce et al. (2022)."
+  },
+  {
+   "q": "Hamza has been low for days and won't go out. What fits the evidence best?",
+   "options": [
+    "A strict exercise programme",
+    "A small shared walk, and encouraging him to see a doctor if it continues",
+    "Leaving him to rest alone"
+   ],
+   "answer": 1,
+   "why": "Activity helps, small steps first, and professional help matters."
+  },
+  {
+   "q": "\"150 minutes is impossible, so why bother?\" is an example of...",
+   "options": [
+    "Good planning",
+    "All-or-nothing thinking",
+    "The liking gap"
+   ],
+   "answer": 1,
+   "why": "Small doses still count."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "park",
+    "grade": "evening",
+    "chars": [],
+    "card": "A few weeks later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.23,
+     0.45
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "park",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A gym session you predicted you'd hate, a walk one stop early every morning, and a hill that quieted your head."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gym": "went",
+       "little": "walk",
+       "park": "nature"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some movement, some sofa. The body keeps the score either way."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gym": "went",
+       "little": "walk",
+       "park": "nature"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fifteen minutes around the block, and a doctor's appointment you'll go to together."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "hamza": "walk"
+      },
+      {
+       "hamza": "plan"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A plan that was too big for a sofa."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "hamza": "walk"
+      },
+      {
+       "hamza": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Kind words, closed curtains."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "hamza": "walk"
+      },
+      {
+       "hamza": "plan"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.22,
+     0.44
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

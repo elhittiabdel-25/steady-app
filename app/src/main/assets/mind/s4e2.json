@@ -1,0 +1,3602 @@
+{
+ "id": "s4e2",
+ "season": 4,
+ "number": 2,
+ "topic": "Your habits",
+ "title": "Tomorrow",
+ "intro": "Three weeks ago you got a letter: the tax declaration is due on the 30th. You've opened the website four times and closed it four times. Meanwhile, the Spanish exam is in eight weeks. This episode is about the most convincing voice in your head: \"tomorrow\".",
+ "stats": [
+  {
+   "key": "habits",
+   "name": "Your habits",
+   "start": 4
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "taxes",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Saturday, 10:00 · nine days left",
+     "props": [
+      "laptop",
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The tax website is open. There are words you don't fully understand in French, boxes with codes, and a nagging fear of getting it wrong. Your stomach tightens. Suddenly, cleaning the kitchen seems like a wonderful idea."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) Did you do your taxes, my son? Your father always did them the first day."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'm doing them right now, Mum.\" (You're not.)",
+       "answer": "Good boy. Call me when it's done.",
+       "face": "happy",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"Not yet. I keep avoiding it, honestly. It stresses me out.\"",
+       "answer": "Ah. Your father hated it too. He did one page a day with his tea. Little by little.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       },
+       "set": {
+        "mumtip": "yes"
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Mum, I'm busy, I'll call you back.\"",
+       "answer": "Okay, okay. Don't forget.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do this morning?",
+    "options": [
+     {
+      "text": "Clean the kitchen first. You'll think better in a tidy place.",
+      "tag": "fell",
+      "set": {
+       "taxes": "waited"
+      },
+      "stats": {
+       "habits": -1,
+       "calm": -1
+      },
+      "note": "A spotless kitchen. Zero boxes filled.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 18:00"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The kitchen has never been cleaner. The fridge is defrosted. The tax site is still open, untouched, and the dread is a little heavier tonight."
+       }
+      ]
+     },
+     {
+      "text": "Ten minutes on a timer, only the first page. Then you may stop.",
+      "tag": "resisted",
+      "set": {
+       "taxes": "tiny"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "Ten minutes became fifty. Half done.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 11:00",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {
+         "mumtip": "yes"
+        },
+        "text": "One page, like your father with his tea. Ten minutes later you're already on page three, and the dread has shrunk to a list of questions. By eleven, it's half done."
+       },
+       {
+        "if": {},
+        "text": "Ten minutes later, you're on page three. The dread has shrunk to a list of three questions you can actually look up. By eleven, it's half done."
+       }
+      ]
+     },
+     {
+      "text": "Block the whole day and don't move until everything is finished.",
+      "tag": "mixed",
+      "set": {
+       "taxes": "marathon"
+      },
+      "stats": {
+       "habits": 0,
+       "calm": -1
+      },
+      "note": "Done at 21:00, exhausted, a few boxes guessed.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 21:00",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You force yourself through it, tense all day, and guess two boxes to get it over with. It's done, but next year it'll feel even worse."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "aversion",
+    "title": "Waiting to feel ready",
+    "body": "We put off tasks that feel unpleasant, unclear or threatening, and do something easier that makes us feel productive instead. Waiting to \"feel ready\" rarely works: the feeling of readiness usually comes after starting, not before. A tiny, time-limited first step makes the task less threatening.",
+    "research": "Steel (2007) reviewed hundreds of studies on procrastination and found it is strongly linked to how aversive a task feels, how far away its reward or deadline is, and impulsiveness. Sirois and Pychyl (2013) describe procrastination as a way of managing bad moods in the short term, at the expense of the future self.",
+    "better": "Make the start tiny and time-boxed: \"Ten minutes, first page, then I can stop.\" Write down the questions you're unsure about instead of letting them block you."
+   },
+   "next": "deadlines",
+   "game": {
+    "type": "search",
+    "title": "The first page",
+    "intro": "Ten boxes with codes. Is it really that bad? Look at three of them.",
+    "bg": "home",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.16,
+      "y": 0.52,
+      "name": "Box 1AJ",
+      "clue": "Your salary. It's already filled in.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.7,
+      "name": "Box 7UD",
+      "clue": "Donations. You could leave it empty.",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "Page counter",
+      "clue": "\"Page 1 of 3\". Three. Not thirty.",
+      "good": true
+     },
+     {
+      "x": 0.72,
+      "y": 0.68,
+      "name": "Kitchen sink",
+      "clue": "It's looking at you.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "Help button",
+      "clue": "\"Most people finish in 25 minutes.\"",
+      "good": true
+     }
+    ],
+    "win": "Three pages, mostly filled in already. The fear was bigger than the form.",
+    "lose": "It was three pages, mostly filled in already.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Saturday, 10:00\nnine days left",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.3,
+       0.52
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "Déclaration de revenus",
+       "lines": [
+        "Case 1AJ",
+        "Case 6DD",
+        "Case 8UU"
+       ]
+      },
+      "score": "",
+      "secs": 5.4,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The tax website is open. There are words you don't fully understand in French, boxes with codes, and a nagging fear of getting it wrong."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       },
+       {
+        "who": "ines",
+        "face": "happy"
+       },
+       {
+        "who": "roux",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your stomach tightens."
+       }
+      ],
+      "score": "heartbeat",
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Suddenly, cleaning the kitchen seems like a wonderful idea."
+       }
+      ],
+      "score": "score_light"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "card": "Saturday, 18:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The kitchen has never been cleaner. The fridge is defrosted."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The tax site is still open, untouched, and the dread is a little heavier tonight."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.12,
+        0.19
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Saturday, 11:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.27,
+        0.49
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One page, like your father with his tea.",
+         "fx": [
+          [
+           "page",
+           0
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "mumtip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten minutes later you're already on page three, and the dread has shrunk to a list of questions."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "mumtip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       },
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By eleven, it's half done."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "mumtip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten minutes later, you're on page three."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "mumtip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The dread has shrunk to a list of three questions you can actually look up."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "mumtip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By eleven, it's half done."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "mumtip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Saturday, 21:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You force yourself through it, tense all day, and guess two boxes to get it over with."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's done, but next year it'll feel even worse."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.48
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "deadlines",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "ines",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Monday · lunch",
+     "say": {
+      "who": "ines",
+      "text": "The DELE exam? In eight weeks? Oh you've got loads of time."
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The Spanish exam has four parts: reading, listening, writing and speaking. You have one deadline: the exam itself, eight weeks away. It feels very far."
+    }
+   ],
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "So how are you going to prepare?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'll study when I have time.\"",
+       "answer": "Ha. Like my driving licence theory. I did it all in the last four days.",
+       "face": "smug"
+      },
+      {
+       "text": "\"I was thinking of setting myself mini-deadlines. Want to check on me?\"",
+       "answer": "Ooh, yes! I'll be your annoying coach. Every Friday.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       },
+       "set": {
+        "coach": "ines"
+       }
+      },
+      {
+       "text": "\"No idea yet.\"",
+       "answer": "Well, eight weeks is plenty.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you plan the eight weeks?",
+    "options": [
+     {
+      "text": "Keep the exam as your deadline. You've always worked best under pressure.",
+      "tag": "fell",
+      "set": {
+       "deadlines": "one"
+      },
+      "stats": {
+       "habits": -1,
+       "calm": -2
+      },
+      "note": "It felt urgent in week seven.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Week 7, 01:00",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "For six weeks, the exam is \"far\". In week seven it suddenly isn't, and you cram until 1 a.m. every night, mostly reading, because writing and speaking take practice you no longer have time for."
+       }
+      ]
+     },
+     {
+      "text": "Four small deadlines, one for each part, with something to show each time.",
+      "tag": "resisted",
+      "set": {
+       "deadlines": "spaced"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "Four deadlines, four parts ready.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Week 4 · Friday",
+       "say": {
+        "who": "ines",
+        "text": "Writing essay, handed in! Okay, I'm impressed."
+       }
+      },
+      "outcome": [
+       {
+        "if": {
+         "coach": "ines"
+        },
+        "text": "Every Friday Inès asks \"so?\", and you have something to show. You hit three of the four mini-deadlines on time and the fourth two days late."
+       },
+       {
+        "if": {},
+        "text": "Each deadline makes \"now\" matter. You hit three of four on time and the last one two days late, which is still four parts prepared."
+       }
+      ]
+     },
+     {
+      "text": "Two hours every single evening, starting tonight, until the exam.",
+      "tag": "mixed",
+      "set": {
+       "deadlines": "daily"
+      },
+      "stats": {
+       "habits": 0
+      },
+      "note": "Week one: perfect. Week three: gone.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Week 3",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "An ambitious plan. The first week goes well. By week three, two hours every evening has quietly become zero, because one missed evening made the whole plan feel broken."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "deadlines",
+    "title": "Far deadlines don't feel real",
+    "body": "A single distant deadline has little pull today, so work slides towards the end. Several closer deadlines, spread evenly and ideally checked by someone else, make each week matter. Even self-imposed deadlines help, though external ones help more.",
+    "research": "Ariely and Wertenbroch (2002) gave students three papers to write in a term. Those with three evenly spaced deadlines set by the teacher got the best grades. Those allowed to set their own deadlines did better than those with only one final deadline, but not as well as the evenly spaced group, because many chose deadlines too late.",
+    "better": "Break a distant goal into evenly spaced mini-deadlines, each with something concrete to deliver. Tell someone who'll ask about them."
+   },
+   "next": "bundle",
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Monday",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.3,
+       0.52
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The DELE exam? In eight weeks? Oh you've got loads of time."
+       }
+      ],
+      "who": "ines"
+     },
+     {
+      "shot": "insert",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "DELE exam, in 8 weeks",
+       "lines": [
+        "Reading",
+        "Listening",
+        "Writing",
+        "Speaking"
+       ]
+      },
+      "secs": 6.36875,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The Spanish exam has four parts: reading, listening, writing and speaking."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have one deadline: the exam itself, eight weeks away."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels very far."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Week 7, 01:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For six weeks, the exam is \"far\"."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In week seven it suddenly isn't, and you cram until 1 a.m. every night,"
+        }
+       ],
+       "score": "",
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "mostly reading, because writing and speaking take practice you no longer have time for."
+        }
+       ],
+       "tr": "hold",
+       "sfx": "sting",
+       "pan": [
+        0.2,
+        0.27
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "card": "Week 4\nFriday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Writing essay, handed in! Okay, I'm impressed."
+        }
+       ],
+       "who": "ines"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Every Friday Inès asks \"so?\", and you have something to show."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "coach": "ines"
+         },
+         {}
+        ],
+        "is": 0
+       },
+       "pan": [
+        0.43,
+        0.5
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You hit three of the four mini-deadlines on time and the fourth two days late."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "coach": "ines"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Each deadline makes \"now\" matter."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "coach": "ines"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.22,
+        0.29
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You hit three of four on time and the last one two days late, which is still four parts prepared."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "coach": "ines"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Week 3",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "An ambitious plan. The first week goes well."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By week three, two hours every evening has quietly become zero, because one missed evening made the whole plan feel broken."
+        }
+       ],
+       "pan": [
+        0.12,
+        0.19
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bundle",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "caption": "Thursday, 20:00",
+     "props": [
+      "laptop",
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Two hours of Spanish listening practice ahead, which is boring. And a new season of your favourite podcast just came out, which is not. Normally the podcast wins, and the Spanish gets a guilty \"tomorrow\"."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(message) Bro did you listen to the new episode yet?? The ending!!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Not yet. Don't spoil it!\"",
+       "answer": "My lips are sealed. Mostly. 🤐",
+       "face": "happy"
+      },
+      {
+       "text": "\"I'm saving it for something. I'll tell you on Sunday.\"",
+       "answer": "Saving it?? Okay, mysterious man.",
+       "face": "surprised",
+       "set": {
+        "bundle_hint": "yes"
+       }
+      },
+      {
+       "text": "\"Listening now! Spanish can wait.\"",
+       "answer": "That's the spirit 😂",
+       "face": "happy",
+       "stats": {
+        "habits": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Podcast tonight, while it's fresh, and Spanish tomorrow with a clear head.",
+      "tag": "fell",
+      "set": {
+       "bundle": "podcast"
+      },
+      "stats": {
+       "habits": -1
+      },
+      "note": "Tomorrow, there was another episode.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Thursday, 22:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A great evening, and the Spanish waits. Tomorrow, of course, there's a new episode, and the same choice."
+       }
+      ]
+     },
+     {
+      "text": "A rule: you only get the podcast while doing the boring drills.",
+      "tag": "resisted",
+      "set": {
+       "bundle": "bundled"
+      },
+      "stats": {
+       "habits": 2
+      },
+      "note": "You now look forward to verb drills. Strange but true.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Week 3",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Verb drills with one earphone in. It shouldn't work, but it does: you start looking forward to drill time, because that's when you get the next episode."
+       }
+      ]
+     },
+     {
+      "text": "Spanish now, by willpower. No podcast at all until the exam is over.",
+      "tag": "mixed",
+      "set": {
+       "bundle": "willpower"
+      },
+      "stats": {
+       "habits": 1,
+       "calm": -1
+      },
+      "note": "Worked for two weeks. Then you binged six episodes.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Week 3, 01:30",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two good weeks of pure discipline. Then one bad day, and six episodes in a row until 1:30."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "bundling",
+    "title": "Pair the chore with a treat",
+    "body": "Some activities are good for our future self but dull now; others are fun now but useless later. Allowing yourself a pleasure only while doing the dull task, called temptation bundling, makes the dull task more attractive and turns the guilty pleasure into a reward.",
+    "research": "Milkman, Minson and Volpp (2014) gave gym members audiobooks they could only listen to at the gym. Gym visits went up by about 51% at the start compared with a control group. The effect faded after the Thanksgiving break, but participants said they'd be willing to pay for the arrangement. A larger study (Kirgios and colleagues, 2020) found a smaller but positive effect.",
+    "better": "Pick one pleasure you'd do anyway (a podcast, a series, a café treat) and allow it only during one task you tend to avoid."
+   },
+   "next": "x_cat",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Thursday, 20:00",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.72,
+       0.5
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.65,
+       0.58
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Two hours of Spanish listening practice ahead, which is boring."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "And a new season of your favourite podcast just came out, which is not."
+       }
+      ],
+      "pan": [
+       0.78,
+       0.56
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Normally the podcast wins, and the Spanish gets a guilty \"tomorrow\"."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Thursday, 22:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A great evening, and the Spanish waits."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Tomorrow, of course, there's a new episode, and the same choice."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.12,
+        0.19
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Week 3",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Verb drills with one earphone in."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It shouldn't work, but it does: you start looking forward to drill time, because that's when you get the next episode."
+        }
+       ],
+       "pan": [
+        0.12,
+        0.19
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Week 3, 01:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two good weeks of pure discipline."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then one bad day, and six episodes in a row until 1:30."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.48
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_cat",
+   "echo": true,
+   "needs": {
+    "s3e3/roux": "0"
+   },
+   "because": "You said yes to a month with Minou.",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "roux",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "angry",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday · day 31",
+     "say": {
+      "who": "roux",
+      "text": "I'm back! He looks so happy here. I was thinking... maybe until Easter?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Minou has eaten a corner of your tax return. The corner with the reference number on it. Madame Roux has brought you biscuits from Brittany, and her suitcase is still in the corridor, unopened."
+    }
+   ],
+   "choice": {
+    "prompt": "She's holding out the biscuits.",
+    "options": [
+     {
+      "text": "\"No. He goes home today.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She takes him, a little stiffly, and the biscuits stay on your shelf for a week before you open them. They're very good. The flat feels strangely quiet."
+       }
+      ],
+      "note": "The flat is quiet. Too quiet, almost.",
+      "stats": {
+       "calm": 0.5
+      }
+     },
+     {
+      "text": "\"Until Friday, and then never again.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Friday she comes, on time, with the box. You discover you've bought him a toy. You give it to her, and say it came with the food."
+       }
+      ],
+      "note": "You said the toy came with the food."
+     },
+     {
+      "text": "\"...Until Easter, then.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You order a second copy of the form. Minou sleeps on it. On the evenings when everything goes wrong, he's there, which you'd never admit to her."
+       }
+      ],
+      "note": "Easter is late this year."
+     }
+    ]
+   },
+   "next": "late",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Sunday\nday 31",
+      "secs": 4.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You said yes to a month with Minou.",
+      "pan": [
+       0.72,
+       0.5
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'm back! He looks so happy here. I was thinking... maybe until Easter?"
+       }
+      ],
+      "who": "roux",
+      "pan": [
+       0.65,
+       0.58
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Minou has eaten a corner of your tax return.",
+        "fx": [
+         [
+          "cat",
+          0
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.76,
+       0.69
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The corner with the reference number on it."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Madame Roux has brought you biscuits from Brittany, and her suitcase is still in the corridor, unopened."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She takes him, a little stiffly, and the biscuits stay on your shelf for a week before you open them."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "They're very good. The flat feels strangely quiet.",
+         "fx": [
+          [
+           "clock",
+           34
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Friday she comes, on time, with the box."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You discover you've bought him a toy."
+        }
+       ],
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You give it to her, and say it came with the food."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You order a second copy of the form. Minou sleeps on it.",
+         "fx": [
+          [
+           "purr",
+           37
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On the evenings when everything goes wrong, he's there, which you'd never admit to her.",
+         "fx": [
+          [
+           "purr",
+           44
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "late",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "The 31st, 09:00",
+     "props": [
+      "msg_tax_late"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "09:05",
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "taxes": "tiny"
+     },
+     "text": "Despite the good start, you missed the tax deadline by one day: a document you needed only arrived on the 30th. A 10% late penalty, about €90. You're furious with yourself."
+    },
+    {
+     "if": {},
+     "text": "You missed the tax deadline by one day. A 10% late penalty, about €90. You're furious with yourself."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) Ha, you, late for something? Mister Perfect?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes. I'm useless, as usual.\"",
+       "answer": "Hey, hey. I was joking. You're not useless. It's ninety euros.",
+       "face": "worried",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"Yep. Annoying. I'll ask them about the penalty and do it earlier next year.\"",
+       "answer": "Look at you being all mature about it.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5,
+        "hamza": 0.5
+       }
+      },
+      {
+       "text": "\"It's not my fault, the document came late!\"",
+       "answer": "Okay, okay, calm down.",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you treat yourself after this?",
+    "options": [
+     {
+      "text": "Be hard on yourself. If it stings enough, you won't do it again.",
+      "tag": "fell",
+      "set": {
+       "late": "harsh"
+      },
+      "stats": {
+       "calm": -2,
+       "habits": -1
+      },
+      "note": "You avoided the Spanish homework all week. Shame is heavy.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "That week",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You replay it all day. That week, you also avoid your Spanish homework: anything that might fail again feels dangerous."
+       }
+      ]
+     },
+     {
+      "text": "\"I put it off, and it cost €90. I'm human. Now, a reminder for March.\"",
+      "tag": "resisted",
+      "set": {
+       "late": "forgave"
+      },
+      "stats": {
+       "calm": 2,
+       "habits": 1,
+       "savings": -0.05
+      },
+      "note": "The tax office reduced the penalty. February reminder: set.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone",
+        "calendar"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You write a short, polite message to the tax office explaining the late document. They reduce the penalty to €45. Two reminders go in your calendar for next year. The rest of the week, you're fine."
+       }
+      ]
+     },
+     {
+      "text": "Pay it and forget it. €90 isn't worth another minute of your day.",
+      "tag": "mixed",
+      "set": {
+       "late": "ignored"
+      },
+      "stats": {
+       "savings": -0.09
+      },
+      "note": "Next year, same story, same month.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "No drama. But nothing changes either: no reminder, no plan. Next year, the same letter will arrive at the same bad moment."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "selfforgive",
+    "title": "Forgive yourself to do better",
+    "body": "It feels like being hard on ourselves will prevent the next failure. In fact, harsh self-criticism after procrastinating makes the task feel even more threatening, which leads to more avoidance. Forgiving yourself, while taking responsibility, lowers the negative feelings attached to the task and makes it easier to start next time.",
+    "research": "Wohl, Pychyl and Bennett (2010) followed students across two exams. Those who forgave themselves for procrastinating on studying for the first exam procrastinated less before the second one, and the effect worked through reduced negative feelings. Breines and Chen (2012) found self-compassion after a failure increased motivation to improve.",
+    "better": "Say what happened and what it cost, without insulting yourself. Then add one concrete change for next time. Responsibility, yes; punishment, no."
+   },
+   "next": null,
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "The 31st, 09:00",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.3,
+       0.52
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "impots.gouv.fr",
+       "lines": [
+        "Your declaration was received after the deadline.",
+        "A 10% late penalty applies."
+       ]
+      },
+      "sfx": "sting",
+      "secs": 6.275,
+      "fx": [
+       [
+        "msg8",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Despite the good start, you missed the tax deadline by one day: a document you needed only arrived on the 30th."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "taxes": "tiny"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "A 10% late penalty, about €90. You're furious with yourself."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "taxes": "tiny"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You missed the tax deadline by one day. A 10% late penalty, about €90."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "taxes": "tiny"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're furious with yourself."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "taxes": "tiny"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "That week",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You replay it all day."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That week, you also avoid your Spanish homework: anything that might fail again feels dangerous."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.55,
+        0.48
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You write a short, polite message to the tax office explaining the late document.",
+         "fx": [
+          [
+           "typing1",
+           4
+          ]
+         ]
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "They reduce the penalty to €45."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two reminders go in your calendar for next year."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The rest of the week, you're fine."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.56
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No drama. But nothing changes either: no reminder, no plan."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Next year, the same letter will arrive at the same bad moment."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The taxes",
+   "text": [
+    {
+     "if": {
+      "taxes": "tiny"
+     },
+     "text": "Ten minutes became fifty. Your father's trick, one page with tea, works for you too."
+    },
+    {
+     "if": {
+      "taxes": "waited"
+     },
+     "text": "A spotless kitchen and a last-minute rush."
+    },
+    {
+     "if": {},
+     "text": "One exhausting day, two guessed boxes."
+    }
+   ]
+  },
+  {
+   "title": "The Spanish exam",
+   "text": [
+    {
+     "if": {
+      "deadlines": "spaced"
+     },
+     "text": "Four mini-deadlines, four parts prepared. You walked in nervous but ready."
+    },
+    {
+     "if": {
+      "deadlines": "one"
+     },
+     "text": "Week seven cramming. You passed reading, and struggled with speaking."
+    },
+    {
+     "if": {},
+     "text": "A daily plan that lasted two weeks."
+    }
+   ]
+  },
+  {
+   "title": "The podcast",
+   "text": [
+    {
+     "if": {
+      "bundle": "bundled"
+     },
+     "text": "Verb drills with one earphone. You know far too many verb tenses and the whole season by heart."
+    },
+    {
+     "if": {
+      "bundle": "podcast"
+     },
+     "text": "You finished the podcast before you finished the verbs."
+    },
+    {
+     "if": {},
+     "text": "Two weeks of willpower, then a binge."
+    }
+   ]
+  },
+  {
+   "title": "Being late",
+   "text": [
+    {
+     "if": {
+      "late": "forgave"
+     },
+     "text": "Penalty halved, reminders set for next year, and a week without guilt."
+    },
+    {
+     "if": {
+      "late": "harsh"
+     },
+     "text": "A week of beating yourself up, and the Spanish homework paid for it."
+    },
+    {
+     "if": {},
+     "text": "Paid and forgotten. See you next year, same month."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: your phone. It's the first thing you see in the morning and the last at night. Let's find out who's really in charge.",
+ "cards": [
+  {
+   "id": 1066,
+   "title": "Start tiny, then see",
+   "ev": "Strong",
+   "idea": "We avoid tasks that feel unpleasant or unclear. Readiness comes after starting. Make the first step tiny and time-boxed.",
+   "more": [
+    [
+     "Why it happens",
+     "Procrastination is often mood repair: we avoid the bad feeling the task triggers, and do something easier instead."
+    ],
+    [
+     "The evidence",
+     "Steel's meta-analysis (2007) linked procrastination to task aversiveness, distant rewards and impulsiveness. Sirois and Pychyl (2013) describe it as short-term mood repair at the expense of the future self."
+    ],
+    [
+     "How to use it",
+     "\"Ten minutes, first page, then I can stop.\" Write unclear questions down instead of letting them block you."
+    ]
+   ],
+   "keep": "Ready comes after starting.",
+   "src": "Steel, 2007; Sirois and Pychyl, 2013",
+   "url": "https://doi.org/10.1037/0033-2909.133.1.65"
+  },
+  {
+   "id": 1067,
+   "title": "Many small deadlines",
+   "ev": "Strong",
+   "idea": "Far deadlines don't feel real. Evenly spaced mini-deadlines, ideally checked by someone, make each week count.",
+   "more": [
+    [
+     "Why it happens",
+     "We discount the future steeply, so a distant deadline barely pulls on today's choices."
+    ],
+    [
+     "The evidence",
+     "Ariely and Wertenbroch (2002) found evenly spaced external deadlines produced the best results; self-imposed deadlines helped, but less, because people set them too late."
+    ],
+    [
+     "How to use it",
+     "Split the goal into evenly spaced deliverables and tell someone who'll ask."
+    ]
+   ],
+   "keep": "Make \"now\" matter every week.",
+   "src": "Ariely and Wertenbroch, 2002",
+   "url": "https://doi.org/10.1111/1467-9280.00441"
+  },
+  {
+   "id": 1068,
+   "title": "Pair the chore with a treat",
+   "ev": "Moderate",
+   "idea": "Allow a guilty pleasure only while doing a task you avoid. The chore becomes more attractive.",
+   "more": [
+    [
+     "Why it happens",
+     "The task gains the pleasure's appeal, and the pleasure becomes a reward rather than a distraction."
+    ],
+    [
+     "The evidence",
+     "Milkman, Minson and Volpp (2014) found gym-only audiobooks raised gym visits by about 51% at first. A larger later study (Kirgios et al., 2020) found a smaller effect, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "One pleasure, one task, a strict rule: never one without the other."
+    ]
+   ],
+   "keep": "The treat lives inside the chore.",
+   "src": "Milkman, Minson and Volpp, 2014; Kirgios et al., 2020",
+   "url": "https://doi.org/10.1287/mnsc.2013.1784"
+  },
+  {
+   "id": 1069,
+   "title": "Forgive yourself to do better",
+   "ev": "Moderate",
+   "idea": "Harsh self-criticism after procrastinating leads to more avoidance. Self-forgiveness plus one concrete change works better.",
+   "more": [
+    [
+     "Why it happens",
+     "Shame makes the task more threatening, and threat is what we avoid. Forgiveness lowers the negative feelings attached to the task."
+    ],
+    [
+     "The evidence",
+     "Wohl, Pychyl and Bennett (2010) found students who forgave themselves for procrastinating before one exam procrastinated less before the next. Breines and Chen (2012) found self-compassion increased motivation to improve."
+    ],
+    [
+     "How to use it",
+     "Say what happened and what it cost, then one change for next time. No insults."
+    ]
+   ],
+   "keep": "Responsibility, yes; punishment, no.",
+   "src": "Wohl, Pychyl and Bennett, 2010; Breines and Chen, 2012",
+   "url": "https://doi.org/10.1016/j.paid.2010.01.029"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You keep avoiding an unpleasant task. What usually helps most?",
+   "options": [
+    "Wait until you feel ready",
+    "A tiny, time-boxed first step",
+    "Do it all in one painful marathon"
+   ],
+   "answer": 1,
+   "why": "Readiness comes after starting."
+  },
+  {
+   "q": "In Ariely and Wertenbroch's study, which deadline structure produced the best work?",
+   "options": [
+    "One final deadline",
+    "Self-chosen deadlines",
+    "Evenly spaced deadlines set by the teacher"
+   ],
+   "answer": 2,
+   "why": "Self-imposed deadlines helped, but evenly spaced external ones helped most."
+  },
+  {
+   "q": "What is temptation bundling?",
+   "options": [
+    "Giving up all pleasures",
+    "Allowing a pleasure only while doing a task you avoid",
+    "Rewarding yourself after a week"
+   ],
+   "answer": 1,
+   "why": "Milkman's gym-only audiobooks raised gym visits."
+  },
+  {
+   "q": "After procrastinating and paying a penalty, what makes future procrastination less likely?",
+   "options": [
+    "Harsh self-criticism",
+    "Self-forgiveness plus a concrete change",
+    "Ignoring it"
+   ],
+   "answer": 1,
+   "why": "Wohl and colleagues found self-forgiveness reduced later procrastination."
+  },
+  {
+   "q": "Why do people procrastinate, according to Sirois and Pychyl?",
+   "options": [
+    "Laziness",
+    "To feel better in the short term, at the future self's expense",
+    "Too much free time"
+   ],
+   "answer": 1,
+   "why": "Procrastination is short-term mood repair."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "By summer",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.64,
+     0.42
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Ten minutes became fifty."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "taxes": "tiny"
+      },
+      {
+       "taxes": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your father's trick, one page with tea, works for you too."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "taxes": "tiny"
+      },
+      {
+       "taxes": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.64,
+     0.42
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A spotless kitchen and a last-minute rush."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "taxes": "tiny"
+      },
+      {
+       "taxes": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "One exhausting day, two guessed boxes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "taxes": "tiny"
+      },
+      {
+       "taxes": "waited"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Four mini-deadlines, four parts prepared. You walked in nervous but ready."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "deadlines": "spaced"
+      },
+      {
+       "deadlines": "one"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Week seven cramming. You passed reading, and struggled with speaking."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "deadlines": "spaced"
+      },
+      {
+       "deadlines": "one"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A daily plan that lasted two weeks."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "deadlines": "spaced"
+      },
+      {
+       "deadlines": "one"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Verb drills with one earphone."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bundle": "bundled"
+      },
+      {
+       "bundle": "podcast"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You know far too many verb tenses and the whole season by heart."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bundle": "bundled"
+      },
+      {
+       "bundle": "podcast"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.61,
+     0.39
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You finished the podcast before you finished the verbs."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bundle": "bundled"
+      },
+      {
+       "bundle": "podcast"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two weeks of willpower, then a binge."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bundle": "bundled"
+      },
+      {
+       "bundle": "podcast"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Penalty halved, reminders set for next year, and a week without guilt."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "late": "forgave"
+      },
+      {
+       "late": "harsh"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A week of beating yourself up, and the Spanish homework paid for it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "late": "forgave"
+      },
+      {
+       "late": "harsh"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Paid and forgotten. See you next year, same month."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "late": "forgave"
+      },
+      {
+       "late": "harsh"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.47,
+     0.69
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

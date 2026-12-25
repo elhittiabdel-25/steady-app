@@ -1,0 +1,3080 @@
+{
+ "id": "s5e3",
+ "season": 5,
+ "number": 3,
+ "topic": "Your memory",
+ "title": "Three weeks",
+ "intro": "The DELE B2 exam is in three weeks. You have a textbook, a highlighter and good intentions. This episode is about learning: the methods that feel productive are often the ones that work worst, and the ones that feel hard are the ones that stick.",
+ "stats": [
+  {
+   "key": "memory",
+   "name": "Your memory",
+   "start": 5
+  },
+  {
+   "key": "habits",
+   "name": "Your habits",
+   "start": 4
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "reread",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      }
+     ],
+     "caption": "Week 1 · Saturday",
+     "props": [
+      "papers",
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've reread chapter 4 three times, highlighting in yellow. It feels great: every page is familiar now, the vocabulary looks easy, you're flying through it. Julien, from the conversation group, is coming over to study."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "Quiz time? I made flashcards from chapter 4. No looking at the book."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No need, I know it, I've read it three times.\"",
+       "answer": "Okay, so you'll get them all right!",
+       "face": "smug"
+      },
+      {
+       "text": "\"Go on, test me. I'm curious.\"",
+       "answer": "First one: \"to take advantage of\"?",
+       "face": "happy",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"Maybe later, I'm in a flow.\"",
+       "answer": "Your flow is a highlighter.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you study the rest of the chapter?",
+    "options": [
+     {
+      "text": "Reread it once more. It's working: every page looks familiar now.",
+      "tag": "fell",
+      "set": {
+       "reread": "reread"
+      },
+      "stats": {
+       "memory": -1
+      },
+      "note": "Julien's flashcards: 6 out of 20.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "julien",
+        "text": "Six out of twenty? But you read it three times!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Later, Julien's flashcards catch you out: 6 out of 20. Recognising words on a page felt like knowing them. Producing them from memory is a different skill."
+       }
+      ]
+     },
+     {
+      "text": "Close the book, write down what you remember, and then check it.",
+      "tag": "resisted",
+      "set": {
+       "reread": "retrieval"
+      },
+      "stats": {
+       "memory": 2,
+       "habits": 1
+      },
+      "note": "It felt terrible. A week later, you still knew 70%.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "caption": "A week later",
+       "say": {
+        "who": "julien",
+        "text": "Fourteen out of twenty. From memory. Okay, I'm doing your method."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It feels awful: blank page, half-remembered words, mistakes everywhere. But a week later, you still remember most of it. Julien switches to your method."
+       }
+      ]
+     },
+     {
+      "text": "Copy the whole chapter out neatly. Writing by hand makes it stick.",
+      "tag": "mixed",
+      "set": {
+       "reread": "copied"
+      },
+      "stats": {
+       "memory": 0,
+       "habits": -1
+      },
+      "note": "Three hours, beautiful notes, average memory.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 18:00",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three hours of careful copying. Beautiful notes. A bit better than rereading, but you were copying, not remembering."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "fluency",
+    "title": "Testing beats rereading",
+    "body": "Rereading makes material feel familiar, and familiarity feels like knowing. But recognising something isn't the same as being able to recall it. Pulling information out of memory (testing yourself) is harder and feels worse, but it strengthens memory far more. It's called the testing effect, or retrieval practice.",
+    "research": "Roediger and Karpicke (2006) had students study short texts and then either reread them repeatedly or take repeated recall tests. Five minutes later, rereading looked slightly better. One week later, the repeatedly tested group remembered about 61% versus about 40% for the repeated rereading group. Students predicted the opposite. Karpicke, Butler and Roediger (2009) found most students rely on rereading anyway.",
+    "bar": {
+     "a": "remembered after a week: self-testing (%)",
+     "av": 61,
+     "b": "remembered after a week: rereading (%)",
+     "bv": 40,
+     "max": 80
+    },
+    "better": "Close the book and recall: flashcards, a blank page, explaining it out loud, practice questions. Check, then test again later. If it feels hard, it's working."
+   },
+   "next": "spacing",
+   "game": {
+    "type": "gauge",
+    "title": "Close the book",
+    "intro": "In one study, students read a text, then either read it again or tested themselves. A week later, the rereaders remembered 40% of it.",
+    "q": "And the ones who had tested themselves?",
+    "min": 0,
+    "max": 100,
+    "answer": 61,
+    "tol": 8,
+    "unit": "%",
+    "win": "61%. It feels harder, and it's what stays.",
+    "lose": "61%. Testing yourself feels worse, and it works better.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "Week 1\nSaturday",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.76,
+       0.69
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've reread chapter 4 three times, highlighting in yellow."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "surprised"
+       },
+       {
+        "who": "ines",
+        "face": "happy"
+       },
+       {
+        "who": "examiner",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels great: every page is familiar now, the vocabulary looks easy, you're flying through it."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.54,
+       0.32
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Julien, from the conversation group, is coming over to study."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Six out of twenty? But you read it three times!"
+        }
+       ],
+       "who": "julien",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, Julien's flashcards catch you out: 6 out of 20."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Recognising words on a page felt like knowing them."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Producing them from memory is a different skill."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.27,
+        0.34
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fourteen out of twenty. From memory. Okay, I'm doing your method."
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels awful: blank page, half-remembered words, mistakes everywhere."
+        }
+       ],
+       "pan": [
+        0.36,
+        0.43
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But a week later, you still remember most of it."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Julien switches to your method."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "card": "Saturday, 18:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three hours of careful copying. Beautiful notes."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A bit better than rereading, but you were copying, not remembering."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "spacing",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "ines",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Week 1 · Monday lunch",
+     "say": {
+      "who": "ines",
+      "text": "I always cram the night before. Six hours straight, coffee, done. Worked for my bac!"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You have about twelve hours available for vocabulary before the exam. You could do them in two big sessions near the end, when the pressure helps you focus, or in short sessions spread over the three weeks."
+    }
+   ],
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "Cramming is efficient. Why do something twelve times when you can do it twice?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True, big sessions feel more productive.\"",
+       "answer": "Exactly. Big brain, big sessions.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Do you still remember what you crammed for your bac?\"",
+       "answer": "...Honestly? Nothing. Zero.",
+       "face": "surprised",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"I'll see how I feel.\"",
+       "answer": "You'll feel like cramming. Everyone does.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you schedule the twelve hours?",
+    "options": [
+     {
+      "text": "Two long sessions in the last week, when it's fresh and it counts.",
+      "tag": "fell",
+      "set": {
+       "spacing": "crammed"
+      },
+      "stats": {
+       "memory": -1,
+       "calm": -1
+      },
+      "note": "Knew it on Friday. Forgot half by Monday.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Week 3 · Thursday, 23:30",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two exhausting days. On Friday you know the list. By the exam on Monday, a surprising amount has gone, and the stress has made it worse."
+       }
+      ]
+     },
+     {
+      "text": "Thirty minutes every day, mixing new words with last week's.",
+      "tag": "resisted",
+      "set": {
+       "spacing": "spaced"
+      },
+      "stats": {
+       "memory": 2,
+       "habits": 1,
+       "calm": 1
+      },
+      "note": "Same twelve hours. Twice the words remembered.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Week 2 · on the bus",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Thirty minutes on the bus every morning. Each time, yesterday's words are slightly harder to recall, which is exactly what makes them stick. On exam day, the old words feel solid."
+       }
+      ]
+     },
+     {
+      "text": "Two hours a day this week, to get it out of the way early.",
+      "tag": "mixed",
+      "set": {
+       "spacing": "early"
+      },
+      "stats": {
+       "memory": 0
+      },
+      "note": "Done early. Forgotten early.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Week 3",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Better than cramming at the end, but with nothing in weeks two and three, much of it fades before the exam."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "spacing",
+    "title": "Spread it out",
+    "body": "The same total study time produces much better long-term memory when it's spread over days or weeks than when it's massed into one long session. Cramming can work for tomorrow, but it fades fast. Spaced practice feels less efficient, because each session involves a bit of forgetting, but that effortful relearning is what builds durable memory.",
+    "research": "Cepeda and colleagues (2006) reviewed over 300 experiments on spaced versus massed study and found a robust advantage for spacing. Cepeda and colleagues (2008) found that the best gap between sessions grows with how long you need to remember: for an exam in a few weeks, reviewing every few days works better than reviewing every few minutes.",
+    "better": "Break study time into short, regular sessions, and come back to older material in each one. Short daily sessions beat long rare ones."
+   },
+   "next": "interleave",
+   "film": {
+    "bg": "cafe",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Week 1\nMonday lunch",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.41,
+       0.63
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I always cram the night before. Six hours straight, coffee, done. Worked for my bac!"
+       }
+      ],
+      "who": "ines"
+     },
+     {
+      "shot": "insert",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Twelve hours",
+       "lines": [
+        "Two big sessions|2 days",
+        "A little every day|21 days"
+       ],
+       "max": 24
+      },
+      "secs": 5.43125
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You have about twelve hours available for vocabulary before the exam."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You could do them in two big sessions near the end, when the pressure helps you focus, or in short sessions spread over the three weeks."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Week 3\nThursday, 23:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.51,
+        0.29
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two exhausting days. On Friday you know the list."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the exam on Monday, a surprising amount has gone, and the stress has made it worse."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.64,
+        0.57
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Week 2\non the bus",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty minutes on the bus every morning."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Each time, yesterday's words are slightly harder to recall, which is exactly what makes them stick."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On exam day, the old words feel solid."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Week 3",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.79,
+        0.57
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Better than cramming at the end, but with nothing in weeks two and three, much of it fades before the exam."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "interleave",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "caption": "Week 2 · Wednesday evening",
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Spanish past tenses: the preterite and the imperfect. In your book, there's a page of preterite exercises, then a page of imperfect exercises. You get them all right: when the page says \"preterite\", you use the preterite. In the exam, nobody will tell you which one to use."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "(message) My teacher says we should mix exercises from different chapters. Sounds annoying."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Annoying and pointless. Blocks work fine.\"",
+       "answer": "Yeah, I get them all right in blocks.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Annoying, but the exam mixes them too.\"",
+       "answer": "Hm. Good point. Want to swap mixed exercises?",
+       "face": "thinking",
+       "stats": {
+        "memory": 0.5
+       }
+      },
+      {
+       "text": "\"I'll ask the teacher.\"",
+       "answer": "Okay!",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you practise?",
+    "options": [
+     {
+      "text": "Keep one tense per page. You're at 100%, so don't change anything.",
+      "tag": "fell",
+      "set": {
+       "interleave": "blocked"
+      },
+      "stats": {
+       "memory": -1
+      },
+      "note": "In the mock exam: 55% on choosing the tense.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "surprised",
+         "look": 0
+        }
+       ],
+       "caption": "Mock exam",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're perfect on the pages. In a mock exam where the tenses are mixed, you score 55%. You'd learned the forms, not when to choose them."
+       }
+      ]
+     },
+     {
+      "text": "Shuffle them, so that you have to choose the tense each time.",
+      "tag": "resisted",
+      "set": {
+       "interleave": "mixed"
+      },
+      "stats": {
+       "memory": 2
+      },
+      "note": "Slower, more mistakes, and 80% in the mock exam.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Mock exam",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Practice is slower and you make more mistakes. But you're training the real skill: recognising which tense the sentence needs. In the mock exam, 80%."
+       }
+      ]
+     },
+     {
+      "text": "Leave grammar, and learn more vocabulary. It's more useful to speak.",
+      "tag": "mixed",
+      "set": {
+       "interleave": "skipped"
+      },
+      "stats": {
+       "memory": 0
+      },
+      "note": "Great vocabulary, wobbly tenses.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Vocabulary improves. The past tenses stay a weak spot, and they're a big part of the writing section."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "interleaving",
+    "title": "Mix it up",
+    "body": "Practising one type of problem at a time (blocking) feels smooth and produces high scores during practice, because you always know which method to use. Mixing different types (interleaving) is slower and feels worse, but it trains you to choose the right method, which is what real tests and real life require.",
+    "research": "Rohrer and Taylor (2007) had students practise maths problems either in blocks or mixed. During practice, blocked students did better. On a test a week later, the interleaved group scored about 63% versus about 20% for the blocked group. Similar benefits have been found for learning to recognise painting styles and bird species.",
+    "better": "When learning things that are easy to confuse (tenses, problem types, styles), shuffle them together in practice. Decide what kind of problem it is first, then solve it."
+   },
+   "next": "sleep",
+   "game": {
+    "type": "sort",
+    "title": "Which past?",
+    "intro": "Mixed on purpose. Finished once (hablé), or going on (hablaba)?",
+    "left": "Going on (hablaba)",
+    "right": "Finished (hablé)",
+    "items": [
+     {
+      "text": "Every summer, we ___ to Agadir",
+      "side": 0
+     },
+     {
+      "text": "Yesterday at nine, she ___",
+      "side": 1
+     },
+     {
+      "text": "It ___ while I was waiting",
+      "side": 0
+     },
+     {
+      "text": "In 2019, he ___ his shop",
+      "side": 1
+     },
+     {
+      "text": "As a child, I ___ of the dark",
+      "side": 0
+     },
+     {
+      "text": "Suddenly the light ___ out",
+      "side": 1
+     }
+    ],
+    "win": "It's harder than a page of the same thing, because now you have to choose.",
+    "lose": "On a page marked \"preterite\", you'd have got every one of them. The exam won't be marked.",
+    "seconds": 26,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Week 2\nWednesday evening",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.76,
+       0.69
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Spanish past tenses: the preterite and the imperfect."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "In your book, there's a page of preterite exercises, then a page of imperfect exercises.",
+        "fx": [
+         [
+          "page",
+          22
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.71,
+       0.49
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You get them all right: when the page says \"preterite\", you use the preterite."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In the exam, nobody will tell you which one to use."
+       }
+      ],
+      "pan": [
+       0.51,
+       0.44
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Mock exam",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're perfect on the pages."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In a mock exam where the tenses are mixed, you score 55%."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You'd learned the forms, not when to choose them."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Mock exam",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Practice is slower and you make more mistakes."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But you're training the real skill: recognising which tense the sentence needs."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In the mock exam, 80%."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Vocabulary improves."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The past tenses stay a weak spot, and they're a big part of the writing section."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.7
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sleep",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday, 22:45 · the night before the exam",
+     "props": [
+      "phone",
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "spacing": "spaced"
+     },
+     "text": "The exam is at nine. You've studied well, spaced and tested, but a wave of panic says you don't know enough. Julien calls: he wants to do an all-night revision session together on video."
+    },
+    {
+     "if": {},
+     "text": "The exam is at nine. A wave of panic says you don't know enough. Julien calls: he wants to do an all-night revision session together on video."
+    }
+   ],
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "Come on, all night, with coffee. We'll cover everything one last time!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Let me think...\"",
+       "answer": "No time to think! Every hour counts!",
+       "face": "happy"
+      },
+      {
+       "text": "\"What's the plan exactly?\"",
+       "answer": "Everything! All the chapters! Until 6!",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Julien is waiting for an answer.",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "You hesitated, and the panic decided: all night."
+    },
+    "options": [
+     {
+      "text": "\"Let's do it.\" Every hour you add is a few more points tomorrow.",
+      "tag": "fell",
+      "set": {
+       "sleep": "allnight"
+      },
+      "stats": {
+       "memory": -2,
+       "calm": -2
+      },
+      "note": "Exam at nine, after two hours of sleep. Words on the tip of your tongue, all morning.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "examiner",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ],
+       "caption": "Monday, 10:30 · speaking test",
+       "say": {
+        "who": "examiner",
+        "text": "¿Puede repetir? Más despacio, por favor."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You cover a lot of pages until five. At nine, your brain is foggy. Words you knew on Friday hide behind your tongue, and in the speaking test your nerves are twice as loud."
+       }
+      ]
+     },
+     {
+      "text": "\"Half an hour of light review together. Then I'm going to sleep.\"",
+      "tag": "resisted",
+      "set": {
+       "sleep": "slept"
+      },
+      "stats": {
+       "memory": 2,
+       "calm": 2
+      },
+      "note": "Eight hours of sleep. The words were there in the morning.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "examiner",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Monday, 10:30 · speaking test",
+       "say": {
+        "who": "examiner",
+        "text": "Muy bien. Sigue, sigue."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Thirty minutes of quick flashcards with Julien, then bed at 23:30. In the morning, the words are there. In the speaking test, you're nervous, and fluent enough."
+       }
+      ]
+     },
+     {
+      "text": "Say no, then revise alone in bed until your eyes close by themselves.",
+      "tag": "mixed",
+      "set": {
+       "sleep": "inbed"
+      },
+      "stats": {
+       "memory": 0,
+       "calm": -1
+      },
+      "note": "Asleep at 02:00 with the book on your face.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "02:00",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You fall asleep at two with flashcards in your hand. Five hours of sleep. Better than none, worse than what you needed."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "sleep",
+    "title": "Sleep is when memories are saved",
+    "body": "Sleep isn't time away from learning; it's part of it. During sleep, the brain consolidates what you learned during the day, making it more stable and easier to recall. Pulling an all-nighter trades consolidation and clear thinking for a few hours of tired reading, a bad deal, especially when anxiety is already high.",
+    "research": "Diekelmann and Born (2010) reviewed evidence that sleep after learning strengthens memory consolidation. Gais and colleagues (2006) found that students who slept within a few hours of learning vocabulary remembered more than those who stayed awake longer before sleeping. Sleep deprivation also impairs attention and increases emotional reactivity (Yoo and colleagues, 2007).",
+    "better": "Before an exam or a big presentation: a short light review, then a full night's sleep. Study earlier, not later."
+   },
+   "next": null,
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Sunday, 22:45\nthe night before the exam",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.5,
+       0.72
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.52,
+       0.45
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The exam is at nine."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "spacing": "spaced"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You've studied well, spaced and tested, but a wave of panic says you don't know enough."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "spacing": "spaced"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Julien calls: he wants to do an all-night revision session together on video.",
+        "fx": [
+         [
+          "ring",
+          0
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "spacing": "spaced"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The exam is at nine. A wave of panic says you don't know enough."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "spacing": "spaced"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Julien calls: he wants to do an all-night revision session together on video.",
+        "fx": [
+         [
+          "ring",
+          0
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "spacing": "spaced"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Monday, 10:30\nspeaking test",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.57,
+        0.35
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "examiner",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "¿Puede repetir? Más despacio, por favor."
+        }
+       ],
+       "who": "examiner"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "examiner",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You cover a lot of pages until five. At nine, your brain is foggy."
+        }
+       ],
+       "pan": [
+        0.52,
+        0.45
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Words you knew on Friday hide behind your tongue, and in the speaking test your nerves are twice as loud."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "Monday, 10:30\nspeaking test",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "examiner",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Muy bien. Sigue, sigue."
+        }
+       ],
+       "who": "examiner"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "examiner",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty minutes of quick flashcards with Julien, then bed at 23:30."
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In the morning, the words are there."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "examiner",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In the speaking test, you're nervous, and fluent enough."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "02:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.51,
+        0.29
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You fall asleep at two with flashcards in your hand. Five hours of sleep."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Better than none, worse than what you needed."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.57
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "How you studied",
+   "text": [
+    {
+     "if": {
+      "reread": "retrieval",
+      "spacing": "spaced"
+     },
+     "text": "Blank pages, flashcards, shuffled tenses, thirty minutes a day. It felt hard every time. It worked."
+    },
+    {
+     "if": {
+      "reread": "reread"
+     },
+     "text": "Highlighters and rereading. Everything felt familiar and little stuck."
+    },
+    {
+     "if": {},
+     "text": "Some good methods, some comfortable ones."
+    }
+   ]
+  },
+  {
+   "title": "The tenses",
+   "text": [
+    {
+     "if": {
+      "interleave": "mixed"
+     },
+     "text": "Shuffled practice, 80% on the mock. The preterite and the imperfect finally make sense."
+    },
+    {
+     "if": {
+      "interleave": "blocked"
+     },
+     "text": "100% on the pages, 55% when they were mixed."
+    },
+    {
+     "if": {},
+     "text": "Lots of vocabulary, shaky tenses."
+    }
+   ]
+  },
+  {
+   "title": "The exam",
+   "text": [
+    {
+     "if": {
+      "sleep": "slept"
+     },
+     "text": "Eight hours of sleep, then a speaking test where the words were there. Results in six weeks; you have a good feeling."
+    },
+    {
+     "if": {
+      "sleep": "allnight"
+     },
+     "text": "Two hours of sleep and a foggy morning. Results in six weeks; you're not sure."
+    },
+    {
+     "if": {},
+     "text": "Five hours of sleep and flashcards in the bed."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: a campaign fails, and suddenly everyone \"knew it all along\". Including you. Plus a team trick for seeing failure before it happens.",
+ "cards": [
+  {
+   "id": 1090,
+   "title": "Test yourself, don't reread",
+   "ev": "Strong",
+   "idea": "Rereading feels productive but builds little lasting memory. Recalling from memory (self-testing) feels harder and works far better.",
+   "more": [
+    [
+     "Why it happens",
+     "Familiarity from rereading is mistaken for knowing. Retrieval strengthens the memory route you'll need later."
+    ],
+    [
+     "The evidence",
+     "Roediger and Karpicke (2006): a week later, tested students remembered about 61% versus 40% for rereaders. Karpicke, Butler and Roediger (2009) found most students still rely on rereading."
+    ],
+    [
+     "How to use it",
+     "Flashcards, blank-page recall, explaining aloud, practice questions. For work too: try to recall a process before checking the documentation."
+    ]
+   ],
+   "keep": "If it feels hard, it's working.",
+   "src": "Roediger and Karpicke, 2006; Karpicke, Butler and Roediger, 2009",
+   "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+  },
+  {
+   "id": 1091,
+   "title": "Spread it out",
+   "ev": "Strong",
+   "idea": "The same study time spread over days beats one long session for long-term memory. Short regular sessions, revisiting old material.",
+   "more": [
+    [
+     "Why it happens",
+     "Each spaced session requires a bit of effortful relearning, which strengthens memory more than repeating what's still fresh."
+    ],
+    [
+     "The evidence",
+     "Cepeda and colleagues (2006) reviewed hundreds of experiments showing a robust spacing advantage; Cepeda and colleagues (2008) found ideal gaps grow with the retention period."
+    ],
+    [
+     "How to use it",
+     "Thirty minutes a day beats six hours on Sunday. Each session, revisit something from days before."
+    ]
+   ],
+   "keep": "Little and often beats much and once.",
+   "src": "Cepeda et al., 2006; Cepeda et al., 2008",
+   "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+  },
+  {
+   "id": 1092,
+   "title": "Mix it up",
+   "ev": "Strong",
+   "idea": "Practising one type at a time feels smooth but doesn't teach you to choose. Mixing similar types trains the real skill.",
+   "more": [
+    [
+     "Why it happens",
+     "Blocked practice tells you which method to use; interleaved practice forces you to recognise it, as real tests and situations do."
+    ],
+    [
+     "The evidence",
+     "Rohrer and Taylor (2007) found interleaved maths practice led to about 63% on a later test versus 20% for blocked practice. Similar effects appear for categories like painting styles."
+    ],
+    [
+     "How to use it",
+     "Shuffle confusable things in practice: tenses, problem types, techniques. Decide which kind first, then solve."
+    ]
+   ],
+   "keep": "Choosing is a skill; practise choosing.",
+   "src": "Rohrer and Taylor, 2007",
+   "url": "https://doi.org/10.1007/s11251-007-9015-8"
+  },
+  {
+   "id": 1093,
+   "title": "Sleep is part of studying",
+   "ev": "Strong",
+   "idea": "Sleep consolidates what you learned. An all-nighter trades memory and clear thinking for tired reading.",
+   "more": [
+    [
+     "Why it happens",
+     "During sleep, the brain replays and stabilises new memories. Sleep loss also impairs attention and amplifies anxiety."
+    ],
+    [
+     "The evidence",
+     "Diekelmann and Born (2010) reviewed evidence for sleep-dependent memory consolidation. Gais and colleagues (2006) found sleeping soon after learning vocabulary improved retention."
+    ],
+    [
+     "How to use it",
+     "Before exams or big presentations: light review, then a full night. Study earlier rather than later."
+    ]
+   ],
+   "keep": "Study, then sleep on it.",
+   "src": "Diekelmann and Born, 2010; Gais et al., 2006",
+   "url": "https://doi.org/10.1038/nrn2762"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A week later, which group remembered more in Roediger and Karpicke's study?",
+   "options": [
+    "Those who reread",
+    "Those who tested themselves",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "About 61% versus 40%, though students predicted the opposite."
+  },
+  {
+   "q": "You have 12 hours to study vocabulary over three weeks. What's best?",
+   "options": [
+    "Two 6-hour sessions at the end",
+    "Short daily sessions revisiting old words",
+    "All in the first week"
+   ],
+   "answer": 1,
+   "why": "Spacing beats massing for long-term memory."
+  },
+  {
+   "q": "Why does mixing different types of exercises help?",
+   "options": [
+    "It's more fun",
+    "It trains you to recognise which method each problem needs",
+    "It's faster"
+   ],
+   "answer": 1,
+   "why": "Interleaving: 63% versus 20% in Rohrer and Taylor's study."
+  },
+  {
+   "q": "The night before an exam, what's best?",
+   "options": [
+    "An all-nighter with coffee",
+    "A light review, then a full night's sleep",
+    "Studying in bed until you fall asleep"
+   ],
+   "answer": 1,
+   "why": "Sleep consolidates memories."
+  },
+  {
+   "q": "Why do people keep rereading even though it works poorly?",
+   "options": [
+    "It makes material feel familiar, which feels like knowing",
+    "It's what teachers recommend",
+    "It's harder"
+   ],
+   "answer": 0,
+   "why": "Fluency is a misleading signal of learning."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "After the exam",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.14,
+     0.36
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Blank pages, flashcards, shuffled tenses, thirty minutes a day."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "reread": "retrieval",
+       "spacing": "spaced"
+      },
+      {
+       "reread": "reread"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "It felt hard every time. It worked."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "reread": "retrieval",
+       "spacing": "spaced"
+      },
+      {
+       "reread": "reread"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.13,
+     0.35
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Highlighters and rereading. Everything felt familiar and little stuck."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "reread": "retrieval",
+       "spacing": "spaced"
+      },
+      {
+       "reread": "reread"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some good methods, some comfortable ones."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "reread": "retrieval",
+       "spacing": "spaced"
+      },
+      {
+       "reread": "reread"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Shuffled practice, 80% on the mock."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "interleave": "mixed"
+      },
+      {
+       "interleave": "blocked"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The preterite and the imperfect finally make sense."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "interleave": "mixed"
+      },
+      {
+       "interleave": "blocked"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.33,
+     0.55
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "100% on the pages, 55% when they were mixed."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "interleave": "mixed"
+      },
+      {
+       "interleave": "blocked"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Lots of vocabulary, shaky tenses."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "interleave": "mixed"
+      },
+      {
+       "interleave": "blocked"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Eight hours of sleep, then a speaking test where the words were there."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sleep": "slept"
+      },
+      {
+       "sleep": "allnight"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Results in six weeks; you have a good feeling."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sleep": "slept"
+      },
+      {
+       "sleep": "allnight"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.43,
+     0.65
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two hours of sleep and a foggy morning."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sleep": "slept"
+      },
+      {
+       "sleep": "allnight"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Results in six weeks; you're not sure."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sleep": "slept"
+      },
+      {
+       "sleep": "allnight"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.43,
+     0.65
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Five hours of sleep and flashcards in the bed."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sleep": "slept"
+      },
+      {
+       "sleep": "allnight"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.21,
+     0.43
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

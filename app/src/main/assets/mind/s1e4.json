@@ -1,0 +1,3280 @@
+{
+ "id": "s1e4",
+ "season": 1,
+ "number": 4,
+ "topic": "How you decide",
+ "title": "The trip home",
+ "intro": "Ten days in Morocco with your mum and your sister Salma. Everyone has a different idea of a holiday, the news is full of a plane incident, and in the medina a vendor won't give you time to think. This episode has your first timed choice: when the bar runs out, not choosing is a choice too.",
+ "stats": [
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  },
+  {
+   "key": "family",
+   "name": "Family harmony",
+   "start": 6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "travel",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday evening · video call with Salma",
+     "say": {
+      "who": "salma",
+      "text": "Did you see the news? That plane in Lisbon. Let's drive and take the ferry. It's safer."
+     },
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The images are everywhere this week: an emergency landing, passengers on the runway. Driving means two days through Spain and the ferry from Algeciras, with Mum in the back seat. Salma sounds genuinely scared."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you suggest?",
+    "options": [
+     {
+      "text": "\"Let's drive, then. If you're scared, there's no point forcing it.\"",
+      "tag": "fell",
+      "set": {
+       "travel": "drive"
+      },
+      "stats": {
+       "savings": -0.4,
+       "family": -1
+      },
+      "note": "Two long days on the road.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Day 1 · motorway near Valencia",
+       "props": [
+        "car"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two long days, 1,700 km, Mum tired and car-sick. It felt safer. Per kilometre, it was actually the riskier option."
+       }
+      ]
+     },
+     {
+      "text": "\"The road is actually the riskier part. Let's fly, and I'll sit with you.\"",
+      "tag": "resisted",
+      "set": {
+       "travel": "fly"
+      },
+      "stats": {
+       "family": 1
+      },
+      "note": "Salma held your hand at take-off.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Okay. But I'm sitting next to you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Salma is still nervous, but agrees. You acknowledged her fear before giving her the numbers, which is why it worked."
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "\"What about the train and the ferry? A middle way for everyone.\"",
+      "tag": "mixed",
+      "set": {
+       "travel": "train"
+      },
+      "stats": {
+       "savings": -0.3
+      },
+      "note": "A long trip, but calmer.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Day 1 · Madrid station"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A long trip, but calm, and the train is genuinely safe. You chose it partly because of the news, not the numbers. This time it worked out."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "availability",
+    "title": "The availability heuristic",
+    "body": "We judge how likely something is by how easily examples come to mind. Dramatic, recent, widely reported events come to mind easily, so they feel more common than they are. Car accidents rarely make the news; plane incidents always do.",
+    "research": "Gerd Gigerenzer (2004) estimated that after 11 September 2001, so many Americans switched from flying to driving that about 1,500 extra people died on the roads in the following year: more than the number of passengers killed on the planes that day.",
+    "better": "When fear spikes after the news, ask: \"How often does this actually happen, compared with the alternative?\" Acknowledge the feeling first, then check the numbers."
+   },
+   "next": "plans",
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Did you see the news? I can't stop thinking about it. Please, let's drive."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"You're right, flying is too dangerous.\"",
+       "answer": "Thank you. I knew you'd understand.",
+       "face": "happy"
+      },
+      {
+       "text": "\"I'm scared too. Can we look at the actual risk of each, together?\"",
+       "answer": "Okay... but I'm still scared.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       }
+      },
+      {
+       "text": "\"That's silly, Salma.\"",
+       "answer": "Don't call me silly.",
+       "face": "angry",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "salma": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Sunday evening",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.2,
+       0.42
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "LISBON"
+       ],
+       "sub": "emergency landing, live"
+      },
+      "secs": 3.3375
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Did you see the news? That plane in Lisbon. Let's drive and take the ferry. It's safer."
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       },
+       {
+        "who": "mum",
+        "face": "happy"
+       },
+       {
+        "who": "vendor",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The images are everywhere this week: an emergency landing, passengers on the runway."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "empty",
+      "bg": "airport",
+      "grade": "night",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Driving means two days through Spain and the ferry from Algeciras, with Mum in the back seat.",
+        "fx": [
+         [
+          "car_pass",
+          0
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma sounds genuinely scared."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Day 1\nmotorway near Valencia",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.53,
+        0.31
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two long days, 1,700 km, Mum tired and car-sick. It felt safer."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Per kilometre, it was actually the riskier option."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.57,
+        0.5
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. But I'm sitting next to you."
+        }
+       ],
+       "who": "salma",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma is still nervous, but agrees."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You acknowledged her fear before giving her the numbers, which is why it worked."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Day 1\nMadrid station",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.15,
+        0.37
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A long trip, but calm, and the train is genuinely safe.",
+         "fx": [
+          [
+           "train",
+           27
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.17,
+        0.24
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You chose it partly because of the news, not the numbers."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "This time it worked out."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plans",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "salma",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Day 3 · Tangier, the family flat",
+     "say": {
+      "who": "mum",
+      "text": "So, my children. What shall we do with the rest of the week?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You've been dreaming of a beach week in Taghazout: surf, sun, doing nothing. Surely everyone wants that after a hard year. You've even found a place with a sea view."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Book the beach house before it goes. After this year, who'd say no?",
+      "tag": "fell",
+      "set": {
+       "plans": "beach"
+      },
+      "stats": {
+       "savings": -0.9,
+       "family": -2
+      },
+      "note": "Mum smiled politely.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "salma",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "You booked it already? I wanted to see Fès. Mum wanted to visit Aunt Khadija."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Salma wanted to see Fès. Mum wanted to visit her sister in Meknès. Nobody says much on the drive to the coast."
+       }
+      ]
+     },
+     {
+      "text": "Ask each of them, separately, what would make it a good week.",
+      "tag": "resisted",
+      "set": {
+       "plans": "asked"
+      },
+      "stats": {
+       "family": 2,
+       "savings": -0.6
+      },
+      "note": "Three different answers.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Honestly? I'd love to see my sister in Meknès."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three different answers: the beach, Fès, Aunt Khadija in Meknès. You plan Meknès and Fès together, and two days at the beach at the end. Everyone gets something."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "\"Mum, you decide.\" It's her holiday as much as anyone's.",
+      "tag": "mixed",
+      "set": {
+       "plans": "mum"
+      },
+      "stats": {
+       "family": 0,
+       "savings": -0.5
+      },
+      "note": "Kind, but nobody else spoke.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Then we visit Aunt Khadija!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mum is happy. Salma sulks a little: nobody asked her either."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "consensus",
+    "title": "The false consensus effect",
+    "body": "We assume others share our preferences, opinions and plans more than they do. Our own view feels so natural that it seems obvious, so we don't check.",
+    "research": "In a study by Ross, Greene and House (1977), students were asked to walk around campus wearing a sandwich board reading \"Eat at Joe's\". Those who agreed guessed that most others would agree too; those who refused guessed most others would refuse.",
+    "better": "Ask before assuming, ideally one person at a time, so the loudest voice or the first answer doesn't shape everyone else's."
+   },
+   "next": "souk",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "So what will we do this summer, my son? Your sister has ideas too."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I've found the perfect beach place! You'll love it.\"",
+       "answer": "The beach... yes. Maybe.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Before I suggest anything: what would you each love to do?\"",
+       "answer": "Me? Nobody ever asks me. I'd love to see Fès again.",
+       "face": "happy",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Whatever you want, I don't mind.\"",
+       "answer": "You always say that.",
+       "face": "thinking"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "riad",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [],
+      "card": "Day 3 · Tangier\nthe family flat",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.46,
+       0.68
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "salma",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So, my children. What shall we do with the rest of the week?"
+       }
+      ],
+      "who": "mum",
+      "pan": [
+       0.39,
+       0.46
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "park",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been dreaming of a beach week in Taghazout: surf, sun, doing nothing."
+       }
+      ],
+      "tr": "dissolve"
+     },
+     {
+      "shot": "empty",
+      "bg": "park",
+      "grade": "day",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Surely everyone wants that after a hard year."
+       }
+      ],
+      "pan": [
+       0.4,
+       0.62
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've even found a place with a sea view.",
+        "fx": [
+         [
+          "waves",
+          33
+         ]
+        ]
+       }
+      ],
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "thinking"
+       }
+      ],
+      "secs": 1.6
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.6,
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You booked it already? I wanted to see Fès. Mum wanted to visit Aunt Khadija."
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "salma",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma wanted to see Fès. Mum wanted to visit her sister in Meknès."
+        }
+       ],
+       "pan": [
+        0.4,
+        0.47
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody says much on the drive to the coast.",
+         "fx": [
+          [
+           "car_pass",
+           17
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Honestly? I'd love to see my sister in Meknès."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three different answers: the beach, Fès, Aunt Khadija in Meknès."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You plan Meknès and Fès together, and two days at the beach at the end."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone gets something."
+        }
+       ],
+       "pan": [
+        0.67,
+        0.6
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then we visit Aunt Khadija!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum is happy. Salma sulks a little: nobody asked her either."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "souk",
+   "panels": [
+    {
+     "bg": "medina",
+     "chars": [
+      {
+       "who": "vendor",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Day 6 · the medina in Fès",
+     "say": {
+      "who": "vendor",
+      "text": "This lamp, handmade, for you, my friend: 1,200 dirhams. Last price! Decide now, other people want it!"
+     },
+     "props": [
+      "lamp"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Salma loves the lamp. The vendor is already wrapping it. Earlier, at a fixed-price shop, you saw similar lamps for 300 to 400 dirhams. People are pushing past behind you."
+    }
+   ],
+   "choice": {
+    "prompt": "Quick! What do you say?",
+    "timer": {
+     "seconds": 12,
+     "default": 0,
+     "note": "You hesitated, so he decided for you."
+    },
+    "options": [
+     {
+      "text": "\"Okay, 1,000?\" It's less than half of what he asked for.",
+      "tag": "fell",
+      "set": {
+       "souk": "anchored"
+      },
+      "stats": {
+       "savings": -0.09
+      },
+      "note": "He accepted instantly. Too instantly.",
+      "panel": {
+       "bg": "medina",
+       "chars": [
+        {
+         "who": "vendor",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "vendor",
+        "text": "For you, 1,000. Deal!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He accepts instantly. Too instantly. You paid about three times the fixed-shop price, because the first number was his."
+       }
+      ]
+     },
+     {
+      "text": "\"The fixed-price shop has these for 350. I'll give you 350.\"",
+      "tag": "resisted",
+      "set": {
+       "souk": "own"
+      },
+      "stats": {
+       "savings": -0.03,
+       "family": 1
+      },
+      "note": "Salma was impressed.",
+      "panel": {
+       "bg": "medina",
+       "chars": [
+        {
+         "who": "vendor",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "vendor",
+        "text": "350?! ...400. Final."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He acts offended, then settles at 400. Under pressure, you used the rule from episode 1: your number first, based on what you know."
+       }
+      ]
+     },
+     {
+      "text": "Smile, say \"no thank you\", and keep walking with Salma.",
+      "tag": "mixed",
+      "set": {
+       "souk": "left"
+      },
+      "stats": {},
+      "note": "He called after you: \"500!\"",
+      "panel": {
+       "bg": "medina",
+       "chars": [
+        {
+         "who": "vendor",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "vendor",
+        "text": "Wait! 500! 500!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He calls \"500!\" after you. Walking away broke the pressure. You didn't get the lamp, but you learned what his \"last price\" was worth."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "timepressure",
+    "title": "Anchors under time pressure",
+    "body": "Time pressure doesn't create new biases; it makes us lean harder on the old ones. With no time to think, the first number and the loudest voice win. That's why sellers add urgency: it turns off the careful part of your mind.",
+    "research": "Kruglanski and Freund (1983) found that under time pressure, people relied more on first impressions and anchors. This scene tested the anchoring lesson from episode 1, weeks later and under pressure: the kind of spaced practice that makes lessons stick.",
+    "better": "Have your rule ready before you need it: \"My number first, from what I know\" or \"No decisions under pressure, I walk away and come back.\" Walking away is always an option."
+   },
+   "next": "bank",
+   "talk": [
+    {
+     "who": "vendor",
+     "line": [
+      {
+       "if": {},
+       "text": "Beautiful lamp, my friend! Hand-made! For your sister, special price!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"How much?\"",
+       "answer": "For you, eight hundred! Very good price!",
+       "face": "smug"
+      },
+      {
+       "text": "\"I've seen similar ones at 300 to 400. What's your best price?\"",
+       "answer": "Ah, you know the souk! Okay, okay, let's talk.",
+       "face": "thinking"
+      },
+      {
+       "text": "\"I'll take it, whatever the price.\"",
+       "answer": "Excellent!",
+       "face": "happy",
+       "stats": {
+        "savings": -0.1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "chat",
+    "title": "Bargain",
+    "intro": "He's fast. Don't let him set the pace, and don't be rude.",
+    "who": "vendor",
+    "steps": [
+     {
+      "msgs": [
+       "For you, my friend: 2,500!",
+       "Handmade! My grandfather!"
+      ],
+      "replies": [
+       {
+        "text": "It's beautiful. What would you say to 350?",
+        "good": true,
+        "answer": "350! You want to kill my grandfather?"
+       },
+       {
+        "text": "2,500?! Would you take 2,000?",
+        "good": false,
+        "answer": "2,000! Sold! ...Almost sold."
+       },
+       {
+        "text": "Wow. That's a lot...",
+        "good": false,
+        "answer": "Then tell me your price. Quick!"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "My brother sells it for 3,000.",
+       "Last price: 1,200."
+      ],
+      "replies": [
+       {
+        "text": "Okay, 1,000.",
+        "good": false,
+        "answer": "Now we're friends!"
+       },
+       {
+        "text": "The fixed-price shop has it for 350.",
+        "good": true,
+        "answer": "...Which shop?"
+       },
+       {
+        "text": "Your brother is a thief!",
+        "good": false,
+        "answer": "My brother? You insult my brother?"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "600, and you leave me nothing.",
+       "You're walking away??"
+      ],
+      "replies": [
+       {
+        "text": "350. Otherwise, have a good evening!",
+        "good": true,
+        "answer": "...Take it. Take it before I cry."
+       },
+       {
+        "text": "Fine, 600!",
+        "good": false,
+        "answer": "A pleasure! Come back tomorrow!"
+       },
+       {
+        "text": "(say nothing, look sorry)",
+        "good": false,
+        "answer": "550! Final! Final!"
+       }
+      ]
+     }
+    ],
+    "phone": false,
+    "win": "He came to you as soon as you named your own number.",
+    "lose": "Every time you started from his number, he won.",
+    "stat": "savings"
+   },
+   "film": {
+    "bg": "medina",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [],
+      "card": "Day 6\nthe medina, Fès",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.52,
+       0.3
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_medina",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "vendor",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "This lamp, handmade, for you, my friend: 1,200 dirhams. Last price! Decide now, other people want it!"
+       }
+      ],
+      "who": "vendor"
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma loves the lamp. The vendor is already wrapping it.",
+        "fx": [
+         [
+          "paper2",
+          36
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "The fixed-price shop",
+       "lines": [
+        "Same kind of lamp",
+        "300 to 400 dirhams"
+       ]
+      },
+      "secs": 3.6,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Earlier, at a fixed-price shop, you saw similar lamps for 300 to 400 dirhams."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "vendor",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "People are pushing past behind you."
+       }
+      ],
+      "score": "score_tense",
+      "pan": [
+       0.78,
+       0.71
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "vendor",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "medina",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "vendor",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "For you, 1,000. Deal!"
+        }
+       ],
+       "who": "vendor",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He accepts instantly. Too instantly."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "vendor",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You paid about three times the fixed-shop price, because the first number was his."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.69,
+        0.62
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "vendor",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "350?! ...400. Final."
+        }
+       ],
+       "who": "vendor",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "vendor",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "smug",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He acts offended, then settles at 400."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Under pressure, you used the rule from episode 1: your number first, based on what you know."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "vendor",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Wait! 500! 500!"
+        }
+       ],
+       "who": "vendor",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He calls \"500!\" after you. Walking away broke the pressure."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "medina",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "vendor",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You didn't get the lamp, but you learned what his \"last price\" was worth."
+        }
+       ],
+       "pan": [
+        0.69,
+        0.62
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bank",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Day 9 · the last evening",
+     "say": {
+      "who": "mum",
+      "text": "The bank called. If I sign their savings plan this week, they give me 1,000 dirhams straight away!"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You read the leaflet. The plan locks Mum's savings for ten years, with fees of 2.5% a year. On her savings of 150,000 dirhams, that's roughly 3,750 dirhams in fees every year, over 35,000 in ten years. The 1,000 dirham gift is today."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell her?",
+    "options": [
+     {
+      "text": "\"1,000 dirhams just for signing, from your own bank? Take it, Mum.\"",
+      "tag": "fell",
+      "set": {
+       "bank": "signed"
+      },
+      "stats": {
+       "family": 1
+      },
+      "note": "Mum is happy, tonight.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "My clever son!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mum is delighted, tonight. Over ten years the fees will cost her about 35 times the gift."
+       }
+      ]
+     },
+     {
+      "text": "\"Let's add up what it costs over ten years before you sign.\"",
+      "tag": "resisted",
+      "set": {
+       "bank": "compared"
+      },
+      "stats": {
+       "family": 1
+      },
+      "note": "Mum went quiet, then thanked you.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "35,000 for a gift of 1,000? Ya Allah. No."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You add it up together on the back of the leaflet. Mum is shocked, then grateful. You find a plan without entry fees at another bank."
+       }
+      ]
+     },
+     {
+      "text": "\"There's no hurry, Mum. Let's think about it another time.\"",
+      "tag": "mixed",
+      "set": {
+       "bank": "later"
+      },
+      "stats": {},
+      "note": "\"Later\" often means \"never\".",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Two months later",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Later never comes. The money stays in a current account earning nothing. Better than the bad plan, but nobody made a decision."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "present",
+    "title": "Present bias",
+    "body": "A reward today feels much bigger than a larger cost spread over the future. The gift is vivid and immediate; the fees are small, abstract and far away. So we trade long-term costs for short-term pleasure.",
+    "research": "In a study by Read and van Leeuwen (1998), office workers chose a snack to receive a week later: most picked fruit. When choosing a snack to eat right away, most picked chocolate or crisps. What we choose for \"future me\" changes when the reward is now.",
+    "bar": {
+     "a": "chose fruit for next week (%)",
+     "av": 74,
+     "b": "chose fruit for right now (%)",
+     "bv": 30,
+     "max": 100
+    },
+    "better": "Turn the future into one number today: \"What does this cost in total over the whole period?\" Then compare it with the gift."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "The man at the bank was so kind. And a gift of 1,000 dirhams today! Should I sign?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"A gift is a gift, Mum!\"",
+       "answer": "That's what I thought!",
+       "face": "happy"
+      },
+      {
+       "text": "\"Let's add up all the fees over ten years first.\"",
+       "answer": "You and your calculations! Okay, show me.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       }
+      },
+      {
+       "text": "\"Banks always lie.\"",
+       "answer": "Not all of them!",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "riad",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Day 9\nthe last evening",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.46,
+       0.68
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The bank called. If I sign their savings plan this week, they give me 1,000 dirhams straight away!"
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You read the leaflet."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "The small print",
+       "lines": [
+        "Locked for 10 years",
+        "Fees: 2.5% a year"
+       ]
+      },
+      "score": "",
+      "secs": 5.025,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "On her 150,000 dirhams",
+       "lines": [
+        "The gift|1000 MAD",
+        "Fees in ten years|35000 MAD"
+       ]
+      },
+      "sfx": "hit",
+      "secs": 5.0
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The plan locks Mum's savings for ten years, with fees of 2.5% a year."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The 1,000 dirham gift is today."
+       }
+      ],
+      "score": "score_think",
+      "pan": [
+       0.24,
+       0.31
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "My clever son!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum is delighted, tonight."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Over ten years the fees will cost her about 35 times the gift."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "35,000 for a gift of 1,000? Ya Allah. No."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You add it up together on the back of the leaflet."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum is shocked, then grateful."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You find a plan without entry fees at another bank."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Two months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.46,
+        0.68
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later never comes. The money stays in a current account earning nothing."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Better than the bad plan, but nobody made a decision."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The journey",
+   "text": [
+    {
+     "if": {
+      "travel": "drive"
+     },
+     "text": "Two days of driving each way. Mum says it was \"an adventure\". Her back says otherwise."
+    },
+    {
+     "if": {
+      "travel": "train"
+     },
+     "text": "A long but calm journey by train and ferry. Salma read a whole book."
+    },
+    {
+     "if": {},
+     "text": "Salma squeezed your hand at take-off, then fell asleep before the drinks."
+    }
+   ]
+  },
+  {
+   "title": "The week",
+   "text": [
+    {
+     "if": {
+      "plans": "beach"
+     },
+     "text": "Beach week. You loved it. Salma and Mum were polite about it."
+    },
+    {
+     "if": {
+      "plans": "mum"
+     },
+     "text": "Aunt Khadija cried when she saw Mum. Salma didn't get Fès, and reminded you twice."
+    },
+    {
+     "if": {},
+     "text": "Meknès, Fès and two days at the beach. Aunt Khadija made a feast. Salma got her photos of Fès."
+    }
+   ]
+  },
+  {
+   "title": "The lamp",
+   "text": [
+    {
+     "if": {
+      "souk": "anchored"
+     },
+     "text": "A beautiful lamp, at three times the price. Salma doesn't know, and you won't tell her."
+    },
+    {
+     "if": {
+      "souk": "left"
+     },
+     "text": "No lamp, but a story. Salma found the same one for 350 the next day."
+    },
+    {
+     "if": {},
+     "text": "The lamp is on Salma's desk in Lyon. She tells everyone how you haggled."
+    }
+   ]
+  },
+  {
+   "title": "Mum's savings",
+   "text": [
+    {
+     "if": {
+      "bank": "signed"
+     },
+     "text": "Mum signed the plan. Next year, you'll notice the fees on her statement."
+    },
+    {
+     "if": {
+      "bank": "later"
+     },
+     "text": "Mum's money is still in her current account. \"We'll look at it later,\" she says."
+    },
+    {
+     "if": {},
+     "text": "Mum moved her savings to a plan without entry fees. She tells Aunt Khadija to do the same."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: Yassine's cousin Mehdi has a trading app that \"makes 8% a month\". Yassine is already in. This time, you'll only find out what went on at the very end.",
+ "cards": [
+  {
+   "id": 1014,
+   "title": "Easy to imagine isn't likely",
+   "ev": "Strong",
+   "idea": "We judge how common something is by how easily examples come to mind. Dramatic news makes rare risks feel frequent and everyday risks feel safe.",
+   "more": [
+    [
+     "Why it happens",
+     "Tversky and Kahneman described the availability heuristic: memory is used as a shortcut for frequency. Vivid, recent and emotional events are easiest to recall."
+    ],
+    [
+     "The evidence",
+     "Gigerenzer (2004) estimated about 1,500 extra road deaths in the year after 11 September 2001, as people avoided flying. Surveys repeatedly find people overestimate dramatic causes of death and underestimate common ones."
+    ],
+    [
+     "How to use it",
+     "When a recent event makes you afraid, look up how often it happens, and compare it with the alternative you'd choose instead. Name the feeling, then check the numbers."
+    ]
+   ],
+   "keep": "Ask how often it happens, not how easily you can picture it.",
+   "src": "Tversky and Kahneman, 1973; Gigerenzer, 2004",
+   "url": "https://doi.org/10.1111/j.0956-7976.2004.01504006.x"
+  },
+  {
+   "id": 1015,
+   "title": "Others don't think like you",
+   "ev": "Strong",
+   "idea": "We overestimate how many people share our tastes, opinions and plans. Ask before you assume, and ask people one at a time.",
+   "more": [
+    [
+     "Why it happens",
+     "Our own view feels like the natural, reasonable one. We also spend time with people similar to us, which seems to confirm it."
+    ],
+    [
+     "The evidence",
+     "Ross, Greene and House (1977) found that students who agreed to wear an \"Eat at Joe's\" sign thought most peers would agree; those who refused thought most would refuse. A meta-analysis by Mullen and colleagues (1985) confirmed the effect across many studies."
+    ],
+    [
+     "How to use it",
+     "Before planning for a group, ask each person separately. At work, don't assume your team agrees because nobody objected; ask directly."
+    ]
+   ],
+   "keep": "Ask before you assume they agree.",
+   "src": "Ross, Greene and House, 1977",
+   "url": "https://doi.org/10.1016/0022-1031(77)90049-X"
+  },
+  {
+   "id": 1016,
+   "title": "Pressure amplifies your biases",
+   "ev": "Moderate",
+   "idea": "Under time pressure, we rely even more on first numbers and first impressions. Decide your rule in advance, and remember you can always walk away.",
+   "more": [
+    [
+     "Why it happens",
+     "Careful thinking takes time and effort. When time runs short, the mind falls back on shortcuts, and whoever sets the pace sets the frame."
+    ],
+    [
+     "The evidence",
+     "Kruglanski and Freund (1983) found time pressure increased reliance on first impressions and anchors. The size of these effects varies between studies, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Prepare simple rules for high-pressure moments: \"My number first\", \"I never sign on the same day\", \"If rushed, I walk away\". Rules decided calmly protect you when you can't think."
+    ]
+   ],
+   "keep": "Decide your rule calmly, before the pressure comes.",
+   "src": "Kruglanski and Freund, 1983",
+   "url": "https://doi.org/10.1016/0022-1031(83)90022-7"
+  },
+  {
+   "id": 1017,
+   "title": "Now beats later, unfairly",
+   "ev": "Strong",
+   "idea": "A small reward today can outweigh a much bigger cost later. Add up the total over time before deciding.",
+   "more": [
+    [
+     "Why it happens",
+     "The present is vivid; the future feels abstract, like it belongs to someone else. Economists call this present bias, or hyperbolic discounting."
+    ],
+    [
+     "The evidence",
+     "Read and van Leeuwen (1998) found most people chose fruit for next week but junk food for right now. Similar patterns explain why people under-save for retirement and sign up for offers with welcome gifts and high long-term fees."
+    ],
+    [
+     "How to use it",
+     "Translate future costs into one present number: \"total cost over ten years\". For good habits, make the future benefit concrete, or use automatic commitments like scheduled transfers."
+    ]
+   ],
+   "keep": "Add up the total before you accept the gift.",
+   "src": "Read and van Leeuwen, 1998; Laibson, 1997",
+   "url": "https://doi.org/10.1006/obhd.1998.2781"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "After a widely reported plane incident, what's the best way to judge the risk of flying?",
+   "options": [
+    "How scary the images were",
+    "How often it happens compared with the alternative",
+    "Whether friends are cancelling flights"
+   ],
+   "answer": 1,
+   "why": "Availability makes vivid events feel common. Compare the real frequencies."
+  },
+  {
+   "q": "You're sure everyone will love your holiday plan. What should you do first?",
+   "options": [
+    "Book it as a surprise",
+    "Ask each person separately",
+    "Ask the group all at once"
+   ],
+   "answer": 1,
+   "why": "False consensus: check, one at a time, so one voice doesn't shape the rest."
+  },
+  {
+   "q": "A seller says \"Last price, decide now!\" Which rule helps most?",
+   "options": [
+    "Counter just below his price",
+    "Say your own number based on what you know, or walk away",
+    "Accept to avoid conflict"
+   ],
+   "answer": 1,
+   "why": "Time pressure strengthens anchors. Your number, or walking away, breaks the frame."
+  },
+  {
+   "q": "A bank gives a gift of 1,000 today for a plan costing 2.5% a year for 10 years. What should you do?",
+   "options": [
+    "Take the gift",
+    "Calculate the total cost over 10 years first",
+    "Wait without deciding"
+   ],
+   "answer": 1,
+   "why": "Present bias. Turn the future cost into one number today and compare."
+  },
+  {
+   "q": "Why did the timed choice in the medina matter?",
+   "options": [
+    "It tested a lesson from episode 1 under pressure",
+    "It introduced a brand-new bias",
+    "It was only for fun"
+   ],
+   "answer": 0,
+   "why": "Spaced practice under realistic pressure is what makes lessons stick."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "Back in Montpellier",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.38,
+     0.6
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two days of driving each way. Mum says it was \"an adventure\".",
+      "fx": [
+       [
+        "car_pass",
+        4
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "travel": "drive"
+      },
+      {
+       "travel": "train"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Her back says otherwise."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "travel": "drive"
+      },
+      {
+       "travel": "train"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.37,
+     0.59
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A long but calm journey by train and ferry. Salma read a whole book.",
+      "fx": [
+       [
+        "train",
+        24
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "travel": "drive"
+      },
+      {
+       "travel": "train"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma squeezed your hand at take-off, then fell asleep before the drinks.",
+      "fx": [
+       [
+        "plane",
+        25
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "travel": "drive"
+      },
+      {
+       "travel": "train"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Beach week. You loved it. Salma and Mum were polite about it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "plans": "beach"
+      },
+      {
+       "plans": "mum"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Aunt Khadija cried when she saw Mum."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "plans": "beach"
+      },
+      {
+       "plans": "mum"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma didn't get Fès, and reminded you twice."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "plans": "beach"
+      },
+      {
+       "plans": "mum"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.26,
+     0.48
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Meknès, Fès and two days at the beach. Aunt Khadija made a feast."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "plans": "beach"
+      },
+      {
+       "plans": "mum"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma got her photos of Fès."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "plans": "beach"
+      },
+      {
+       "plans": "mum"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A beautiful lamp, at three times the price."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "souk": "anchored"
+      },
+      {
+       "souk": "left"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Salma doesn't know, and you won't tell her."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "souk": "anchored"
+      },
+      {
+       "souk": "left"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.81,
+     0.59
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No lamp, but a story. Salma found the same one for 350 the next day."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "souk": "anchored"
+      },
+      {
+       "souk": "left"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "medina",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The lamp is on Salma's desk in Lyon. She tells everyone how you haggled."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "souk": "anchored"
+      },
+      {
+       "souk": "left"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum signed the plan. Next year, you'll notice the fees on her statement.",
+      "fx": [
+       [
+        "pen",
+        4
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bank": "signed"
+      },
+      {
+       "bank": "later"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum's money is still in her current account."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bank": "signed"
+      },
+      {
+       "bank": "later"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "\"We'll look at it later,\" she says."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bank": "signed"
+      },
+      {
+       "bank": "later"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.45,
+     0.67
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum moved her savings to a plan without entry fees."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bank": "signed"
+      },
+      {
+       "bank": "later"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "She tells Aunt Khadija to do the same."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bank": "signed"
+      },
+      {
+       "bank": "later"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.44,
+     0.66
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.43,
+     0.65
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

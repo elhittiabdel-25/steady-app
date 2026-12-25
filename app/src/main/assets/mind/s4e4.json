@@ -1,0 +1,3852 @@
+{
+ "id": "s4e4",
+ "season": 4,
+ "number": 4,
+ "topic": "Your habits",
+ "title": "Willpower",
+ "intro": "For twenty years, psychology said willpower was like a battery that runs down during the day. Then large replications found the effect much smaller than claimed, possibly close to zero. This episode is about what actually helps people who seem to have \"great self-control\": it's mostly not what you think.",
+ "stats": [
+  {
+   "key": "habits",
+   "name": "Your habits",
+   "start": 4
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "battery",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Wednesday, 18:30 · after a long day"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Christian rewrote your presentation twice, a client shouted on the phone, and you held it together all day. Now it's gym time. A thought arrives, very reasonable: \"I've used up all my willpower today. I've got nothing left.\""
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "(walking out with you) Gym tonight? I'm exhausted but I'm going. It always makes me feel better after."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I can't. I've got zero willpower left after today.\"",
+       "answer": "I used to say that. Then I noticed I always had energy for the sofa.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Exhausted too. But you're right, it helps. Walk with me?\"",
+       "answer": "Deal. We'll go slowly.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       },
+       "set": {
+        "lina_gym": "yes"
+       }
+      },
+      {
+       "text": "\"Maybe. Let's see.\"",
+       "answer": "\"Let's see\" means no, you know.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Rest tonight. You've spent all your willpower, and you'd train badly.",
+      "tag": "fell",
+      "set": {
+       "battery": "skipped"
+      },
+      "stats": {
+       "habits": -1,
+       "calm": -1
+      },
+      "note": "The sofa didn't make you feel rested.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "21:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two hours on the sofa with the phone. You don't feel rested; you feel stuck. The story \"I'm empty\" made sure you were."
+       }
+      ]
+     },
+     {
+      "text": "\"Tired, yes. Empty, no.\" Go for thirty minutes, and see.",
+      "tag": "resisted",
+      "set": {
+       "battery": "went"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 2
+      },
+      "note": "Thirty minutes. You came home lighter than you left.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "19:00"
+      },
+      "outcome": [
+       {
+        "if": {
+         "lina_gym": "yes"
+        },
+        "text": "You walk there with Lina, slowly. Thirty minutes, nothing heroic. On the way home, the day feels further away."
+       },
+       {
+        "if": {},
+        "text": "Thirty minutes, nothing heroic. On the way home, the day feels further away, and you're surprised by how much energy you had after all."
+       }
+      ]
+     },
+     {
+      "text": "Go, and do the full session at maximum. Prove that you still can.",
+      "tag": "mixed",
+      "set": {
+       "battery": "forced"
+      },
+      "stats": {
+       "habits": 0,
+       "calm": -1
+      },
+      "note": "You proved it. You also dreaded Friday's session.",
+      "panel": {
+       "bg": "gym",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "20:15"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You go, and you push hard out of stubbornness. It works tonight, but the gym starts to feel like a punishment, and Friday's session is harder to start."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "depletion",
+    "title": "Willpower isn't a battery",
+    "body": "The idea that self-control is a limited resource that runs down with use (\"ego depletion\") was hugely popular. But a very large replication found little or no effect. What does seem to matter is what you believe: people who think willpower runs out tend to give up sooner after effort. Tiredness is real; an \"empty tank\" is mostly a story.",
+    "research": "Baumeister and colleagues (1998) proposed ego depletion. In 2016, a pre-registered replication across 23 laboratories and over 2,000 participants (Hagger and colleagues) found an effect close to zero. Job, Dweck and Walton (2010) found that people who believed willpower is limited performed worse after a demanding task, while those who believed it isn't limited didn't. That finding itself has had mixed replications, so it's best seen as suggestive.",
+    "better": "When you hear \"I've got nothing left\", treat it as a feeling, not a fact. Lower the bar instead of cancelling: a short session, ten minutes, one page."
+   },
+   "next": "midnight",
+   "game": {
+    "type": "steady",
+    "title": "On the bench",
+    "intro": "Coat on, gym bag at your feet. Sit down for one minute before you decide.",
+    "rounds": 4,
+    "win": "You're tired. But you aren't empty, and now you can tell the difference.",
+    "lose": "You couldn't settle. That doesn't mean there's nothing left.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "street",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.2,
+      "sfx": "tick"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.2,
+      "sfx": "tick"
+     },
+     {
+      "shot": "title",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "nabil",
+        "face": "happy"
+       },
+       {
+        "who": "roux",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "Wednesday, 18:30\nafter a long day",
+      "tr": "fade",
+      "score": "score_think",
+      "secs": 3.0,
+      "pan": [
+       0.18,
+       0.4
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Christian rewrote your presentation twice, a client shouted on the phone, and you held it together all day."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now it's gym time."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I've used up all my willpower today. I've got nothing left."
+       }
+      ],
+      "who": "you",
+      "score": "",
+      "thought": true
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two hours on the sofa with the phone."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't feel rested; you feel stuck."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The story \"I'm empty\" made sure you were."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [],
+       "card": "19:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_gym",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk there with Lina, slowly. Thirty minutes, nothing heroic.",
+         "fx": [
+          [
+           "steps_street",
+           4
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "lina_gym": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way home, the day feels further away."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "lina_gym": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty minutes, nothing heroic."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "lina_gym": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "gym",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way home, the day feels further away, and you're surprised by how much energy you had after all."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "lina_gym": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.8,
+        0.73
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "gym",
+       "grade": "night",
+       "chars": [],
+       "card": "20:15",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "gym",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You go, and you push hard out of stubbornness."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "gym",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It works tonight, but the gym starts to feel like a punishment, and Friday's session is harder to start."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.38
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "midnight",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "caption": "Friday, 23:50",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Saved card · one-click buy",
+     "props": [
+      "shop_cart"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Every night this month, around midnight, you end up on the same shopping app: trainers, headphones, a jacket. You resist most nights, through gritted teeth. You've still spent €340 this month on things you didn't need. Your card is saved; buying takes one tap."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "(message) Bro, why do you have three packages at Mum's address? 😂"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Shopping therapy. I can stop whenever I want.\"",
+       "answer": "Sure. That's what I said about my coffee machine collection.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Honestly? I shop at midnight when I'm tired. It's becoming a thing.\"",
+       "answer": "Same with me and food delivery. I deleted my card from the app. Best decision.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "set": {
+        "hamzatip": "yes"
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"Gifts! For you, maybe.\"",
+       "answer": "Lies. But I'll take the jacket.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you deal with it?",
+    "options": [
+     {
+      "text": "Keep saying no. You manage it most nights; it's a matter of discipline.",
+      "tag": "fell",
+      "set": {
+       "midnight": "resist"
+      },
+      "stats": {
+       "savings": -0.3,
+       "calm": -1
+      },
+      "note": "Resisted 20 nights out of 30. The other 10 cost €310.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Next month",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You resist twenty nights out of thirty, which feels heroic. The other ten nights cost €310. Every night is still a fight."
+       }
+      ]
+     },
+     {
+      "text": "Remove the saved card, and take the app off the phone tonight.",
+      "tag": "resisted",
+      "set": {
+       "midnight": "removed"
+      },
+      "stats": {
+       "savings": 0.2,
+       "calm": 2,
+       "habits": 1
+      },
+      "note": "Next month: €45, all things you needed.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Next month",
+       "props": [
+        "laptop",
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {
+         "hamzatip": "yes"
+        },
+        "text": "Hamza's trick. At midnight, the temptation is still there, but the path is long: find the laptop, log in, type the card number. You never bother. Next month you spend €45 on things you actually needed."
+       },
+       {
+        "if": {},
+        "text": "At midnight, the temptation is still there, but the path is long. You never bother. Next month: €45, on things that were on a list."
+       }
+      ]
+     },
+     {
+      "text": "Set yourself a monthly budget in the app, and stay under it.",
+      "tag": "mixed",
+      "set": {
+       "midnight": "budget"
+      },
+      "stats": {
+       "savings": -0.1
+      },
+      "note": "Budget reached on the 9th. Then ignored.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "The 9th",
+       "props": [
+        "shop_cart"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A sensible idea. The budget is reached on the 9th, and the app politely lets you continue."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "avoid",
+    "title": "Self-control is mostly avoiding the fight",
+    "body": "People who seem to have great self-control don't resist temptation more successfully, minute by minute. They encounter it less, because they arrange their lives so the temptation isn't there. Resisting all the time is exhausting and fails eventually; changing the situation works quietly every day.",
+    "research": "Hofmann and colleagues (2012) pinged people several times a day to ask about their desires and temptations. Those high in self-control reported fewer temptations in the first place, not more successful resistance. Ent, Baumeister and Tice (2015) found people high in self-control used more strategies to avoid tempting situations. Duckworth and colleagues (2016) argue that changing the situation is among the most effective self-control strategies.",
+    "better": "Don't plan to resist; plan to not meet the temptation. Remove saved cards, delete apps, don't buy the snack, change the route. Make the bad choice far away."
+   },
+   "next": "x_couscous",
+   "game": {
+    "type": "search",
+    "title": "23:58",
+    "intro": "Your thumb knows the way. What's making it so easy? Three looks.",
+    "bg": "night",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.18,
+      "y": 0.54,
+      "name": "Card, saved",
+      "clue": "One tap. No code, no wallet.",
+      "good": true
+     },
+     {
+      "x": 0.38,
+      "y": 0.7,
+      "name": "The jacket",
+      "clue": "It's the same jacket you own, but green.",
+      "good": false
+     },
+     {
+      "x": 0.56,
+      "y": 0.48,
+      "name": "\"Only 2 left\"",
+      "clue": "It said the same thing last Tuesday.",
+      "good": true
+     },
+     {
+      "x": 0.74,
+      "y": 0.68,
+      "name": "Your pillow",
+      "clue": "Cold on the other side.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.5,
+      "name": "App, first screen",
+      "clue": "Between the clock and the weather.",
+      "good": true
+     }
+    ],
+    "win": "A saved card, a false alarm, a spot on the first screen. None of that is about character.",
+    "lose": "The card is saved, and the app sits on your first screen. That's what makes it easy.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Friday, 23:50",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.43,
+       0.65
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Every night this month, around midnight, you end up on the same shopping app: trainers, headphones, a jacket."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "ShopNow",
+       "lines": [
+        "Trainers · €89",
+        "Headphones · €129",
+        "Buy now with one tap ✓",
+        "Saved card ending 4417"
+       ]
+      },
+      "secs": 7.74375,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You resist most nights, through gritted teeth."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€340"
+       ],
+       "sub": "this month"
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 3.275
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've still spent €340 this month on things you didn't need."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your card is saved; buying takes one tap."
+       }
+      ],
+      "score": "heartbeat"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Next month",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You resist twenty nights out of thirty, which feels heroic."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The other ten nights cost €310. Every night is still a fight."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Next month",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza's trick."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "hamzatip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At midnight, the temptation is still there, but the path is long: find the laptop, log in, type the card number.",
+         "fx": [
+          [
+           "typing1",
+           66
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "hamzatip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You never bother. Next month you spend €45 on things you actually needed."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "hamzatip": "yes"
+         },
+         {}
+        ],
+        "is": 0
+       },
+       "pan": [
+        0.15,
+        0.22
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At midnight, the temptation is still there, but the path is long."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "hamzatip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You never bother. Next month: €45, on things that were on a list."
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "hamzatip": "yes"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "The 9th",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.79,
+        0.57
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "ShopNow",
+        "lines": [
+         "Trainers · €89",
+         "Headphones · €129",
+         "Buy now with one tap ✓",
+         "Saved card ending 4417"
+        ]
+       },
+       "secs": 7.74375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A sensible idea."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The budget is reached on the 9th, and the app politely lets you continue."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_couscous",
+   "echo": true,
+   "needs": {
+    "s3e3/coffee": "1"
+   },
+   "because": "You went down for coffee with the neighbours.",
+   "panels": [
+    {
+     "bg": "building",
+     "chars": [
+      {
+       "who": "roux",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "theo",
+       "x": 0.55,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.82,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 19:30 · your door",
+     "say": {
+      "who": "roux",
+      "text": "The whole floor is eating at mine. Théo is bringing music. Quiet music, he promises."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "In two years, nobody had knocked on this door. Tonight there are two of them, and something smells of cinnamon. You're wearing your gym clothes. It's one of your three sessions of the week, and you've missed one already."
+    }
+   ],
+   "choice": {
+    "prompt": "They're waiting on the landing.",
+    "options": [
+     {
+      "text": "Go and eat with them.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You stay until one in the morning. Théo turns out to be funny. You miss the session, and the week ends at one out of three."
+       }
+      ],
+      "note": "One session out of three, and eleven neighbours."
+     },
+     {
+      "text": "Gym first, then arrive late, with wet hair.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "They've kept you a plate under a second plate. The best stories were already told, but someone tells you the end of each one."
+       }
+      ],
+      "note": "A plate, kept warm under a plate."
+     },
+     {
+      "text": "Say no, warmly. You promised yourself this one.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You train well. On the way back you hear them laughing behind the door, and you stand there for a moment with your keys in your hand."
+       }
+      ],
+      "note": "You stood there with your keys in your hand."
+     }
+    ]
+   },
+   "next": "contract",
+   "film": {
+    "bg": "building",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 19:30\nyour door",
+      "secs": 5.4125,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You went down for coffee with the neighbours.",
+      "pan": [
+       0.66,
+       0.44
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "theo",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The whole floor is eating at mine. Théo is bringing music. Quiet music, he promises."
+       }
+      ],
+      "who": "roux",
+      "pan": [
+       0.72,
+       0.65
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "theo",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In two years, nobody had knocked on this door.",
+        "fx": [
+         [
+          "knock",
+          25
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.8,
+       0.73
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tonight there are two of them, and something smells of cinnamon."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You're wearing your gym clothes."
+       }
+      ],
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's one of your three sessions of the week, and you've missed one already."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "roux",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "building",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "theo",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You stay until one in the morning. Théo turns out to be funny."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You miss the session, and the week ends at one out of three."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "They've kept you a plate under a second plate.",
+         "fx": [
+          [
+           "plate",
+           17
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The best stories were already told, but someone tells you the end of each one."
+        }
+       ],
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You train well.",
+         "fx": [
+          [
+           "weights",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way back you hear them laughing behind the door, and you stand there for a moment with your keys in your hand.",
+         "fx": [
+          [
+           "laughs_far",
+           30
+          ],
+          [
+           "keys1",
+           99
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "contract",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "ines",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Monday · coffee",
+     "say": {
+      "who": "ines",
+      "text": "So the speaking part of the exam is the hard one, right? How are you going to make yourself practise?"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The Spanish speaking test terrifies you: talking out loud, in a foreign language, to a stranger who judges you. Exactly your fear. You've found a conversation group on Thursday evenings, and you've skipped it three times."
+    }
+   ],
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "What if I hold you to it? Like a real contract?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No need, I'll go this week. Promise.\"",
+       "answer": "You promised last week too.",
+       "face": "smug"
+      },
+      {
+       "text": "\"Okay. If I skip a Thursday, I donate €20 to a charity of your choice. And I text you a photo from the group each week.\"",
+       "answer": "Oh, I love this. I'm choosing the cat shelter.",
+       "face": "happy",
+       "stats": {
+        "habits": 0.5
+       },
+       "set": {
+        "pact": "ines"
+       }
+      },
+      {
+       "text": "\"It's okay, speaking isn't that important for the exam.\"",
+       "answer": "It's a quarter of the grade...",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you make sure you go?",
+    "options": [
+     {
+      "text": "Promise yourself, seriously this time. A promise should be enough.",
+      "tag": "fell",
+      "set": {
+       "contract": "promise"
+      },
+      "stats": {
+       "habits": -1
+      },
+      "note": "Two Thursdays out of six.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Thursday, 19:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Thursday at 19:00, the fear speaks louder than the promise. You go twice in six weeks."
+       }
+      ]
+     },
+     {
+      "text": "€20 to charity for each one you skip, and a weekly photo to Inès.",
+      "tag": "resisted",
+      "set": {
+       "contract": "binding"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "Six Thursdays, six photos, €0 donated. Your speaking improved fast.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Thursday · the conversation group",
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The first Thursday, you go mostly to avoid paying. By the third, you go because you enjoy it. Six Thursdays, six photos, and the cat shelter gets nothing from you."
+       }
+      ]
+     },
+     {
+      "text": "Book an online tutor instead, at a time that you can always move.",
+      "tag": "mixed",
+      "set": {
+       "contract": "tutor"
+      },
+      "stats": {
+       "savings": -0.2,
+       "habits": 0
+      },
+      "note": "Four sessions booked, two cancelled.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A good tutor, but with free cancellation, the fear finds the cancel button twice. Paying helped a bit; the escape door was still open."
+       }
+      ]
+     },
+     {
+      "text": "Ask Madame Roux to walk you there every Thursday.",
+      "tag": "resisted",
+      "needs": {
+       "s3e3/coffee": "1"
+      },
+      "lock": "You'd have to know your neighbours",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She takes it very seriously. On Thursday at 18:40 she's on the landing in her coat. You can't skip it: she'd ask why, in front of the whole building. By the third week, she knows how to say \"venga, vamos\"."
+       }
+      ],
+      "note": "\"Venga, vamos,\" says Madame Roux.",
+      "panel": {
+       "bg": "building",
+       "chars": [
+        {
+         "who": "roux",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Thursday, 18:40",
+       "say": {
+        "who": "roux",
+        "text": "Venga, vamos. Is that right?"
+       }
+      },
+      "set": {
+       "contract": "binding"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "commitment",
+    "title": "Tie your own hands",
+    "body": "Our future self often wants to escape what our present self planned. A commitment device makes escaping costly in advance: money at stake, a public promise, someone checking. It works because it changes the choice the future self faces, not because it makes them stronger.",
+    "research": "Giné, Karlan and Zinman (2010) offered smokers in the Philippines a savings account where they deposited money that was lost if they failed a nicotine test six months later. Those offered the account were about 3 percentage points more likely to pass, and the effect persisted at a surprise test after twelve months. Online commitment platforms report that contracts with money at stake and a referee are kept more often than those without.",
+    "better": "For a habit your future self will want to skip, add a stake: money to a cause, a weekly report to a friend, a booked slot with no free cancellation."
+   },
+   "next": "licence",
+   "film": {
+    "bg": "cafe",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday\ncoffee",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So the speaking part of the exam is the hard one, right? How are you going to make yourself practise?"
+       }
+      ],
+      "who": "ines",
+      "pan": [
+       0.57,
+       0.5
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The Spanish speaking test terrifies you: talking out loud, in a foreign language, to a stranger who judges you."
+       }
+      ],
+      "pan": [
+       0.49,
+       0.56
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Exactly your fear."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've found a conversation group on Thursday evenings, and you've skipped it three times."
+       }
+      ],
+      "pan": [
+       0.73,
+       0.66
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "card": "Thursday, 19:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Thursday at 19:00, the fear speaks louder than the promise."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You go twice in six weeks."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.39,
+        0.46
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [],
+       "card": "Thursday\nthe conversation group",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first Thursday, you go mostly to avoid paying."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.63
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the third, you go because you enjoy it."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Six Thursdays, six photos, and the cat shelter gets nothing from you."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A good tutor, but with free cancellation, the fear finds the cancel button twice."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Paying helped a bit; the escape door was still open."
+        }
+       ],
+       "pan": [
+        0.29,
+        0.36
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [],
+       "card": "Thursday, 18:40",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_building",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Venga, vamos. Is that right?"
+        }
+       ],
+       "who": "roux"
+      },
+      {
+       "shot": "wide",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "roux",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She takes it very seriously."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Thursday at 18:40 she's on the landing in her coat."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You can't skip it: she'd ask why, in front of the whole building."
+        }
+       ],
+       "pan": [
+        0.56,
+        0.34
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "building",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the third week, she knows how to say \"venga, vamos\"."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "licence",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 22:00",
+     "say": {
+      "who": "nabil",
+      "text": "You've been a machine all week! Gym, Spanish, everything. Come on, you've earned a night out. Until 3!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It's true: your best week in months. Gym four times, Spanish every day. Tomorrow morning, though, is the long gym session and Spanish practice, the two things that made this week so good. Nabil's at the door, keys in hand."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "So? We're all at the café. Everyone's asking for you."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Give me a second to think.\"",
+       "answer": "Thinking is for Mondays! Come on!",
+       "face": "happy"
+      },
+      {
+       "text": "\"Who's there?\"",
+       "answer": "Everyone! Lina, Julien, my cousins. It's a party.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Nabil is waiting.",
+    "timer": {
+     "seconds": 8,
+     "default": 0,
+     "note": "You hesitated. Nabil pulled you out the door."
+    },
+    "options": [
+     {
+      "text": "\"You're right, I've earned it.\" After a week like this, stay till the end.",
+      "tag": "fell",
+      "set": {
+       "licence": "earned"
+      },
+      "stats": {
+       "habits": -2,
+       "calm": -1
+      },
+      "note": "Sunday: no gym, no Spanish. Monday: no gym either.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Sunday, 13:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A fun night. Sunday you wake at one, too tired for anything. Monday, the routine feels broken, and you skip that too. One \"reward\" undid half a week."
+       }
+      ]
+     },
+     {
+      "text": "\"I'll come until 23:30. Tomorrow morning matters to me.\"",
+      "tag": "resisted",
+      "set": {
+       "licence": "balanced"
+      },
+      "stats": {
+       "habits": 2,
+       "calm": 1
+      },
+      "note": "A great evening, and the gym at 10.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nabil",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "23:20",
+       "say": {
+        "who": "nabil",
+        "text": "Already? Respect, honestly. See you next week."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You have a great hour and a half, laugh a lot, and leave at 23:30 to mild teasing. Sunday at 10, you're at the gym. The reward and the routine both survived."
+       }
+      ]
+     },
+     {
+      "text": "\"Not tonight.\" One evening out, and the whole week is ruined.",
+      "tag": "mixed",
+      "set": {
+       "licence": "home"
+      },
+      "stats": {
+       "habits": 1,
+       "calm": -1
+      },
+      "note": "Routine safe. Friends missed you.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "22:30",
+       "props": [
+        "book"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The routine is safe, but rigid. You spend the evening hearing about the party on your phone. Habits that leave no room for life are hard to keep for long."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "licensing",
+    "title": "\"I've earned it\"",
+    "body": "After behaving well, we sometimes feel we've earned the right to do the opposite: a good week becomes a licence for a bad weekend. The reward undoes the progress. Rewards are useful, but they work best when they don't contradict the goal.",
+    "research": "Khan and Dhar (2006) found that people who had first imagined doing a good deed were more likely to choose a luxury item over a practical one. Blanken, van de Ven and Zeelenberg's meta-analysis (2015) found a small licensing effect overall, and later large replications found it even smaller, so it's a real but modest tendency rather than a law.",
+    "better": "Reward progress with things that support it (new running shoes, a Spanish film night) or with pleasure in a limited form. Ask: \"Does this reward undo what I'm celebrating?\""
+   },
+   "next": null,
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, 22:00",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.62,
+       0.4
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been a machine all week! Gym, Spanish, everything. Come on, you've earned a night out. Until 3!"
+       }
+      ],
+      "who": "nabil",
+      "pan": [
+       0.56,
+       0.49
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's true: your best week in months. Gym four times, Spanish every day."
+       }
+      ],
+      "pan": [
+       0.5,
+       0.57
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tomorrow morning, though, is the long gym session and Spanish practice, the two things that made this week so good."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nabil's at the door, keys in hand.",
+        "fx": [
+         [
+          "knock",
+          8
+         ],
+         [
+          "keys1",
+          21
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Sunday, 13:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A fun night. Sunday you wake at one, too tired for anything."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Monday, the routine feels broken, and you skip that too."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One \"reward\" undid half a week."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "card": "23:20",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Already? Respect, honestly. See you next week."
+        }
+       ],
+       "who": "nabil"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You have a great hour and a half, laugh a lot, and leave at 23:30 to mild teasing.",
+         "fx": [
+          [
+           "laughs1",
+           34
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.82,
+        0.75
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sunday at 10, you're at the gym. The reward and the routine both survived.",
+         "fx": [
+          [
+           "weights",
+           21
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "22:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The routine is safe, but rigid."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You spend the evening hearing about the party on your phone."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Habits that leave no room for life are hard to keep for long."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The empty tank",
+   "text": [
+    {
+     "if": {
+      "battery": "went"
+     },
+     "text": "\"Tired, yes. Empty, no.\" You've used that line on yourself a dozen times since."
+    },
+    {
+     "if": {
+      "battery": "skipped"
+     },
+     "text": "The empty tank story kept you on the sofa."
+    },
+    {
+     "if": {},
+     "text": "You went out of stubbornness. It worked, and it hurt."
+    }
+   ]
+  },
+  {
+   "title": "Midnight shopping",
+   "text": [
+    {
+     "if": {
+      "midnight": "removed"
+     },
+     "text": "No saved card, no app, a list on the laptop. €45 last month, all of it needed."
+    },
+    {
+     "if": {
+      "midnight": "resist"
+     },
+     "text": "Twenty nights resisted, ten lost. Still fighting every night."
+    },
+    {
+     "if": {},
+     "text": "Budget reached on the 9th, then ignored."
+    }
+   ]
+  },
+  {
+   "title": "Thursday Spanish",
+   "text": [
+    {
+     "if": {
+      "contract": "binding"
+     },
+     "text": "Six Thursdays, six photos to Inès, €0 for the cat shelter, and a speaking test you're almost looking forward to."
+    },
+    {
+     "if": {
+      "contract": "promise"
+     },
+     "text": "Two Thursdays out of six. The fear kept the others."
+    },
+    {
+     "if": {},
+     "text": "A good tutor, often cancelled."
+    }
+   ]
+  },
+  {
+   "title": "Saturday night",
+   "text": [
+    {
+     "if": {
+      "licence": "balanced"
+     },
+     "text": "Until 23:30, then home. The best of both."
+    },
+    {
+     "if": {
+      "licence": "earned"
+     },
+     "text": "Until 3, then a lost Sunday and Monday."
+    },
+    {
+     "if": {},
+     "text": "Home and safe, a little lonely."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: the 30-day challenge. Day 1, day 20, day 26 and day 30. Who you're becoming, how close the finish line looks, and what happens when the challenge ends.",
+ "cards": [
+  {
+   "id": 1074,
+   "title": "Willpower isn't a battery",
+   "ev": "Moderate",
+   "idea": "Large replications found little evidence that self-control runs out like a battery. Treat \"I've got nothing left\" as a feeling, and lower the bar instead of cancelling.",
+   "more": [
+    [
+     "Why it happens",
+     "Tiredness is real, but the belief that willpower is used up can itself make people give up sooner."
+    ],
+    [
+     "The evidence",
+     "Hagger and colleagues' 23-lab replication (2016) found an ego depletion effect close to zero. Job, Dweck and Walton (2010) found beliefs about willpower predicted performance after effort; replications of that are mixed, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "When tired, do a smaller version: ten minutes, one page, a short walk. Smaller beats skipped."
+    ]
+   ],
+   "keep": "Tired isn't empty.",
+   "src": "Hagger et al., 2016; Job, Dweck and Walton, 2010",
+   "url": "https://doi.org/10.1177/1745691616652873"
+  },
+  {
+   "id": 1075,
+   "title": "Avoid the fight",
+   "ev": "Strong",
+   "idea": "People with good self-control meet fewer temptations; they don't resist better. Change the situation so the temptation is far away.",
+   "more": [
+    [
+     "Why it happens",
+     "Resisting is effortful and eventually fails; a changed environment works every day without effort."
+    ],
+    [
+     "The evidence",
+     "Hofmann and colleagues (2012) found high self-control people reported fewer temptations, not more successful resistance. Ent, Baumeister and Tice (2015) found they avoided tempting situations more. Duckworth and colleagues (2016) rank situation change among the most effective strategies."
+    ],
+    [
+     "How to use it",
+     "Remove saved cards, delete apps, don't keep it at home, change the route. Plan to not meet the temptation."
+    ]
+   ],
+   "keep": "Don't resist it; remove it.",
+   "src": "Hofmann et al., 2012; Ent, Baumeister and Tice, 2015; Duckworth et al., 2016",
+   "url": "https://doi.org/10.1037/a0026545"
+  },
+  {
+   "id": 1076,
+   "title": "Tie your own hands",
+   "ev": "Moderate",
+   "idea": "A commitment device (money at stake, a referee, a booked slot) makes escaping your plan costly in advance.",
+   "more": [
+    [
+     "Why it happens",
+     "The future self prefers comfort; the commitment changes the choice it faces."
+    ],
+    [
+     "The evidence",
+     "Giné, Karlan and Zinman (2010) found smokers offered a commitment savings account were about 3 percentage points more likely to pass a nicotine test, with effects lasting a year. Effects are real but modest, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Add a stake to a habit you tend to skip: a donation per miss, a weekly report to a friend, no free cancellation."
+    ]
+   ],
+   "keep": "Make skipping cost something.",
+   "src": "Giné, Karlan and Zinman, 2010",
+   "url": "https://doi.org/10.1257/app.2.4.213"
+  },
+  {
+   "id": 1077,
+   "title": "Rewards that don't undo the goal",
+   "ev": "Moderate",
+   "idea": "Good behaviour can feel like a licence for the opposite. Reward progress in ways that support it.",
+   "more": [
+    [
+     "Why it happens",
+     "Doing well makes us feel we have credit to spend, and the reward can contradict the goal."
+    ],
+    [
+     "The evidence",
+     "Khan and Dhar (2006) found imagined good deeds increased luxury choices. Blanken and colleagues' meta-analysis (2015) found a small effect, and large replications found it smaller, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Ask: \"Does this reward undo what I'm celebrating?\" Choose rewards that fit, or limited versions of pleasures."
+    ]
+   ],
+   "keep": "Celebrate without undoing.",
+   "src": "Khan and Dhar, 2006; Blanken, van de Ven and Zeelenberg, 2015",
+   "url": "https://doi.org/10.1177/0146167215572134"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the large 23-lab replication find about \"ego depletion\"?",
+   "options": [
+    "A strong effect",
+    "An effect close to zero",
+    "The opposite effect"
+   ],
+   "answer": 1,
+   "why": "Willpower doesn't seem to run out like a battery."
+  },
+  {
+   "q": "What distinguishes people with high self-control, according to Hofmann and colleagues?",
+   "options": [
+    "They resist temptation better",
+    "They encounter fewer temptations",
+    "They feel no desires"
+   ],
+   "answer": 1,
+   "why": "Self-control is largely about arranging your situation."
+  },
+  {
+   "q": "Which is a commitment device?",
+   "options": [
+    "A firm promise to yourself",
+    "A donation for every skipped session, checked by a friend",
+    "A motivating poster"
+   ],
+   "answer": 1,
+   "why": "It makes escaping the plan costly in advance."
+  },
+  {
+   "q": "After a great week, a friend says \"you've earned a night out until 3\". What's the risk?",
+   "options": [
+    "None",
+    "Licensing: the reward can undo the progress",
+    "You'll get bored"
+   ],
+   "answer": 1,
+   "why": "Choose rewards that don't contradict the goal."
+  },
+  {
+   "q": "You feel too tired for the gym after a hard day. What's the best move?",
+   "options": [
+    "Skip: your willpower is empty",
+    "Do a shorter session",
+    "Force a full intense session"
+   ],
+   "answer": 1,
+   "why": "Lower the bar instead of cancelling."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [],
+    "card": "At the end of spring",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.33,
+     0.55
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Tired, yes. Empty, no.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "battery": "went"
+      },
+      {
+       "battery": "skipped"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You've used that line on yourself a dozen times since."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "battery": "went"
+      },
+      {
+       "battery": "skipped"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.34,
+     0.56
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The empty tank story kept you on the sofa."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "battery": "went"
+      },
+      {
+       "battery": "skipped"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "gym",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You went out of stubbornness. It worked, and it hurt."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "battery": "went"
+      },
+      {
+       "battery": "skipped"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "No saved card, no app, a list on the laptop."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "midnight": "removed"
+      },
+      {
+       "midnight": "resist"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "€45 last month, all of it needed."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "midnight": "removed"
+      },
+      {
+       "midnight": "resist"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.47,
+     0.69
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Twenty nights resisted, ten lost. Still fighting every night."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "midnight": "removed"
+      },
+      {
+       "midnight": "resist"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Budget reached on the 9th, then ignored."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "midnight": "removed"
+      },
+      {
+       "midnight": "resist"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Six Thursdays, six photos to Inès, €0 for the cat shelter, and a speaking test you're almost looking forward to."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "contract": "binding"
+      },
+      {
+       "contract": "promise"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two Thursdays out of six. The fear kept the others."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "contract": "binding"
+      },
+      {
+       "contract": "promise"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A good tutor, often cancelled."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "contract": "binding"
+      },
+      {
+       "contract": "promise"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Until 23:30, then home. The best of both."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "licence": "balanced"
+      },
+      {
+       "licence": "earned"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Until 3, then a lost Sunday and Monday."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "licence": "balanced"
+      },
+      {
+       "licence": "earned"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Home and safe, a little lonely."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "licence": "balanced"
+      },
+      {
+       "licence": "earned"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.15,
+     0.37
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

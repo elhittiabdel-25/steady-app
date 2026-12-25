@@ -1,0 +1,4181 @@
+{
+ "id": "s5e5",
+ "season": 5,
+ "number": 5,
+ "topic": "Your memory",
+ "title": "Sixty",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "Season finale. Mum turns sixty, and the whole family is in Tangier for the party. A day you'll want to remember, news nobody expected, a moment that scares Mum, and a gift that costs nothing. One timed choice, and no debriefs until the end.",
+ "stats": [
+  {
+   "key": "family",
+   "name": "Family harmony",
+   "start": 6
+  },
+  {
+   "key": "memory",
+   "name": "Your memory",
+   "start": 5
+  },
+  {
+   "key": "hamza",
+   "name": "You and Hamza",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "photos",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "khadija",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 19:00 · the party",
+     "say": {
+      "who": "khadija",
+      "text": "Sixty! Look at her, she looks forty! Somebody film this!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The room is full: cousins, neighbours from the old street, Aunt Khadija in her best kaftan. Mum is radiant. You want to keep every second of this. Your phone is already in your hand."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "You're the official photographer, right? You've got the best phone."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes, I'll get everything!\"",
+       "answer": "Great, then I can relax.",
+       "face": "happy"
+      },
+      {
+       "text": "\"I'll take a few. I also want to actually be here.\"",
+       "answer": "Fair. Let's ask cousin Anas to film the cake.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "set": {
+        "film": "anas"
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"Why me again?\"",
+       "answer": "Because you're good at it!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you spend the evening?",
+    "options": [
+     {
+      "text": "Film all of it. In twenty years, you'll be glad you have everything.",
+      "tag": "fell",
+      "set": {
+       "photos": "everything"
+      },
+      "stats": {
+       "memory": -1,
+       "family": -1
+      },
+      "note": "1,240 photos. You barely remember the evening.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "23:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "1,240 photos and 40 minutes of video. A week later you realise you remember the evening mostly through the screen. You missed Mum's face when the old neighbours walked in; you were adjusting the zoom."
+       }
+      ]
+     },
+     {
+      "text": "A few photos at the key moments, and then the phone stays away.",
+      "tag": "resisted",
+      "set": {
+       "photos": "few"
+      },
+      "stats": {
+       "memory": 2,
+       "family": 2
+      },
+      "note": "Twelve photos. You remember everything.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "21:30",
+       "say": {
+        "who": "mum",
+        "text": "Come, dance with your mother!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {
+         "film": "anas"
+        },
+        "text": "Twelve photos, chosen, and Anas films the cake. The rest of the evening you dance with Mum, talk to the old neighbours, and see everything with your own eyes."
+       },
+       {
+        "if": {},
+        "text": "Twelve photos, chosen. The rest of the evening you dance with Mum, talk to the old neighbours, and see everything with your own eyes."
+       }
+      ]
+     },
+     {
+      "text": "Livestream it, so that the family abroad doesn't miss anything.",
+      "tag": "mixed",
+      "set": {
+       "photos": "live"
+      },
+      "stats": {
+       "family": 1,
+       "memory": -1
+      },
+      "note": "Yassine and the cousins in France loved it. You saw the party through comments.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Live · 34 watching",
+       "props": [
+        "msg_live"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Relatives in France and Yassine in Montréal watch and send hearts. A generous idea. But you spend the evening reading comments instead of living it."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "photo",
+    "title": "Photographing can replace remembering",
+    "body": "When we photograph something, we can rely on the camera to remember it for us, and pay less attention ourselves. The result: more images and fewer memories. Being fully present, with a few deliberate photos, tends to leave a richer memory of the moment.",
+    "research": "Henkel (2014) took students on a museum tour and asked them to photograph some objects and simply look at others. The next day, they remembered fewer of the photographed objects and fewer details about them, unless they had zoomed in on a specific detail, which required attention. Later studies (Soares and Storm, 2018) found similar photo-taking impairment effects, though results vary.",
+    "better": "At important moments, take a few deliberate photos, then put the phone away. If you photograph, focus on a detail you'd want to remember. Let someone else film."
+   },
+   "next": "x_aunt",
+   "game": {
+    "type": "sort",
+    "title": "Keep it, or live it?",
+    "intro": "Six moments. When is it worth taking the phone out?",
+    "left": "Phone away",
+    "right": "One photo",
+    "items": [
+     {
+      "text": "Mum blowing out the candles",
+      "side": 1
+     },
+     {
+      "text": "Your aunt telling you a secret",
+      "side": 0
+     },
+     {
+      "text": "Everyone in one place, for once",
+      "side": 1
+     },
+     {
+      "text": "The song you all know by heart",
+      "side": 0
+     },
+     {
+      "text": "Your plate",
+      "side": 0
+     },
+     {
+      "text": "Mum and her sister, in the same pose as in 1975",
+      "side": 1
+     }
+    ],
+    "win": "Three photos. The rest you'll have to remember with your own head.",
+    "lose": "Three of those deserved a photo. The secret and the song needed you there.",
+    "seconds": 20,
+    "stat": "memory"
+   },
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Saturday, 19:00\nthe party",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.54,
+       0.32
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_hall",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "khadija",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Sixty! Look at her, she looks forty! Somebody film this!"
+       }
+      ],
+      "who": "khadija",
+      "pan": [
+       0.47,
+       0.54
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "khadija",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The room is full: cousins, neighbours from the old street, Aunt Khadija in her best kaftan."
+       }
+      ],
+      "pan": [
+       0.58,
+       0.51
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       },
+       {
+        "who": "khadija",
+        "face": "happy"
+       },
+       {
+        "who": "salma",
+        "face": "happy"
+       },
+       {
+        "who": "hamza",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum is radiant. You want to keep every second of this."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your phone is already in your hand."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "23:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "1,240 photos and 40 minutes of video.",
+         "fx": [
+          [
+           "camera",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A week later you realise you remember the evening mostly through the screen."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You missed Mum's face when the old neighbours walked in; you were adjusting the zoom."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Come, dance with your mother!"
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twelve photos, chosen, and Anas films the cake.",
+         "fx": [
+          [
+           "camera",
+           0
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "film": "anas"
+         },
+         {}
+        ],
+        "is": 0
+       },
+       "pan": [
+        0.58,
+        0.51
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The rest of the evening you dance with Mum, talk to the old neighbours, and see everything with your own eyes.",
+         "fx": [
+          [
+           "drums",
+           28
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "film": "anas"
+         },
+         {}
+        ],
+        "is": 0
+       }
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twelve photos, chosen.",
+         "fx": [
+          [
+           "camera",
+           0
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "film": "anas"
+         },
+         {}
+        ],
+        "is": 1
+       },
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The rest of the evening you dance with Mum, talk to the old neighbours, and see everything with your own eyes.",
+         "fx": [
+          [
+           "drums",
+           28
+          ]
+         ]
+        }
+       ],
+       "case": {
+        "of": [
+         {
+          "film": "anas"
+         },
+         {}
+        ],
+        "is": 1
+       }
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Live\n34 watching",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.15,
+        0.37
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Live · 34 watching",
+        "lines": [
+         "Yassine: HAPPY BIRTHDAY KHALTI ❤️",
+         "Cousin Imane: so beautiful 😭",
+         "❤️❤️❤️❤️"
+        ]
+       },
+       "secs": 6.80625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Relatives in France and Yassine in Montréal watch and send hearts."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A generous idea."
+        }
+       ],
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But you spend the evening reading comments instead of living it."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_aunt",
+   "echo": true,
+   "needs": {
+    "trust:salma": "<=-2"
+   },
+   "because": "Salma has stopped telling you things.",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "khadija",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "21:00 · the terrace",
+     "say": {
+      "who": "khadija",
+      "text": "So, how does it feel to be an uncle? ...Oh. She hasn't told you."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Three months. Aunt Khadija knew, and Hamza, and the neighbour with the bad knee. Across the room Salma is laughing with her hand on her belly. She sees you looking, and she knows that you know."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do with it?",
+    "options": [
+     {
+      "text": "Go to her: \"I'm happy for you. I earned finding out last.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Her eyes fill up. \"I didn't know how you'd be,\" she says. She takes your hand and puts it on her belly for a second. It isn't fixed, but it isn't nothing."
+       }
+      ],
+      "note": "It isn't fixed. It isn't nothing.",
+      "trust": {
+       "salma": 3
+      }
+     },
+     {
+      "text": "Wait for her to tell you herself.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She doesn't tell you tonight. She texts you, two days later: \"I suppose Khadija told you.\" With a heart."
+       }
+      ],
+      "note": "She sent a heart.",
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "Congratulate her loudly, as if you'd always known.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Everyone claps. She smiles for the photo. In the photo you can see that she's looking at you, and it isn't a smile."
+       }
+      ],
+      "note": "Look at the photo again.",
+      "trust": {
+       "salma": -1
+      }
+     }
+    ]
+   },
+   "next": "news",
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "21:00\nthe terrace",
+      "secs": 4.9125,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "Salma has stopped telling you things.",
+      "pan": [
+       0.78,
+       0.56
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So, how does it feel to be an uncle? ...Oh. She hasn't told you."
+       }
+      ],
+      "who": "khadija",
+      "pan": [
+       0.76,
+       0.69
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Three months."
+       }
+      ],
+      "pan": [
+       0.65,
+       0.58
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Aunt Khadija knew, and Hamza, and the neighbour with the bad knee."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Across the room Salma is laughing with her hand on her belly.",
+        "fx": [
+         [
+          "laugh_f3",
+          22
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She sees you looking, and she knows that you know."
+       }
+      ],
+      "pan": [
+       0.51,
+       0.44
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Her eyes fill up."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"I didn't know how you'd be,\" she says."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She takes your hand and puts it on her belly for a second."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It isn't fixed, but it isn't nothing."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.49
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She doesn't tell you tonight."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "khadija",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She texts you, two days later: \"I suppose Khadija told you.\"",
+         "fx": [
+          [
+           "msg6",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "With a heart."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone claps. She smiles for the photo.",
+         "fx": [
+          [
+           "claps",
+           0
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In the photo you can see that she's looking at you, and it isn't a smile."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "news",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "21:00 · the terrace, away from the noise",
+     "say": {
+      "who": "salma",
+      "text": "I wanted you to know first, before Mum. I'm pregnant. Three months."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Salma pulled you outside. Her eyes are shining, and she looks scared and happy at the same time. Your little sister, the one with the speech at her own wedding. Your head is full of things: the party, Mum, what this means."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Say something! I'm freaking out!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Wow. Okay. Wow.\"",
+       "answer": "Is that good wow or bad wow?!",
+       "face": "worried"
+      },
+      {
+       "text": "Hug her first. Then: \"Salma! Tell me everything.\"",
+       "answer": "Everything? Okay, okay, so...",
+       "face": "happy",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      },
+      {
+       "text": "\"Are you ready for this?\"",
+       "answer": "...I thought you'd be happy.",
+       "face": "sad",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "salma": -2
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say next?",
+    "options": [
+     {
+      "text": "\"That's great! Have you two thought about money? It's expensive.\"",
+      "tag": "fell",
+      "set": {
+       "news": "practical"
+      },
+      "stats": {
+       "family": -2
+      },
+      "note": "Her smile faded a little.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Yes. We've thought about it. Thanks."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You meant it as care: thinking ahead, being the responsible one. She heard a worry where she wanted joy. The moment closes a little."
+       }
+      ],
+      "trust": {
+       "salma": -2
+      }
+     },
+     {
+      "text": "\"I'm going to be an uncle! How did you find out? Does Mum know?\"",
+      "tag": "resisted",
+      "set": {
+       "news": "active"
+      },
+      "stats": {
+       "family": 3
+      },
+      "note": "Twenty minutes on the terrace, laughing and crying.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "...and then Rayan dropped the test in the sink! And I want to tell Mum at the cake!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Her whole face opens. She tells you everything: the test, her husband's reaction, her fears, the plan to tell Mum at the cake. Twenty minutes later you walk back in together, and you're already planning a toast."
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "\"Congratulations!\" Hug her, and get back before Mum notices.",
+      "tag": "mixed",
+      "set": {
+       "news": "brief"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "Kind, quick, and a little flat for news this big.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Yeah. Okay. Let's go back in."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Warm but short. Salma wanted to talk; you went back to the music. She tells her cousin everything instead."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "capitalize",
+    "title": "How you respond to good news matters",
+    "body": "When someone shares good news, our response can make the moment bigger or smaller. Enthusiastic, curious responses (\"Tell me everything!\") help the person relive and savour it, and strengthen the relationship. Responses that are flat, change the subject, or jump to problems leave people feeling unseen, even when they're meant kindly.",
+    "research": "Gable and colleagues (2004) studied how partners respond to each other's good news. \"Active-constructive\" responses, enthusiastic and asking questions, were linked to more intimacy, trust and relationship satisfaction. Passive responses (\"that's nice\") and responses that pointed out downsides were linked to worse relationships, sometimes more than responses to bad news.",
+    "better": "When someone shares good news, ask questions and let them tell it: \"How did you find out? How do you feel?\" Save practical concerns for another day."
+   },
+   "next": "x_toast",
+   "needs": {
+    "trust:salma": ">=-1"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "21:00\naway from the noise",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma pulled you outside."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Her eyes are shining, and she looks scared and happy at the same time."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I wanted you to know first, before Mum. I'm pregnant. Three months."
+       }
+      ],
+      "who": "salma",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.2,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your little sister, the one with the speech at her own wedding."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your head is full of things: the party, Mum, what this means."
+       }
+      ],
+      "tr": "fade"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yes. We've thought about it. Thanks."
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You meant it as care: thinking ahead, being the responsible one."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She heard a worry where she wanted joy. The moment closes a little."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...and then Rayan dropped the test in the sink! And I want to tell Mum at the cake!"
+        }
+       ],
+       "who": "salma",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Her whole face opens."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She tells you everything: the test, her husband's reaction, her fears, the plan to tell Mum at the cake."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twenty minutes later you walk back in together, and you're already planning a toast.",
+         "fx": [
+          [
+           "steps_in",
+           25
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.27,
+        0.34
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yeah. Okay. Let's go back in."
+        }
+       ],
+       "who": "salma",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Warm but short. Salma wanted to talk; you went back to the music."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She tells her cousin everything instead."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_toast",
+   "echo": true,
+   "needs": {
+    "s2e5/sunday": "1"
+   },
+   "because": "You gave Hamza a real apology, once.",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "21:40",
+     "say": {
+      "who": "hamza",
+      "text": "I wrote something for Mum. I can't read it. You know. In front of people. Will you do it with me?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza, who made fun of you at that dinner for rehearsing a sentence before the pharmacy, is holding a sheet of paper that's shaking. He has kept this for you. Two hundred people are finishing their dessert."
+    }
+   ],
+   "choice": {
+    "prompt": "It's your fear as well. What do you do?",
+    "options": [
+     {
+      "text": "Read it together, one line each.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You both read too fast. On the last line he puts his arm around you, mostly to stay upright. Mum keeps the sheet, with both your fingerprints in the butter."
+       }
+      ],
+      "note": "One line each.",
+      "trust": {
+       "hamza": 2,
+       "mum": 1
+      }
+     },
+     {
+      "text": "Stand next to him while he reads it alone.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He looks at you after every sentence, and you nod after every sentence. He gets to the end. He tells everybody he did it alone, and winks at you."
+       }
+      ],
+      "note": "\"I did it alone,\" he says, and winks.",
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Tell him to give her the letter in private.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He folds it, relieved and a bit disappointed. Mum reads it in the kitchen at midnight, with the extractor fan on, so nobody can hear her."
+       }
+      ],
+      "note": "She turned the extractor fan on.",
+      "trust": {
+       "mum": 1,
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "next": "forgot",
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "21:40",
+      "secs": 4.85,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You gave Hamza a real apology, once.",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I wrote something for Mum. I can't read it. You know. In front of people. Will you do it with me?"
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.42,
+       0.49
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza, who made fun of you at that dinner for rehearsing a sentence before the pharmacy, is holding a sheet of paper that's shaking."
+       }
+      ],
+      "pan": [
+       0.31,
+       0.38
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He has kept this for you. Two hundred people are finishing their dessert.",
+        "fx": [
+         [
+          "eat",
+          49
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You both read too fast."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On the last line he puts his arm around you, mostly to stay upright."
+        }
+       ],
+       "pan": [
+        0.78,
+        0.56
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum keeps the sheet, with both your fingerprints in the butter."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He looks at you after every sentence, and you nod after every sentence."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He gets to the end. He tells everybody he did it alone, and winks at you."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He folds it, relieved and a bit disappointed."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum reads it in the kitchen at midnight, with the extractor fan on, so nobody can hear her."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "forgot",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "22:00 · Mum's toast",
+     "say": {
+      "who": "mum",
+      "text": "And I want to thank... our neighbour, the one with... oh, what's her name... I know her name! Oh God, I'm getting old. My memory is going."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "In the middle of her toast, Mum freezes on the name of the neighbour she's known for thirty years. The word is right there; she can feel it. Two hundred people are watching. Her eyes fill with panic. She looks at you."
+    }
+   ],
+   "choice": {
+    "prompt": "Everyone is waiting. What do you do?",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "You hesitated. The silence stretched, and Mum's panic grew."
+    },
+    "options": [
+     {
+      "text": "Give her time. If you step in, everyone will see that she forgot.",
+      "tag": "fell",
+      "set": {
+       "forgot": "waited"
+      },
+      "stats": {
+       "family": -1
+      },
+      "note": "Fifteen long seconds. Mum cut the toast short.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "...Anyway. Thank you all."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Fifteen seconds feel like a minute. Mum gives up and ends the toast early. Later, she's quiet, and asks you if she should \"see someone about her memory\"."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "Whisper the name, then laugh out loud: \"I do that ten times a day!\"",
+      "tag": "resisted",
+      "set": {
+       "forgot": "helped"
+      },
+      "stats": {
+       "family": 2,
+       "memory": 1
+      },
+      "note": "Laughter, and Mum finished her toast in tears of joy.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "khadija",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Lalla Zhor! Of course! Thirty years of mint tea!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The room laughs, warmly. Mum laughs too, and finishes her toast. Later you tell her: tip-of-the-tongue moments are normal at every age, more common as we get older, and not a sign of illness on their own."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Take the microphone gently, and finish the toast for her.",
+      "tag": "mixed",
+      "set": {
+       "forgot": "took"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "Smooth for the room. Mum felt pushed aside.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "you",
+        "text": "What Mum means is: thank you all for coming!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You save the moment for the room, but take it from Mum. She smiles, and later says she'd have liked to finish her own toast."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "tot",
+    "title": "Tip of the tongue is normal",
+    "body": "Not finding a familiar name, while feeling it's right there, is called a tip-of-the-tongue state. It happens to everyone, becomes more frequent with age, and on its own is not a sign of disease. Name retrieval is especially fragile because names are arbitrary labels. A small cue usually brings the word back.",
+    "research": "Brown and McNeill (1966) first studied tip-of-the-tongue states in the lab. Burke and colleagues (1991) found older adults reported more of them in daily life than young adults, mostly for names of acquaintances, and usually resolved them. Memory changes that disrupt daily life, like getting lost in familiar places or repeating the same questions, are different and worth discussing with a doctor.",
+    "better": "When someone (or you) gets stuck on a word, offer a gentle cue or wait kindly, and normalise it: \"It happens to everyone.\" Reserve worry for memory problems that interfere with daily life, and then see a doctor."
+   },
+   "next": "letter",
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "22:00\nMum's toast",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.77,
+       0.55
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_hall",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "And I want to thank... our neighbour, the one with..."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Oh, what's her name... I know her name!"
+       }
+      ],
+      "who": "mum",
+      "tr": "hold",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In the middle of her toast, Mum freezes on the name of the neighbour she's known for thirty years.",
+        "fx": [
+         [
+          "toast",
+          14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The word is right there; she can feel it. Two hundred people are watching."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Oh God, I'm getting old. My memory is going."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Her eyes fill with panic. She looks at you."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...Anyway. Thank you all."
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Fifteen seconds feel like a minute. Mum gives up and ends the toast early."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, she's quiet, and asks you if she should \"see someone about her memory\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You lean in and whisper: 'Lalla Zhor.'"
+        }
+       ],
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lalla Zhor! Of course! Thirty years of mint tea!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "khadija",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The room laughs, warmly. Mum laughs too, and finishes her toast.",
+         "fx": [
+          [
+           "laughs1",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.61,
+        0.54
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later you tell her: tip-of-the-tongue moments are normal at every age,"
+        }
+       ],
+       "tr": "fade"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "more common as we get older, and not a sign of illness on their own."
+        }
+       ],
+       "tr": "hold"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "What Mum means is: thank you all for coming!"
+        }
+       ],
+       "who": "you",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You save the moment for the room, but take it from Mum."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She smiles, and later says she'd have liked to finish her own toast."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "letter",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday morning · the day after",
+     "props": [
+      "coffee",
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "news": "active"
+     },
+     "text": "The party was beautiful, and Salma told Mum the news at the cake: she cried for ten minutes. This morning, the family is having breakfast. You still haven't given Mum your present."
+    },
+    {
+     "if": {},
+     "text": "The party was beautiful. This morning, the family is having breakfast. You still haven't given Mum your present."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "(whispering) What did you get her? I got her a bracelet. Gold. Don't tell her."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'm not sure yet.\"",
+       "answer": "You're not sure? It's the day after!",
+       "face": "surprised"
+      },
+      {
+       "text": "\"Something I wrote. I'm nervous about it.\"",
+       "answer": "Wrote? Like a letter? Brother... she's going to cry all day.",
+       "face": "happy",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"A bigger bracelet.\"",
+       "answer": "Ha! Don't you dare.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you give Mum?",
+    "options": [
+     {
+      "text": "An expensive perfume. You know she likes it, and she'll use it.",
+      "tag": "fell",
+      "set": {
+       "letter": "gift"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "She liked it. She put it with the others.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "Oh, how lovely! Thank you, my son."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She thanks you warmly and puts it on the shelf next to the other perfumes from other birthdays. A nice present, quickly forgotten."
+       }
+      ]
+     },
+     {
+      "text": "A letter about what she did for you, read out loud at breakfast.",
+      "tag": "resisted",
+      "set": {
+       "letter": "read"
+      },
+      "stats": {
+       "family": 3,
+       "memory": 1,
+       "hamza": 1
+      },
+      "note": "Mum cried. Hamza cried. Mum keeps the letter in her bag.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "You remember that? The night before your exam, the soup? You remember..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your voice shakes on the second paragraph: the soup she made the night before your bac, the way she waited at the window. Mum cries. Hamza pretends not to. A month later, Salma tells you Mum still carries the letter in her bag and reads it on the bus."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "Money for a trip. She can choose for herself, for once.",
+      "tag": "mixed",
+      "set": {
+       "letter": "money"
+      },
+      "stats": {
+       "family": 1
+      },
+      "note": "Generous and useful. Not much to hold.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Sunday",
+       "props": [
+        "msg_transfer"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Generous, and she'll use it. But a bank notification is hard to hold, reread or show to Aunt Khadija."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "gratitude",
+    "title": "Say thank you, specifically and out loud",
+    "body": "Expressing gratitude in a specific, personal way, by recalling particular moments and what they meant, has strong effects on both the person receiving it and the one expressing it. People consistently underestimate how much a thank-you letter will mean to the other person, and overestimate how awkward it will feel.",
+    "research": "Seligman and colleagues (2005) asked people to write and personally deliver a letter of gratitude to someone they had never properly thanked. It produced the largest short-term increase in happiness of the exercises tested, lasting about a month. Kumar and Epley (2018) found that letter writers underestimated how surprised and happy recipients would feel, and overestimated how awkward recipients would find it.",
+    "better": "Write to someone who mattered to you: specific memories, what they did, what it meant. Deliver it yourself, ideally reading it aloud. It will feel more awkward to you than to them."
+   },
+   "next": null,
+   "film": {
+    "bg": "riad",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday morning\nthe day after",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.47,
+       0.69
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.54,
+       0.47
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The party was beautiful, and Salma told Mum the news at the cake: she cried for ten minutes."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "news": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "This morning, the family is having breakfast."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "news": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You still haven't given Mum your present."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "news": "active"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The party was beautiful. This morning, the family is having breakfast."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "news": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You still haven't given Mum your present."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "news": "active"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh, how lovely! Thank you, my son."
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She thanks you warmly and puts it on the shelf next to the other perfumes from other birthdays."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A nice present, quickly forgotten."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.8,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your voice shakes on the second paragraph: the soup she made the night before your bac, the way she waited at the window."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You remember that? The night before your exam, the soup? You remember..."
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum cries. Hamza pretends not to."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "empty",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A month later, Salma tells you Mum still carries the letter in her bag and reads it on the bus.",
+         "fx": [
+          [
+           "paper1",
+           41
+          ]
+         ]
+        }
+       ],
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank",
+        "lines": [
+         "> Transfer to Maman · 5,000 MAD",
+         "Mum: Thank you my son ❤️"
+        ]
+       },
+       "secs": 5.61875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Generous, and she'll use it."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But a bank notification is hard to hold, reread or show to Aunt Khadija."
+        }
+       ],
+       "pan": [
+        0.35,
+        0.57
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The party",
+   "text": [
+    {
+     "if": {
+      "photos": "few"
+     },
+     "text": "Twelve photos and a whole evening you remember with your own eyes: Mum's face when the old neighbours walked in."
+    },
+    {
+     "if": {
+      "photos": "everything"
+     },
+     "text": "1,240 photos. You've looked at 30 of them."
+    },
+    {
+     "if": {},
+     "text": "A livestream loved by 34 relatives, and a party you watched through comments."
+    }
+   ]
+  },
+  {
+   "title": "Salma's news",
+   "text": [
+    {
+     "if": {
+      "news": "active"
+     },
+     "text": "Twenty minutes on the terrace. You're going to be \"Uncle\", and Salma calls you first with every scan."
+    },
+    {
+     "if": {
+      "news": "practical"
+     },
+     "text": "\"Have you thought about money?\" She had."
+    },
+    {
+     "if": {},
+     "text": "A quick congratulations. She told her cousin the details."
+    }
+   ]
+  },
+  {
+   "title": "Lalla Zhor",
+   "text": [
+    {
+     "if": {
+      "forgot": "helped"
+     },
+     "text": "A whisper, a laugh, and Mum's toast finished. She doesn't worry about tip-of-the-tongue moments any more."
+    },
+    {
+     "if": {
+      "forgot": "waited"
+     },
+     "text": "Fifteen seconds of silence, and a worried Mum."
+    },
+    {
+     "if": {},
+     "text": "You finished her toast. She'd rather have finished it herself."
+    }
+   ]
+  },
+  {
+   "title": "The present",
+   "text": [
+    {
+     "if": {
+      "letter": "read"
+     },
+     "text": "A letter in Mum's bag, read on the bus. It's the present she talks about."
+    },
+    {
+     "if": {
+      "letter": "gift"
+     },
+     "text": "A perfume on a shelf of perfumes."
+    },
+    {
+     "if": {},
+     "text": "A generous transfer for a trip to Fès."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season 6 is next. Until then: the Case of the day, endings left to find in every episode, and achievements to complete.",
+ "cards": [
+  {
+   "id": 1098,
+   "title": "Fewer photos, more memories",
+   "ev": "Moderate",
+   "idea": "Photographing can replace paying attention. Take a few deliberate photos at key moments, then be present.",
+   "more": [
+    [
+     "Why it happens",
+     "We offload memory to the camera and attend less to what's in front of us."
+    ],
+    [
+     "The evidence",
+     "Henkel (2014) found museum objects that were photographed were remembered less well, unless people zoomed in on a detail. Later studies found similar effects with some variation, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "At important moments: a few chosen photos, then phone away. Let someone else film."
+    ]
+   ],
+   "keep": "Look with your eyes first.",
+   "src": "Henkel, 2014; Soares and Storm, 2018",
+   "url": "https://doi.org/10.1177/0956797613504438"
+  },
+  {
+   "id": 1099,
+   "title": "Make good news bigger",
+   "ev": "Moderate",
+   "idea": "When someone shares good news, enthusiastic questions help them savour it and strengthen the relationship. Save worries for later.",
+   "more": [
+    [
+     "Why it happens",
+     "Retelling good news to an interested listener lets people relive it; a flat or worried reply deflates it."
+    ],
+    [
+     "The evidence",
+     "Gable and colleagues (2004) linked \"active-constructive\" responses to more trust and satisfaction in relationships. Some later work found the effect smaller than first reported, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "\"How did you find out? How do you feel? Tell me everything.\" Practical concerns can wait a day."
+    ]
+   ],
+   "keep": "Tell me everything.",
+   "src": "Gable et al., 2004",
+   "url": "https://doi.org/10.1037/0022-3514.87.2.228"
+  },
+  {
+   "id": 1100,
+   "title": "Tip of the tongue is normal",
+   "ev": "Strong",
+   "idea": "Blocking on a familiar name happens to everyone and more with age. A cue usually brings it back. Worry about memory problems that disrupt daily life, and see a doctor for those.",
+   "more": [
+    [
+     "Why it happens",
+     "Names are arbitrary labels, so the link between knowing a person and retrieving their name is fragile."
+    ],
+    [
+     "The evidence",
+     "Brown and McNeill (1966) studied tip-of-the-tongue states; Burke and colleagues (1991) found they increase with age, mostly for acquaintances' names, and usually resolve."
+    ],
+    [
+     "How to use it",
+     "For yourself or others: wait kindly, offer a cue, and say \"it happens to everyone\". In meetings too: \"It'll come back to me\" is fine."
+    ]
+   ],
+   "keep": "It's on the tip of everyone's tongue.",
+   "src": "Brown and McNeill, 1966; Burke et al., 1991",
+   "url": "https://doi.org/10.1016/0749-596X(91)90026-G"
+  },
+  {
+   "id": 1101,
+   "title": "Say thank you, specifically",
+   "ev": "Strong",
+   "idea": "A specific gratitude letter, delivered in person, means far more to the recipient than we expect, and boosts our own happiness too.",
+   "more": [
+    [
+     "Why it happens",
+     "Specific memories show someone exactly how they mattered, something gifts rarely do."
+    ],
+    [
+     "The evidence",
+     "Seligman and colleagues (2005) found a delivered gratitude letter produced a happiness boost lasting about a month. Kumar and Epley (2018) found writers underestimated recipients' happiness and overestimated their awkwardness."
+    ],
+    [
+     "How to use it",
+     "Write to someone you never properly thanked: specific moments, what they did, what it meant. Read it to them."
+    ]
+   ],
+   "keep": "Specific thanks, said out loud.",
+   "src": "Seligman et al., 2005; Kumar and Epley, 2018",
+   "url": "https://doi.org/10.1177/0956797618772506"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Henkel's museum study, what happened to objects people photographed?",
+   "options": [
+    "They were remembered better",
+    "They were remembered less well",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "Photo-taking can replace attention, unless you zoom in on a detail."
+  },
+  {
+   "q": "Your sister shares big good news. Which response strengthens the relationship most?",
+   "options": [
+    "\"That's nice\"",
+    "\"Tell me everything: how did you find out?\"",
+    "\"Have you thought about the costs?\""
+   ],
+   "answer": 1,
+   "why": "Active-constructive responding (Gable et al., 2004)."
+  },
+  {
+   "q": "Your mum blanks on a familiar name. What's true?",
+   "options": [
+    "It's a sign of dementia",
+    "Tip-of-the-tongue states are normal and increase with age",
+    "It never happens to young people"
+   ],
+   "answer": 1,
+   "why": "Burke and colleagues found them common in older adults and usually resolved."
+  },
+  {
+   "q": "What did Kumar and Epley find about gratitude letters?",
+   "options": [
+    "Recipients found them awkward",
+    "Writers underestimated how happy recipients would be",
+    "They have no effect"
+   ],
+   "answer": 1,
+   "why": "We underestimate the impact of saying thank you."
+  },
+  {
+   "q": "What's the thread running through Season 5?",
+   "options": [
+    "Memory is a perfect recording",
+    "Memory is rebuilt; we can work with it, and make moments worth remembering",
+    "Never trust anyone's memory"
+   ],
+   "answer": 1,
+   "why": "Knowing how memory works lets you protect it, learn better, and create good memories for others."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "card": "Afterwards",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.35,
+     0.57
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Twelve photos and a whole evening you remember with your own eyes: Mum's face when the old neighbours walked in."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "photos": "few"
+      },
+      {
+       "photos": "everything"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "1,240 photos. You've looked at 30 of them."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "photos": "few"
+      },
+      {
+       "photos": "everything"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A livestream loved by 34 relatives, and a party you watched through comments."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "photos": "few"
+      },
+      {
+       "photos": "everything"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Twenty minutes on the terrace."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "news": "active"
+      },
+      {
+       "news": "practical"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You're going to be \"Uncle\", and Salma calls you first with every scan."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "news": "active"
+      },
+      {
+       "news": "practical"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.23,
+     0.45
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Have you thought about money?\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "news": "active"
+      },
+      {
+       "news": "practical"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "She had."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "news": "active"
+      },
+      {
+       "news": "practical"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A quick congratulations. She told her cousin the details."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "news": "active"
+      },
+      {
+       "news": "practical"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A whisper, a laugh, and Mum's toast finished."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forgot": "helped"
+      },
+      {
+       "forgot": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "She doesn't worry about tip-of-the-tongue moments any more."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forgot": "helped"
+      },
+      {
+       "forgot": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fifteen seconds of silence, and a worried Mum."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forgot": "helped"
+      },
+      {
+       "forgot": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You finished her toast. She'd rather have finished it herself."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forgot": "helped"
+      },
+      {
+       "forgot": "waited"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A letter in Mum's bag, read on the bus. It's the present she talks about.",
+      "fx": [
+       [
+        "paper1",
+        23
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "letter": "read"
+      },
+      {
+       "letter": "gift"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A perfume on a shelf of perfumes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "letter": "read"
+      },
+      {
+       "letter": "gift"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A generous transfer for a trip to Fès."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "letter": "read"
+      },
+      {
+       "letter": "gift"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.41,
+     0.63
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

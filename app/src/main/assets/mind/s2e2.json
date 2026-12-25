@@ -1,0 +1,3749 @@
+{
+ "id": "s2e2",
+ "season": 2,
+ "number": 2,
+ "topic": "Your emotions",
+ "title": "Out of the blue",
+ "intro": "A grey week. A lost flat, sad news from an old friend, a buyer for your bike, and a message you write at one in the morning. None of these decisions is about your mood, and your mood wants a say in all of them.",
+ "stats": [
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  },
+  {
+   "key": "hamza",
+   "name": "You and Hamza",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "sunday",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday, 17:00 · rain since morning",
+     "props": [
+      "rain"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It's been raining all day. You're on the sofa, feeling flat, and a thought arrives: your life isn't going anywhere. The Spanish class you started in September suddenly seems pointless. You open the school's page to cancel. You'd save €180 for the rest of the term."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Cancel it. If you wanted to go, you wouldn't be hesitating like this.",
+      "tag": "fell",
+      "set": {
+       "sunday": "cancelled"
+      },
+      "stats": {
+       "calm": -1,
+       "savings": 0.18
+      },
+      "note": "On Wednesday, the sun was out. You missed the class.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday · sunshine"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You cancel. On Wednesday the sun is out, you feel fine, and you remember that you actually liked the class. The refund is final."
+       }
+      ]
+     },
+     {
+      "text": "\"Is it my life, or is it the rain?\" Decide on Wednesday instead.",
+      "tag": "resisted",
+      "set": {
+       "sunday": "waited"
+      },
+      "stats": {
+       "calm": 1
+      },
+      "note": "On Wednesday you went, and enjoyed it.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday · Spanish class",
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Naming the source changes something: it's a grey Sunday, not a verdict on your life. On Wednesday you go to class and laugh at your own accent."
+       }
+      ]
+     },
+     {
+      "text": "Keep the class, but text a friend that your life is going nowhere.",
+      "tag": "mixed",
+      "set": {
+       "sunday": "texted"
+      },
+      "stats": {},
+      "note": "Your friend sent a long worried reply.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't make a decision you'll regret, which is good. But you've told a friend something that was mostly the weather talking, and now you have to explain."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "mood",
+    "title": "Your mood isn't information about your life",
+    "body": "When asked a big question (\"how's my life going?\"), we often answer a small one: \"how do I feel right now?\" A grey day, tiredness or hunger then gets mistaken for a judgment about our work, our relationships or our future.",
+    "research": "In a classic study, Schwarz and Clore (1983) phoned people on sunny or rainy days and asked how satisfied they were with their life. People rated their lives lower on rainy days, unless the interviewer first asked about the weather: once people noticed the cause of their mood, it stopped affecting their answer. Later large studies found the weather effect itself is small (Lucas and Lawless, 2013), but the core idea, that noticing a mood's source reduces its influence, is widely supported.",
+    "better": "Before a big decision on a bad day, ask: \"Where is this feeling coming from?\" If it's the weather, sleep or hunger, write the decision down and make it on a normal day."
+   },
+   "next": "flat",
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(message) Rainy Sunday here too. What are you doing?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Wondering what I'm doing with my life.\"",
+       "answer": "Whoa. Big thoughts for a Sunday. You okay?",
+       "face": "worried"
+      },
+      {
+       "text": "\"Sofa. Grey mood. Probably the rain.\"",
+       "answer": "Same. Grey sky, grey brain. Let's call later?",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"Nothing.\"",
+       "answer": "Exciting 😄",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "title": "Is it your life, or the rain?",
+    "intro": "Sort the thoughts: fact, or today's mood?",
+    "left": "Mood",
+    "right": "Fact",
+    "items": [
+     {
+      "text": "I'm going nowhere",
+      "side": 0
+     },
+     {
+      "text": "It has rained since eight",
+      "side": 1
+     },
+     {
+      "text": "Everybody else has it figured out",
+      "side": 0
+     },
+     {
+      "text": "The class is on Thursday",
+      "side": 1
+     },
+     {
+      "text": "I'll never speak Spanish",
+      "side": 0
+     },
+     {
+      "text": "I've been to six classes out of seven",
+      "side": 1
+     }
+    ],
+    "win": "Take the mood away, and what's left is rain and six classes out of seven.",
+    "lose": "The heavy ones were all mood. The facts were rain, and six classes out of seven.",
+    "seconds": 24,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "cold",
+    "weather": "rain",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [],
+      "card": "Sunday, 17:00",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.71,
+       0.49
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's been raining all day."
+       }
+      ],
+      "pan": [
+       0.69,
+       0.62
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're on the sofa, feeling flat, and a thought arrives: your life isn't going anywhere."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       },
+       {
+        "who": "lea",
+        "face": "happy"
+       },
+       {
+        "who": "hamza",
+        "face": "worried"
+       },
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "The Spanish class you started in September suddenly seems pointless."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_light",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€180"
+       ],
+       "sub": "saved, if you cancel now"
+      },
+      "secs": 3.275
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You open the school's page to cancel."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd save €180 for the rest of the term."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Wednesday\nsunshine",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.74,
+        0.52
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You cancel."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On Wednesday the sun is out, you feel fine, and you remember that you actually liked the class."
+        }
+       ],
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The refund is final."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "card": "Wednesday\nSpanish class",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Naming the source changes something: it's a grey Sunday, not a verdict on your life."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Wednesday you go to class and laugh at your own accent."
+        }
+       ],
+       "pan": [
+        0.43,
+        0.5
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't make a decision you'll regret, which is good."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But you've told a friend something that was mostly the weather talking, and now you have to explain."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "flat",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Monday, 09:12 · a message from the agency",
+     "props": [
+      "msg_flat"
+     ]
+    },
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "sad",
+       "look": 0
+      }
+     ],
+     "caption": "The flat near Place de la Comédie"
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The flat you loved, the bright one with the balcony, went to another applicant. You'd already pictured your desk by the window. It feels like your whole year is ruined: you'll never find anything this good, and you'll be stuck in your small studio forever."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do now?",
+    "options": [
+     {
+      "text": "Sign for the next decent flat, so that you never lose one like this again.",
+      "tag": "fell",
+      "set": {
+       "flat": "rushed"
+      },
+      "stats": {
+       "savings": -1.2,
+       "calm": -1
+      },
+      "note": "A dark ground floor, €150 a month more than planned.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Thursday · the new flat",
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Thursday you visit a dark ground-floor flat and sign the same day, at €150 a month over budget. The pain of losing the first one fades within weeks. The lease lasts a year."
+       }
+      ]
+     },
+     {
+      "text": "Be disappointed today. Then book three visits: this will fade.",
+      "tag": "resisted",
+      "set": {
+       "flat": "kept"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "Three weeks later, a flat with a terrace.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Three weeks later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You're gutted on Monday and fine by Thursday, much faster than you expected. Three weeks later you find a flat with a small terrace, inside your budget."
+       }
+      ]
+     },
+     {
+      "text": "Stop looking for a month. You need time to get over this one.",
+      "tag": "mixed",
+      "set": {
+       "flat": "paused"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "A month in the small studio, then back to square one.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "A month later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A month later you feel fine, and realise you'd have felt fine much sooner. You start the search again from zero."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "impact",
+    "title": "You'll feel better sooner than you think",
+    "body": "We're poor at predicting how long bad events will hurt. We picture the loss, but forget everything else that will fill our days, and we forget how good we are at adapting and making sense of setbacks. So we overestimate how bad and how long the pain will be, and sometimes make rushed decisions to avoid it.",
+    "research": "Gilbert and colleagues (1998) asked young professors to predict how they'd feel in the years after being denied or granted tenure. They expected to be much less happy for years if denied. Professors who had actually been denied were about as happy as those who'd been granted it. The researchers called the blind spot \"immune neglect\": we forget our own psychological immune system.",
+    "better": "When a setback feels like it will ruin everything, tell yourself: \"I'll adapt faster than I think.\" Feel it, then don't make a big decision just to escape the feeling."
+   },
+   "next": "x_debt",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) You didn't get the flat? Oh, my son. There will be others."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"There won't. That was the one.\"",
+       "answer": "Don't say that. You always find a way.",
+       "face": "worried"
+      },
+      {
+       "text": "\"I know. I'm disappointed today, that's all.\"",
+       "answer": "That's allowed. Come eat with me in your head.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"Can we not talk about it?\"",
+       "answer": "Okay. Okay.",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "street",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 09:12",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Agence Comédie",
+       "lines": [
+        "Hello, the Place de la Comédie flat has been let to another applicant.",
+        "We'll send you new listings soon. Best regards."
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 7.4,
+      "fx": [
+       [
+        "msg8",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [],
+      "card": "The flat near Place de la Comédie",
+      "tr": "fade",
+      "score": "score_think",
+      "secs": 3.0,
+      "pan": [
+       0.29,
+       0.51
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The flat you loved, the bright one with the balcony, went to another applicant."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "morning",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd already pictured your desk by the window."
+       }
+      ],
+      "tr": "dissolve",
+      "pan": [
+       0.13,
+       0.35
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like your whole year is ruined: you'll never find anything this good, and you'll be stuck in your small studio forever."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Thursday\nthe new flat",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Thursday you visit a dark ground-floor flat and sign the same day, at €150 a month over budget."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The pain of losing the first one fades within weeks."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The lease lasts a year."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [],
+       "card": "Three weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_terrace",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're gutted on Monday and fine by Thursday, much faster than you expected."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three weeks later you find a flat with a small terrace, inside your budget."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "A month later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.3,
+        0.52
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A month later you feel fine, and realise you'd have felt fine much sooner."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You start the search again from zero."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.51
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_debt",
+   "echo": true,
+   "needs": {
+    "s1e5/unlock": "0"
+   },
+   "because": "You lent Yassine €300 to \"unlock\" his money.",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 18:00",
+     "say": {
+      "who": "yassine",
+      "text": "About your €300... I don't have it, man. Not this month."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your landlord has just asked for the yearly charges, and you're €280 short. Yassine is looking into his cup. He hasn't said the word \"scam\" yet, and he's lost more than you have."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say about the money?",
+    "options": [
+     {
+      "text": "\"I need it back. €50 a month is fine.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He pays the first two months, on time, without a word more. The third time, he sends a joke with it. You asked your mother for the €280."
+       }
+      ],
+      "note": "It's awkward, and it's clear.",
+      "trust": {
+       "yassine": -1
+      }
+     },
+     {
+      "text": "\"Forget it. Call it the price of a lesson.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He hugs you hard, right there in the café. You eat pasta for two weeks, and you catch yourself counting his coffees."
+       }
+      ],
+      "note": "He won't forget that. Neither will your bank.",
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "Say it's fine, although it isn't.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He looks relieved. You're not. For weeks you answer his messages a little later than usual, and he notices."
+       }
+      ],
+      "note": "He could tell it wasn't fine.",
+      "trust": {
+       "yassine": -1
+      }
+     }
+    ]
+   },
+   "next": "bike",
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday, 18:00",
+      "secs": 5.35,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You lent Yassine €300 to \"unlock\" his money.",
+      "pan": [
+       0.59,
+       0.37
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "About your €300... I don't have it, man. Not this month."
+       }
+      ],
+      "who": "yassine",
+      "pan": [
+       0.61,
+       0.54
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your landlord has just asked for the yearly charges, and you're €280 short."
+       }
+      ],
+      "pan": [
+       0.54,
+       0.47
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine is looking into his cup.",
+        "fx": [
+         [
+          "cup2",
+          19
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He hasn't said the word \"scam\" yet, and he's lost more than you have."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He pays the first two months, on time, without a word more."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The third time, he sends a joke with it.",
+         "fx": [
+          [
+           "msg5",
+           19
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You asked your mother for the €280."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He hugs you hard, right there in the café.",
+         "fx": [
+          [
+           "hug",
+           3
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You eat pasta for two weeks, and you catch yourself counting his coffees.",
+         "fx": [
+          [
+           "cup2",
+           52
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He looks relieved. You're not."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "For weeks you answer his messages a little later than usual, and he notices."
+        }
+       ],
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bike",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Friday, 18:30 · a message from Yassine",
+     "props": [
+      "msg_canada"
+     ]
+    },
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "lea",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "sad",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 19:00 · outside your building",
+     "say": {
+      "who": "lea",
+      "text": "I can do €250 for the bike, cash, right now. Deal?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Half an hour ago, Yassine told you he's moving to Montréal next month. Your oldest friend in France. You're still taking it in when the buyer for your road bike arrives. You checked last week: the same model sells for around €450."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say to Léa?",
+    "options": [
+     {
+      "text": "\"Sure, take it.\" Tonight, €200 more or less really doesn't matter.",
+      "tag": "fell",
+      "set": {
+       "bike": "cheap"
+      },
+      "stats": {
+       "savings": 0.25
+      },
+      "note": "€200 less than you'd planned.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "lea",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "lea",
+        "text": "Great! Thanks!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You take the €250. It barely registers: nothing seems worth arguing about tonight. The next morning, you see what you gave away."
+       }
+      ]
+     },
+     {
+      "text": "\"I've had bad news, so I won't decide tonight. I'm asking €420.\"",
+      "tag": "resisted",
+      "set": {
+       "bike": "fair"
+      },
+      "stats": {
+       "savings": 0.4,
+       "calm": 1
+      },
+      "note": "Léa came back on Sunday and paid €400.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "lea",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "lea",
+        "text": "Okay... let me think. I'll message you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Noticing your sadness stops it from setting the price. Léa messages on Sunday; you agree on €400."
+       }
+      ]
+     },
+     {
+      "text": "\"€250? Are you joking? Forget it, it's not for sale any more.\"",
+      "tag": "mixed",
+      "set": {
+       "bike": "refused"
+      },
+      "stats": {},
+      "note": "No sale, and a bad mood on top.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "lea",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "lea",
+        "text": "Okay, okay, no need to be rude."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't sell too cheap, but you snap at a stranger who was only negotiating. The bike stays in the hallway another month."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "carryover",
+    "title": "Emotions carry over into unrelated decisions",
+    "body": "A feeling caused by one event leaks into decisions about something else entirely. Sadness tends to make people want to change their situation, so they sell for less and pay more. Anger makes risks feel smaller. The decision has nothing to do with the feeling, but the feeling decides anyway.",
+    "research": "Lerner, Small and Loewenstein (2004) showed people a sad film clip, a disgusting one or a neutral one, then asked them to set prices for a set of highlighters. Sad sellers asked for less than neutral sellers, and sad buyers offered more. Participants didn't believe the film had affected them. Lerner and Keltner (2001) found that angry people judged risks as smaller than fearful people did.",
+    "better": "After strong news, good or bad, put off money decisions for a day. If you can't, name the feeling out loud and use a number you set before the news."
+   },
+   "next": "draft",
+   "talk": [
+    {
+     "who": "lea",
+     "line": [
+      {
+       "if": {},
+       "text": "Is everything okay? You seem a bit... elsewhere."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'm fine. Let's do this.\"",
+       "answer": "Okay! So, two-fifty?",
+       "face": "happy"
+      },
+      {
+       "text": "\"Just had some sad news. Sorry.\"",
+       "answer": "Oh, I'm sorry. We can do this another day if you prefer.",
+       "face": "worried",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"Just make your offer.\"",
+       "answer": "Okay, okay.",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "street",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 18:30",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.71,
+       0.49
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Yassine",
+       "lines": [
+        "Bro. I got the job in Montréal.",
+        "I leave on the 15th.",
+        "Wanted you to hear it from me first."
+       ]
+      },
+      "secs": 7.36875,
+      "fx": [
+       [
+        "msg5",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Half an hour ago, Yassine told you he's moving to Montréal next month."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your oldest friend in France."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     },
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "19:00\noutside your building",
+      "tr": "fade",
+      "secs": 3.0,
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I can do €250 for the bike, cash, right now. Deal?",
+        "fx": [
+         [
+          "coins",
+          28
+         ]
+        ]
+       }
+      ],
+      "who": "lea"
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're still taking it in when the buyer for your road bike arrives.",
+        "fx": [
+         [
+          "steps_in",
+          55
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.64,
+       0.57
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "The same bike",
+       "lines": [
+        "Her offer|€250",
+        "The market|€450"
+       ]
+      },
+      "secs": 4.80625
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Great! Thanks!"
+        }
+       ],
+       "who": "lea",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You take the €250."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It barely registers: nothing seems worth arguing about tonight."
+        }
+       ],
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next morning, you see what you gave away."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay... let me think. I'll message you."
+        }
+       ],
+       "who": "lea",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Noticing your sadness stops it from setting the price."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.46
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Léa messages on Sunday; you agree on €400."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay, okay, no need to be rude."
+        }
+       ],
+       "who": "lea",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't sell too cheap, but you snap at a stranger who was only negotiating."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.46
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The bike stays in the hallway another month."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "draft",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "angry",
+       "look": 0
+      }
+     ],
+     "caption": "Saturday, 01:05",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Your draft to Hamza · 612 words",
+     "props": [
+      "msg_draft"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "callback": "reframed"
+     },
+     "text": "Hamza texted tonight that Mum seems \"stressed by your decisions\". After your deal last weekend, it feels like a betrayal. You've written a long reply, every word true, every word sharp. Right now it feels like the most important message you've ever written."
+    },
+    {
+     "if": {},
+     "text": "Hamza texted tonight that Mum seems \"stressed by your decisions\". You've written a long reply, every word true, every word sharp. Right now it feels like the most important message you've ever written."
+    }
+   ],
+   "choice": {
+    "prompt": "Your thumb is over \"Send\".",
+    "timer": {
+     "seconds": 12,
+     "default": 0,
+     "note": "You didn't choose, so your thumb did. Sent at 01:07."
+    },
+    "options": [
+     {
+      "text": "Send it. Every word is true, and he has needed to hear it for years.",
+      "tag": "fell",
+      "set": {
+       "draft": "sent"
+      },
+      "stats": {
+       "hamza": -2,
+       "calm": -1
+      },
+      "note": "Two blue ticks. No reply. Ever, it feels like.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "01:07 · read",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two blue ticks. In the morning you reread it and wince: half of it is about things that have nothing to do with Mum. Hamza doesn't reply for a week."
+       }
+      ]
+     },
+     {
+      "text": "Keep it as a draft, and read it again after breakfast.",
+      "tag": "resisted",
+      "set": {
+       "draft": "waited"
+      },
+      "stats": {
+       "hamza": 1,
+       "calm": 1
+      },
+      "note": "You sent four lines instead of 612 words.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 10:00 · after breakfast",
+       "props": [
+        "coffee",
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "At ten, the message reads very differently: some of it is fair, most of it is exhaustion. You send four lines: \"I'm hurt by that. Can we talk tomorrow, calmly?\" Hamza replies with a thumbs up."
+       }
+      ]
+     },
+     {
+      "text": "Delete it all. If you never saw his text, there's nothing to fight about.",
+      "tag": "mixed",
+      "set": {
+       "draft": "deleted"
+      },
+      "stats": {
+       "hamza": -1
+      },
+      "note": "The problem is still there, unanswered.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoid making it worse. But Hamza thinks you're ignoring him, and the real issue, Mum's stress, isn't discussed at all."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "hotcold",
+    "title": "Your hot self can't predict your cool self",
+    "body": "When we're angry, tired or hungry, we can't really imagine how we'll feel once that state passes. So the message that seems essential at 1 a.m. looks very different at 10 a.m. The reverse is true too: when calm, we underestimate how strongly a hot state will push us.",
+    "research": "Loewenstein (2005) called this the hot-cold empathy gap. Van Boven and Loewenstein (2003) asked people to imagine hikers lost without food or water. People who had just exercised and were thirsty thought the hikers would suffer more from thirst than people who hadn't exercised did: their own state at that moment shaped their prediction.",
+    "better": "Have a rule for hot moments: no sending, signing or deciding after midnight or while angry. Write it, save it, and let your cool self have the final say."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "you",
+     "line": [
+      {
+       "if": {},
+       "text": "(the voice in your head) Every word is true. He needs to hear all of it. Tonight."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes. All of it.\"",
+       "answer": "(612 words feel like not enough.)",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"True, maybe. Tonight, maybe not.\"",
+       "answer": "(You notice how tired you are.)",
+       "stats": {
+        "calm": 0.5
+       }
+      },
+      {
+       "text": "\"I'll just read it once more.\"",
+       "answer": "(You make it slightly sharper.)"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "chat",
+    "title": "00:40",
+    "intro": "Hamza is online. He's typing. Keep it from turning into a fight.",
+    "who": "hamza",
+    "steps": [
+     {
+      "msgs": [
+       "You're awake",
+       "So you read what I wrote about Mum"
+      ],
+      "replies": [
+       {
+        "text": "I read it. I'd rather talk tomorrow.",
+        "good": true,
+        "answer": "Fine."
+       },
+       {
+        "text": "Yes, and it's the usual nonsense.",
+        "good": false,
+        "answer": "Here we go."
+       },
+       {
+        "text": "(leave him on read)",
+        "good": false,
+        "answer": "I can see that you've seen it"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "She cried today, you know"
+      ],
+      "replies": [
+       {
+        "text": "Because of you, probably.",
+        "good": false,
+        "answer": "Wow."
+       },
+       {
+        "text": "I didn't know. Is she okay now?",
+        "good": true,
+        "answer": "She's asleep."
+       },
+       {
+        "text": "She cries at adverts.",
+        "good": false,
+        "answer": "You think that's funny?"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "I'm tired of always being the one"
+      ],
+      "replies": [
+       {
+        "text": "So am I, believe me.",
+        "good": false,
+        "answer": "Of course. You too. Always you."
+       },
+       {
+        "text": "Me too. Tomorrow at ten?",
+        "good": true,
+        "answer": "Ten. Goodnight."
+       },
+       {
+        "text": "Always being the one who WHAT",
+        "good": false,
+        "answer": "Forget it."
+       }
+      ]
+     }
+    ],
+    "phone": true,
+    "win": "He's gone to sleep. The long message is still sitting in your drafts.",
+    "lose": "Now you're both wide awake, and that long message looks better and better.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Saturday, 01:05",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.3,
+       0.52
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza texted tonight that Mum seems \"stressed by your decisions\".",
+        "fx": [
+         [
+          "msg3",
+          6
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "After your deal last weekend, it feels like a betrayal."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Hamza · draft",
+       "lines": [
+        "> You know what? I'm tired of always being the one who...",
+        "> And while we're at it, last year when you...",
+        "> Don't you dare say I don't care about Mum.",
+        "> ..."
+       ]
+      },
+      "secs": 10.15,
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "fx": [
+       [
+        "phonetype",
+        0.3
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've written a long reply, every word true, every word sharp."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Right now it feels like the most important message you've ever written."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Hamza · draft",
+       "lines": [
+        "> You know what? I'm tired of always being the one who...",
+        "> And while we're at it, last year when you...",
+        "> Don't you dare say I don't care about Mum.",
+        "> ..."
+       ]
+      },
+      "secs": 10.15,
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "fx": [
+       [
+        "phonetype",
+        0.3
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've written a long reply, every word true, every word sharp."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Right now it feels like the most important message you've ever written."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "SEND"
+       ],
+       "sub": "612 words"
+      },
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.7,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "01:07\nread",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two blue ticks."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In the morning you reread it and wince: half of it is about things that have nothing to do with Mum."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza doesn't reply for a week."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Saturday, 10:00\nafter breakfast",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At ten, the message reads very differently: some of it is fair, most of it is exhaustion."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You send four lines: \"I'm hurt by that. Can we talk tomorrow, calmly?\"",
+         "fx": [
+          [
+           "sent",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza replies with a thumbs up.",
+         "fx": [
+          [
+           "msg3",
+           6
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoid making it worse."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But Hamza thinks you're ignoring him, and the real issue, Mum's stress, isn't discussed at all."
+        }
+       ],
+       "pan": [
+        0.68,
+        0.61
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Sunday's rain",
+   "text": [
+    {
+     "if": {
+      "sunday": "cancelled"
+     },
+     "text": "You cancelled Spanish on a rainy day. On sunny days you miss it."
+    },
+    {
+     "if": {
+      "sunday": "waited"
+     },
+     "text": "You're still going to Spanish on Wednesdays. Your accent is improving, slowly."
+    },
+    {
+     "if": {},
+     "text": "Your friend still asks, gently, if you're okay. You are. It was the rain."
+    }
+   ]
+  },
+  {
+   "title": "Home",
+   "text": [
+    {
+     "if": {
+      "flat": "rushed"
+     },
+     "text": "A dark ground floor, over budget, for a year. You were over the first flat within two weeks."
+    },
+    {
+     "if": {
+      "flat": "kept"
+     },
+     "text": "A small terrace, inside your budget. You drink your morning coffee outside now."
+    },
+    {
+     "if": {},
+     "text": "Still in the studio, searching again. You've learned that the disappointment passes fast."
+    }
+   ]
+  },
+  {
+   "title": "The bike",
+   "text": [
+    {
+     "if": {
+      "bike": "cheap"
+     },
+     "text": "€250 for a €450 bike. Sadness set that price, not you."
+    },
+    {
+     "if": {
+      "bike": "fair"
+     },
+     "text": "Sold for €400 on Sunday, when you felt more like yourself."
+    },
+    {
+     "if": {},
+     "text": "Still in the hallway. Your neighbour asks about it every time."
+    }
+   ]
+  },
+  {
+   "title": "Hamza",
+   "text": [
+    {
+     "if": {
+      "draft": "sent"
+     },
+     "text": "Your 612 words are sitting in his phone. You haven't spoken since."
+    },
+    {
+     "if": {
+      "draft": "waited"
+     },
+     "text": "Four calm lines, then a real conversation on Sunday. Mum's stress turned out to be about her knee, not about you."
+    },
+    {
+     "if": {},
+     "text": "He thinks you're ignoring him. You sort of are."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Salma's wedding. Three hundred guests, one caterer having a terrible day, and your sister about to give a speech she's terrified of.",
+ "cards": [
+  {
+   "id": 1026,
+   "title": "Ask where the feeling comes from",
+   "ev": "Moderate",
+   "idea": "We mistake passing moods (weather, tiredness, hunger) for judgments about our life. Naming the source of a mood reduces its influence.",
+   "more": [
+    [
+     "Why it happens",
+     "Big questions are hard, so the mind swaps in an easy one: \"how do I feel right now?\" Psychologists call this using mood as information."
+    ],
+    [
+     "The evidence",
+     "Schwarz and Clore (1983) found lower life satisfaction ratings on rainy days, which disappeared when people's attention was drawn to the weather. Larger studies found the weather effect itself is small (Lucas and Lawless, 2013), so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "Before big decisions on bad days, ask what's causing the mood. If it's temporary, write the decision down and make it on a normal day."
+    ]
+   ],
+   "keep": "Is it my life, or is it the rain?",
+   "src": "Schwarz and Clore, 1983; Lucas and Lawless, 2013",
+   "url": "https://doi.org/10.1037/0022-3514.45.3.513"
+  },
+  {
+   "id": 1027,
+   "title": "You'll recover faster than you think",
+   "ev": "Strong",
+   "idea": "We overestimate how much and how long setbacks will hurt, because we forget how well we adapt. Don't make big decisions just to escape a feeling.",
+   "more": [
+    [
+     "Why it happens",
+     "When we imagine a loss, we focus on it alone and forget the rest of life that will carry on. We also underestimate our ability to make sense of bad events (immune neglect)."
+    ],
+    [
+     "The evidence",
+     "Gilbert and colleagues (1998) found professors denied tenure were far happier years later than they had predicted. Similar results appear for breakups, election losses and exam results (Wilson and Gilbert, 2005)."
+    ],
+    [
+     "How to use it",
+     "After a setback, say: \"I'll adapt faster than I think.\" Feel the disappointment, then make the next decision based on what you want, not on escaping the pain."
+    ]
+   ],
+   "keep": "The pain passes faster than you predict.",
+   "src": "Gilbert et al., 1998; Wilson and Gilbert, 2005",
+   "url": "https://doi.org/10.1037/0022-3514.75.3.617"
+  },
+  {
+   "id": 1028,
+   "title": "Feelings leak into other decisions",
+   "ev": "Moderate",
+   "idea": "An emotion from one event shapes unrelated decisions. Sad people sell for less; angry people take bigger risks. Delay money decisions after strong news.",
+   "more": [
+    [
+     "Why it happens",
+     "Emotions come with a goal: sadness pushes us to change our situation, anger makes us feel in control. These goals carry over to whatever we decide next."
+    ],
+    [
+     "The evidence",
+     "Lerner, Small and Loewenstein (2004) found sad participants set lower selling prices and higher buying prices. Lerner and Keltner (2001) found anger lowered perceived risk. Some later replications found smaller effects, so this card is marked Moderate."
+    ],
+    [
+     "How to use it",
+     "After strong news, wait a day before negotiating or buying. If you can't, name the feeling and stick to a number decided beforehand."
+    ]
+   ],
+   "keep": "Strong news? Decide money tomorrow.",
+   "src": "Lerner, Small and Loewenstein, 2004; Lerner and Keltner, 2001",
+   "url": "https://doi.org/10.1111/j.0956-7976.2004.00679.x"
+  },
+  {
+   "id": 1029,
+   "title": "Let your cool self decide",
+   "ev": "Moderate",
+   "idea": "When angry or tired, we can't imagine how we'll see things once we've calmed down. Write it now, decide later.",
+   "more": [
+    [
+     "Why it happens",
+     "Our current state feels permanent. In a hot state, its priorities seem obvious; in a cold state, we can't feel how strong the hot state will be."
+    ],
+    [
+     "The evidence",
+     "Loewenstein (2005) reviewed evidence for hot-cold empathy gaps. Van Boven and Loewenstein (2003) found thirsty people predicted others would suffer more from thirst than non-thirsty people did."
+    ],
+    [
+     "How to use it",
+     "Set a rule in advance: no sending, signing or big decisions while angry or after midnight. Save the draft and reread it after sleep."
+    ]
+   ],
+   "keep": "Write it hot, send it cool.",
+   "src": "Loewenstein, 2005; Van Boven and Loewenstein, 2003",
+   "url": "https://doi.org/10.1037/0278-6133.24.4.S49"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "On a grey Sunday you feel your life is going nowhere. What's the best first step?",
+   "options": [
+    "Make a list of everything wrong",
+    "Ask whether the feeling comes from the day itself",
+    "Cancel commitments to rest"
+   ],
+   "answer": 1,
+   "why": "Noticing the source of a mood reduces its influence on your judgment."
+  },
+  {
+   "q": "Professors who were denied tenure, years later, were...",
+   "options": [
+    "Much less happy, as they predicted",
+    "About as happy as those granted tenure",
+    "Happier than everyone"
+   ],
+   "answer": 1,
+   "why": "Impact bias: we overestimate how long bad events will hurt."
+  },
+  {
+   "q": "After sad news, a buyer lowballs you. What did Lerner and colleagues find sadness does to sellers?",
+   "options": [
+    "They ask for more",
+    "They ask for less",
+    "It has no effect"
+   ],
+   "answer": 1,
+   "why": "Sadness carries over: sad sellers set lower prices, without realising."
+  },
+  {
+   "q": "It's 1 a.m. and you've written an angry message. What should you do?",
+   "options": [
+    "Send it while it's honest",
+    "Save it and reread it after sleep",
+    "Send a shorter angry version"
+   ],
+   "answer": 1,
+   "why": "Hot-cold empathy gap: your calm self will judge it differently."
+  },
+  {
+   "q": "What's the common thread in this episode?",
+   "options": [
+    "Emotions are useless",
+    "Feelings shape decisions they have nothing to do with",
+    "Never feel sad"
+   ],
+   "answer": 1,
+   "why": "Emotions carry information, but often about something other than the decision in front of you."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "card": "A month later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You cancelled Spanish on a rainy day. On sunny days you miss it."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sunday": "cancelled"
+      },
+      {
+       "sunday": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You're still going to Spanish on Wednesdays."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sunday": "cancelled"
+      },
+      {
+       "sunday": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your accent is improving, slowly."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sunday": "cancelled"
+      },
+      {
+       "sunday": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your friend still asks, gently, if you're okay. You are. It was the rain."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sunday": "cancelled"
+      },
+      {
+       "sunday": "waited"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A dark ground floor, over budget, for a year."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "flat": "rushed"
+      },
+      {
+       "flat": "kept"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You were over the first flat within two weeks."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "flat": "rushed"
+      },
+      {
+       "flat": "kept"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.4,
+     0.62
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A small terrace, inside your budget."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "flat": "rushed"
+      },
+      {
+       "flat": "kept"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You drink your morning coffee outside now.",
+      "fx": [
+       [
+        "cup2",
+        4
+       ]
+      ]
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "flat": "rushed"
+      },
+      {
+       "flat": "kept"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Still in the studio, searching again."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "flat": "rushed"
+      },
+      {
+       "flat": "kept"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You've learned that the disappointment passes fast."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "flat": "rushed"
+      },
+      {
+       "flat": "kept"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.13,
+     0.35
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lea",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "€250 for a €450 bike. Sadness set that price, not you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bike": "cheap"
+      },
+      {
+       "bike": "fair"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lea",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Sold for €400 on Sunday, when you felt more like yourself."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bike": "cheap"
+      },
+      {
+       "bike": "fair"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "roux",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Still in the hallway. Your neighbour asks about it every time."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bike": "cheap"
+      },
+      {
+       "bike": "fair"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your 612 words are sitting in his phone. You haven't spoken since."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "draft": "sent"
+      },
+      {
+       "draft": "waited"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Four calm lines, then a real conversation on Sunday."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "draft": "sent"
+      },
+      {
+       "draft": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mum's stress turned out to be about her knee, not about you."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "draft": "sent"
+      },
+      {
+       "draft": "waited"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He thinks you're ignoring him. You sort of are."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "draft": "sent"
+      },
+      {
+       "draft": "waited"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.16,
+     0.38
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

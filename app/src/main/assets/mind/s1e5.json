@@ -1,0 +1,3943 @@
+{
+ "id": "s1e5",
+ "season": 1,
+ "number": 5,
+ "topic": "How you decide",
+ "title": "Too good to be true",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "Season finale. Yassine's cousin Mehdi has a trading app that \"makes 8% a month\", and Yassine is already in. This time there's no debrief after each choice: you'll only see what was going on, and what it cost, at the very end. Everything you've learned this season is fair game.",
+ "stats": [
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  },
+  {
+   "key": "yassine",
+   "name": "Friendship with Yassine",
+   "start": 7
+  }
+ ],
+ "scenes": [
+  {
+   "id": "group",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "mehdi",
+       "x": 0.72,
+       "face": "smug",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 19:00 · a terrace in Montpellier",
+     "say": {
+      "who": "mehdi",
+      "text": "Eight percent a month. The algorithm does everything. Look at the group."
+     },
+     "props": [
+      "coffee"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "\"Mehdi Trading Elite\" · 214 members",
+     "props": [
+      "chat_gains"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The group chat scrolls endlessly: screenshots of gains, thank-you messages, rocket emojis. Yassine put in €500 three weeks ago and has already received €40. \"Everyone's in, man,\" he says. \"Minimum is €1,000 for you.\""
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Join with €1,000. Two hundred people are being paid, and Yassine is one.",
+      "tag": "fell",
+      "set": {
+       "invest": "join"
+      },
+      "stats": {
+       "savings": -1,
+       "yassine": 1
+      },
+      "note": "Mehdi added you to the group.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Monday",
+       "props": [
+        "chat_welcome"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mehdi adds you to the group. By Monday your dashboard shows €1,020. It's going up."
+       }
+      ]
+     },
+     {
+      "text": "Look the platform up on the regulator's warning list before anything else.",
+      "tag": "resisted",
+      "set": {
+       "invest": "check"
+      },
+      "stats": {
+       "yassine": -1
+      },
+      "note": "Mehdi changed the subject.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "mehdi",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mehdi",
+        "text": "Regulators? They just protect the banks."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mehdi changes the subject fast. That night you find the platform's name on the French regulator's (AMF) blacklist of unauthorised investment sites."
+       }
+      ]
+     },
+     {
+      "text": "Put in €200 as a test. If it pays, you'll know it's real.",
+      "tag": "mixed",
+      "set": {
+       "invest": "test"
+      },
+      "stats": {
+       "savings": -0.2
+      },
+      "note": "A small test still sends a big signal.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Two weeks later",
+       "props": [
+        "chat_welcome"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two weeks later your €200 shows as €232, and you even withdraw €30 without a problem. It feels like proof."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "socialproof",
+    "title": "Social proof",
+    "body": "When we're unsure, we look at what other people are doing, and assume that if many are doing it, it must be right. A crowd of screenshots felt like evidence. But a group chat run by the seller shows only what the seller wants you to see, and early small payouts are a classic way to build trust before asking for more.",
+    "research": "In a street experiment by Milgram, Bickman and Berkowitz (1969), when one person stood looking up at a building, about 4% of passers-by stopped to look too. When a group of 15 did it, about 40% stopped.",
+    "bar": {
+     "a": "stopped when 1 person looked up (%)",
+     "av": 4,
+     "b": "stopped when 15 people looked up (%)",
+     "bv": 40,
+     "max": 50
+    },
+    "better": "Ask who chose the crowd you're seeing. For anything financial, check the official regulator's lists (in France, the AMF) before anyone's testimonials."
+   },
+   "next": "x_plan",
+   "talk": [
+    {
+     "who": "mehdi",
+     "line": [
+      {
+       "if": {},
+       "text": "Yassine says you're careful with money. Smart! That's why our members love the system. Want to see my results?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Sure, show me.\"",
+       "answer": "Look at these returns!",
+       "face": "smug"
+      },
+      {
+       "text": "\"How exactly does the money make money?\"",
+       "answer": "It's... complicated. Algorithms. Trust the results.",
+       "face": "worried"
+      },
+      {
+       "text": "\"I'm not interested.\"",
+       "answer": "Your loss, brother.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "terrace",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [],
+      "card": "Saturday, 19:00\na terrace in Montpellier",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.18,
+       0.4
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "mehdi",
+        "face": "smug",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Eight percent a month. The algorithm does everything. Look at the group."
+       }
+      ],
+      "who": "mehdi",
+      "pan": [
+       0.16,
+       0.23
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Mehdi Trading Elite",
+       "lines": [
+        "+€340 this week!!",
+        "Thanks Mehdi, paid my rent with it",
+        "+12% in 10 days, unreal",
+        "Who's in for round 2?"
+       ]
+      },
+      "sfx": "tap",
+      "secs": 8.36875,
+      "fx": [
+       [
+        "msgs",
+        0.3
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       },
+       {
+        "who": "yassine",
+        "face": "happy"
+       },
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The group chat scrolls endlessly: screenshots of gains, thank-you messages, rocket emojis.",
+        "fx": [
+         [
+          "msgs",
+          15
+         ]
+        ]
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine put in €500 three weeks ago and has already received €40."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone's in, man."
+       }
+      ],
+      "who": "yassine"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Minimum is €1,000. For you."
+       }
+      ],
+      "who": "mehdi",
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Monday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mehdi Trading Elite",
+        "lines": [
+         "Welcome to the group!",
+         "Your balance: growing (+2%)",
+         "Invite friends for a bonus."
+        ]
+       },
+       "secs": 6.99375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg7",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mehdi adds you to the group. By Monday your dashboard shows €1,020."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's going up."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Regulators? They just protect the banks."
+        }
+       ],
+       "who": "mehdi",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mehdi changes the subject fast."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That night you find the platform's name on the French regulator's (AMF) blacklist of unauthorised investment sites."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mehdi Trading Elite",
+        "lines": [
+         "Welcome to the group!",
+         "Your balance: growing (+2%)",
+         "Invite friends for a bonus."
+        ]
+       },
+       "secs": 6.99375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg7",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two weeks later your €200 shows as €232, and you even withdraw €30 without a problem."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It feels like proof."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_plan",
+   "echo": true,
+   "needs": {
+    "s1e4/bank": "0"
+   },
+   "because": "Mum signed the bank plan with you next to her.",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Wednesday · Mum calls",
+     "say": {
+      "who": "mum",
+      "text": "They took money from my savings, my son. They say it's the fees. Did we know about fees?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The first yearly fee has left Mum's account: 3,750 dirhams. The plan can be cancelled, but the exit penalty is 6,000. If she stays, the fees keep coming for nine more years."
+    }
+   ],
+   "choice": {
+    "prompt": "She's waiting. What do you tell her?",
+    "options": [
+     {
+      "text": "\"We leave now, and I'll pay half of the penalty.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "It costs you a month of saving, and Mum hates that you're paying. She tells her sister about it for weeks, half embarrassed, half proud."
+       }
+      ],
+      "note": "It cost you both. It's over.",
+      "trust": {
+       "mum": 2
+      },
+      "stats": {
+       "savings": -0.3
+      }
+     },
+     {
+      "text": "\"I told you to sign. I'm sorry. Let's fight it.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Three letters and two visits later, the bank gives back one year of fees \"as a gesture\". It takes you four months of evenings."
+       }
+      ],
+      "note": "She heard you say sorry.",
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "\"It's done now. Let's leave it, and not look at it.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She stops mentioning it. The fee leaves her account every year, on the same day, and neither of you brings it up."
+       }
+      ],
+      "note": "She doesn't mention it any more.",
+      "trust": {
+       "mum": -2
+      }
+     }
+    ]
+   },
+   "next": "winners",
+   "film": {
+    "bg": "home",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Wednesday",
+      "score": "score_think",
+      "secs": 5.475,
+      "tr": "fade",
+      "because": "Mum signed the bank plan with you next to her.",
+      "pan": [
+       0.68,
+       0.46
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "They took money from my savings, my son. They say it's the fees. Did we know about fees?"
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The bank's plan."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Mum's plan",
+       "lines": [
+        "This year's fee|3750 MAD",
+        "Exit penalty|6000 MAD"
+       ]
+      },
+      "secs": 5.30625
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The plan can be cancelled, but the exit penalty is 6,000."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "If she stays, the fees keep coming for nine more years."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It costs you a month of saving, and Mum hates that you're paying."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She tells her sister about it for weeks, half embarrassed, half proud."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three letters and two visits later, the bank gives back one year of fees \"as a gesture\"."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It takes you four months of evenings."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She stops mentioning it."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The fee leaves her account every year, on the same day, and neither of you brings it up."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "winners",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "A video from Mehdi",
+     "props": [
+      "video_winners"
+     ]
+    },
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "mehdi",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday",
+     "say": {
+      "who": "mehdi",
+      "text": "Karim from Lyon: a new car. Sara: quit her job. These are real people, bro."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The video shows five members who \"changed their lives\": a car, a trip to Dubai, a resignation letter. All smiling. Mehdi asks you to share it with your friends."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you make of it?",
+    "options": [
+     {
+      "text": "Share it. They show their faces and names, so they have nothing to hide.",
+      "tag": "fell",
+      "set": {
+       "winners": "shared"
+      },
+      "stats": {
+       "yassine": 1
+      },
+      "note": "Two friends asked you about it.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "chat_friends"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You share it. Two friends message you: \"Are you in this? Is it legit?\""
+       }
+      ]
+     },
+     {
+      "text": "\"How many people joined in total? And how many lost money or left?\"",
+      "tag": "resisted",
+      "set": {
+       "winners": "asked"
+      },
+      "stats": {
+       "yassine": -1
+      },
+      "note": "No answer.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "mehdi",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mehdi",
+        "text": "Why so negative? Losers don't post."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"Losers don't post,\" Mehdi says. Exactly. You only ever see the winners."
+       }
+      ]
+     },
+     {
+      "text": "Leave it. They were probably lucky, and it's none of your business.",
+      "tag": "mixed",
+      "set": {
+       "winners": "ignored"
+      },
+      "stats": {},
+      "note": "Half-right.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't share it, but you don't question it either. The question you didn't ask was the important one."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "survivorship",
+    "title": "Survivorship bias",
+    "body": "We see the people and things that \"survived\" a selection process, and draw conclusions as if they were the whole group. Winners post; losers go quiet or are removed. So success looks far more common than it is.",
+    "research": "During the Second World War, the statistician Abraham Wald was asked where to add armour to bombers, based on bullet holes in returning planes. He pointed out that the holes showed where a plane could be hit and still come back. The planes hit elsewhere never returned, so those were the places to protect.",
+    "better": "Always ask about the missing cases: \"How many tried, and what happened to the ones I don't see?\""
+   },
+   "next": "unlock",
+   "talk": [
+    {
+     "who": "mehdi",
+     "line": [
+      {
+       "if": {},
+       "text": "Share the video with five friends and you get a bonus. Easy money!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Five friends? Okay.\"",
+       "answer": "You're going to love it.",
+       "face": "happy"
+      },
+      {
+       "text": "\"What about the members who lost money? Where are their videos?\"",
+       "answer": "Nobody loses if they're patient!",
+       "face": "angry"
+      },
+      {
+       "text": "\"Maybe later.\"",
+       "answer": "Don't wait too long.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "Pause the video",
+    "intro": "Five happy winners. You can freeze three frames.",
+    "bg": "cafe",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.14,
+      "y": 0.5,
+      "name": "The car",
+      "clue": "A sticker on the door: \"rental\".",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.7,
+      "name": "The watch",
+      "clue": "It's too blurry to tell.",
+      "good": false
+     },
+     {
+      "x": 0.52,
+      "y": 0.46,
+      "name": "Small print",
+      "clue": "\"Five members, chosen among 4,800.\"",
+      "good": true
+     },
+     {
+      "x": 0.72,
+      "y": 0.66,
+      "name": "The music",
+      "clue": "Very loud. Very happy.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.48,
+      "name": "The date",
+      "clue": "Filmed in one afternoon. All five of them.",
+      "good": true
+     }
+    ],
+    "win": "Five chosen from 4,800. The other 4,795 aren't in the video.",
+    "lose": "It said \"five members, chosen among 4,800\". You never saw the others.",
+    "stat": "yassine"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "insert",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "They changed their lives",
+       "lines": [
+        "Karim, Lyon: a new car",
+        "Sara: quit her job",
+        "Nabil: Dubai, all paid",
+        "Your turn?"
+       ]
+      },
+      "tr": "fade",
+      "score": "score_light",
+      "secs": 7.65,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [],
+      "card": "Wednesday",
+      "secs": 3.0,
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Karim from Lyon: a new car. Sara: quit her job. These are real people, bro."
+       }
+      ],
+      "who": "mehdi"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The video shows five members who \"changed their lives\": a car, a trip to Dubai, a resignation letter."
+       }
+      ]
+     },
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "text": [
+       {
+        "if": {},
+        "text": "All smiling. Mehdi asks you to share it with your friends."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Messages",
+        "lines": [
+         "Are you in this? Is it legit?",
+         "My cousin wants to join. Thoughts?"
+        ]
+       },
+       "secs": 5.86875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg8",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You share it. Two friends message you: \"Are you in this? Is it legit?\""
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Why so negative? Losers don't post."
+        }
+       ],
+       "who": "mehdi",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mehdi",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Losers don't post,\" Mehdi says. Exactly. You only ever see the winners."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't share it, but you don't question it either."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The question you didn't ask was the important one."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.7
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "unlock",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Three weeks later",
+     "props": [
+      "msg_unlock"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "invest": "join"
+     },
+     "text": "Your dashboard says €1,410. You try to withdraw. A message: \"Withdrawal pending. A €300 compliance fee is required to release your funds.\" Mehdi says it's normal: \"Pay it and you get everything.\""
+    },
+    {
+     "if": {
+      "invest": "test"
+     },
+     "text": "Your dashboard says €260. You try to withdraw. A message: \"Withdrawal pending. A €300 compliance fee is required to release your funds.\" Mehdi says it's normal: \"Pay it and you get everything.\""
+    },
+    {
+     "if": {},
+     "text": "Yassine calls you, panicking. His dashboard says €2,100 (he added more), but his withdrawal is blocked: \"A €300 compliance fee is required.\" He's out of cash. \"Lend me €300, I'll pay you back double. Please.\""
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Lend him the €300. It frees €2,100, and he has never let you down.",
+      "tag": "fell",
+      "set": {
+       "unlock": "paid"
+      },
+      "stats": {
+       "savings": -0.3
+      },
+      "note": "Another fee will follow.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Two days later",
+       "props": [
+        "msg_unlock2"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two days later: \"Tax clearance required: €500.\" The money was never there. Paying more only added to the loss."
+       }
+      ]
+     },
+     {
+      "text": "Stop here. Save the proof, report it to the police, accept the loss.",
+      "tag": "resisted",
+      "set": {
+       "unlock": "reported"
+      },
+      "stats": {},
+      "note": "Hard, but final.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "That evening",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It hurts to accept the loss. But your report joins dozens of others, and you haven't added a euro to it."
+       }
+      ],
+      "trust": {
+       "yassine": 1
+      }
+     },
+     {
+      "text": "Tell him to wait a week. Compliance checks often clear on their own.",
+      "tag": "mixed",
+      "set": {
+       "unlock": "waited"
+      },
+      "stats": {},
+      "note": "The site went offline on day five.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Day 5",
+       "props": [
+        "msg_offline"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On day five the site goes offline. You didn't pay more, but you didn't report it either, and the group chat has been deleted."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "escalation",
+    "title": "Escalation of commitment",
+    "body": "This is the sunk cost effect from episode 1, in its most expensive form. After investing, we put in more to avoid admitting the first decision was a mistake. Scams are built on it: each new fee seems small compared with what you'd \"lose\" by stopping.",
+    "research": "In Barry Staw's experiment \"Knee-deep in the big muddy\" (1976), business students who had personally chosen a division that then failed invested more extra money in it than students who hadn't made the original choice. Being responsible for the first decision made them escalate.",
+    "better": "Ask the episode 1 question: \"If I were starting from zero today, would I put money in this?\" When a platform asks for money to release your money, stop and report it."
+   },
+   "next": "talk",
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "Please, bro. Just €300. Once I pay the fee, I get everything back."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Okay, okay, calm down.\"",
+       "answer": "Thank you, thank you!",
+       "face": "happy"
+      },
+      {
+       "text": "\"Yassine, I'm with you. But a fee to get your own money back is a red flag.\"",
+       "answer": "...You think so? No, it's normal, they said...",
+       "face": "worried",
+       "stats": {
+        "yassine": 0.5
+       }
+      },
+      {
+       "text": "\"I told you so.\"",
+       "answer": "Not now. Please.",
+       "face": "sad",
+       "stats": {
+        "yassine": -1
+       },
+       "trust": {
+        "yassine": -1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "title": "Red flag?",
+    "intro": "Yassine is reading you the platform's messages. Quickly: normal, or red flag?",
+    "left": "Normal",
+    "right": "Red flag",
+    "items": [
+     {
+      "text": "You must pay a fee to get your own money back",
+      "side": 1
+     },
+     {
+      "text": "They ask you to confirm your email",
+      "side": 0
+     },
+     {
+      "text": "You have two hours, or the account closes",
+      "side": 1
+     },
+     {
+      "text": "The account needs a password",
+      "side": 0
+     },
+     {
+      "text": "Don't talk to your bank, they're jealous",
+      "side": 1
+     },
+     {
+      "text": "Invite a friend, and it unlocks faster",
+      "side": 1
+     }
+    ],
+    "win": "Pay to withdraw, hurry, tell nobody. It's a scam, by the book.",
+    "lose": "A fee to withdraw, a countdown, a secret: those were the red flags.",
+    "seconds": 24,
+    "stat": "yassine"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Three weeks later",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.65,
+       0.43
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€1,410"
+       ],
+       "sub": "your dashboard"
+      },
+      "secs": 3.3375,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Time to take it out."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "TradeMax Pro",
+       "lines": [
+        "Withdrawal pending.",
+        "A €300 compliance fee is required to release your funds."
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 6.24375,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "fx": [
+       [
+        "msg8",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your dashboard says €1,410. You try to withdraw."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's normal, bro. Pay it and you get everything."
+       }
+      ],
+      "who": "mehdi",
+      "tr": "whip",
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Three weeks later",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.66,
+       0.44
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€260"
+       ],
+       "sub": "your dashboard"
+      },
+      "secs": 3.275,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Time to take it out."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "TradeMax Pro",
+       "lines": [
+        "Withdrawal pending.",
+        "A €300 compliance fee is required to release your funds."
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 6.24375,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "fx": [
+       [
+        "msg8",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your dashboard says €260. You try to withdraw."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "mehdi",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's normal, bro. Pay it and you get everything."
+       }
+      ],
+      "who": "mehdi",
+      "tr": "whip",
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Three weeks later",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 2
+      },
+      "pan": [
+       0.81,
+       0.59
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine calls you, panicking.",
+        "fx": [
+         [
+          "ring",
+          0
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It says €2,100. But the withdrawal is blocked. A €300 compliance fee."
+       }
+      ],
+      "who": "yassine",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.6,
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Lend me €300. I'll pay you back double. Please."
+       }
+      ],
+      "who": "yassine",
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "invest": "join"
+        },
+        {
+         "invest": "test"
+        },
+        {}
+       ],
+       "is": 2
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Two days later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "TradeMax Pro",
+        "lines": [
+         "Tax clearance required: €500.",
+         "Your funds will be released after payment."
+        ]
+       },
+       "secs": 6.11875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg8",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two days later: \"Tax clearance required: €500.\""
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The money was never there. Paying more only added to the loss."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "That evening",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It hurts to accept the loss."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But your report joins dozens of others, and you haven't added a euro to it."
+        }
+       ],
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Day 5",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "TradeMax Pro",
+        "lines": [
+         "This site can't be reached.",
+         "Group deleted by admin."
+        ]
+       },
+       "secs": 5.4625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg8",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On day five the site goes offline."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You didn't pay more, but you didn't report it either, and the group chat has been deleted."
+        }
+       ],
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "talk",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "The next weekend",
+     "say": {
+      "who": "yassine",
+      "text": "Mehdi says it's a technical problem. He'd never scam family. You don't know him."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Yassine has lost €2,000, and he's defending the man who took it. Every new problem becomes \"proof\" that it's temporary. He's your oldest friend, and he's embarrassed."
+    }
+   ],
+   "choice": {
+    "prompt": "How do you talk to him?",
+    "options": [
+     {
+      "text": "\"Wake up, man. It was a scam from day one, and I told you so.\"",
+      "tag": "mixed",
+      "set": {
+       "talk": "blunt"
+      },
+      "stats": {
+       "yassine": -2
+      },
+      "note": "True, and it stung.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "Thanks. Really helpful."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's true, and part of him knows it. But he leaves angry. A week later he admits you were right, by text, without mentioning it again."
+       }
+      ],
+      "trust": {
+       "yassine": -1
+      }
+     },
+     {
+      "text": "\"What would convince you, either way?\" Then check the blacklist together.",
+      "tag": "resisted",
+      "set": {
+       "talk": "questions"
+      },
+      "stats": {
+       "yassine": 2
+      },
+      "note": "He found it himself.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "It's on the list. Since March. I'm such an idiot."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He thinks. \"If it was on an official list, I guess.\" You look together. It's there, since March. He goes quiet, then: \"I'm such an idiot.\" \"No. They're professionals. Let's report it.\""
+       }
+      ],
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "Let it go. He's an adult, and he's embarrassed enough already.",
+      "tag": "fell",
+      "set": {
+       "talk": "dropped"
+      },
+      "stats": {
+       "yassine": -1
+      },
+      "note": "He kept paying fees.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "A month later",
+       "props": [
+        "msg_unlock2"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoid the subject. A month later you learn he borrowed €800 from his brother to pay more \"fees\"."
+       }
+      ],
+      "trust": {
+       "yassine": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "confirmation",
+    "title": "Confirmation bias, in someone you care about",
+    "body": "Yassine was doing what we all do: reading every new fact as support for what he already believed, because the alternative was painful. Spotting the bias in someone else is easier than in yourself; helping them see it needs respect, not a lecture.",
+    "research": "Contrary to a popular idea, corrections rarely \"backfire\". Wood and Porter (2019) tested corrections on 52 issues with over 10,000 people and found they generally moved beliefs towards the facts. What helps most is letting the person save face and reach the conclusion through evidence they accept.",
+    "better": "Ask what evidence would change their mind, then look at it together. Separate the person (\"they're professionals, it could happen to anyone\") from the mistake."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "It's temporary, you'll see. They're just upgrading the system."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"You're right, it's probably temporary.\"",
+       "answer": "Exactly!",
+       "face": "happy"
+      },
+      {
+       "text": "\"Maybe. What would convince you it isn't?\"",
+       "answer": "I... I don't know. I haven't thought about that.",
+       "face": "thinking",
+       "stats": {
+        "yassine": 0.5
+       }
+      },
+      {
+       "text": "\"Wake up, man. It's a scam.\"",
+       "answer": "You don't know that!",
+       "face": "angry",
+       "stats": {
+        "yassine": -1
+       },
+       "trust": {
+        "yassine": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "terrace",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [],
+      "card": "The next weekend",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.41,
+       0.63
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mehdi says it's a technical problem. He'd never scam family. You don't know him."
+       }
+      ],
+      "who": "yassine"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine has lost €2,000, and he's defending the man who took it."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Every new problem becomes \"proof\" that it's temporary."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's your oldest friend, and he's embarrassed."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 2.0,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.7,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thanks. Really helpful."
+        }
+       ],
+       "who": "yassine",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's true, and part of him knows it. But he leaves angry.",
+         "fx": [
+          [
+           "steps_out",
+           41
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A week later he admits you were right, by text, without mentioning it again."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.54
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He thinks."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "If it was on an official list, I guess."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You look together. It's there, since March."
+        }
+       ],
+       "pan": [
+        0.36,
+        0.43
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's on the list. Since March. I'm such an idiot."
+        }
+       ],
+       "who": "yassine",
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No. They're professionals. Let's report it."
+        }
+       ],
+       "who": "you",
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A month later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "TradeMax Pro",
+        "lines": [
+         "Tax clearance required: €500.",
+         "Your funds will be released after payment."
+        ]
+       },
+       "secs": 6.11875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg8",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoid the subject."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A month later you learn he borrowed €800 from his brother to pay more \"fees\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your money",
+   "text": [
+    {
+     "if": {
+      "invest": "join",
+      "unlock": "paid"
+     },
+     "text": "You lost €1,300 in total: the €1,000 and the €300 fee. The €1,410 on your dashboard never existed."
+    },
+    {
+     "if": {
+      "invest": "join"
+     },
+     "text": "You lost €1,000. The dashboard said €1,410; the real number was always zero."
+    },
+    {
+     "if": {
+      "invest": "test",
+      "unlock": "paid"
+     },
+     "text": "You lost €500: the €200 test and the €300 fee. The €30 they let you withdraw was bait."
+    },
+    {
+     "if": {
+      "invest": "test"
+     },
+     "text": "You lost €200. The €30 you withdrew was bait, and it worked on you for two weeks."
+    },
+    {
+     "if": {},
+     "text": "You lost nothing. You checked one list, at the start."
+    }
+   ]
+  },
+  {
+   "title": "Yassine",
+   "text": [
+    {
+     "if": {
+      "talk": "questions"
+     },
+     "text": "Yassine and you report Mehdi together. He doesn't get his money back, but he's the one telling his family to check the AMF list now."
+    },
+    {
+     "if": {
+      "talk": "blunt"
+     },
+     "text": "Yassine is fine with you again, mostly. He doesn't talk about money with you anymore."
+    },
+    {
+     "if": {},
+     "text": "Yassine lost €2,800 in the end. You find out from his brother."
+    }
+   ]
+  },
+  {
+   "title": "Mehdi",
+   "text": [
+    {
+     "if": {},
+     "text": "The site disappears. Mehdi changes his phone number. Three months later, a new group appears with a new name and the same screenshots."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season 2, \"Your emotions\", starts with a phone call from your brother. It's going to be a heated one.",
+ "cards": [
+  {
+   "id": 1018,
+   "title": "A crowd isn't evidence",
+   "ev": "Strong",
+   "idea": "When unsure, we copy what others do. But crowds can be staged, selected or simply wrong. Ask who chose the crowd you're seeing.",
+   "more": [
+    [
+     "Why it happens",
+     "Following others is often a useful shortcut: if many people do something, they may know something. Scammers and marketers exploit that shortcut by manufacturing crowds."
+    ],
+    [
+     "The evidence",
+     "Milgram, Bickman and Berkowitz (1969) found 15 people looking up made about 40% of passers-by stop, versus about 4% for one person. Cialdini lists social proof among the strongest principles of influence."
+    ],
+    [
+     "How to use it",
+     "For money, health or big purchases, look for independent evidence: regulators, audited results, sources the seller doesn't control. Treat testimonials chosen by a seller as advertising."
+    ]
+   ],
+   "keep": "Ask who chose the crowd you're seeing.",
+   "src": "Milgram, Bickman and Berkowitz, 1969; Cialdini, 1984",
+   "url": "https://doi.org/10.1037/h0028070"
+  },
+  {
+   "id": 1019,
+   "title": "You only see the survivors",
+   "ev": "Strong",
+   "idea": "Success stories are visible; failures disappear. Before drawing a lesson from winners, ask how many tried and what happened to the rest.",
+   "more": [
+    [
+     "Why it happens",
+     "Failures stop posting, close down, or are removed from the sample. What remains looks like proof that the method works."
+    ],
+    [
+     "The evidence",
+     "Abraham Wald's analysis of returning bombers is the classic example. The same bias inflates the apparent returns of investment funds (failed funds vanish from the databases) and the apparent value of \"dropping out to start a company\"."
+    ],
+    [
+     "How to use it",
+     "When you hear \"these people did it\", ask: \"Out of how many?\" Look for data that includes those who failed or left."
+    ]
+   ],
+   "keep": "Out of how many?",
+   "src": "Wald, 1943 (reprinted 1980); Brown and colleagues, 1992, on fund survivorship",
+   "url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+  },
+  {
+   "id": 1020,
+   "title": "Don't throw good money after bad",
+   "ev": "Moderate",
+   "idea": "After a losing decision, we tend to invest more to avoid admitting the loss. Ask what you'd do starting from zero today.",
+   "more": [
+    [
+     "Why it happens",
+     "Stopping means accepting the loss and the mistake. Each extra payment feels small next to what's \"at stake\", so the commitment escalates."
+    ],
+    [
+     "The evidence",
+     "Staw (1976) found students who were responsible for a failing investment put more money into it. A review by Sleesman and colleagues (2012) confirmed escalation across many studies, with effects that vary by situation."
+    ],
+    [
+     "How to use it",
+     "Set your stopping rule before you start: a maximum loss, or a date. When asked to pay to recover money, stop and get independent advice."
+    ]
+   ],
+   "keep": "Set your stop before you start.",
+   "src": "Staw, 1976; Sleesman and colleagues, 2012",
+   "url": "https://doi.org/10.1016/0030-5073(76)90005-2"
+  },
+  {
+   "id": 1021,
+   "title": "Correcting someone without a fight",
+   "ev": "Moderate",
+   "idea": "Corrections usually work, but people defend beliefs that protect their self-image. Ask what would change their mind, look at evidence together, and let them save face.",
+   "more": [
+    [
+     "Why it happens",
+     "Admitting a belief was wrong can feel like admitting we were foolish. So people look for reasons to keep it, especially when corrected harshly or in public."
+    ],
+    [
+     "The evidence",
+     "Wood and Porter (2019) found corrections moved beliefs towards the facts across 52 issues, with backfire effects rare. Research on persuasion suggests questions that invite people to reason for themselves are often less threatening than direct attacks."
+    ],
+    [
+     "How to use it",
+     "Ask: \"What would convince you, either way?\" Look at that evidence together. Blame the situation or the scammer, not the person. Give them time; people often change their mind days later, not in the moment."
+    ]
+   ],
+   "keep": "Ask what would change their mind, then look together.",
+   "src": "Wood and Porter, 2019; Nyhan, 2021 (review)",
+   "url": "https://doi.org/10.1007/s11109-018-9443-y"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A group chat is full of screenshots of gains. What does it prove?",
+   "options": [
+    "The investment works",
+    "Very little: the seller chooses what you see",
+    "That it's a scam"
+   ],
+   "answer": 1,
+   "why": "Social proof can be staged. Check independent sources like the regulator."
+  },
+  {
+   "q": "You're shown five people who got rich with a method. What's the key question?",
+   "options": [
+    "How did they do it?",
+    "How many tried, and what happened to the rest?",
+    "How fast did they get rich?"
+   ],
+   "answer": 1,
+   "why": "Survivorship bias: the failures are missing from the picture."
+  },
+  {
+   "q": "A platform asks for a €300 fee to release your money. What's the best move?",
+   "options": [
+    "Pay it, or lose everything",
+    "Stop, keep evidence, and report it",
+    "Wait and see"
+   ],
+   "answer": 1,
+   "why": "Paying to recover money is a classic escalation trap in scams."
+  },
+  {
+   "q": "A friend defends a scam that hurt him. What usually helps most?",
+   "options": [
+    "Tell him plainly he's an idiot",
+    "Ask what would convince him and check it together",
+    "Never mention it again"
+   ],
+   "answer": 1,
+   "why": "Corrections work best when the person can reach the conclusion and save face."
+  },
+  {
+   "q": "Which first check would have avoided the whole problem?",
+   "options": [
+    "The regulator's warning list",
+    "The number of group members",
+    "The size of the first payout"
+   ],
+   "answer": 0,
+   "why": "Independent, official information beats crowds and early payouts."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "card": "Three months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.72,
+     0.5
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You lost €1,300 in total: the €1,000 and the €300 fee."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The €1,410 on your dashboard never existed."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You lost €1,000."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The dashboard said €1,410; the real number was always zero."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.72,
+     0.5
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You lost €500: the €200 test and the €300 fee."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The €30 they let you withdraw was bait."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.73,
+     0.51
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You lost €200."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 3
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The €30 you withdrew was bait, and it worked on you for two weeks."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 3
+    },
+    "pan": [
+     0.7,
+     0.48
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You lost nothing. You checked one list, at the start."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "invest": "join",
+       "unlock": "paid"
+      },
+      {
+       "invest": "join"
+      },
+      {
+       "invest": "test",
+       "unlock": "paid"
+      },
+      {
+       "invest": "test"
+      },
+      {}
+     ],
+     "is": 4
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine and you report Mehdi together."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "talk": "questions"
+      },
+      {
+       "talk": "blunt"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He doesn't get his money back, but he's the one telling his family to check the AMF list now."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "talk": "questions"
+      },
+      {
+       "talk": "blunt"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.34,
+     0.56
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine is fine with you again, mostly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "talk": "questions"
+      },
+      {
+       "talk": "blunt"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He doesn't talk about money with you anymore."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "talk": "questions"
+      },
+      {
+       "talk": "blunt"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.35,
+     0.57
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Yassine lost €2,800 in the end. You find out from his brother."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "talk": "questions"
+      },
+      {
+       "talk": "blunt"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mehdi",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The site disappears. Mehdi changes his phone number."
+     }
+    ],
+    "tr": "dissolve"
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Three months later, a new group appears with a new name and the same screenshots."
+     }
+    ],
+    "pan": [
+     0.21,
+     0.43
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.21,
+     0.43
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

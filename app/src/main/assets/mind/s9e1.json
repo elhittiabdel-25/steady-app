@@ -1,0 +1,2769 @@
+{
+ "id": "s9e1",
+ "season": 9,
+ "number": 1,
+ "topic": "Your information",
+ "title": "The forward",
+ "intro": "Season 9 is about what reaches your phone: forwards, videos, headlines, numbers, rumours. You don't need to become a detective. You need a few quick habits that professional fact-checkers use, and a kind way to talk to the people you love when they share something false.",
+ "stats": [
+  {
+   "key": "sharp",
+   "name": "Your judgement",
+   "start": 5
+  },
+  {
+   "key": "bond",
+   "name": "Your people",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "source",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Tuesday, 7:50",
+     "props": [
+      "msg_mum_forward"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum forwards a link to the family group: \"Doctors confirm: lemon and garlic water cures high blood pressure. Stop your pills!\" The website looks very professional: a logo with a caduceus, \"International Council for Natural Health\", a .org address, references at the bottom, photos of people in white coats."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "How do you check if it's trustworthy?",
+    "options": [
+     {
+      "text": "Read the About page and the references. A fake site won't have those.",
+      "tag": "fell",
+      "set": {
+       "source": "vertical"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Twenty minutes on their site. Convinced by their own About page.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "8:15",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Twenty minutes later you've read their mission statement, their \"scientific board\", their references. It all looks credible, because the site was built to look credible. You've learned what they say about themselves."
+       }
+      ]
+     },
+     {
+      "text": "Leave the site, and search for who's behind it and what others say.",
+      "tag": "resisted",
+      "set": {
+       "source": "lateral"
+      },
+      "stats": {
+       "sharp": 2
+      },
+      "note": "Two minutes: it sells supplements.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "surprised",
+         "look": 0
+        }
+       ],
+       "caption": "7:53",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two minutes and three tabs later: the \"council\" is run by a company that sells \"natural\" blood-pressure supplements, and a national health agency has warned about its claims. You never needed to read their references."
+       }
+      ]
+     },
+     {
+      "text": "Check the address. It ends in .org, so it's not a company.",
+      "tag": "mixed",
+      "set": {
+       "source": "domain"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "Anyone can buy a .org.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You feel reassured by the .org. But anyone can buy a .org address for a few euros. It tells you almost nothing."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "lateral",
+    "title": "Read sideways, not down",
+    "body": "When we judge a website, we tend to read it from top to bottom and judge it by how it looks: logo, design, domain name, references. Those are easy to fake. Professional fact-checkers do something different: they leave the site almost immediately and look up who is behind it.",
+    "research": "Wineburg and McGrew (2019) watched 10 professional fact-checkers, 10 history professors and 25 Stanford students evaluate real websites. Historians and students often stayed on the page and were fooled by official-looking logos and domain names. Fact-checkers opened new tabs to learn about the source from others, and reached better conclusions in a fraction of the time. They called it \"lateral reading\".",
+    "better": "Before reading a surprising claim on an unknown site, open a new tab and search the source's name. Who runs it? Who funds it? What do reliable outlets say about it? Then decide whether it's worth reading."
+   },
+   "next": "share",
+   "game": {
+    "type": "search",
+    "title": "Who's behind it?",
+    "intro": "The site looks perfect. You have three searches.",
+    "bg": "home",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.15,
+      "y": 0.52,
+      "name": "Their About page",
+      "clue": "\"We are the most trusted council in the world.\"",
+      "good": false
+     },
+     {
+      "x": 0.34,
+      "y": 0.68,
+      "name": "Their name + \"who owns\"",
+      "clue": "A company that sells supplements.",
+      "good": true
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "Their logo",
+      "clue": "A snake, a stick, a leaf. Very serious.",
+      "good": false
+     },
+     {
+      "x": 0.74,
+      "y": 0.66,
+      "name": "Their name + \"warning\"",
+      "clue": "A national health agency has a page about them.",
+      "good": true
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "Their address",
+      "clue": "A postbox, above a gym.",
+      "good": true
+     }
+    ],
+    "win": "They sell supplements, and a health agency has warned about them.",
+    "lose": "Outside their own site, it was all there: a supplement seller, and an official warning.",
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 7:50",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Family 👨‍👩‍👧",
+       "lines": [
+        "Mum: Doctors confirm!! Lemon and garlic water cures high blood pressure. Stop your pills! 🍋🧄",
+        "Mum: naturalhealthcouncil.org",
+        "Aunt Khadija: Thank you sister ❤️"
+       ]
+      },
+      "secs": 9.4625,
+      "fx": [
+       [
+        "msg6",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum forwards a link to the family group: \"Doctors confirm: lemon and garlic water cures high blood pressure. Stop your pills!\""
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       },
+       {
+        "who": "khadija",
+        "face": "happy"
+       },
+       {
+        "who": "nadia",
+        "face": "thinking"
+       },
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "riad",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "naturalhealthcouncil.org",
+       "lines": [
+        "International Council for Natural Health",
+        "\"Doctors confirm\"",
+        "14 references"
+       ]
+      },
+      "secs": 6.8375,
+      "tr": "fade",
+      "score": "score_light",
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The website looks very professional: a logo with a caduceus, \"International Council for Natural Health\","
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "a .org address, references at the bottom, photos of people in white coats."
+       }
+      ],
+      "tr": "hold"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "8:15",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twenty minutes later you've read their mission statement, their \"scientific board\", their references."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It all looks credible, because the site was built to look credible."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.6
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You've learned what they say about themselves."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "7:53",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two minutes and three tabs later: the \"council\" is run by a company that sells \"natural\" blood-pressure supplements,"
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "and a national health agency has warned about its claims."
+        }
+       ],
+       "tr": "hold"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You never needed to read their references."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.38
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You feel reassured by the .org."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "But anyone can buy a .org address for a few euros."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It tells you almost nothing."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "share",
+   "panels": [
+    {
+     "bg": "tram",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "surprised",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 8:40",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "On the tram, a headline: \"Montpellier to ban all cars from the city centre from next month\". It's shocking, it's local, and it would be perfect for the office group chat: everyone drives in. Your thumb is already on Share."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(next to you) What are you looking at? You look scandalised."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"They're banning cars! I'm sending it to everyone.\"",
+       "answer": "Seriously? Send it to me!",
+       "face": "surprised",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"A headline about banning cars. Is it even true?\"",
+       "answer": "Good question. Who published it?",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Before you share...",
+    "options": [
+     {
+      "text": "Share it now. Half the office drives in, and they need to know.",
+      "tag": "fell",
+      "set": {
+       "share": "now"
+      },
+      "stats": {
+       "sharp": -2,
+       "bond": -1
+      },
+      "note": "Thirty messages, then: \"it's from 2019, and it was a proposal.\"",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "9:30",
+       "props": [
+        "msg_office_cars"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The office group explodes. Thirty messages later, Karim posts the original: an old article about a proposal that was never adopted. You feel a bit silly."
+       }
+      ]
+     },
+     {
+      "text": "\"Is this actually true?\" Look at the date and who published it.",
+      "tag": "resisted",
+      "set": {
+       "share": "pause"
+      },
+      "stats": {
+       "sharp": 2
+      },
+      "note": "Old, and only a proposal. Not shared.",
+      "panel": {
+       "bg": "tram",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The question changes how you read it. Small print: 2019. A proposal from a single councillor. You don't share it. Later, someone else does, and you're the one who points out the date, gently."
+       }
+      ]
+     },
+     {
+      "text": "Share it with \"Not sure if it's true?\" Then nobody can blame you.",
+      "tag": "mixed",
+      "set": {
+       "share": "hedge"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "The question mark didn't travel. The headline did.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_office_cars"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The question mark gets lost; the headline gets forwarded. A hedge doesn't stop a story from spreading."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "accuracy",
+    "title": "Ask: is it true?",
+    "body": "Most people say accuracy matters a lot when sharing news. But in the moment, on a fast, emotional feed, we often don't think about accuracy at all: we think about whether something is interesting, surprising or shareable. Simply prompting ourselves to think about accuracy makes us share better.",
+    "research": "Pennycook and colleagues (2021) found that people were much better at judging which headlines were true than their sharing suggested: attention, not knowledge, was the problem. In a field experiment on Twitter with 5,379 users who had shared links from low-quality sites, a single private message asking them to rate the accuracy of one headline improved the quality of the news sources they shared afterwards. A later analysis of 20 experiments found the effect replicable, though modest.",
+    "better": "Before sharing, ask yourself one question: \"Is this true?\" Check the date and the source. If you're not sure, don't share it, even with a question mark."
+   },
+   "next": "correct",
+   "game": {
+    "type": "catch",
+    "title": "Read it again",
+    "intro": "The headline is shocking. One detail gives it away.",
+    "who": "karim",
+    "face": "worried",
+    "fact": "Today's date: December 2026.",
+    "lines": [
+     "Montpellier to ban all cars from the city centre",
+     "\"It's time to be brave,\" says one councillor",
+     "Published on 4 March 2019",
+     "Residents have mixed feelings"
+    ],
+    "wrong": 2,
+    "win": "It's more than seven years old.",
+    "lose": "It was published in March 2019. It's old news.",
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "tram",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 8:40",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.61,
+       0.39
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "tram_doors",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "BREAKING"
+       ],
+       "sub": "\"Montpellier to ban all cars from next month\""
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 3.4
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On the tram, a headline: \"Montpellier to ban all cars from the city centre from next month\"."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's shocking, it's local, and it would be perfect for the office group chat: everyone drives in."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your thumb is already on Share."
+       }
+      ],
+      "score": "heartbeat"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "9:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Office 🏢",
+        "lines": [
+         "Ines: WHAT?? No cars in the centre??",
+         "Julien: How am I supposed to get in",
+         "Karim: Guys. This article is from 2019. It was a proposal. Never adopted."
+        ]
+       },
+       "secs": 9.15,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The office group explodes."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty messages later, Karim posts the original: an old article about a proposal that was never adopted."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You feel a bit silly."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The question changes how you read it. Small print: 2019."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "empty",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A proposal from a single councillor. You don't share it."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, someone else does, and you're the one who points out the date, gently."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Office 🏢",
+        "lines": [
+         "Ines: WHAT?? No cars in the centre??",
+         "Julien: How am I supposed to get in",
+         "Karim: Guys. This article is from 2019. It was a proposal. Never adopted."
+        ]
+       },
+       "secs": 9.15,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The question mark gets lost; the headline gets forwarded."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A hedge doesn't stop a story from spreading."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "correct",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Tuesday, 12:30",
+     "props": [
+      "msg_mum_lemon"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday evening · Mum's flat",
+     "say": {
+      "who": "mum",
+      "text": "Your aunt is already drinking it. Three times a day. She says she feels better."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum has forwarded the lemon-garlic article to fifteen people. Her sister has started drinking it, and talks about stopping her blood-pressure pills. You've found the facts. Now you're worried that correcting Mum will just make her defend it harder. People say corrections backfire."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "You're going to tell me it's nonsense, aren't you."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It's nonsense, Mum. You fell for it.\"",
+       "answer": "I see. So I'm stupid.",
+       "face": "angry",
+       "stats": {
+        "bond": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      },
+      {
+       "text": "\"Can I show you something I found about who wrote it?\"",
+       "answer": "...Show me.",
+       "face": "thinking",
+       "stats": {
+        "bond": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you handle it?",
+    "options": [
+     {
+      "text": "Say nothing. She'll dig in, and it's only lemon and garlic.",
+      "tag": "fell",
+      "set": {
+       "correct": "silent"
+      },
+      "stats": {
+       "bond": -1,
+       "sharp": -1
+      },
+      "note": "Your aunt stopped her pills that week.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Friday",
+       "props": [
+        "msg_aunt_pills"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On Friday, your aunt writes in the group that she's stopped her pills \"because the lemon works\". The lemon water was harmless. Stopping the pills isn't."
+       }
+      ]
+     },
+     {
+      "text": "Show her, calmly, who runs the site and what they really sell.",
+      "tag": "resisted",
+      "set": {
+       "correct": "facts"
+      },
+      "stats": {
+       "bond": 2,
+       "sharp": 2
+      },
+      "note": "Mum was annoyed for a minute. Then she called her sister.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "They sell pills? The ones who say stop your pills? ...I'm calling your aunt."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She's annoyed for about a minute. Then she sees the supplement shop behind the \"council\", and her face changes. \"They sell pills? The ones who say stop your pills?\" She calls her sister right away."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "Answer in the family group, so that everyone sees the facts.",
+      "tag": "mixed",
+      "set": {
+       "correct": "public"
+      },
+      "stats": {
+       "sharp": 1,
+       "bond": -1
+      },
+      "note": "Accurate. Humiliating. She left the group for a week.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "In front of everyone."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The facts are right, but correcting her in front of the whole family hurts. The information gets through; the relationship takes a hit."
+       }
+      ],
+      "trust": {
+       "mum": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "backfire",
+    "title": "Corrections usually work",
+    "body": "There's a popular idea that correcting false beliefs makes people believe them even more: the \"backfire effect\". Large studies have found that this is rare. Most of the time, a clear, factual correction moves people towards the truth, even on topics they care about. How you correct matters, though: respectfully, in private, and with an alternative explanation.",
+    "research": "Wood and Porter (2019) tested corrections on 52 polarising issues with more than 10,000 participants. They found little evidence of backfire: on average, corrections made people more accurate, even when the correction went against their political views. Reviews since (for example Ecker and colleagues, 2022) agree that backfire is the exception, not the rule.",
+    "better": "Correct, kindly and privately. Lead with the fact, explain why the false claim is wrong (who made it, why), and give a better explanation to replace it. Don't mock."
+   },
+   "next": "feeling",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Tuesday, 12:30",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.28,
+       0.5
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Family 👨‍👩‍👧",
+       "lines": [
+        "Mum: Shared with everyone at the hammam",
+        "Aunt Khadija: I'm drinking it 3 times a day",
+        "Aunt Khadija: Maybe I can stop my pills soon"
+       ]
+      },
+      "score": "",
+      "secs": 8.5875,
+      "fx": [
+       [
+        "msg6",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum has forwarded the lemon-garlic article to fifteen people."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "khadija",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Her sister has started drinking it, and talks about stopping her blood-pressure pills."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Tuesday evening\nMum's flat",
+      "tr": "fade",
+      "score": "score_think",
+      "secs": 3.0,
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your aunt is already drinking it. Three times a day. She says she feels better."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've found the facts."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now you're worried that correcting Mum will just make her defend it harder."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "People say corrections backfire."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family 👨‍👩‍👧",
+        "lines": [
+         "Aunt Khadija: Stopped my pills! The lemon works 🍋",
+         "Aunt Khadija: I feel great"
+        ]
+       },
+       "secs": 6.24375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Friday, your aunt writes in the group that she's stopped her pills \"because the lemon works\"."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The lemon water was harmless. Stopping the pills isn't."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "They sell pills? The ones who say stop your pills? ...I'm calling your aunt."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She's annoyed for about a minute."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then she sees the supplement shop behind the \"council\", and her face changes."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"They sell pills? The ones who say stop your pills?\""
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She calls her sister right away."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "In front of everyone."
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The facts are right, but correcting her in front of the whole family hurts."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The information gets through; the relationship takes a hit."
+        }
+       ],
+       "pan": [
+        0.65,
+        0.58
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "feeling",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "angry",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday, 23:10",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Late at night, scrolling, a video: a crying mother says a vaccine \"destroyed\" her son. Sad music. Close-ups. \"They don't want you to see this.\" You feel a rush of anger and fear. It feels true. It feels urgent. It's 23:10 and you're exhausted."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "What do you do with that feeling?",
+    "options": [
+     {
+      "text": "Forward it. Nobody could fake pain like that, and people should see it.",
+      "tag": "fell",
+      "set": {
+       "feeling": "gut"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Shared at 23:12. Debunked the next morning.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Wednesday, 8:00",
+       "props": [
+        "msg_debunk"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The next morning a fact-check explains the video: the boy's illness was diagnosed before the vaccine. The mother's pain is real; the story attached to it was not. Your forward is still out there."
+       }
+      ]
+     },
+     {
+      "text": "\"This is made to scare me.\" Put the phone down and check tomorrow.",
+      "tag": "resisted",
+      "set": {
+       "feeling": "notice"
+      },
+      "stats": {
+       "sharp": 2
+      },
+      "note": "Calmer by morning. And it was debunked.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "23:12"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Naming the feeling takes some of its power away. In the morning, rested, you look it up: a fact-check explains what really happened. You're glad you waited."
+       }
+      ]
+     },
+     {
+      "text": "Watch a few more of them, to hear other parents' stories.",
+      "tag": "mixed",
+      "set": {
+       "feeling": "more"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "1 a.m., ten videos, more fear, no facts.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "1:00",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The algorithm gives you ten more just like it. By 1 a.m. you feel more afraid and know nothing more."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "emotion_news",
+    "title": "Strong feelings, weaker judgement",
+    "body": "Misinformation is often designed to trigger strong emotions: outrage, fear, pity. When we rely on how a story makes us feel, we're more likely to believe it, true or not. A strong emotional reaction is a signal to slow down, not proof.",
+    "research": "Martel, Pennycook and Rand (2020) found that people who reported more intense emotions while reading headlines were more likely to believe false ones. When participants were asked to rely on their emotions rather than reason, they believed more fake news, while their belief in true news barely changed.",
+    "better": "When a post makes you very angry or scared, name it: \"This is designed to provoke me.\" Wait, ideally until you're rested, then check before believing or sharing."
+   },
+   "next": null,
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Tuesday, 23:10",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.57,
+       0.35
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Late at night, scrolling, a video: a crying mother says a vaccine \"destroyed\" her son."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Sad music. Close-ups."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"They don't want you to see this.\""
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You feel a rush of anger and fear. It feels true. It feels urgent."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's 23:10 and you're exhausted."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Wednesday, 8:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "News",
+        "lines": [
+         "FACT CHECK: Viral video of mother misrepresents son's illness",
+         "The diagnosis came months before vaccination, records show."
+        ]
+       },
+       "secs": 7.65,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next morning a fact-check explains the video: the boy's illness was diagnosed before the vaccine."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The mother's pain is real; the story attached to it was not."
+        }
+       ],
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your forward is still out there."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "23:12",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.33,
+        0.55
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Naming the feeling takes some of its power away."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In the morning, rested, you look it up: a fact-check explains what really happened."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're glad you waited."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "1:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The algorithm gives you ten more just like it."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By 1 a.m. you feel more afraid and know nothing more."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "The forward",
+   "text": [
+    {
+     "if": {
+      "source": "lateral",
+      "share": "pause",
+      "correct": "facts"
+     },
+     "text": "You read sideways, asked \"is this true?\", and corrected Mum kindly. Your aunt is back on her pills."
+    },
+    {
+     "if": {},
+     "text": "Information moved through you today. Some of it should have stopped."
+    }
+   ]
+  },
+  {
+   "title": "Mum",
+   "text": [
+    {
+     "if": {
+      "correct": "facts"
+     },
+     "text": "She called her sister herself."
+    },
+    {
+     "if": {
+      "correct": "silent"
+     },
+     "text": "Your aunt stopped her pills."
+    },
+    {
+     "if": {},
+     "text": "The truth got through, in front of everyone."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Hamza has discovered a new YouTube channel. The videos are slick, angry, and he's watching them all night.",
+ "cards": [
+  {
+   "id": 1162,
+   "title": "Read sideways",
+   "ev": "Moderate",
+   "idea": "Fact-checkers leave a website to learn who's behind it, instead of judging it by its own pages.",
+   "more": [
+    [
+     "Why it happens",
+     "Logos, domains and design are easy to fake; a site's About page is self-description."
+    ],
+    [
+     "The evidence",
+     "Wineburg and McGrew (2019): fact-checkers reading laterally beat historians and Stanford students, faster and more accurately."
+    ],
+    [
+     "How to use it",
+     "New tab, search the source's name, see what others say. Then decide."
+    ]
+   ],
+   "keep": "Who's behind it?",
+   "src": "Wineburg and McGrew, 2019",
+   "url": "https://doi.org/10.1177/016146811912101102"
+  },
+  {
+   "id": 1163,
+   "title": "Ask: is it true?",
+   "ev": "Moderate",
+   "idea": "Thinking about accuracy for a moment improves what we share.",
+   "more": [
+    [
+     "Why it happens",
+     "Feeds push attention to what's surprising and shareable, not to what's true."
+    ],
+    [
+     "The evidence",
+     "Pennycook et al. (2021): one accuracy question sent to 5,379 Twitter users improved the quality of sources they shared."
+    ],
+    [
+     "How to use it",
+     "Before sharing: is it true? Check the date and the source."
+    ]
+   ],
+   "keep": "Pause before Share.",
+   "src": "Pennycook et al., 2021",
+   "url": "https://doi.org/10.1038/s41586-021-03344-2"
+  },
+  {
+   "id": 1164,
+   "title": "Corrections work",
+   "ev": "Strong",
+   "idea": "Backfire is rare: clear, respectful corrections usually make people more accurate.",
+   "more": [
+    [
+     "Why it happens",
+     "Most people update when given clear evidence, especially with an alternative explanation."
+    ],
+    [
+     "The evidence",
+     "Wood and Porter (2019): 52 issues, 10,000+ people, little evidence of backfire."
+    ],
+    [
+     "How to use it",
+     "Correct privately and kindly. Fact first, why it's wrong, a better explanation."
+    ]
+   ],
+   "keep": "Say it, kindly.",
+   "src": "Wood and Porter, 2019",
+   "url": "https://doi.org/10.1007/s11109-018-9443-y"
+  },
+  {
+   "id": 1165,
+   "title": "Strong feeling? Slow down",
+   "ev": "Moderate",
+   "idea": "Relying on emotion increased belief in false headlines.",
+   "more": [
+    [
+     "Why it happens",
+     "Misinformation is often built to provoke outrage, fear or pity."
+    ],
+    [
+     "The evidence",
+     "Martel, Pennycook and Rand (2020): stronger emotions and emotion-based judgement predicted more belief in fake news."
+    ],
+    [
+     "How to use it",
+     "Name it: \"This is designed to provoke me.\" Wait, then check."
+    ]
+   ],
+   "keep": "Feeling isn't evidence.",
+   "src": "Martel, Pennycook and Rand, 2020",
+   "url": "https://doi.org/10.1186/s41235-020-00252-3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did professional fact-checkers evaluate unfamiliar websites?",
+   "options": [
+    "By reading the whole site carefully",
+    "By leaving it to see what others say about the source",
+    "By checking the domain name"
+   ],
+   "answer": 1,
+   "why": "Lateral reading (Wineburg and McGrew, 2019)."
+  },
+  {
+   "q": "What improved the quality of news Twitter users shared in Pennycook's field experiment?",
+   "options": [
+    "A ban",
+    "A single question about the accuracy of one headline",
+    "A long media-literacy course"
+   ],
+   "answer": 1,
+   "why": "Shifting attention to accuracy."
+  },
+  {
+   "q": "What did Wood and Porter find about the backfire effect?",
+   "options": [
+    "It's very common",
+    "It's rare: corrections usually make people more accurate",
+    "Corrections have no effect"
+   ],
+   "answer": 1,
+   "why": "52 issues, more than 10,000 people."
+  },
+  {
+   "q": "Relying on emotion while reading headlines...",
+   "options": [
+    "Made people better at spotting fakes",
+    "Increased belief in false headlines",
+    "Had no effect"
+   ],
+   "answer": 1,
+   "why": "Martel, Pennycook and Rand (2020)."
+  },
+  {
+   "q": "A .org address means...",
+   "options": [
+    "It's a verified non-profit",
+    "Almost nothing: anyone can buy one",
+    "It's a government site"
+   ],
+   "answer": 1,
+   "why": "Domain names are easy to obtain and to fake credibility with."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [],
+    "card": "By Friday",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.68,
+     0.46
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You read sideways, asked \"is this true?\", and corrected Mum kindly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "source": "lateral",
+       "share": "pause",
+       "correct": "facts"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your aunt is back on her pills."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "source": "lateral",
+       "share": "pause",
+       "correct": "facts"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.82,
+     0.6
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Information moved through you today. Some of it should have stopped."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "source": "lateral",
+       "share": "pause",
+       "correct": "facts"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "She called her sister herself."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "correct": "facts"
+      },
+      {
+       "correct": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "khadija",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Your aunt stopped her pills."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "correct": "facts"
+      },
+      {
+       "correct": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The truth got through, in front of everyone."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "correct": "facts"
+      },
+      {
+       "correct": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

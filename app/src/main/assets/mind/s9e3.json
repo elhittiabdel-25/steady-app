@@ -1,0 +1,3134 @@
+{
+ "id": "s9e3",
+ "season": 9,
+ "number": 3,
+ "topic": "Your information",
+ "title": "Fifty per cent",
+ "intro": "Numbers feel objective. That's exactly why they're so good at misleading: a true number, presented the wrong way, can frighten or reassure for no reason. This episode is a week of numbers: in headlines, at the doctor's, and in a work meeting.",
+ "stats": [
+  {
+   "key": "sharp",
+   "name": "Your judgement",
+   "start": 5
+  },
+  {
+   "key": "bond",
+   "name": "Your people",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "relative",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Monday, 8:10",
+     "props": [
+      "msg_headline_risk"
+     ]
+    },
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "karim",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "say": {
+      "who": "karim",
+      "text": "Fifty per cent! I drink four a day. I'm stopping. Today. Cold turkey."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The headline: \"Daily energy drinks raise stroke risk by 50%, study finds.\" Karim, who lives on energy drinks, is panicking. Half the office is reading it. Fifty per cent sounds enormous. But fifty per cent of what?"
+    }
+   ],
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "You read it too. It's terrifying, right?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Terrifying. I'd stop too.\"",
+       "answer": "I'm pouring them all away.",
+       "face": "worried",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"It depends. 50% more than what? Let's find the actual numbers.\"",
+       "answer": "...There are actual numbers?",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you read the risk?",
+    "options": [
+     {
+      "text": "\"50% is huge. If I were you, I'd stop today as well.\"",
+      "tag": "fell",
+      "set": {
+       "relative": "panic"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Karim panicked. Then quit caffeine and got migraines.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday",
+       "say": {
+        "who": "karim",
+        "text": "Caffeine withdrawal. Worst headache of my life."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Karim stops everything at once, gets violent withdrawal headaches, and is miserable for three days, over a number he never understood."
+       }
+      ]
+     },
+     {
+      "text": "\"50% more than what? Let's find how many people it really is.\"",
+      "tag": "resisted",
+      "set": {
+       "relative": "absolute"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "From 2 in 10,000 to 3 in 10,000. A reason to cut down, not panic.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karim",
+        "text": "Two in ten thousand, to three in ten thousand? That's the fifty per cent?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Buried in the study: among young adults, about 2 in 10,000 had a stroke per year; among daily energy-drink drinkers, about 3 in 10,000. That's the \"50%\". Still a reason to cut down, gradually. Not a reason to panic."
+       }
+      ]
+     },
+     {
+      "text": "\"Forget it. Every week, a study says something will kill us.\"",
+      "tag": "mixed",
+      "set": {
+       "relative": "ignore"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "Cynicism isn't understanding either.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Dismissing all studies feels clever, but it's the same mistake in reverse: not reading the numbers."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "relative_risk",
+    "title": "50% of what?",
+    "body": "A relative risk (\"50% higher\", \"doubles the risk\") tells you how much a risk changed, not how big it is. If a risk goes from 1 in a million to 2 in a million, that's a 100% increase, and still tiny. Headlines and adverts love relative numbers because they sound dramatic. Absolute numbers tell you what you need to know.",
+    "research": "In 1995, UK health authorities warned that new contraceptive pills doubled the risk of a dangerous blood clot: a 100% increase. Many women stopped taking the pill. The absolute numbers: about 1 in 7,000 women on the older pill had a clot, compared with about 2 in 7,000 on the newer one. In the year that followed, there were an estimated 13,000 additional abortions in England and Wales. Gigerenzer and colleagues use this case to show the cost of reporting relative risks without absolute ones.",
+    "bar": {
+     "a": "clots per 7,000 women, newer pill",
+     "av": 2,
+     "b": "clots per 7,000 women, older pill",
+     "bv": 1,
+     "max": 3
+    },
+    "better": "When you see \"X% higher risk\", ask: from what to what? Look for the absolute numbers (\"out of 10,000 people\"). Then decide."
+   },
+   "next": "test",
+   "game": {
+    "type": "gauge",
+    "title": "50% more",
+    "intro": "Among young adults, 2 people in 10,000. The headline says: 50% more.",
+    "q": "How many in 10,000 is that now?",
+    "min": 0,
+    "max": 20,
+    "answer": 3,
+    "tol": 0,
+    "unit": "in 10,000",
+    "win": "Three. One more person in ten thousand.",
+    "lose": "Three. From two to three is \"50% more\".",
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 8:10",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.24,
+       0.46
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "tram_doors",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "News",
+       "lines": [
+        "Daily energy drinks raise stroke risk by 50%, study finds",
+        "Shared 48,000 times"
+       ]
+      },
+      "sfx": "hit",
+      "secs": 6.275,
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The headline: \"Daily energy drinks raise stroke risk by 50%, study finds.\""
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       },
+       {
+        "who": "karim",
+        "face": "worried"
+       },
+       {
+        "who": "christian",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "secs": 1.4,
+      "score": "score_light",
+      "tr": "fade",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Fifty per cent! I drink four a day. I'm stopping. Today. Cold turkey."
+       }
+      ],
+      "who": "karim"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Karim, who lives on energy drinks, is panicking."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Half the office is reading it. Fifty per cent sounds enormous."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But fifty per cent of what?"
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Wednesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Caffeine withdrawal. Worst headache of my life."
+        }
+       ],
+       "who": "karim"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Karim stops everything at once, gets violent withdrawal headaches, and is miserable for three days, over a number he never understood."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two in ten thousand, to three in ten thousand? That's the fifty per cent?"
+        }
+       ],
+       "who": "karim",
+       "score": "score_think"
+      },
+      {
+       "shot": "insert",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "insert": {
+        "kind": "bars",
+        "title": "Strokes per 10,000 young adults, a year",
+        "lines": [
+         "Without|2 people",
+         "Every day|3 people"
+        ],
+        "max": 10
+       },
+       "secs": 4.9625
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That's the \"50%\". Still a reason to cut down, gradually."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Not a reason to panic."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dismissing all studies feels clever, but it's the same mistake in reverse: not reading the numbers."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "test",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Tuesday, 14:00",
+     "props": [
+      "msg_salma_test"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday evening · Salma's flat",
+     "say": {
+      "who": "salma",
+      "text": "The screening test is 90% accurate and it came back positive. So there's a 90% chance the baby has it?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The hospital screened Salma's newborn, and the test came back \"positive\" for a rare condition. The leaflet says the test catches 90% of cases and has a 5% false-positive rate. The condition affects about 1 in 100 babies. Salma is in tears: in her head, a positive result from a 90% test means it's 90% likely. The follow-up test is in four days."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Just tell me. Is it 90%?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I think so... I'm so sorry.\"",
+       "answer": "(She cries harder.)",
+       "face": "sad",
+       "stats": {
+        "bond": -0.5
+       }
+      },
+      {
+       "text": "\"I don't think so. Let me work it out with real people instead of percentages.\"",
+       "answer": "...Okay. Show me.",
+       "face": "thinking",
+       "stats": {
+        "bond": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you help Salma understand the result?",
+    "options": [
+     {
+      "text": "Hold her. \"90%... I'm so sorry. We'll get through this together.\"",
+      "tag": "fell",
+      "set": {
+       "test": "ninety"
+      },
+      "stats": {
+       "sharp": -2,
+       "bond": -1
+      },
+      "note": "Four days of grief for a number that wasn't true.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "Four days later"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Four days of grief, sleepless nights, terrible searches. At the appointment, the doctor explains: most positive screenings are false alarms. The follow-up test is clear. Salma is relieved, and furious she suffered for nothing."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     },
+     {
+      "text": "Draw 1,000 newborns, and count how many positives are real.",
+      "tag": "resisted",
+      "set": {
+       "test": "frequencies"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 2
+      },
+      "note": "\"So it's more likely a false alarm.\" She slept that night.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Nine out of fifty-nine. So it's much more likely a false alarm?"
+       },
+       "props": [
+        "notebook"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You draw it on paper: 1,000 dots, 10 coloured, 9 caught, 50 false alarms. Salma counts them herself. \"Nine out of fifty-nine. So it's much more likely a false alarm.\" She's still anxious, rightly, but she sleeps. The follow-up test is clear."
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "\"Don't worry. These tests are wrong all the time, honestly.\"",
+      "tag": "mixed",
+      "set": {
+       "test": "vague"
+      },
+      "stats": {
+       "bond": 0
+      },
+      "note": "Kind, but not convincing.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "You don't know that."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's kind, and roughly right, but without numbers she can't believe it. She worries for four days anyway."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "natural_freq",
+    "title": "Think in people, not percentages",
+    "body": "When a condition is rare, even a good test produces many false positives, because so many more people don't have the condition. Percentages and conditional probabilities hide this; most people (including many doctors) badly overestimate what a positive result means. Counting imaginary people (\"natural frequencies\") makes it clear.",
+    "research": "Gigerenzer (2007) gave 160 gynaecologists the facts about a mammography screening as probabilities and asked how likely a woman with a positive result was to have cancer. The correct answer was about 1 in 10; only 21% got it right, and many said 90%. After learning to translate the same facts into natural frequencies (\"out of 1,000 women...\"), 87% answered correctly.",
+    "bar": {
+     "a": "gynaecologists correct with natural frequencies (%)",
+     "av": 87,
+     "b": "correct with probabilities (%)",
+     "bv": 21,
+     "max": 100
+    },
+    "better": "For any test result, imagine 1,000 people. How many have the condition? How many of those test positive? How many without it test positive anyway? Then compare. And ask the doctor: \"Out of 100 people with a result like mine, how many actually have it?\""
+   },
+   "next": "x_premortem",
+   "game": {
+    "type": "gauge",
+    "title": "Count the babies",
+    "intro": "1,000 babies. 10 have the condition, and the test finds 9 of them. It also rings for about 50 healthy ones.",
+    "q": "Out of 100 babies with a positive test, how many really have it?",
+    "min": 0,
+    "max": 100,
+    "answer": 15,
+    "tol": 6,
+    "unit": "of 100",
+    "win": "About 15. Most positives are false alarms.",
+    "lose": "About 15: 9 real ones out of 59 positives.",
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "Tuesday, 14:00",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.38,
+       0.6
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Salma",
+       "lines": [
+        "The screening came back positive",
+        "The test is 90% accurate",
+        "Can you come over? I can't stop crying"
+       ]
+      },
+      "sfx": "sting",
+      "secs": 7.5875,
+      "fx": [
+       [
+        "msg4",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The hospital screened Salma's newborn, and the test came back \"positive\" for a rare condition."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Tuesday evening\nSalma's flat",
+      "tr": "fade",
+      "score": "score_think",
+      "secs": 3.0,
+      "pan": [
+       0.33,
+       0.55
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The screening test is 90% accurate and it came back positive. So there's a 90% chance the baby has it?"
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "The leaflet",
+       "lines": [
+        "Catches 90% of cases",
+        "5% false alarms",
+        "1 baby in 100 has it"
+       ]
+      },
+      "secs": 6.36875,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma is in tears: in her head, a positive result from a 90% test means it's 90% likely."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The follow-up test is in four days."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Four days later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.5,
+        0.28
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Four days of grief, sleepless nights, terrible searches."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "At the appointment, the doctor explains: most positive screenings are false alarms."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The follow-up test is clear."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma is relieved, and furious she suffered for nothing."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You draw it on paper: 1,000 dots, 10 coloured, 9 caught, 50 false alarms."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "bars",
+        "title": "1,000 babies tested",
+        "lines": [
+         "Caught, and ill|9 babies",
+         "False alarms|50 babies"
+        ],
+        "max": 60
+       },
+       "secs": 5.5
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma counts them herself."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nine out of fifty-nine. So it's much more likely a false alarm?"
+        }
+       ],
+       "who": "salma",
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She's still anxious, rightly, but she sleeps. The follow-up test is clear."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't know that."
+        }
+       ],
+       "who": "salma",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's kind, and roughly right, but without numbers she can't believe it."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She worries for four days anyway."
+        }
+       ],
+       "pan": [
+        0.36,
+        0.43
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_premortem",
+   "echo": true,
+   "needs": {
+    "s5e4/premortem": "1"
+   },
+   "because": "You once made the team imagine a failure before it happened.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 8:40",
+     "say": {
+      "who": "christian",
+      "text": "That exercise of yours. The directors want it. For the whole new booking site. Tomorrow at eight."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It's the biggest room you've ever been asked to stand in. It's also tomorrow, and tonight you'd promised Salma you'd build the baby's wardrobe with her. She's bought pizza. She's sent you a photo of the pizza."
+    }
+   ],
+   "choice": {
+    "prompt": "Christian needs an answer now.",
+    "options": [
+     {
+      "text": "Say yes, and tell Salma you can't come.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "The session goes very well. A director asks your name twice. Salma builds it with Hamza, and one door is upside down, forever."
+       }
+      ],
+      "note": "One door is upside down.",
+      "trust": {
+       "salma": -1,
+       "christian": 2
+      }
+     },
+     {
+      "text": "Say yes, build the wardrobe, and prepare at midnight.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You run the session on three hours of sleep, and forget the most important question. Nobody notices but you. The wardrobe is perfect."
+       }
+      ],
+      "note": "The wardrobe is perfect."
+     },
+     {
+      "text": "Offer him Lina. She's seen you do it twice.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "Lina is excellent. She's asked to do it again in Lisbon, and she sends you a postcard. The pizza was cold, and it was the best one of the year."
+       }
+      ],
+      "note": "A postcard from Lisbon.",
+      "trust": {
+       "salma": 2
+      }
+     }
+    ]
+   },
+   "next": "headline",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Thursday, 8:40",
+      "secs": 6.35,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You once made the team imagine a failure before it happened.",
+      "pan": [
+       0.2,
+       0.42
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "That exercise of yours. The directors want it. For the whole new booking site. Tomorrow at eight."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.14,
+       0.21
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's the biggest room you've ever been asked to stand in."
+       }
+      ],
+      "pan": [
+       0.24,
+       0.31
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's also tomorrow, and tonight you'd promised Salma you'd build the baby's wardrobe with her."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's bought pizza. She's sent you a photo of the pizza.",
+        "fx": [
+         [
+          "msg4",
+          26
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.45,
+       0.52
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The session goes very well. A director asks your name twice."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma builds it with Hamza, and one door is upside down, forever.",
+         "fx": [
+          [
+           "build",
+           6
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You run the session on three hours of sleep, and forget the most important question."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody notices but you. The wardrobe is perfect."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Lina is excellent."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "She's asked to do it again in Lisbon, and she sends you a postcard.",
+         "fx": [
+          [
+           "paper1",
+           56
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The pizza was cold, and it was the best one of the year."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "headline",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 10:00 · Team meeting",
+     "say": {
+      "who": "christian",
+      "text": "Look: employees who use the new app are 30% more productive. The app makes people productive. Let's make it mandatory."
+     },
+     "props": [
+      "chart_up"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Christian presents a chart: people who use the new productivity app complete 30% more tasks. He wants everyone to use it. You notice who uses the app: the people who volunteered for it, mostly the most organised members of the team."
+    }
+   ],
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "Any objections? No? Great."
+      }
+     ],
+     "replies": [
+      {
+       "text": "(say nothing)",
+       "answer": "Mandatory from Monday, then.",
+       "face": "happy",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"One question about who's in each group.\"",
+       "answer": "...Go on.",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "Say nothing. The chart is clear, and Christian has already decided.",
+      "tag": "fell",
+      "set": {
+       "headline": "cause"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "Mandatory. Productivity didn't change. Licences did.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Three months later",
+       "say": {
+        "who": "christian",
+        "text": "Why haven't the numbers moved?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The app becomes mandatory and expensive. Three months later, productivity is the same: the organised people were productive before the app."
+       }
+      ]
+     },
+     {
+      "text": "\"They chose the app. What if we gave it to a random half?\"",
+      "tag": "resisted",
+      "set": {
+       "headline": "test"
+      },
+      "stats": {
+       "sharp": 2
+      },
+      "note": "A one-month trial. Result: +3%, not 30%.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Random halves. Fine. One month."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Christian frowns, then agrees to a month-long trial with two random halves. The result: a small 3% improvement, not 30%. Good to know before paying for 40 licences."
+       }
+      ]
+     },
+     {
+      "text": "\"I don't believe that chart. Someone has played with the numbers.\"",
+      "tag": "mixed",
+      "set": {
+       "headline": "fake"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "The numbers were real. The conclusion wasn't.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "They're real numbers."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The numbers are real; the problem is the conclusion. Calling it fake makes Christian defensive and the real point gets lost."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "causation",
+    "title": "Linked isn't caused",
+    "body": "When two things go together, it's tempting to conclude one causes the other. But people who choose something often differ in other ways (here: they were already organised). Health and science news often turns correlations into causal claims (\"X causes Y\", \"X boosts Y\") that the research never showed.",
+    "research": "Sumner and colleagues (2014) compared 462 university press releases with the studies they described and the news stories that followed. 33% of press releases turned correlations into causal claims. When a press release exaggerated in this way, 81% of the news stories did too, compared with 18% when the press release didn't.",
+    "better": "When something is \"linked to\" something else, ask: who chose what? What else differs between the groups? The best test is random assignment: give it to some people at random, not to those who choose it."
+   },
+   "next": "sample",
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "Thursday, 10:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.7,
+       0.48
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Look: employees who use the new app are 30% more productive. The app makes people productive. Let's make it mandatory."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Tasks completed",
+       "lines": [
+        "Without the app|100 tasks",
+        "With the app|130 tasks"
+       ],
+       "max": 150
+      },
+      "secs": 5.36875
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Christian presents a chart: people who use the new productivity app complete 30% more tasks. He wants everyone to use it."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You notice who uses the app: the people who volunteered for it, mostly the most organised members of the team."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Three months later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Why haven't the numbers moved?"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The app becomes mandatory and expensive."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three months later, productivity is the same: the organised people were productive before the app."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Random halves. Fine. One month."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian frowns, then agrees to a month-long trial with two random halves."
+        }
+       ],
+       "pan": [
+        0.63,
+        0.56
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The result: a small 3% improvement, not 30%."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Good to know before paying for 40 licences."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.56
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "They're real numbers."
+        }
+       ],
+       "who": "christian",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The numbers are real; the problem is the conclusion."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Calling it fake makes Christian defensive and the real point gets lost."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sample",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Friday",
+     "props": [
+      "msg_mum_survey"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum: \"Your aunt's neighbour's clinic, the small one, had 70% of patients recover with the new herbal treatment last month! The big hospital only gets 55% with normal treatment.\" She wants to switch your aunt's knee treatment to the small clinic."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "What do you say?",
+    "options": [
+     {
+      "text": "\"70% against 55%? Then the small clinic really is better.\"",
+      "tag": "fell",
+      "set": {
+       "sample": "small"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "Next month, the small clinic had 40%.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "A month later",
+       "props": [
+        "msg_mum_survey2"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The next month, the small clinic's figure is 40%. Mum is confused. Nothing changed except chance."
+       }
+      ]
+     },
+     {
+      "text": "\"How many patients is that, Mum? Ten? A hundred?\"",
+      "tag": "resisted",
+      "set": {
+       "sample": "size"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "Ten patients. 7 out of 10 could easily be luck.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday",
+       "say": {
+        "who": "mum",
+        "text": "Ten patients? Ah. That's like flipping a coin ten times."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Ten patients. \"Ah,\" Mum says. \"That's like flipping a coin ten times and getting seven heads.\" Exactly. Your aunt stays with the treatment that has evidence from thousands of patients."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "\"I wouldn't trust a small clinic with anyone's knee.\"",
+      "tag": "mixed",
+      "set": {
+       "sample": "distrust"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "The problem wasn't the clinic. It was the ten.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mum defends the clinic. The real problem was never the clinic, it was the tiny number of patients behind the percentage."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "sample_size",
+    "title": "Small numbers swing wildly",
+    "body": "Small samples produce extreme results by chance: with 10 patients, 7 or 3 recoveries can both happen easily. Large samples are much more stable. We tend to ignore sample size and treat a percentage from 10 people as seriously as one from 10,000.",
+    "research": "Tversky and Kahneman (1974) asked people which hospital would record more days when over 60% of babies born were boys: a large hospital (about 45 births a day) or a small one (about 15 a day). Most people said both were about equally likely. In fact, the small hospital would have many more such days, because small samples vary more. They called this \"insensitivity to sample size\".",
+    "better": "Behind every percentage, ask: out of how many? Be very cautious with results from small groups: a few patients, one shop, one class. Look for results that hold in large numbers."
+   },
+   "next": null,
+   "film": {
+    "bg": "home",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.5,
+       0.28
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Mum",
+       "lines": [
+        "The small clinic: 70% recovered last month!!",
+        "The big hospital: only 55%",
+        "We should move your aunt there"
+       ]
+      },
+      "secs": 7.775,
+      "fx": [
+       [
+        "msg2",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum: \"Your aunt's neighbour's clinic, the small one, had 70% of patients recover with the new herbal treatment last month!"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The big hospital only gets 55% with normal treatment.\""
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She wants to switch your aunt's knee treatment to the small clinic."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A month later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mum",
+        "lines": [
+         "The small clinic is 40% this month??",
+         "I don't understand anything"
+        ]
+       },
+       "secs": 5.86875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg2",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next month, the small clinic's figure is 40%. Mum is confused."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Nothing changed except chance."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "How many patients?"
+        }
+       ],
+       "who": "you",
+       "score": ""
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ten patients? Ah. That's like flipping a coin ten times."
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your aunt stays with the treatment that has evidence from thousands of patients."
+        }
+       ],
+       "score": "score_light"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum defends the clinic."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The real problem was never the clinic, it was the tiny number of patients behind the percentage."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "A week of numbers",
+   "text": [
+    {
+     "if": {
+      "relative": "absolute",
+      "test": "frequencies",
+      "headline": "test",
+      "sample": "size"
+     },
+     "text": "Fifty per cent of two in ten thousand. Nine real results out of fifty-nine. Three per cent, not thirty. Seven out of ten. You asked \"of what?\" every time."
+    },
+    {
+     "if": {},
+     "text": "Numbers are only as honest as the way they're presented. Some of them fooled you this week."
+    }
+   ]
+  },
+  {
+   "title": "Salma",
+   "text": [
+    {
+     "if": {
+      "test": "frequencies"
+     },
+     "text": "Fifty-nine dots, nine coloured. She slept that night."
+    },
+    {
+     "if": {},
+     "text": "Four days of fear, for a test that came back clear."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: one girl's story raises more money than a million statistics, and a single bad review almost makes you cancel the best restaurant in town.",
+ "cards": [
+  {
+   "id": 1169,
+   "title": "Fifty per cent of what?",
+   "ev": "Strong",
+   "idea": "Relative risks sound dramatic; absolute risks tell you how big the danger is.",
+   "more": [
+    [
+     "Why it happens",
+     "\"Doubles the risk\" hides whether it's from 1 in 10 or 1 in a million."
+    ],
+    [
+     "The evidence",
+     "1995 UK pill scare: \"doubled risk\" meant 1 to 2 in 7,000; an estimated 13,000 extra abortions followed (Gigerenzer et al., 2007)."
+    ],
+    [
+     "How to use it",
+     "Always ask: from what to what? Look for \"out of 10,000\"."
+    ]
+   ],
+   "keep": "From what, to what?",
+   "src": "Gigerenzer et al., 2007",
+   "url": "https://doi.org/10.1111/j.1539-6053.2008.00033.x"
+  },
+  {
+   "id": 1170,
+   "title": "Count imaginary people",
+   "ev": "Strong",
+   "idea": "Natural frequencies (\"out of 1,000 people...\") make test results understandable.",
+   "more": [
+    [
+     "Why it happens",
+     "With rare conditions, false positives outnumber true ones; percentages hide this."
+    ],
+    [
+     "The evidence",
+     "Gigerenzer (2007): 21% of 160 gynaecologists understood a positive mammogram with probabilities; 87% did with natural frequencies."
+    ],
+    [
+     "How to use it",
+     "Ask: \"Out of 100 people with this result, how many actually have it?\""
+    ]
+   ],
+   "keep": "1,000 dots beat one percentage.",
+   "src": "Gigerenzer, 2011",
+   "url": "https://doi.org/10.1136/bmj.d6386"
+  },
+  {
+   "id": 1171,
+   "title": "Linked isn't caused",
+   "ev": "Strong",
+   "idea": "News often turns correlations into causes, frequently because press releases did first.",
+   "more": [
+    [
+     "Why it happens",
+     "People who choose something often differ in other ways."
+    ],
+    [
+     "The evidence",
+     "Sumner et al. (2014): 33% of press releases made causal claims from correlations; 81% of related news then did too."
+    ],
+    [
+     "How to use it",
+     "Ask who chose what. The best test is random assignment."
+    ]
+   ],
+   "keep": "Who chose, and what else differs?",
+   "src": "Sumner et al., 2014",
+   "url": "https://doi.org/10.1136/bmj.g7015"
+  },
+  {
+   "id": 1172,
+   "title": "Out of how many?",
+   "ev": "Strong",
+   "idea": "Small samples produce extreme percentages by chance.",
+   "more": [
+    [
+     "Why it happens",
+     "With few cases, luck swings the result a lot."
+    ],
+    [
+     "The evidence",
+     "Tversky and Kahneman (1974): people thought a small and a large hospital equally likely to have days with over 60% boys; the small one has far more."
+    ],
+    [
+     "How to use it",
+     "Behind every percentage, ask how many. Trust results from large numbers."
+    ]
+   ],
+   "keep": "Ten patients is a coin toss.",
+   "src": "Tversky and Kahneman, 1974",
+   "url": "https://doi.org/10.1126/science.185.4157.1124"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A risk goes from 1 in 7,000 to 2 in 7,000. The relative increase is...",
+   "options": [
+    "1 in 7,000",
+    "100%",
+    "50%"
+   ],
+   "answer": 1,
+   "why": "Relative: doubled. Absolute: 1 extra case in 7,000."
+  },
+  {
+   "q": "A test catches 90% of cases, the condition affects 1 in 100, and the false-positive rate is 5%. After a positive result, the chance of having the condition is about...",
+   "options": [
+    "90%",
+    "50%",
+    "15%"
+   ],
+   "answer": 2,
+   "why": "Out of 1,000: 9 true positives and about 50 false positives."
+  },
+  {
+   "q": "When press releases made causal claims from correlations, how often did news stories do the same?",
+   "options": [
+    "18%",
+    "50%",
+    "81%"
+   ],
+   "answer": 2,
+   "why": "Sumner et al. (2014), compared with 18% when the release didn't exaggerate."
+  },
+  {
+   "q": "Which hospital has more days with over 60% boys born?",
+   "options": [
+    "The large one",
+    "The small one",
+    "Both equally"
+   ],
+   "answer": 1,
+   "why": "Small samples vary more."
+  },
+  {
+   "q": "The fairest way to test whether an app makes people productive is...",
+   "options": [
+    "Compare volunteers with others",
+    "Give it to a random half of the team",
+    "Ask users if they feel productive"
+   ],
+   "answer": 1,
+   "why": "Random assignment removes the difference between people who choose and people who don't."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "A week of numbers",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.18,
+     0.4
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fifty per cent of two in ten thousand."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "relative": "absolute",
+       "test": "frequencies",
+       "headline": "test",
+       "sample": "size"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Nine real results out of fifty-nine. Three per cent, not thirty."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "relative": "absolute",
+       "test": "frequencies",
+       "headline": "test",
+       "sample": "size"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.22,
+     0.44
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Seven out of ten. You asked \"of what?\" every time."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "relative": "absolute",
+       "test": "frequencies",
+       "headline": "test",
+       "sample": "size"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.29,
+     0.36
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Numbers are only as honest as the way they're presented."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "relative": "absolute",
+       "test": "frequencies",
+       "headline": "test",
+       "sample": "size"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Some of them fooled you this week."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "relative": "absolute",
+       "test": "frequencies",
+       "headline": "test",
+       "sample": "size"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.41,
+     0.63
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fifty-nine dots, nine coloured. She slept that night."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "test": "frequencies"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Four days of fear, for a test that came back clear."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "test": "frequencies"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.33,
+     0.55
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

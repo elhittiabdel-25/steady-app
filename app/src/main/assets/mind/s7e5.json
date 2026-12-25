@@ -1,0 +1,4431 @@
+{
+ "id": "s7e5",
+ "season": 7,
+ "number": 5,
+ "topic": "Your conversations",
+ "title": "Reunion",
+ "finale": true,
+ "intro": "Yassine is back from Montréal for one weekend. Two years of video calls, and now he's here, at the same café as before. The last episode of the season is about the conversations that matter most, with the people you already have.",
+ "stats": [
+  {
+   "key": "connection",
+   "name": "Your connections",
+   "start": 5
+  },
+  {
+   "key": "courage",
+   "name": "Your courage",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "x_calls",
+   "echo": true,
+   "needs": {
+    "s3e5/goodbye": "0|2"
+   },
+   "because": "You told Yassine you'd stay in touch, and left it there.",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 20:30",
+     "say": {
+      "who": "yassine",
+      "text": "I got married, you know. In June. It was small. I nearly called."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "He shows you a photo: snow boots under a suit, a woman laughing, six people. You were going to be his witness. You'd agreed on that when you were nineteen, on a beach, quite seriously."
+    }
+   ],
+   "choice": {
+    "prompt": "He puts the phone away. What do you say?",
+    "options": [
+     {
+      "text": "\"I nearly called too. Every month.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"What a pair of idiots,\" he says. You order another tea. He shows you all the other photos, one by one, and tells you where you'd have been standing."
+       }
+      ],
+      "note": "He showed you where you'd have stood.",
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "\"Congratulations!\" And hide that it hurts.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"Thanks, man.\" He looks at you for a second too long. You both know each other's voices too well for this."
+       }
+      ],
+      "note": "He knows your voice too well."
+     },
+     {
+      "text": "\"You could have told me.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"You could have asked,\" he says. It's true, and for a while you both look at the street."
+       }
+      ],
+      "note": "\"You could have asked.\"",
+      "trust": {
+       "yassine": -1
+      }
+     }
+    ]
+   },
+   "next": "reach",
+   "film": {
+    "bg": "cafe",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Friday, 20:30",
+      "secs": 6.1,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You told Yassine you'd stay in touch, and left it there.",
+      "pan": [
+       0.64,
+       0.42
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I got married, you know. In June. It was small. I nearly called."
+       }
+      ],
+      "who": "yassine",
+      "pan": [
+       0.57,
+       0.5
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He shows you a photo: snow boots under a suit, a woman laughing, six people.",
+        "fx": [
+         [
+          "phonetap",
+          3
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       },
+       {
+        "who": "salma",
+        "face": "sad"
+       },
+       {
+        "who": "nadia",
+        "face": "happy"
+       },
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You were going to be his witness."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_think"
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd agreed on that when you were nineteen, on a beach, quite seriously."
+       }
+      ],
+      "pan": [
+       0.65,
+       0.58
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"What a pair of idiots,\" he says. You order another tea.",
+         "fx": [
+          [
+           "cup1",
+           44
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He shows you all the other photos, one by one, and tells you where you'd have been standing."
+        }
+       ],
+       "pan": [
+        0.56,
+        0.34
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Thanks, man.\""
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He looks at you for a second too long."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You both know each other's voices too well for this."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"You could have asked,\" he says."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It's true, and for a while you both look at the street."
+        }
+       ],
+       "pan": [
+        0.56,
+        0.34
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reach",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 19:00 · Yassine is back",
+     "say": {
+      "who": "yassine",
+      "text": "Remember Mr Benali? Our maths teacher? He got us through the bac. I always wanted to thank him."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trust:yassine": ">=5"
+     },
+     "text": "He hugs you for a long time. The every-other-Sunday calls actually happened; you know about his new job, his flatmate, his terrible ice-skating. It feels like no time has passed. Then he brings up Mr Benali, the teacher who stayed after class with you both for a whole year."
+    },
+    {
+     "if": {},
+     "text": "He hugs you, a bit carefully. The calls stopped after a few months; you both meant to restart them. There's catching up to do. Then he brings up Mr Benali, the teacher who stayed after class with you both for a whole year."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "He must be retired now. He won't remember us anyway."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Probably not. It's been fifteen years.\"",
+       "answer": "Yeah. Too late.",
+       "face": "sad",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"Teachers remember the ones who struggled. Let's find him.\"",
+       "answer": "You think? Okay. Let's look.",
+       "face": "surprised",
+       "stats": {
+        "connection": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Do you contact Mr Benali?",
+    "options": [
+     {
+      "text": "Leave it. After fifteen years, he's had a thousand other pupils.",
+      "tag": "fell",
+      "set": {
+       "reach": "no"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "The thank-you stayed unsaid.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You change the subject. On the way home, you both feel it: something worth saying, left unsaid again."
+       }
+      ]
+     },
+     {
+      "text": "Find him through the school page, and write to him together.",
+      "tag": "resisted",
+      "set": {
+       "reach": "sent"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 1
+      },
+      "note": "He replied in an hour. He remembered both of you.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Friday, 21:10",
+       "props": [
+        "msg_benali"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He replies within an hour: he remembers both of you, \"the two who never gave up\", and says your message made his month. Yassine reads it three times. So do you."
+       }
+      ],
+      "trust": {
+       "yassine": 1
+      }
+     },
+     {
+      "text": "Like one of the school's posts. If he sees it, he'll understand.",
+      "tag": "mixed",
+      "set": {
+       "reach": "like"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "A like isn't a thank-you.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_school_page"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He'll never notice. A like is a tiny signal lost in a feed; a few direct words would have reached him."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reach_out",
+    "title": "Reaching out is appreciated more than we think",
+    "body": "We hesitate to contact people we've lost touch with: it might be weird, they might not care. In reality, people appreciate being reached out to much more than we expect, and the more surprising the message, the more they appreciate it.",
+    "research": "Liu, Rim, Min and Min (2023) ran 13 experiments with over 5,900 participants, including real messages and small gifts sent to acquaintances. Senders consistently underestimated how much recipients would appreciate the gesture. The underestimation was greatest when the contact was surprising, such as from weaker ties or after a long time.",
+    "better": "If someone crosses your mind (an old friend, a teacher, a former colleague), send a short, specific message now. The surprise is part of the gift."
+   },
+   "next": "vulnerable",
+   "game": {
+    "type": "chat",
+    "title": "Dear Mr Benali",
+    "intro": "You and Yassine write it together. He types too fast, and you keep an eye on it.",
+    "who": "yassine",
+    "steps": [
+     {
+      "msgs": [
+       "\"Dear Sir, you probably don't remember us\"",
+       "Good start?"
+      ],
+      "replies": [
+       {
+        "text": "Say who we are: the two in the last row, in 2011.",
+        "good": true,
+        "answer": "\"The two in the last row, in 2011.\" Ha."
+       },
+       {
+        "text": "Very good. Very respectful.",
+        "good": false,
+        "answer": "It sounds like a tax letter"
+       },
+       {
+        "text": "He won't remember us anyway.",
+        "good": false,
+        "answer": "...Then why are we writing?"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "What did he actually do for us?"
+      ],
+      "replies": [
+       {
+        "text": "He was a great teacher.",
+        "good": false,
+        "answer": "That's what everyone writes"
+       },
+       {
+        "text": "He stayed after class. Every Tuesday, for a year.",
+        "good": true,
+        "answer": "Every Tuesday. With those biscuits."
+       },
+       {
+        "text": "I don't know, lots of things.",
+        "good": false,
+        "answer": "Come on. ONE thing"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "How do we end it?"
+      ],
+      "replies": [
+       {
+        "text": "\"We still think about it. Thank you.\"",
+        "good": true,
+        "answer": "...Yeah. Send it."
+       },
+       {
+        "text": "\"Please answer when you can.\"",
+        "good": false,
+        "answer": "He's 80, man, don't give him homework"
+       },
+       {
+        "text": "\"Best regards.\"",
+        "good": false,
+        "answer": "Best regards?!"
+       }
+      ]
+     }
+    ],
+    "phone": false,
+    "win": "It's six lines long, and every one of them is about him.",
+    "lose": "It got polite and general, somewhere in the middle. The biscuits should have been in it.",
+    "stat": "courage"
+   },
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 19:00\nYassine is back",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.8,
+       0.58
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Remember Mr Benali? Our maths teacher? He got us through the bac. I always wanted to thank him."
+       }
+      ],
+      "who": "yassine",
+      "pan": [
+       0.81,
+       0.74
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He hugs you for a long time.",
+        "fx": [
+         [
+          "hug",
+          3
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.8,
+       0.73
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The every-other-Sunday calls actually happened; you know about his new job, his flatmate, his terrible ice-skating."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like no time has passed."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.81,
+       0.59
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Then he brings up Mr Benali, the teacher who stayed after class with you both for a whole year."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He hugs you, a bit carefully.",
+        "fx": [
+         [
+          "hug",
+          3
+         ]
+        ]
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.82,
+       0.75
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The calls stopped after a few months; you both meant to restart them."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "There's catching up to do."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Then he brings up Mr Benali, the teacher who stayed after class with you both for a whole year."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You change the subject."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On the way home, you both feel it: something worth saying, left unsaid again."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.56,
+        0.49
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Friday, 21:10",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mr Benali",
+        "lines": [
+         "> Sir, it's your two students from 2010. You got us through the bac. Thank you.",
+         "Of course I remember. The two who never gave up.",
+         "You made my month."
+        ]
+       },
+       "secs": 9.18125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He replies within an hour: he remembers both of you, \"the two who never gave up\", and says your message made his month.",
+         "fx": [
+          [
+           "msg7",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yassine reads it three times. So do you."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Lycée Ibn Toumert",
+        "lines": [
+         "Class of 2010 reunion photos 📷",
+         "❤️ 12 likes"
+        ]
+       },
+       "secs": 5.18125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He'll never notice."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A like is a tiny signal lost in a feed; a few direct words would have reached him."
+        }
+       ],
+       "pan": [
+        0.46,
+        0.68
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vulnerable",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday, 1:00 · a walk by the port",
+     "say": {
+      "who": "yassine",
+      "text": "Can I ask you something? On our calls you always say \"all good\". Is it?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trust:yassine": ">=5"
+     },
+     "text": "He's asked before, in his own way. This time you're side by side in the dark, which makes it easier. The truth: the anxiety is better, much better, but some weeks are still hard, and you've never really told anyone how hard."
+    },
+    {
+     "if": {},
+     "text": "You haven't talked properly in a long time. The truth: the anxiety is better, much better, but some weeks are still hard, and you've never really told anyone how hard. Saying it feels like admitting weakness."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "You can say \"all good\" again. I'll pretend to believe you."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"All good, bro. Really.\"",
+       "answer": "Okay. ...Okay.",
+       "face": "sad",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"Not always. Give me a second.\"",
+       "answer": "I've got all night. Literally, jet lag.",
+       "face": "thinking",
+       "stats": {
+        "connection": 0.5,
+        "courage": 0.5
+       },
+       "trust": {
+        "yassine": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you tell him?",
+    "options": [
+     {
+      "text": "\"All good.\" He flew seven hours for a nice weekend, not for this.",
+      "tag": "fell",
+      "set": {
+       "vulnerable": "hide"
+      },
+      "stats": {
+       "connection": -1,
+       "courage": -1
+      },
+      "note": "A nice weekend. Not a close one.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He nods and talks about Montréal winters. A pleasant walk. Later, you wonder why it felt lonely to be with your oldest friend."
+       }
+      ],
+      "trust": {
+       "yassine": -1
+      }
+     },
+     {
+      "text": "Tell him about the bad weeks, and that you were scared to say it.",
+      "tag": "resisted",
+      "set": {
+       "vulnerable": "open"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 2
+      },
+      "note": "\"Thank you for telling me. Me too, actually.\"",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "thinking",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "Thank you for telling me. Can I tell you something too? Montréal's been really hard."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He doesn't look at you like you're weak. He looks relieved. Then he tells you about his first winter alone, the weeks he didn't leave the flat. You walk until 3 a.m. It's the closest you've felt in years."
+       }
+      ],
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "\"My brain and I have a complicated relationship, ha.\"",
+      "tag": "mixed",
+      "set": {
+       "vulnerable": "joke"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Half the truth, wrapped in a joke.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "yassine",
+        "text": "Ha. ...You'd tell me, though? If it was bad?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He laughs, then looks at you, unsure whether to ask more. The joke protected you, and kept him at the same distance."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "beautiful_mess",
+    "title": "Others see our vulnerability as courage",
+    "body": "When we imagine admitting a struggle, a mistake or a fear, we see ourselves as weak and messy. When others do the same, we tend to see courage and honesty. This gap means we underestimate how positively our openness will be received.",
+    "research": "Bruk, Scholl and Bless (2018) ran six studies on situations like confessing feelings, admitting a mistake, or asking for help. People rated their own displays of vulnerability more negatively than observers rated the same behaviour. They called it the \"beautiful mess effect\". Later work found self-compassion reduces the gap. Other research suggests oversharing at work can backfire, so context still matters.",
+    "better": "With someone you trust, try one honest sentence about how you really are. They're far more likely to see courage than weakness, and often they'll open up too."
+   },
+   "next": "salma_open",
+   "film": {
+    "bg": "street",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "night",
+      "chars": [],
+      "card": "Saturday, 1:00\na walk by the port",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.82,
+       0.6
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_street1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Can I ask you something? On our calls you always say \"all good\". Is it?"
+       }
+      ],
+      "who": "yassine",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.8
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He's asked before, in his own way. This time you're side by side in the dark, which makes it easier."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The truth: the anxiety is better, much better, but some weeks are still hard, and you've never really told anyone how hard."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You haven't talked properly in a long time."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The truth: the anxiety is better, much better, but some weeks are still hard, and you've never really told anyone how hard."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Saying it feels like admitting weakness."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "trust:yassine": ">=5"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He nods and talks about Montréal winters. A pleasant walk."
+        }
+       ],
+       "score": "score_tense",
+       "pan": [
+        0.27,
+        0.34
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, you wonder why it felt lonely to be with your oldest friend."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thank you for telling me. Can I tell you something too? Montréal's been really hard."
+        }
+       ],
+       "who": "yassine",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He doesn't look at you like you're weak. He looks relieved."
+        }
+       ],
+       "pan": [
+        0.67,
+        0.6
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then he tells you about his first winter alone, the weeks he didn't leave the flat."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You walk until 3 a.m. It's the closest you've felt in years."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.73
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Ha. ...You'd tell me, though? If it was bad?"
+        }
+       ],
+       "who": "yassine",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He laughs, then looks at you, unsure whether to ask more.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.36,
+        0.43
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The joke protected you, and kept him at the same distance."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "salma_open",
+   "needs": {
+    "trust:salma": ">=5"
+   },
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Sunday, 8:30",
+     "props": [
+      "msg_salma_struggle"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday, 11:00 · Salma's flat",
+     "say": {
+      "who": "salma",
+      "text": "I'm fine. It's just... the job, the baby coming, the flat. I'm so tired. I don't want a lecture."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Salma messaged you first, before anyone else, at 8:30 on a Sunday: \"Can you come over? Don't tell Mum.\" She trusts you with this. Now you're in her flat, there are dishes everywhere, and you have a list of solutions in your head."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Please don't tell me to \"just rest\"."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"But you should rest, Salma.\"",
+       "answer": "...See.",
+       "face": "angry"
+      },
+      {
+       "text": "\"I won't. I'm just here.\"",
+       "answer": "Okay. Thank you.",
+       "face": "sad",
+       "stats": {
+        "connection": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you help?",
+    "options": [
+     {
+      "text": "Go through what she should change, point by point. She did ask for help.",
+      "tag": "fell",
+      "set": {
+       "salma_help": "lecture"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Good advice. She felt like a failure.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "I know. I know all of this. That's the problem."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Every suggestion is sensible. Each one makes her look smaller. She ends up apologising to you for being a mess, which is the opposite of what you came for."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     },
+     {
+      "text": "Do the dishes while she talks, and keep the advice until she asks.",
+      "tag": "resisted",
+      "set": {
+       "salma_help": "quiet"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "She fell asleep on the sofa while you cooked.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Sunday, 14:00"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You wash up while she talks. You cook. Somewhere in the middle, she falls asleep on the sofa for the first time in days. When she wakes up, the flat is clean and she says: \"You didn't even make me feel useless.\""
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "Tell Mum. This is too big for you, and she'd want to know.",
+      "tag": "mixed",
+      "set": {
+       "salma_help": "family"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Lots of help. She'd asked you not to.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_family_worried"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By evening, Mum, Khadija and Hamza have all called her. The help is real, and so is the feeling that her private struggle became a family event."
+       }
+      ],
+      "trust": {
+       "salma": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "invisible_support",
+    "title": "The best support doesn't weigh on people",
+    "body": "When someone is struggling, obvious, effortful support (advice, lectures, a big fuss) can make them feel more helpless and indebted, even when well meant. Quieter, practical support that doesn't spotlight their difficulties often helps more.",
+    "research": "Bolger, Zuckerman and Kessler (2000) followed couples daily while one partner prepared for the bar exam. Support the stressed partner noticed was linked to more anxiety and low mood the next day, while support the partner gave without the stressed person noticing (\"invisible support\") was linked to better adjustment. Later studies found mixed results, but skilled, unobtrusive support is consistently among the most helpful.",
+    "better": "Ask what would help, or help practically and quietly: do a task, bring food, be there. Offer advice only when asked, and keep the focus on their strength, not their struggle."
+   },
+   "next": "salma_closed",
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday, 8:30",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.67,
+       0.45
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Salma",
+       "lines": [
+        "Can you come over?",
+        "Don't tell Mum.",
+        "I'm ok. Just tired. Really tired."
+       ]
+      },
+      "secs": 6.7125,
+      "fx": [
+       [
+        "msg4",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma messaged you first, before anyone else, at 8:30 on a Sunday: \"Can you come over? Don't tell Mum.\""
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "11:00\nSalma's flat",
+      "tr": "fade",
+      "score": "score_think",
+      "secs": 3.0,
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I'm fine. It's just... the job, the baby coming, the flat. I'm so tired. I don't want a lecture."
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She trusts you with this."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now you're in her flat, there are dishes everywhere, and you have a list of solutions in your head."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I know. I know all of this. That's the problem."
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Every suggestion is sensible. Each one makes her look smaller."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She ends up apologising to you for being a mess, which is the opposite of what you came for."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.81,
+        0.74
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Sunday, 14:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You wash up while she talks. You cook.",
+         "fx": [
+          [
+           "plates",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Somewhere in the middle, she falls asleep on the sofa for the first time in days."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "When she wakes up, the flat is clean and she says: \"You didn't even make me feel useless.\""
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family 💙",
+        "lines": [
+         "Mum: Salma habibti call me",
+         "Khadija: what happened??",
+         "Hamza: Salma you ok?"
+        ]
+       },
+       "secs": 6.8375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By evening, Mum, Khadija and Hamza have all called her."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The help is real, and so is the feeling that her private struggle became a family event."
+        }
+       ],
+       "pan": [
+        0.81,
+        0.59
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "salma_closed",
+   "needs": {
+    "trust:salma": "<=4"
+   },
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Sunday, 10:00",
+     "props": [
+      "msg_mum_salma"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday, 13:00 · Salma's flat",
+     "say": {
+      "who": "salma",
+      "text": "Mum told you, didn't she. I'm fine. I didn't want to bother you."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You hear it from Mum, not from Salma: she's exhausted, overwhelmed by the job and the pregnancy, and she didn't want to tell you. It stings that she didn't come to you. You drop by with lunch. She's polite, guarded, and the flat is a mess."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "Really, you don't have to stay."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Why didn't you tell me?\"",
+       "answer": "Because I knew you'd do this.",
+       "face": "angry",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"I brought lunch. I'll go after if you want.\"",
+       "answer": "...Okay. Stay for lunch.",
+       "face": "neutral",
+       "stats": {
+        "connection": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you help?",
+    "options": [
+     {
+      "text": "Tell her what she should change. Someone has to be honest with her.",
+      "tag": "fell",
+      "set": {
+       "salma_help": "lecture"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "She thanked you and stopped answering your messages for a week.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "Thanks for the TED talk."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She listens with her arms crossed, thanks you, and doesn't answer your messages for a week. Now she has one more reason not to tell you things."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     },
+     {
+      "text": "Eat together, do the dishes, and offer to shop for her on Thursdays.",
+      "tag": "resisted",
+      "set": {
+       "salma_help": "quiet"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "Thursday shopping. And on the third Thursday, she told you everything.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Three Thursdays later",
+       "say": {
+        "who": "salma",
+        "text": "Can I tell you what's actually been going on?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You eat, you wash up, you talk about nothing. You offer Thursday shopping. She accepts, surprised. On the third Thursday, she sits you down and tells you everything. Trust came back through small, quiet things."
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "Bring Mum and Hamza on Sunday, so she sees she isn't alone.",
+      "tag": "mixed",
+      "set": {
+       "salma_help": "family"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Well meant. She felt ambushed.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_family_worried"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Everyone means well. Salma feels ambushed, and retreats further."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "invisible_support",
+    "title": "The best support doesn't weigh on people",
+    "body": "When someone is struggling, obvious, effortful support (advice, lectures, a big fuss) can make them feel more helpless and indebted, even when well meant. Quieter, practical support that doesn't spotlight their difficulties often helps more, and slowly rebuilds trust.",
+    "research": "Bolger, Zuckerman and Kessler (2000) followed couples daily while one partner prepared for the bar exam. Support the stressed partner noticed was linked to more anxiety and low mood the next day, while support given without the stressed person noticing (\"invisible support\") was linked to better adjustment. Later studies found mixed results, but skilled, unobtrusive support is consistently among the most helpful.",
+    "better": "Help practically and quietly: a task, a meal, a regular small commitment. Offer advice only when asked. Being reliable in small things is how people start telling you the big ones."
+   },
+   "next": "questions",
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Sunday, 10:00",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.67,
+       0.45
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Mum",
+       "lines": [
+        "Have you spoken to your sister?",
+        "She's exhausted. She cries on the phone.",
+        "She didn't want to worry you."
+       ]
+      },
+      "secs": 7.775,
+      "fx": [
+       [
+        "msg2",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You hear it from Mum, not from Salma: she's exhausted, overwhelmed by the job and the pregnancy, and she didn't want to tell you."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It stings that she didn't come to you. You drop by with lunch."
+       }
+      ],
+      "score": "score_think"
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "13:00\nSalma's flat",
+      "tr": "fade",
+      "secs": 3.0,
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum told you, didn't she. I'm fine. I didn't want to bother you."
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She's polite, guarded, and the flat is a mess."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thanks for the TED talk."
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She listens with her arms crossed, thanks you, and doesn't answer your messages for a week."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Now she has one more reason not to tell you things."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.81,
+        0.74
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "Three Thursdays later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Can I tell you what's actually been going on?"
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You eat, you wash up, you talk about nothing. You offer Thursday shopping.",
+         "fx": [
+          [
+           "plates",
+           13
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.5,
+        0.43
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She accepts, surprised."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On the third Thursday, she sits you down and tells you everything."
+        }
+       ],
+       "pan": [
+        0.72,
+        0.5
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Trust came back through small, quiet things."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family 💙",
+        "lines": [
+         "Mum: Salma habibti call me",
+         "Khadija: what happened??",
+         "Hamza: Salma you ok?"
+        ]
+       },
+       "secs": 6.8375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Everyone means well. Salma feels ambushed, and retreats further."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "questions",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.25,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "yassine",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      },
+      {
+       "who": "you",
+       "x": 0.78,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Sunday, 20:00 · Yassine's last evening",
+     "say": {
+      "who": "nadia",
+      "text": "I found a list of 36 questions that supposedly make strangers close. Shall we try? Yassine, you're the stranger."
+     },
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Yassine's last evening. You've invited Nadia, and the two of them got on immediately. Now Nadia has her phone out with a list of questions, getting more personal as they go: from \"what would be a perfect day?\" to \"when did you last cry in front of someone?\". Part of you wants to suggest a film instead."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "I'm in. Unless you're scared?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Let's just watch something.\"",
+       "answer": "Boring. But okay.",
+       "face": "neutral",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"I'm scared. Let's do it.\"",
+       "answer": "That's the spirit.",
+       "face": "happy",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How does the evening go?",
+    "options": [
+     {
+      "text": "Suggest a film. They've just met, and this is getting very personal.",
+      "tag": "fell",
+      "set": {
+       "questions": "film"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "A good film. A quiet goodbye.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The film is fine. Yassine leaves at midnight for his early flight. A warm goodbye, but you didn't get to know each other any better."
+       }
+      ]
+     },
+     {
+      "text": "Play for real: everyone answers every question, you included.",
+      "tag": "resisted",
+      "set": {
+       "questions": "played"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 1
+      },
+      "note": "Three hours. Three friends, not two.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.25,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        },
+        {
+         "who": "you",
+         "x": 0.78,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Three hours later",
+       "say": {
+        "who": "yassine",
+        "text": "Okay. I'm officially coming back next year. For both of you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's awkward for five questions, then it isn't. Three hours later, Nadia knows about the bac, the teacher, the airport goodbye; you know about her grandmother in Fès. Yassine says he's coming back next year, for both of you."
+       }
+      ],
+      "trust": {
+       "nadia": 1,
+       "yassine": 1
+      }
+     },
+     {
+      "text": "Play along, but answer the easy ones, and joke about the others.",
+      "tag": "mixed",
+      "set": {
+       "questions": "skip"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Fun, and it never quite took off.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Pass again? You're a vault."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You pass on every question that matters. They answer, you don't, and the game slowly stops working. It only works if everyone opens up, step by step."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "self_disclosure",
+    "title": "Closeness grows from taking turns opening up",
+    "body": "Closeness doesn't just happen with time. It grows when people take turns sharing something a little more personal, and respond to each other's sharing. Escalating, reciprocal self-disclosure can create real closeness surprisingly fast, even between strangers.",
+    "research": "Aron and colleagues (1997) paired students who didn't know each other. Some spent 45 minutes taking turns answering 36 increasingly personal questions; others made small talk for the same time. Pairs who disclosed gradually and reciprocally reported significantly greater closeness. Later studies used the same procedure to build friendships across groups.",
+    "better": "Closeness is a back-and-forth: share a little more, invite them to do the same, respond warmly, and go one step deeper. You don't need the 36 questions, just the turns."
+   },
+   "next": null,
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "Sunday, 20:00\nYassine's last evening",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.41,
+       0.63
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "I found a list of 36 questions that supposedly make strangers close. Shall we try? Yassine, you're the stranger."
+       }
+      ],
+      "who": "nadia",
+      "pan": [
+       0.43,
+       0.5
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Yassine's last evening."
+       }
+      ],
+      "pan": [
+       0.37,
+       0.44
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've invited Nadia, and the two of them got on immediately."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now Nadia has her phone out with a list of questions, getting more personal as they go:"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "from \"what would be a perfect day?\" to \"when did you last cry in front of someone?\"."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "wide",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "yassine",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Part of you wants to suggest a film instead."
+       }
+      ],
+      "pan": [
+       0.29,
+       0.36
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The film is fine. Yassine leaves at midnight for his early flight.",
+         "fx": [
+          [
+           "door_close",
+           26
+          ]
+         ]
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A warm goodbye, but you didn't get to know each other any better."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "card": "Three hours later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay. I'm officially coming back next year. For both of you."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "yassine",
+         "face": "sad",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's awkward for five questions, then it isn't."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three hours later, Nadia knows about the bac, the teacher, the airport goodbye; you know about her grandmother in Fès."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yassine says he's coming back next year, for both of you."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Pass again? You're a vault."
+        }
+       ],
+       "who": "nadia",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You pass on every question that matters."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.69
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "They answer, you don't, and the game slowly stops working."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It only works if everyone opens up, step by step."
+        }
+       ],
+       "pan": [
+        0.72,
+        0.65
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Yassine",
+   "text": [
+    {
+     "if": {
+      "vulnerable": "open",
+      "trust:yassine": ">=5"
+     },
+     "text": "Two years apart and closer than ever. He told you about Montréal; you told him about the hard weeks. He's coming back next year."
+    },
+    {
+     "if": {
+      "vulnerable": "open"
+     },
+     "text": "You told him the truth, and he told you his. Distance didn't win."
+    },
+    {
+     "if": {},
+     "text": "A warm weekend with your oldest friend. Some things still unsaid."
+    }
+   ]
+  },
+  {
+   "title": "Salma",
+   "text": [
+    {
+     "if": {
+      "salma_help": "quiet"
+     },
+     "text": "Dishes, lunch, and a sister who fell asleep for the first time in days. She came to you first, and you didn't make her regret it."
+    },
+    {
+     "if": {
+      "salma_help": "lecture"
+     },
+     "text": "Good intentions that made her feel smaller."
+    },
+    {
+     "if": {},
+     "text": "The family helped. She wished it had stayed between you."
+    }
+   ]
+  },
+  {
+   "title": "The season",
+   "text": [
+    {
+     "if": {
+      "questions": "played"
+     },
+     "text": "Strangers who became friends, noes that didn't break anything, and calls instead of texts. Conversations went better than you predicted, almost every time."
+    },
+    {
+     "if": {},
+     "text": "A season of conversations, most of them better than you feared. The ones you avoided are still waiting."
+    }
+   ]
+  }
+ ],
+ "teaser": "That's the end of Season 7. Next season, \"Your body\": why your heart races before a call, what one bad night of sleep does to your mood, and why a ten-minute walk beats a lot of what's in the medicine cabinet.",
+ "cards": [
+  {
+   "id": 1138,
+   "title": "Send the message",
+   "ev": "Strong",
+   "idea": "People appreciate being reached out to much more than we expect, especially when it's a surprise.",
+   "more": [
+    [
+     "Why it happens",
+     "Senders focus on the awkwardness; recipients focus on the pleasant surprise."
+    ],
+    [
+     "The evidence",
+     "Liu, Rim, Min and Min (2023): across 13 experiments with 5,900+ people, senders underestimated appreciation, most for surprising contacts."
+    ],
+    [
+     "How to use it",
+     "When someone crosses your mind, send two specific sentences now."
+    ]
+   ],
+   "keep": "The surprise is part of the gift.",
+   "src": "Liu, Rim, Min and Min, 2023",
+   "url": "https://doi.org/10.1037/pspi0000402"
+  },
+  {
+   "id": 1139,
+   "title": "Your mess looks like courage",
+   "ev": "Moderate",
+   "idea": "We judge our own vulnerability harshly; others tend to see it as courage and honesty.",
+   "more": [
+    [
+     "Why it happens",
+     "Up close, we feel the risk; from outside, people see the bravery."
+    ],
+    [
+     "The evidence",
+     "Bruk, Scholl and Bless (2018): across six studies, people rated their own displays of vulnerability more negatively than observers did."
+    ],
+    [
+     "How to use it",
+     "With someone you trust, one honest sentence about how you really are. Context matters: be more careful at work."
+    ]
+   ],
+   "keep": "They see courage where you see mess.",
+   "src": "Bruk, Scholl and Bless, 2018",
+   "url": "https://doi.org/10.1037/pspa0000120"
+  },
+  {
+   "id": 1140,
+   "title": "Help quietly",
+   "ev": "Moderate",
+   "idea": "Visible, effortful support can make stressed people feel worse; quiet, practical help often works better.",
+   "more": [
+    [
+     "Why it happens",
+     "Obvious help can highlight someone's struggle and make them feel indebted or incapable."
+    ],
+    [
+     "The evidence",
+     "Bolger, Zuckerman and Kessler (2000): during bar exam preparation, unnoticed (\"invisible\") support was linked to better adjustment than noticed support. Later results are mixed."
+    ],
+    [
+     "How to use it",
+     "Do a task, bring food, be reliable. Advice only when asked."
+    ]
+   ],
+   "keep": "Lighten the load without pointing at it.",
+   "src": "Bolger, Zuckerman and Kessler, 2000",
+   "url": "https://doi.org/10.1037/0022-3514.79.6.953"
+  },
+  {
+   "id": 1141,
+   "title": "Take turns going deeper",
+   "ev": "Strong",
+   "idea": "Closeness grows from reciprocal, gradually deeper self-disclosure, faster than we'd think.",
+   "more": [
+    [
+     "Why it happens",
+     "Sharing invites sharing; responding warmly signals safety to go further."
+    ],
+    [
+     "The evidence",
+     "Aron et al. (1997): 45 minutes of escalating reciprocal questions created more closeness between strangers than small talk."
+    ],
+    [
+     "How to use it",
+     "Share a little more, ask them back, respond warmly, repeat."
+    ]
+   ],
+   "keep": "Closeness is a back-and-forth.",
+   "src": "Aron et al., 1997",
+   "url": "https://doi.org/10.1177/0146167297234003"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How much do people appreciate an unexpected message from someone they'd lost touch with?",
+   "options": [
+    "Less than the sender expects",
+    "More than the sender expects, especially when surprising",
+    "About as expected"
+   ],
+   "answer": 1,
+   "why": "Liu et al. (2023)."
+  },
+  {
+   "q": "What is the \"beautiful mess effect\"?",
+   "options": [
+    "Messy rooms make people creative",
+    "We judge our own vulnerability more harshly than others judge it",
+    "Others see vulnerability as weakness"
+   ],
+   "answer": 1,
+   "why": "Bruk, Scholl and Bless (2018)."
+  },
+  {
+   "q": "In Bolger's bar exam study, which support was linked to better adjustment?",
+   "options": [
+    "Support the stressed person clearly noticed",
+    "Support given without the stressed person noticing",
+    "No support"
+   ],
+   "answer": 1,
+   "why": "\"Invisible support\", though later results are mixed."
+  },
+  {
+   "q": "What made strangers feel close in Aron's study?",
+   "options": [
+    "45 minutes of small talk",
+    "Taking turns answering increasingly personal questions",
+    "Watching a film together"
+   ],
+   "answer": 1,
+   "why": "Reciprocal, escalating self-disclosure."
+  },
+  {
+   "q": "A friend opens up about a struggle. Which response fits the research best?",
+   "options": [
+    "A detailed list of what to change",
+    "Practical, quiet help and listening; advice only if asked",
+    "Telling the rest of the family"
+   ],
+   "answer": 1,
+   "why": "Support that doesn't spotlight their difficulty tends to help more."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [],
+    "card": "The end of the season",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.26,
+     0.48
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Two years apart and closer than ever."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vulnerable": "open",
+       "trust:yassine": ">=5"
+      },
+      {
+       "vulnerable": "open"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "He told you about Montréal; you told him about the hard weeks."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "vulnerable": "open",
+       "trust:yassine": ">=5"
+      },
+      {
+       "vulnerable": "open"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.26,
+     0.48
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "yassine",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He's coming back next year."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "vulnerable": "open",
+       "trust:yassine": ">=5"
+      },
+      {
+       "vulnerable": "open"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.25,
+     0.32
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You told him the truth, and he told you his. Distance didn't win."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vulnerable": "open",
+       "trust:yassine": ">=5"
+      },
+      {
+       "vulnerable": "open"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A warm weekend with your oldest friend. Some things still unsaid."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vulnerable": "open",
+       "trust:yassine": ">=5"
+      },
+      {
+       "vulnerable": "open"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Dishes, lunch, and a sister who fell asleep for the first time in days.",
+      "fx": [
+       [
+        "plates",
+        0
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "salma_help": "quiet"
+      },
+      {
+       "salma_help": "lecture"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "She came to you first, and you didn't make her regret it."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "salma_help": "quiet"
+      },
+      {
+       "salma_help": "lecture"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.65,
+     0.43
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Good intentions that made her feel smaller."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "salma_help": "quiet"
+      },
+      {
+       "salma_help": "lecture"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The family helped. She wished it had stayed between you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "salma_help": "quiet"
+      },
+      {
+       "salma_help": "lecture"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Strangers who became friends, noes that didn't break anything, and calls instead of texts."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "questions": "played"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Conversations went better than you predicted, almost every time."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "questions": "played"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A season of conversations, most of them better than you feared."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "questions": "played"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The ones you avoided are still waiting."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "questions": "played"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.7,
+     0.48
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.69,
+     0.47
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

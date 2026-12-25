@@ -1,0 +1,2943 @@
+{
+ "id": "s8e4",
+ "season": 8,
+ "number": 4,
+ "topic": "Your body",
+ "title": "Dr Google",
+ "intro": "A headache that won't go away. A search bar that's always there. By midnight, an anxious mind and a search engine can turn almost any symptom into a catastrophe. This episode is about health worries: how they grow, what feeds them, and how to actually get answers.",
+ "stats": [
+  {
+   "key": "body",
+   "name": "Your body",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "search",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Wednesday, 23:40",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Third day of headaches. You type \"headache three days\" into your phone. First result: tension, dehydration, screens. Fine. But the fourth result mentions a brain tumour. You click it. Then a forum. Then \"early signs you shouldn't ignore\". It's almost midnight and your heart is pounding."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Keep reading. If it is something, it's better to know tonight.",
+      "tag": "fell",
+      "set": {
+       "search": "deeper"
+      },
+      "stats": {
+       "calm": -2,
+       "body": -1
+      },
+      "note": "2:30 a.m., eleven tabs, no sleep. Worse headache.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "2:30",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By 2:30 you have eleven tabs open and three rare diseases that \"fit\". You've slept badly, which, by morning, makes the headache worse. Searching felt like getting control. It fed the fear."
+       }
+      ]
+     },
+     {
+      "text": "Close it, write down the facts, and see a doctor if it goes on.",
+      "tag": "resisted",
+      "set": {
+       "search": "stop"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 1
+      },
+      "note": "Water, sleep, and an appointment for Friday if needed.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "23:45",
+       "props": [
+        "notebook"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On paper, it looks less mysterious: long screen days, two coffees, bad sleep, almost no water. You drink a glass, go to bed, and book a GP slot for Friday in case it doesn't pass."
+       }
+      ]
+     },
+     {
+      "text": "Look up how rare it is. A real number will calm you down.",
+      "tag": "mixed",
+      "set": {
+       "search": "odds"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Reassured for ten minutes. Then another search.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The odds are very low, which calms you for about ten minutes. Then you read \"but in rare cases...\" and start again."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "cyberchondria",
+    "title": "Searching symptoms escalates fear",
+    "body": "Search engines tend to surface frightening explanations alongside common ones, and anxious minds click on the frightening ones. Without knowing how rare a serious disease is, people tend to escalate: a common symptom becomes a dreaded diagnosis. Health-anxious people search more, and feel worse after.",
+    "research": "White and Horvitz (2009) at Microsoft Research analysed large logs of health-related searches and surveyed users. Searches for common symptoms like headache often led people towards rare, serious conditions, partly because those pages appear prominently and are clicked more, and many users reported that searching increased their anxiety. They called this \"cyberchondria\".",
+    "better": "Limit the search: one trusted health site (like a national health service page), not forums. Write down the facts: when it started, what makes it better or worse. If you're worried, book a doctor rather than searching deeper."
+   },
+   "next": "reassure",
+   "game": {
+    "type": "sort",
+    "title": "Close the tabs",
+    "intro": "Eleven tabs. Which are worth keeping?",
+    "left": "Close it",
+    "right": "Keep it",
+    "items": [
+     {
+      "text": "Forum: \"mine was a tumour!!\"",
+      "side": 0
+     },
+     {
+      "text": "The national health service page on headaches",
+      "side": 1
+     },
+     {
+      "text": "\"7 deadly signs doctors ignore\"",
+      "side": 0
+     },
+     {
+      "text": "Your GP's booking page",
+      "side": 1
+     },
+     {
+      "text": "A video with scary music",
+      "side": 0
+     },
+     {
+      "text": "A clinic selling a €900 scan",
+      "side": 0
+     }
+    ],
+    "win": "Two tabs left: one page you can trust, and one appointment.",
+    "lose": "Only two were worth keeping: the health service, and your GP.",
+    "seconds": 20,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Wednesday, 23:40",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Third day of headaches. You type \"headache three days\" into your phone.",
+        "fx": [
+         [
+          "phonetype",
+          24
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "headache three days",
+       "lines": [
+        "1. Tension",
+        "2. Dehydration",
+        "3. Screens",
+        "4. Brain tumour"
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 6.93125,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "alaoui",
+        "face": "thinking"
+       },
+       {
+        "who": "nadia",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But the fourth result mentions a brain tumour. You click it. Then a forum.",
+        "fx": [
+         [
+          "phonetap",
+          47
+         ]
+        ]
+       }
+      ],
+      "score": "heartbeat",
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Then \"early signs you shouldn't ignore\"."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's almost midnight and your heart is pounding."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "2:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By 2:30 you have eleven tabs open and three rare diseases that \"fit\"."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You've slept badly, which, by morning, makes the headache worse."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Searching felt like getting control. It fed the fear."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "23:45",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On paper, it looks less mysterious: long screen days, two coffees, bad sleep, almost no water."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You drink a glass, go to bed, and book a GP slot for Friday in case it doesn't pass.",
+         "fx": [
+          [
+           "water",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The odds are very low, which calms you for about ten minutes."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then you read \"but in rare cases...\" and start again."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reassure",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 10:15",
+     "say": {
+      "who": "nadia",
+      "text": "You asked me twice already. It's a headache. You look tired, not ill."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The headache is a bit better, but the worry isn't. You've already asked Nadia twice if she thinks it's nothing. Each time she says yes, you feel better for an hour, then the doubt comes back. You feel the urge to ask again. Maybe Mum, this time."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "Do you want me to say it a third time?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes. Please. Just once more.\"",
+       "answer": "...It's nothing. Probably. I'm not a doctor.",
+       "face": "worried",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"No. I'm noticing I keep asking. I'll stop.\"",
+       "answer": "Good. Want a water? You look dry.",
+       "face": "happy",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "The urge to ask again is strong. What do you do?",
+    "options": [
+     {
+      "text": "Call Mum, then check one last site. Two more opinions can't hurt.",
+      "tag": "fell",
+      "set": {
+       "reassure": "more"
+      },
+      "stats": {
+       "calm": -2
+      },
+      "note": "Mum is worried now too. You still are.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "12:30",
+       "props": [
+        "msg_mum_worried_head"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Mum says it's nothing, then sends you four messages about a cousin whose headache \"turned out to be something\". Now two people are worried. Each reassurance bought less calm than the one before."
+       }
+      ]
+     },
+     {
+      "text": "Let the doubt sit there. The plan is the doctor, on Friday.",
+      "tag": "resisted",
+      "set": {
+       "reassure": "sit"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "Uncomfortable for an hour. Then quieter.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "14:00",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It's uncomfortable. The doubt nags for an hour. Then it fades on its own, without you feeding it. By the afternoon you've almost forgotten about the headache."
+       }
+      ]
+     },
+     {
+      "text": "Ask Nadia one last time, and then you'll really drop it.",
+      "tag": "mixed",
+      "set": {
+       "reassure": "last"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "\"One last time\" was the third time.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She says it again. It helps for a while. \"One last time\" is what you said the last time, too."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "reassurance",
+    "title": "Reassurance feeds health worry",
+    "body": "Asking for reassurance gives quick relief, which is exactly why it becomes a habit. But the relief fades, the doubt returns, and the brain learns that the worry was dangerous enough to need neutralising. Over time, reassurance tends to keep health anxiety going rather than ending it.",
+    "research": "Salkovskis and Warwick (1986) described how reassurance seeking and checking maintain health anxiety: each reassurance briefly lowers anxiety but increases the urge to seek it again. Reducing reassurance seeking and checking became a core part of cognitive behavioural therapy for health anxiety, which trials have found effective.",
+    "better": "Notice the urge to ask or check, and delay it. Let the uncertainty sit; it usually fades by itself. Have a plan (\"if it lasts until Friday, I see the doctor\") instead of seeking reassurance again and again."
+   },
+   "next": "leaflet",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Thursday, 10:15",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.22,
+       0.44
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You asked me twice already. It's a headache. You look tired, not ill."
+       }
+      ],
+      "who": "nadia",
+      "pan": [
+       0.28,
+       0.35
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The headache is a bit better, but the worry isn't."
+       }
+      ],
+      "pan": [
+       0.17,
+       0.24
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've already asked Nadia twice if she thinks it's nothing."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Each time she says yes, you feel better for an hour, then the doubt comes back."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You feel the urge to ask again. Maybe Mum, this time."
+       }
+      ],
+      "pan": [
+       0.38,
+       0.45
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "12:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.38,
+        0.6
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mum",
+        "lines": [
+         "A headache for 3 days?? Drink water.",
+         "Your cousin Rachid had headaches, it turned out to be something.",
+         "Call me.",
+         "Did you see a doctor??"
+        ]
+       },
+       "secs": 9.4625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msgs",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum says it's nothing, then sends you four messages about a cousin whose headache \"turned out to be something\".",
+         "fx": [
+          [
+           "msgs",
+           38
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Now two people are worried."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Each reassurance bought less calm than the one before."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "14:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.68,
+        0.46
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's uncomfortable. The doubt nags for an hour."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then it fades on its own, without you feeding it."
+        }
+       ],
+       "pan": [
+        0.82,
+        0.6
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the afternoon you've almost forgotten about the headache."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She says it again. It helps for a while."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.22,
+        0.29
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"One last time\" is what you said the last time, too."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "leaflet",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Saturday · Mum's flat",
+     "say": {
+      "who": "mum",
+      "text": "Muscle pain, tiredness, dizziness... I've had all of these since Monday! It's the new pills."
+     },
+     "props": [
+      "leaflet"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Mum's doctor put her on a statin for cholesterol. She has read the side-effect leaflet twice, highlighted half of it, and now every ache feels like a side effect. She wants to stop taking it today, without telling the doctor."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "Your aunt stopped hers. She said she felt much better."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Then stop. Your body knows.\"",
+       "answer": "That's what I said!",
+       "face": "happy",
+       "stats": {
+        "body": -0.5
+       }
+      },
+      {
+       "text": "\"Let's not decide alone. Let's ask Dr Alaoui together.\"",
+       "answer": "Hm. Fine. But I'm telling him about the pain.",
+       "face": "thinking",
+       "stats": {
+        "body": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you suggest?",
+    "options": [
+     {
+      "text": "\"Then stop them. Nobody knows your body better than you do.\"",
+      "tag": "fell",
+      "set": {
+       "leaflet": "stop"
+      },
+      "stats": {
+       "body": -2
+      },
+      "note": "The aches stayed. The cholesterol risk came back.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "mum",
+        "text": "Still aching. Maybe it's my age."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She stops. Two weeks later, the aches are still there: they were her usual aches, noticed for the first time. And the reason she was prescribed the pills is back."
+       }
+      ]
+     },
+     {
+      "text": "Write her symptoms down with dates, and take them to her doctor.",
+      "tag": "resisted",
+      "set": {
+       "leaflet": "doctor"
+      },
+      "stats": {
+       "body": 2,
+       "calm": 1
+      },
+      "note": "A list, a doctor's appointment, and a lot less fear.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "So reading the leaflet can make me feel things? That's... strange. Okay, let's ask him."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't dismiss her pain. You write it down together, with dates, and explain that expecting side effects can create real symptoms. She's surprised, then curious. She agrees to ask Dr Alaoui before changing anything."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "\"Mum, it's all in your head. You read that leaflet twice.\"",
+      "tag": "mixed",
+      "set": {
+       "leaflet": "head"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "Accurate-ish. Not kind. She stopped talking about it.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "So I'm imagining it. Thank you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She feels dismissed and stops telling you about her symptoms. The pain is real, even when expectation causes it; calling it \"in your head\" closed the conversation."
+       }
+      ],
+      "trust": {
+       "mum": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "nocebo",
+    "title": "Expecting side effects can create them",
+    "body": "The nocebo effect is the dark twin of the placebo effect: expecting harm can produce real symptoms. Reading a long list of possible side effects, hearing stories, and paying close attention to the body can turn normal aches into \"side effects\". The symptoms are real, but the pill isn't always the cause.",
+    "research": "In a trial by Wood and colleagues (2020), 60 people who had stopped statins because of side effects took statin tablets, identical placebo tablets, or nothing, in different months, without knowing which. About 90% of the symptoms they reported while taking statins also appeared while taking placebo. Half of them were back on statins six months later.",
+    "bar": {
+     "a": "symptoms on statin also felt on placebo (%)",
+     "av": 90,
+     "b": "symptoms specific to the statin (%)",
+     "bv": 10,
+     "max": 100
+    },
+    "better": "Take symptoms seriously and note them, but don't stop a prescribed medicine on your own. Talk it through with the doctor: dose, timing and alternatives exist. Knowing about the nocebo effect can itself reduce it."
+   },
+   "next": "gp",
+   "film": {
+    "bg": "home",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday\nMum's flat",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.67,
+       0.45
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Muscle pain, tiredness, dizziness... I've had all of these since Monday! It's the new pills."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "Possible side effects",
+       "lines": [
+        "Muscle pain",
+        "Tiredness",
+        "Dizziness",
+        "Headache",
+        "Everything else"
+       ]
+      },
+      "secs": 7.775,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum's doctor put her on a statin for cholesterol."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She has read the side-effect leaflet twice, highlighted half of it, and now every ache feels like a side effect."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She wants to stop taking it today, without telling the doctor."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.38,
+        0.6
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Still aching. Maybe it's my age."
+        }
+       ],
+       "who": "mum"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She stops."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Two weeks later, the aches are still there: they were her usual aches, noticed for the first time."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "And the reason she was prescribed the pills is back."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So reading the leaflet can make me feel things? That's... strange. Okay, let's ask him."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't dismiss her pain."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.38
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You write it down together, with dates, and explain that expecting side effects can create real symptoms.",
+         "fx": [
+          [
+           "pen",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "She's surprised, then curious."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She agrees to ask Dr Alaoui before changing anything."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So I'm imagining it. Thank you."
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She feels dismissed and stops telling you about her symptoms."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The pain is real, even when expectation causes it; calling it \"in your head\" closed the conversation."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gp",
+   "panels": [
+    {
+     "bg": "clinic",
+     "chars": [
+      {
+       "who": "alaoui",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "mum",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday · Dr Alaoui's practice",
+     "say": {
+      "who": "alaoui",
+      "text": "So, Madame, what brings you in today?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You went with Mum. She has three things to discuss: the aches, her sleep, and a lump on her neck she found last month and hasn't told anyone about except you. She starts with the aches, at length. Appointments are short. If she follows her usual pattern, the lump will come up at the door, or not at all."
+    }
+   ],
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "(whispering) Don't mention the neck thing. It's nothing."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Okay. It's your appointment.\"",
+       "answer": "Good.",
+       "face": "neutral",
+       "stats": {
+        "calm": -0.5
+       }
+      },
+      {
+       "text": "\"It's on your list, Mum. We agreed.\"",
+       "answer": "...Fine. You're as stubborn as your father.",
+       "face": "thinking",
+       "stats": {
+        "calm": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you help Mum use the appointment?",
+    "options": [
+     {
+      "text": "Don't interrupt her. She'll get to the lump when she's ready.",
+      "tag": "fell",
+      "set": {
+       "gp": "hope"
+      },
+      "stats": {
+       "calm": -1,
+       "body": -1
+      },
+      "note": "The lump came up at the door. \"Come back next week.\"",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "alaoui",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "alaoui",
+        "text": "A lump? We need to look at that. Let's book another appointment."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Twelve minutes on the aches. At the door, she mentions the lump. Dr Alaoui stops, surprised: it needs a proper examination. Another appointment, another week of worry."
+       }
+      ]
+     },
+     {
+      "text": "\"There are three things today: her neck, the aches, and her sleep.\"",
+      "tag": "resisted",
+      "set": {
+       "gp": "list"
+      },
+      "stats": {
+       "calm": 2,
+       "body": 2
+      },
+      "note": "The lump got examined today. Ultrasound booked.",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "alaoui",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "alaoui",
+        "text": "Three things. Good. Let's start with the neck."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Dr Alaoui nods and starts with the neck. He examines it, says it's probably a harmless lymph node or cyst, but wants an ultrasound to be sure. Then the statins: he lowers the dose and explains the nocebo study himself. Mum leaves with answers, and one test to do."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "Answer for her. You know the facts, and time is short.",
+      "tag": "mixed",
+      "set": {
+       "gp": "speakfor"
+      },
+      "stats": {
+       "calm": 0
+      },
+      "note": "Efficient. Mum went quiet.",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "alaoui",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You cover everything, quickly. But Mum goes quiet and lets you talk; the doctor learns less from her than he would have."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "Look at her: \"Mum, will you tell him, or shall I?\"",
+      "tag": "resisted",
+      "needs": {
+       "trust:mum": ">=8"
+      },
+      "lock": "Mum would have to trust you more",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She gives you a long look. Then she undoes her scarf. \"It's here,\" she tells the doctor, in the voice she uses for facts. \"Since last month. I was afraid of it.\" He starts with the neck, and books the scan himself."
+       }
+      ],
+      "note": "She said it herself.",
+      "panel": {
+       "bg": "clinic",
+       "chars": [
+        {
+         "who": "alaoui",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "It's here. Since last month. I was afraid of it."
+       }
+      },
+      "trust": {
+       "mum": 2
+      },
+      "stats": {
+       "calm": 2,
+       "body": 2
+      },
+      "set": {
+       "gp": "list"
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "agenda",
+    "title": "Say all your concerns first",
+    "body": "Appointments are short, and doctors often focus on the first thing mentioned. Patients frequently save their most worrying concern for last, or never say it. Stating all your concerns at the start, most important first, helps the doctor plan the time.",
+    "research": "Singh Ospina and colleagues (2019) analysed 112 recorded consultations. Clinicians asked patients for their full list of concerns in only about a third of visits. When they did ask, patients were interrupted after a median of 11 seconds.",
+    "better": "Before an appointment, write your concerns down, most important first. Open with the list: \"I have three things.\" Bring someone if it helps, and let them support you rather than speak for you."
+   },
+   "next": null,
+   "game": {
+    "type": "sort",
+    "title": "The list",
+    "intro": "In the waiting room, Mum lists what she wants to say. What has to come first?",
+    "left": "Later",
+    "right": "First",
+    "items": [
+     {
+      "text": "The lump on her neck, a month old",
+      "side": 1
+     },
+     {
+      "text": "Her neighbour's knee",
+      "side": 0
+     },
+     {
+      "text": "How long the bus took",
+      "side": 0
+     },
+     {
+      "text": "The aches since the new pills",
+      "side": 1
+     },
+     {
+      "text": "The price of tomatoes",
+      "side": 0
+     },
+     {
+      "text": "She hasn't slept well for weeks",
+      "side": 1
+     }
+    ],
+    "win": "Three things for the doctor. Start with the neck.",
+    "lose": "The neck, the aches, the sleep. In that order.",
+    "seconds": 20,
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "clinic",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [],
+      "card": "Tuesday\nDr Alaoui's practice",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_clinic",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "alaoui",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "So, Madame, what brings you in today?"
+       }
+      ],
+      "who": "alaoui"
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You went with Mum."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She has three things to discuss: the aches, her sleep,"
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "and a lump on her neck she found last month and hasn't told anyone about except you."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "medium",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She starts with the aches, at length. Appointments are short."
+       }
+      ],
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "If she follows her usual pattern, the lump will come up at the door, or not at all."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A lump? We need to look at that. Let's book another appointment."
+        }
+       ],
+       "who": "alaoui",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twelve minutes on the aches. At the door, she mentions the lump."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dr Alaoui stops, surprised: it needs a proper examination."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Another appointment, another week of worry."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Three things. Good. Let's start with the neck."
+        }
+       ],
+       "who": "alaoui",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Dr Alaoui nods and starts with the neck."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.52
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He examines it, says it's probably a harmless lymph node or cyst, but wants an ultrasound to be sure."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then the statins: he lowers the dose and explains the nocebo study himself."
+        }
+       ],
+       "pan": [
+        0.33,
+        0.55
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Mum leaves with answers, and one test to do."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You cover everything, quickly."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.81,
+        0.74
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But Mum goes quiet and lets you talk; the doctor learns less from her than he would have."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's here. Since last month. I was afraid of it."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "alaoui",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She gives you a long look. Then she undoes her scarf."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.52
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"It's here,\" she tells the doctor, in the voice she uses for facts."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Since last month. I was afraid of it.\""
+        }
+       ],
+       "pan": [
+        0.33,
+        0.55
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "clinic",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He starts with the neck, and books the scan himself."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your health worries",
+   "text": [
+    {
+     "if": {
+      "search": "stop",
+      "reassure": "sit"
+     },
+     "text": "You closed the browser, let the doubt sit, and wrote things down instead. The headache turned out to be water, screens and sleep."
+    },
+    {
+     "if": {},
+     "text": "The headache passed. The search history stayed."
+    }
+   ]
+  },
+  {
+   "title": "Mum",
+   "text": [
+    {
+     "if": {
+      "gp": "list"
+     },
+     "text": "A list, a doctor who listened, a lower dose, and an ultrasound next week."
+    },
+    {
+     "if": {},
+     "text": "A lump mentioned at the door. Another week of waiting."
+    }
+   ]
+  }
+ ],
+ "teaser": "Season finale: the ultrasound is on Thursday. Mum says she's fine. She isn't sleeping. Some of the strongest medicine is the people around us.",
+ "cards": [
+  {
+   "id": 1154,
+   "title": "Stop the symptom spiral",
+   "ev": "Moderate",
+   "idea": "Searching symptoms tends to escalate common ones into rare, serious diagnoses, and anxiety with them.",
+   "more": [
+    [
+     "Why it happens",
+     "Frightening pages stand out and get clicked; base rates are invisible."
+    ],
+    [
+     "The evidence",
+     "White and Horvitz (2009): search logs and surveys showed searches escalating towards rare serious conditions, increasing anxiety (\"cyberchondria\")."
+    ],
+    [
+     "How to use it",
+     "One trusted health site, no forums. Write the facts down. Book a doctor instead of searching deeper."
+    ]
+   ],
+   "keep": "Close the tabs, open a notebook.",
+   "src": "White and Horvitz, 2009",
+   "url": "https://www.erichorvitz.com/cyberchondria_TOIS.pdf"
+  },
+  {
+   "id": 1155,
+   "title": "Let the doubt sit",
+   "ev": "Strong",
+   "idea": "Reassurance and checking relieve health worry briefly, but keep it going over time.",
+   "more": [
+    [
+     "Why it happens",
+     "Relief rewards the asking; the brain learns the doubt was dangerous."
+    ],
+    [
+     "The evidence",
+     "Salkovskis and Warwick (1986) described this cycle; reducing reassurance and checking is central to effective CBT for health anxiety."
+    ],
+    [
+     "How to use it",
+     "Notice the urge, delay it. Have a plan: \"If it lasts until Friday, I'll see the doctor.\""
+    ]
+   ],
+   "keep": "Asking again feeds it.",
+   "src": "Salkovskis and Warwick, 1986",
+   "url": "https://doi.org/10.1016/0005-7967(86)90096-4"
+  },
+  {
+   "id": 1156,
+   "title": "The nocebo effect",
+   "ev": "Strong",
+   "idea": "Expecting side effects can create real symptoms. In one trial, 90% of statin symptoms also appeared on placebo.",
+   "more": [
+    [
+     "Why it happens",
+     "Expectation and attention amplify normal body sensations."
+    ],
+    [
+     "The evidence",
+     "Wood et al. (2020): 60 people who'd quit statins took statins, placebo or nothing, blind; about 90% of symptoms on statins also came with placebo."
+    ],
+    [
+     "How to use it",
+     "Note symptoms, but don't stop a medicine alone. Discuss dose and alternatives with the doctor."
+    ]
+   ],
+   "keep": "Real symptoms, not always the pill.",
+   "src": "Wood et al., 2020",
+   "url": "https://doi.org/10.1056/NEJMc2031173"
+  },
+  {
+   "id": 1157,
+   "title": "Open with your list",
+   "ev": "Moderate",
+   "idea": "Doctors asked for patients' full agenda in about a third of visits; when they did, they interrupted after a median 11 seconds.",
+   "more": [
+    [
+     "Why it happens",
+     "Short appointments and a focus on the first problem mentioned."
+    ],
+    [
+     "The evidence",
+     "Singh Ospina et al. (2019): 112 recorded consultations analysed."
+    ],
+    [
+     "How to use it",
+     "Write your concerns, most important first. Start with \"I have three things.\""
+    ]
+   ],
+   "keep": "Most worrying first, not last.",
+   "src": "Singh Ospina et al., 2019",
+   "url": "https://doi.org/10.1007/s11606-018-4540-5"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did White and Horvitz call the escalation of health worry through web searches?",
+   "options": [
+    "Cyberchondria",
+    "The nocebo effect",
+    "Doomscrolling"
+   ],
+   "answer": 0,
+   "why": "Searches for common symptoms often led towards rare, serious conditions."
+  },
+  {
+   "q": "Why does asking for reassurance again and again tend to backfire?",
+   "options": [
+    "People get annoyed",
+    "The brief relief strengthens the urge to ask, keeping the worry going",
+    "It doesn't backfire"
+   ],
+   "answer": 1,
+   "why": "Salkovskis and Warwick (1986)."
+  },
+  {
+   "q": "In the statin trial, how many of the symptoms felt on statins also appeared on placebo?",
+   "options": [
+    "About 10%",
+    "About 50%",
+    "About 90%"
+   ],
+   "answer": 2,
+   "why": "Wood et al. (2020)."
+  },
+  {
+   "q": "When doctors asked for patients' concerns, patients were interrupted after a median of...",
+   "options": [
+    "11 seconds",
+    "2 minutes",
+    "5 minutes"
+   ],
+   "answer": 0,
+   "why": "Singh Ospina et al. (2019)."
+  },
+  {
+   "q": "Mum wants to stop her pills because of the leaflet. Best move?",
+   "options": [
+    "Stop today",
+    "Tell her it's all in her head",
+    "Note the symptoms and discuss them with her doctor before changing anything"
+   ],
+   "answer": 2,
+   "why": "Take symptoms seriously, but decide with the doctor."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "Friday",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You closed the browser, let the doubt sit, and wrote things down instead."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "search": "stop",
+       "reassure": "sit"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The headache turned out to be water, screens and sleep."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "search": "stop",
+       "reassure": "sit"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.48,
+     0.7
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The headache passed. The search history stayed."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "search": "stop",
+       "reassure": "sit"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "clinic",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A list, a doctor who listened, a lower dose, and an ultrasound next week."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gp": "list"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "clinic",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A lump mentioned at the door. Another week of waiting."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gp": "list"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "clinic",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3603 @@
+{
+ "id": "s9e5",
+ "season": 9,
+ "number": 5,
+ "topic": "Your information",
+ "title": "The rumour",
+ "finale": true,
+ "intro": "Monday morning, the office kitchen: \"Did you hear? Nadia's being let go. She was in HR for an hour on Friday.\" It isn't true. But by lunchtime, half the floor believes it. The last episode of the season is about why false stories stick, and how to unstick them.",
+ "stats": [
+  {
+   "key": "sharp",
+   "name": "Your judgement",
+   "start": 5
+  },
+  {
+   "key": "bond",
+   "name": "Your people",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "rumour",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "karim",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 9:10 · Kitchen",
+     "say": {
+      "who": "karim",
+      "text": "An hour in HR on a Friday afternoon. Everyone knows what that means."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "You know the truth: Nadia was in HR on Friday to arrange her move to the Lyon office for six months, to be near her father, who's having surgery. She asked you to keep it quiet until she tells the team herself on Wednesday. Now the \"firing\" story is everywhere, and Nadia has noticed people looking at her strangely."
+    }
+   ],
+   "talk": [
+    {
+     "who": "karim",
+     "line": [
+      {
+       "if": {},
+       "text": "You're close to her. Is it true?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I can't say anything.\"",
+       "answer": "...So it's true.",
+       "face": "worried",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"It's not true. She's not being let go.\"",
+       "answer": "Then why HR for an hour?",
+       "face": "thinking",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you stop the rumour, without breaking Nadia's confidence?",
+    "options": [
+     {
+      "text": "\"It's not true.\" Say it to everyone who brings it up, firmly.",
+      "tag": "mixed",
+      "set": {
+       "rumour": "deny"
+      },
+      "stats": {
+       "sharp": 0
+      },
+      "note": "\"Then why HR?\" The gap stayed, and the rumour filled it.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "smug",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "12:30",
+       "say": {
+        "who": "karim",
+        "text": "Sure, sure. Then why was she in HR?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "People nod, then ask \"So why HR for an hour?\" Without an answer, the firing story is still the only explanation in their heads, and it keeps working there."
+       }
+      ]
+     },
+     {
+      "text": "Ask Nadia which simple, true explanation you're allowed to give.",
+      "tag": "resisted",
+      "set": {
+       "rumour": "alternative"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 2
+      },
+      "note": "Nadia said yes. The rumour died by Tuesday.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "Monday, 10:00",
+       "say": {
+        "who": "nadia",
+        "text": "Yes, say that. Thank you. I didn't know people were saying that."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nadia is shocked by the rumour and grateful you asked. With her permission, you give people a true explanation that fills the gap: a temporary move, for family. The questions stop. By Tuesday, people are asking her about Lyon instead."
+       }
+      ],
+      "trust": {
+       "nadia": 2
+      }
+     },
+     {
+      "text": "Stay out of it. The more you talk about a rumour, the longer it lives.",
+      "tag": "fell",
+      "set": {
+       "rumour": "silent"
+      },
+      "stats": {
+       "sharp": -1,
+       "bond": -2
+      },
+      "note": "By Wednesday, the client had heard it too.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Wednesday",
+       "props": [
+        "msg_rumour_client"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By Wednesday, a client asks Nadia who will replace her. She finds out about the rumour that way, and that you knew."
+       }
+      ],
+      "trust": {
+       "nadia": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "continued",
+    "title": "Fill the gap with the truth",
+    "body": "Once we've heard an explanation, a simple \"that's not true\" often doesn't fully erase it: it leaves a hole in the story, and the old explanation keeps filling it. This is the continued influence effect. Corrections work much better when they offer a true alternative explanation.",
+    "research": "Johnson and Seifert (1994) told people a story about a warehouse fire: early reports blamed paint cans and gas cylinders in a closet; a later message said the closet had actually been empty. People who got this correction still used the paint-can explanation in their answers (\"the fumes were toxic\"). Only a correction with a plausible alternative cause (evidence of arson) substantially reduced the false explanation. Later research has confirmed that alternatives help, though the size of the effect varies.",
+    "better": "Don't just deny: replace. \"It's not X, it's Y, and here's why.\" When you can't share the full truth, find a true, simple explanation the person concerned is happy for you to share."
+   },
+   "next": "speed",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 9:10\nthe kitchen",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.17,
+       0.39
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "An hour in HR on a Friday afternoon. Everyone knows what that means."
+       }
+      ],
+      "who": "karim"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.6,
+      "score": ""
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "worried"
+       },
+       {
+        "who": "karim",
+        "face": "worried"
+       },
+       {
+        "who": "hamza",
+        "face": "thinking"
+       },
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You know the truth: Nadia was in HR on Friday to arrange her move to the Lyon office for six months,"
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "to be near her father, who's having surgery."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She asked you to keep it quiet until she tells the team herself on Wednesday."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now the \"firing\" story is everywhere, and Nadia has noticed people looking at her strangely."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_tense"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "karim",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "12:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Sure, sure. Then why was she in HR?"
+        }
+       ],
+       "who": "karim"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "smug",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "People nod, then ask \"So why HR for an hour?\""
+        }
+       ],
+       "pan": [
+        0.23,
+        0.3
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Without an answer, the firing story is still the only explanation in their heads, and it keeps working there."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Monday, 10:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Yes, say that. Thank you. I didn't know people were saying that."
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nadia is shocked by the rumour and grateful you asked."
+        }
+       ],
+       "pan": [
+        0.38,
+        0.45
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "With her permission, you give people a true explanation that fills the gap: a temporary move, for family."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The questions stop. By Tuesday, people are asking her about Lyon instead."
+        }
+       ],
+       "pan": [
+        0.15,
+        0.22
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Wednesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Nadia",
+        "lines": [
+         "A client just asked me who's replacing me??",
+         "Did you know people were saying I'm fired?"
+        ]
+       },
+       "secs": 6.55625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By Wednesday, a client asks Nadia who will replace her."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "She finds out about the rumour that way, and that you knew."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "speed",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Tuesday, 18:00",
+     "props": [
+      "msg_group_rumour"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "thinking",
+       "look": 0
+      }
+     ],
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Meanwhile, another story is going round the company's big group chat: \"BREAKING: the company is moving all jobs to Portugal next year.\" It's unsourced, dramatic, new. It already has 80 reactions. The official HR message from last week (\"no relocation plans\") got 6."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Forward it to your team, just in case. They'd want to know.",
+      "tag": "fell",
+      "set": {
+       "speed": "forward"
+      },
+      "stats": {
+       "sharp": -2
+      },
+      "note": "You helped it reach 300 people by morning.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Wednesday, 8:00",
+       "props": [
+        "msg_group_rumour"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "By morning it has reached about 300 people, partly thanks to you. HR spends Wednesday calming panicked employees."
+       }
+      ]
+     },
+     {
+      "text": "Post last week's HR message, and ask if anyone has a source.",
+      "tag": "resisted",
+      "set": {
+       "speed": "source"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "Nobody had a source. The thread went quiet.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "18:20",
+       "props": [
+        "msg_group_source"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nobody has a source. Two people thank you. The thread slows, then stops. Truth needs help to travel; you gave it a little."
+       }
+      ]
+     },
+     {
+      "text": "Tell them what you think of people who spread this kind of thing.",
+      "tag": "mixed",
+      "set": {
+       "speed": "angry"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "More attention for the rumour.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_group_rumour"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Your angry message gets lots of reactions, and pushes the original rumour back to the top of everyone's screen."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "speed",
+    "title": "Falsehood travels faster",
+    "body": "False stories tend to be more surprising, emotional and new than true ones, so people share them more. They spread faster and further, mostly through ordinary people, not bots. The truth usually needs a deliberate push.",
+    "research": "Vosoughi, Roy and Aral (2018) analysed about 126,000 stories shared on Twitter between 2006 and 2017, checked by six independent fact-checking organisations. False stories were 70% more likely to be retweeted than true ones, and the truth took about six times as long to reach 1,500 people. Removing bots didn't change the pattern: people spread falsehood, largely because it's novel.",
+    "better": "Don't forward unsourced dramatic news \"just in case\". If you reply, keep it short and calm, and point to the original source. Ask: \"Does anyone have a source?\""
+   },
+   "next": "hamza_open",
+   "game": {
+    "type": "chat",
+    "title": "412 people",
+    "intro": "The rumour is racing. Slow it down without making anyone feel stupid.",
+    "who": "karim",
+    "steps": [
+     {
+      "msgs": [
+       "PORTUGAL???",
+       "Is this real??"
+      ],
+      "replies": [
+       {
+        "text": "I've heard it too!!",
+        "good": false,
+        "answer": "OMG so it's true"
+       },
+       {
+        "text": "Where does it come from?",
+        "good": true,
+        "answer": "Hm. Someone from logistics?"
+       },
+       {
+        "text": "You people believe anything.",
+        "good": false,
+        "answer": "Nice. Thanks."
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "My manager looked worried this morning"
+      ],
+      "replies": [
+       {
+        "text": "That's a bad sign...",
+        "good": false,
+        "answer": "I KNEW it"
+       },
+       {
+        "text": "HR wrote last week that nothing is moving. Here's the link.",
+        "good": true,
+        "answer": "Oh. I didn't see that one"
+       },
+       {
+        "text": "STOP SPREADING THIS",
+        "good": false,
+        "answer": "Why so angry? What do you know?"
+       }
+      ]
+     },
+     {
+      "msgs": [
+       "So we're safe?"
+      ],
+      "replies": [
+       {
+        "text": "Nobody is ever safe.",
+        "good": false,
+        "answer": "😱😱"
+       },
+       {
+        "text": "That's what HR says. Has anyone got another source?",
+        "good": true,
+        "answer": "...No. Nobody. Okay!"
+       },
+       {
+        "text": "No idea, ask them.",
+        "good": false,
+        "answer": "I'm asking everyone!"
+       }
+      ]
+     }
+    ],
+    "phone": true,
+    "win": "One link and two questions. The chat has moved on to lunch.",
+    "lose": "It's still going. Worry travels faster than a link.",
+    "stat": "sharp"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "card": "Tuesday, 18:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.44,
+       0.66
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Company 🏢 (412)",
+       "lines": [
+        "BREAKING: all jobs moving to Portugal next year",
+        "😱 80 reactions",
+        "Is this real??"
+       ]
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 6.99375,
+      "fx": [
+       [
+        "msgs",
+        0.3
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Meanwhile, another story is going round the company's big group chat: \"BREAKING: the company is moving all jobs to Portugal next year.\""
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "Reactions",
+       "lines": [
+        "The rumour|80 reactions",
+        "HR's denial|6 reactions"
+       ]
+      },
+      "secs": 5.3375
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's unsourced, dramatic, new. It already has 80 reactions."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The official HR message from last week (\"no relocation plans\") got 6."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Wednesday, 8:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Company 🏢 (412)",
+        "lines": [
+         "BREAKING: all jobs moving to Portugal next year",
+         "😱 80 reactions",
+         "Is this real??"
+        ]
+       },
+       "secs": 6.99375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msgs",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By morning it has reached about 300 people, partly thanks to you."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "HR spends Wednesday calming panicked employees."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "18:20",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Company 🏢 (412)",
+        "lines": [
+         "> HR said last week: no relocation plans (link). Does anyone have a source for this?",
+         "Hm. No.",
+         "Thanks, I was panicking"
+        ]
+       },
+       "secs": 8.2125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msgs",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody has a source. Two people thank you. The thread slows, then stops."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Truth needs help to travel; you gave it a little."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Company 🏢 (412)",
+        "lines": [
+         "BREAKING: all jobs moving to Portugal next year",
+         "😱 80 reactions",
+         "Is this real??"
+        ]
+       },
+       "secs": 6.99375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msgs",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your angry message gets lots of reactions, and pushes the original rumour back to the top of everyone's screen."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hamza_open",
+   "needs": {
+    "trust:hamza": ">=6"
+   },
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Thursday, 22:40",
+     "props": [
+      "msg_hamza_ask"
+     ]
+    },
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Friday · The café",
+     "say": {
+      "who": "hamza",
+      "text": "My cousin sent me this: drink hot water every fifteen minutes and it kills the flu virus. Before I share it, I wanted to ask you. You're good at this."
+     },
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza has stopped watching \"The Real Story\" every night. Now, before sharing something, he sometimes asks you first. That's new, and it's because he trusts you. Tonight: a viral post claims that drinking hot water every 15 minutes \"washes the flu virus into the stomach, where acid kills it\", so you don't need a doctor or a vaccine. He wants you to explain why it's wrong, so he can tell his cousin."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "But be careful. If you repeat the claim, doesn't it make people believe it more?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True. Let's not mention it at all, just say it's fake.\"",
+       "answer": "Okay... but he'll ask why.",
+       "face": "thinking",
+       "stats": {
+        "sharp": -0.5
+       }
+      },
+      {
+       "text": "\"You can mention it once, clearly labelled as false, with the facts around it.\"",
+       "answer": "Show me how.",
+       "face": "happy",
+       "stats": {
+        "sharp": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you help Hamza correct his cousin?",
+    "options": [
+     {
+      "text": "\"Just tell him it's fake. Don't repeat it, or he'll remember it.\"",
+      "tag": "mixed",
+      "set": {
+       "hamza": "vague"
+      },
+      "stats": {
+       "sharp": 0
+      },
+      "note": "\"What's fake?\" The cousin wasn't convinced.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_cousin_what"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "His cousin replies: \"What's fake? Which part?\" A correction that never names what it corrects doesn't land."
+       }
+      ]
+     },
+     {
+      "text": "Write it with him: the fact, the myth once, then the fact again.",
+      "tag": "resisted",
+      "set": {
+       "hamza": "sandwich"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 2
+      },
+      "note": "His cousin deleted the post. Hamza was proud.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday",
+       "say": {
+        "who": "hamza",
+        "text": "He deleted it! He said: \"Since when are you the fact-checker?\" Since now, cousin."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Hamza sends it in his own words. His cousin deletes the post and asks where Hamza learned \"all this\". Hamza screenshots the reply and sends it to you with three crown emojis."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "\"Give me his number, I'll explain it to him. It'll be quicker.\"",
+      "tag": "mixed",
+      "set": {
+       "hamza": "takeover"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "A stranger correcting him. The cousin dug in.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_cousin_who"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A message from a stranger feels like an attack. The cousin digs in. Hamza, who trusted you with it, feels sidelined."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "myth_repeat",
+    "title": "Name the myth once, wrapped in facts",
+    "body": "It's often feared that repeating a myth while correcting it makes it more familiar, and so more believable. Research suggests that, in most cases, clearly stating the myth as false is fine, and helps the correction land. A good structure: fact, myth (flagged as false), why it's wrong, fact again.",
+    "research": "Swire, Ecker and Lewandowsky (2017) tested corrections that repeated the myth explicitly. Rather than backfiring, explicit corrections generally reduced belief more effectively, though belief crept back somewhat over time. The Debunking Handbook (Lewandowsky and colleagues, 2020), written by leading researchers, recommends this \"fact, myth, fallacy, fact\" structure.",
+    "better": "Correct with a sandwich: start and end with the fact. Mention the myth once, clearly labelled as false, and explain why it's wrong. And let the trusted messenger deliver it."
+   },
+   "next": "hamza_closed",
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Thursday, 22:40",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.59,
+       0.37
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Hamza",
+       "lines": [
+        "Can I ask you something before I share it?",
+        "You're good at this stuff"
+       ]
+      },
+      "secs": 5.99375,
+      "fx": [
+       [
+        "msg3",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza has stopped watching \"The Real Story\" every night."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now, before sharing something, he sometimes asks you first. That's new, and it's because he trusts you."
+       }
+      ],
+      "score": "score_light"
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday\nthe café",
+      "tr": "fade",
+      "secs": 3.0,
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "My cousin sent me this: drink hot water every fifteen minutes and it kills the flu virus."
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Before I share it, I wanted to ask you. You're good at this."
+       }
+      ],
+      "who": "hamza",
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Tonight: a viral post claims that drinking hot water every 15 minutes \"washes the flu virus into the stomach,"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "where acid kills it\", so you don't need a doctor or a vaccine."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He wants you to explain why it's wrong, so he can tell his cousin."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Hamza",
+        "lines": [
+         "He says: what's fake?? which part??",
+         "Hm"
+        ]
+       },
+       "secs": 5.05625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg3",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "His cousin replies: \"What's fake? Which part?\"",
+         "fx": [
+          [
+           "msg3",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "A correction that never names what it corrects doesn't land."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "Saturday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He deleted it! He said: \"Since when are you the fact-checker?\" Since now, cousin."
+        }
+       ],
+       "who": "hamza"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza sends it in his own words.",
+         "fx": [
+          [
+           "sent",
+           6
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.73,
+        0.66
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "His cousin deletes the post and asks where Hamza learned \"all this\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza screenshots the reply and sends it to you with three crown emojis.",
+         "fx": [
+          [
+           "msg3",
+           32
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.54,
+        0.32
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Hamza",
+        "lines": [
+         "Why did you message my cousin?",
+         "Now he's furious"
+        ]
+       },
+       "secs": 5.3375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg3",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A message from a stranger feels like an attack. The cousin digs in."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza, who trusted you with it, feels sidelined."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hamza_closed",
+   "needs": {
+    "trust:hamza": "<=5"
+   },
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Thursday, 22:40",
+     "props": [
+      "msg_hamza_water"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Hamza doesn't ask your opinion any more before sharing things. Tonight he's posted, to the family group, a viral claim that drinking hot water every 15 minutes kills the flu virus, \"so no need for doctors\". Mum has already replied \"Mon Dieu\". You know it's false. You also know that, right now, Hamza doesn't see you as someone on his side."
+    }
+   ],
+   "talk": [],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Answer in the group: \"This is nonsense, Hamza. Again.\"",
+      "tag": "fell",
+      "set": {
+       "hamza": "mock"
+      },
+      "stats": {
+       "bond": -2
+      },
+      "note": "He left the family group.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_hamza_left"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Hamza leaves the family group. Mum is upset with both of you. The post stays up."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     },
+     {
+      "text": "Write to him alone, with the facts, and mention Mum's cough.",
+      "tag": "resisted",
+      "set": {
+       "hamza": "private"
+      },
+      "stats": {
+       "sharp": 1,
+       "bond": 2
+      },
+      "note": "No reply. But the post was gone in the morning.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Friday, 8:00",
+       "props": [
+        "msg_hamza_deleted"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He doesn't reply. In the morning, the post is gone, and Hamza has written to Mum: \"Ignore that, it was wrong.\" Trust is rebuilt slowly, one private message at a time."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Leave it. You're tired of being the one who corrects everybody.",
+      "tag": "mixed",
+      "set": {
+       "hamza": "ignore"
+      },
+      "stats": {
+       "bond": -1
+      },
+      "note": "Mum skipped the doctor for her cough.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "A week later",
+       "props": [
+        "msg_mum_water"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A week later, Mum mentions she's been drinking hot water every 15 minutes for her cough, \"so no need to bother the doctor\"."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "myth_repeat",
+    "title": "Name the myth once, wrapped in facts",
+    "body": "It's often feared that repeating a myth while correcting it makes it more believable. Research suggests that clearly stating the myth as false is usually fine. How you correct matters too: privately and respectfully, especially with someone who already feels judged.",
+    "research": "Swire, Ecker and Lewandowsky (2017) tested corrections that repeated the myth explicitly. Rather than backfiring, explicit corrections generally reduced belief more effectively, though belief crept back somewhat over time. The Debunking Handbook (Lewandowsky and colleagues, 2020) recommends a \"fact, myth, fallacy, fact\" structure.",
+    "better": "Correct privately, without mockery: the fact, the myth once (labelled false), why it's wrong, the fact again. Offer sources, not judgement."
+   },
+   "next": "end",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Thursday, 22:40",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.12,
+       0.34
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Family 👨‍👩‍👧",
+       "lines": [
+        "Hamza: Drink hot water every 15 min, it kills the flu virus! No need for doctors",
+        "Mum: Mon Dieu, really?"
+       ]
+      },
+      "secs": 7.0875,
+      "tr": "whip",
+      "sfx": "whoosh",
+      "fx": [
+       [
+        "msg6",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza doesn't ask your opinion any more before sharing things."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Tonight he's posted, to the family group,"
+       }
+      ],
+      "pan": [
+       0.24,
+       0.46
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "a viral claim that drinking hot water every 15 minutes kills the flu virus, \"so no need for doctors\"."
+       }
+      ],
+      "tr": "hold",
+      "pan": [
+       0.4,
+       0.62
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum has already replied \"Mon Dieu\". You know it's false."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You also know that, right now, Hamza doesn't see you as someone on his side."
+       }
+      ],
+      "pan": [
+       0.36,
+       0.58
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "score": "",
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family 👨‍👩‍👧",
+        "lines": [
+         "Hamza left the group",
+         "Mum: Why do you always do this"
+        ]
+       },
+       "secs": 5.4625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_tense",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza leaves the family group. Mum is upset with both of you."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "The post stays up."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Friday, 8:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.77,
+        0.55
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Family 👨‍👩‍👧",
+        "lines": [
+         "Hamza deleted a message",
+         "Hamza: Mum ignore that, it was wrong. See the doctor for your cough"
+        ]
+       },
+       "secs": 6.7125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He doesn't reply."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "In the morning, the post is gone, and Hamza has written to Mum: \"Ignore that, it was wrong.\""
+        }
+       ],
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Trust is rebuilt slowly, one private message at a time."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "A week later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.14,
+        0.36
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Mum",
+        "lines": [
+         "Drinking hot water every 15 min for my cough",
+         "No need to bother the doctor"
+        ]
+       },
+       "secs": 6.15,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg2",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A week later, Mum mentions she's been drinking hot water every 15 minutes for her cough, \"so no need to bother the doctor\"."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.2,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "karim",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      },
+      {
+       "who": "you",
+       "x": 0.8,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "Friday evening · Nadia's leaving drinks",
+     "say": {
+      "who": "nadia",
+      "text": "Six months in Lyon. Don't let any rumours start while I'm gone."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "trust:hamza": ">=6"
+     },
+     "text": "Nadia's leaving drinks. Hamza turns up too, uninvited and welcome, and tells everyone the story of his cousin's deleted post. Nadia raises her glass: \"To the office fact-checker.\""
+    },
+    {
+     "if": {},
+     "text": "Nadia's leaving drinks. People ask her about Lyon, about her father, about the croissants. Nobody mentions HR. Nadia raises her glass: \"To the office fact-checker.\""
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "Seriously. Thank you for asking me before saying anything. Most people wouldn't have."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It was your story to tell.\"",
+       "answer": "It was. And you helped me tell it.",
+       "face": "happy",
+       "stats": {
+        "bond": 0.5
+       }
+      },
+      {
+       "text": "\"I just didn't want the rumour to win.\"",
+       "answer": "It didn't.",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Karim asks how you got \"so good at this stuff\". What do you say?",
+    "options": [
+     {
+      "text": "\"Easy. I just don't believe anything I read any more.\"",
+      "tag": "fell",
+      "set": {
+       "end": "cynic"
+      },
+      "stats": {
+       "sharp": -1
+      },
+      "note": "Cynicism is just credulity pointed the other way.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karim",
+        "text": "That sounds exhausting."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Karim laughs, but it isn't true, and it isn't useful. Believing nothing is as easy, and as lazy, as believing everything."
+       }
+      ]
+     },
+     {
+      "text": "\"A few habits. Mostly: who's behind it, and is it even true?\"",
+      "tag": "resisted",
+      "set": {
+       "end": "habits"
+      },
+      "stats": {
+       "sharp": 2,
+       "bond": 1
+      },
+      "note": "Karim wrote them on a napkin.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karim",
+        "text": "Wait, wait, let me write this down."
+       },
+       "props": [
+        "notebook"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Karim writes them on a napkin and sticks it on the office fridge on Monday. It stays there for months, gathering coffee stains and new additions."
+       }
+      ]
+     },
+     {
+      "text": "\"I suppose I've always been the sceptical one in the family.\"",
+      "tag": "mixed",
+      "set": {
+       "end": "natural"
+      },
+      "stats": {
+       "sharp": 0
+      },
+      "note": "Not really. You learned it, this season.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It sounds good, but it isn't quite true: you learned these habits, one forward at a time."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "habits",
+    "title": "Habits, not cynicism",
+    "body": "The goal isn't to distrust everything. Blanket cynicism makes people dismiss true information as easily as false, and is just as easy to exploit. The goal is a handful of quick habits: check the source, pause before sharing, read numbers carefully, and correct with kindness and alternatives.",
+    "research": "Across this season: lateral reading (Wineburg and McGrew, 2019), accuracy prompts (Pennycook et al., 2021), prebunking (Roozenbeek et al., 2022), natural frequencies (Gigerenzer, 2007) and corrections with alternatives (Johnson and Seifert, 1994; Wood and Porter, 2019). Each is small. Together, they change what flows through you.",
+    "better": "Keep your own napkin: Who's behind it? Is it true? Out of how many? What's the real explanation? Say it kindly."
+   },
+   "next": null,
+   "film": {
+    "bg": "cafe",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Friday evening\nNadia's leaving drinks",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.13,
+       0.35
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "karim",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Six months in Lyon. Don't let any rumours start while I'm gone."
+       }
+      ],
+      "who": "nadia",
+      "pan": [
+       0.19,
+       0.26
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "karim",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nadia's leaving drinks."
+       }
+      ],
+      "pan": [
+       0.26,
+       0.33
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hamza turns up too, uninvited and welcome, and tells everyone the story of his cousin's deleted post."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:hamza": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nadia raises her glass: \"To the office fact-checker.\""
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:hamza": ">=6"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "People ask her about Lyon, about her father, about the croissants."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:hamza": ">=6"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nobody mentions HR. Nadia raises her glass: \"To the office fact-checker.\""
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "trust:hamza": ">=6"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "That sounds exhausting."
+        }
+       ],
+       "who": "karim",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "smug",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Karim laughs, but it isn't true, and it isn't useful.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Believing nothing is as easy, and as lazy, as believing everything."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Wait, wait, let me write this down.",
+         "fx": [
+          [
+           "pen",
+           19
+          ]
+         ]
+        }
+       ],
+       "who": "karim",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Karim writes them on a napkin and sticks it on the office fridge on Monday.",
+         "fx": [
+          [
+           "pen",
+           18
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It stays there for months, gathering coffee stains and new additions."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It sounds good, but it isn't quite true: you learned these habits, one forward at a time."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Season 9: Your information",
+   "text": [
+    {
+     "if": {
+      "rumour": "alternative",
+      "speed": "source",
+      "end": "habits"
+     },
+     "text": "You filled the gap with the truth, gave it a push when it needed one, and corrected people kindly. Information flows through everyone. This season, more of the true kind flowed through you."
+    },
+    {
+     "if": {},
+     "text": "Information flows through everyone. Some of it you stopped, some of it you passed on. The habits are yours now, to use or not."
+    }
+   ]
+  },
+  {
+   "title": "Hamza",
+   "text": [
+    {
+     "if": {
+      "trust:hamza": ">=6"
+     },
+     "text": "He asks you before he shares now. His cousin deleted the post."
+    },
+    {
+     "if": {},
+     "text": "He doesn't ask you before sharing. But the post came down."
+    }
+   ]
+  },
+  {
+   "title": "Nadia",
+   "text": [
+    {
+     "if": {
+      "rumour": "alternative"
+     },
+     "text": "Six months in Lyon. Nobody remembers the rumour."
+    },
+    {
+     "if": {},
+     "text": "She found out about the rumour from a client."
+    }
+   ]
+  }
+ ],
+ "teaser": "That's the end of Season 9. More seasons are coming.",
+ "cards": [
+  {
+   "id": 1176,
+   "title": "Replace, don't just deny",
+   "ev": "Moderate",
+   "idea": "Corrections stick better when they offer a true alternative explanation.",
+   "more": [
+    [
+     "Why it happens",
+     "A denial leaves a gap in the story, and the old explanation keeps filling it."
+    ],
+    [
+     "The evidence",
+     "Johnson and Seifert (1994): after a correction, people still blamed the paint cans for a fire, unless given an alternative cause."
+    ],
+    [
+     "How to use it",
+     "\"It's not X, it's Y, and here's why.\""
+    ]
+   ],
+   "keep": "Fill the gap with the truth.",
+   "src": "Johnson and Seifert, 1994",
+   "url": "https://doi.org/10.1037/0278-7393.20.6.1420"
+  },
+  {
+   "id": 1177,
+   "title": "Truth needs a push",
+   "ev": "Strong",
+   "idea": "False stories were 70% more likely to be shared, and reached people about six times faster.",
+   "more": [
+    [
+     "Why it happens",
+     "Falsehoods tend to be more novel and emotional."
+    ],
+    [
+     "The evidence",
+     "Vosoughi, Roy and Aral (2018): 126,000 Twitter stories; people, not bots, drove the difference."
+    ],
+    [
+     "How to use it",
+     "Don't forward \"just in case\". Reply calmly with the original source."
+    ]
+   ],
+   "keep": "Ask: does anyone have a source?",
+   "src": "Vosoughi, Roy and Aral, 2018",
+   "url": "https://doi.org/10.1126/science.aap9559"
+  },
+  {
+   "id": 1178,
+   "title": "The truth sandwich",
+   "ev": "Moderate",
+   "idea": "Naming the myth once, clearly flagged as false, generally doesn't backfire and helps corrections land.",
+   "more": [
+    [
+     "Why it happens",
+     "People need to know which claim is being corrected."
+    ],
+    [
+     "The evidence",
+     "Swire, Ecker and Lewandowsky (2017): explicit corrections reduced belief; the Debunking Handbook (2020) recommends fact, myth, fallacy, fact."
+    ],
+    [
+     "How to use it",
+     "Fact, myth (labelled false), why it's wrong, fact again. Privately, kindly."
+    ]
+   ],
+   "keep": "Start and end with the fact.",
+   "src": "Swire, Ecker and Lewandowsky, 2017",
+   "url": "https://doi.org/10.1037/xlm0000422"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In the warehouse-fire studies, what reduced reliance on the false explanation the most?",
+   "options": [
+    "Saying it was wrong",
+    "Giving an alternative cause",
+    "Repeating the original report"
+   ],
+   "answer": 1,
+   "why": "Johnson and Seifert (1994): a correction plus an alternative explanation."
+  },
+  {
+   "q": "Compared with true stories, false stories on Twitter were...",
+   "options": [
+    "Shared less",
+    "70% more likely to be retweeted",
+    "Spread mostly by bots"
+   ],
+   "answer": 1,
+   "why": "Vosoughi, Roy and Aral (2018)."
+  },
+  {
+   "q": "Is it safe to mention the myth when correcting it?",
+   "options": [
+    "Never",
+    "Generally yes, once, clearly labelled as false",
+    "Only in capital letters"
+   ],
+   "answer": 1,
+   "why": "Swire, Ecker and Lewandowsky (2017); the Debunking Handbook."
+  },
+  {
+   "q": "A rumour says a colleague is being fired. You know it's untrue but can't share details. Best move?",
+   "options": [
+    "Say nothing",
+    "Just deny it",
+    "Get their permission to share a simple true explanation"
+   ],
+   "answer": 2,
+   "why": "An alternative explanation fills the gap."
+  },
+  {
+   "q": "Which attitude protects best against misinformation?",
+   "options": [
+    "Believing nothing",
+    "A few checking habits",
+    "Trusting your gut"
+   ],
+   "answer": 1,
+   "why": "Cynicism dismisses true information as easily as false."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "card": "Six months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.41,
+     0.63
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You filled the gap with the truth, gave it a push when it needed one, and corrected people kindly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative",
+       "speed": "source",
+       "end": "habits"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Information flows through everyone."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative",
+       "speed": "source",
+       "end": "habits"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.41,
+     0.63
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "This season, more of the true kind flowed through you."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative",
+       "speed": "source",
+       "end": "habits"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.41,
+     0.48
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Information flows through everyone."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative",
+       "speed": "source",
+       "end": "habits"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Some of it you stopped, some of it you passed on."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative",
+       "speed": "source",
+       "end": "habits"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.43,
+     0.65
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "The habits are yours now, to use or not."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative",
+       "speed": "source",
+       "end": "habits"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.42,
+     0.49
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He asks you before he shares now. His cousin deleted the post."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trust:hamza": ">=6"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "He doesn't ask you before sharing. But the post came down."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "trust:hamza": ">=6"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "tram",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Six months in Lyon. Nobody remembers the rumour."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "She found out about the rumour from a client."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "rumour": "alternative"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.53,
+     0.31
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

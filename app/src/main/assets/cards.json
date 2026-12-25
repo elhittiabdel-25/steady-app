@@ -1,0 +1,1994 @@
+{
+ "categories": {
+  "fear": "How the fear works",
+  "work": "Meetings and work",
+  "everyday": "Everyday places",
+  "criticism": "Criticism and judgment",
+  "failure": "Failure and mistakes",
+  "pressure": "Steady under pressure",
+  "authority": "Authority and respect",
+  "myths": "Myths"
+ },
+ "cards": [
+  {
+   "id": 1,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "People notice your nerves far less than you think",
+   "idea": "You feel your shaking voice from the inside, so you assume everyone sees it. In experiments, speakers rated themselves as looking more nervous than their audience rated them. Speakers who were told about this gave speeches observers rated as better.",
+   "l1": "Before your next conversation, rate how nervous you think you'll look (0 to 10).",
+   "l2": "After a meeting where you spoke, ask one colleague \"Did I seem nervous?\" Compare.",
+   "l3": "Ask the same after a presentation or a hard meeting.",
+   "src": "Gilovich, Savitsky and Medvec, 1998; Savitsky and Gilovich, 2003",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9731312/",
+   "storyUrl": null,
+   "case": "A woman in cognitive therapy felt she had blushed \"80% red\" while presenting to a small group. A still from the video showed a much milder colour. She kept the picture on her phone with a note: \"My feelings are not as visible as I think.\"",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627505",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "You have direct access to your racing heart, your dry mouth and the tremor in your voice. Because these feelings are so loud from the inside, your brain assumes they must leak out just as loudly. Psychologists call this the illusion of transparency: we overestimate how readable our inner states are to others. Listeners only see the outside, and most signs of nerves are much smaller on the outside than they feel."
+    ],
+    [
+     "The evidence",
+     "In a series of experiments, people who told lies or felt disgust predicted that observers would easily spot it. Observers did much worse than predicted. Later, speakers giving a short public talk rated themselves as looking more nervous than their audience rated them. The most useful finding: speakers who were simply told about this illusion felt calmer and gave talks that observers rated as better, even though nothing else changed."
+    ],
+    [
+     "How to use it",
+     "Before a meeting where you'll speak, remind yourself in one sentence: \"They see much less than I feel.\" If your voice shakes on the first sentence, don't comment on it or apologise; most people won't notice, and pointing it out is what draws attention. After the meeting, if you dare, ask a trusted colleague: \"Did I look nervous?\" Their answer is usually your best evidence."
+    ]
+   ],
+   "keep": "Your nerves are loud on the inside and quiet on the outside."
+  },
+  {
+   "id": 2,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "The spotlight is mostly in your head",
+   "idea": "People overestimate how much others notice them. Students asked to wear an embarrassing T-shirt into a room overestimated how many people noticed it. Far fewer did. Everyone is busy with their own spotlight.",
+   "l1": "In a shop, notice how many people look at you. Count them.",
+   "l2": "Wear something slightly unusual for a day and count who comments.",
+   "l3": "Ask a friend what they remember of your last \"embarrassing\" moment.",
+   "src": "Gilovich, Medvec and Savitsky, 2000",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10707330/",
+   "storyUrl": null,
+   "case": "Marzena felt stared at whenever she walked outside. In a therapy exercise she first predicted how many people were staring, then looked up to check. She discovered that hardly anybody was looking at her.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411446",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Each of us is the centre of our own world, so we naturally assume we are also near the centre of everyone else's. This is the spotlight effect. We remember our own stumble, stain or awkward sentence in detail, and we forget that other people are busy replaying their own. Our attention is a spotlight pointed at ourselves; theirs is pointed at themselves."
+    ],
+    [
+     "The evidence",
+     "In the classic study, students had to walk into a room wearing a T-shirt with a face they found embarrassing printed on it. They guessed that around half the people in the room would notice it. In reality, only around a quarter did. Follow-up studies found the same pattern for bad hair days and for good and bad moments in group discussions: people thought their contribution was noticed far more than it was."
+    ],
+    [
+     "How to use it",
+     "When you catch the thought \"everyone saw that\", turn it into a question: \"How many people really noticed, and how many will remember tomorrow?\" At the pharmacy, notice how the people in the queue are looking at their phones, not at you. In meetings, remember that most colleagues are busy thinking about what they'll say next."
+    ]
+   ],
+   "keep": "Everyone is under their own spotlight, not yours."
+  },
+  {
+   "id": 3,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "The loop that keeps the fear alive",
+   "idea": "A prediction of failure turns your attention inward and triggers safety behaviors, such as staying quiet or over-rehearsing. With attention on yourself, you have less left for the conversation, so you stumble and the fear seems confirmed.",
+   "l1": "Write the five steps of your last bad moment: situation, prediction, attention, what you did, what happened.",
+   "l2": "Spot the loop live in one meeting and name the step you're in.",
+   "l3": "Break one step on purpose: speak without your top safety behavior.",
+   "src": "Clark and Wells cognitive model, 1995; NICE guideline CG159",
+   "story": null,
+   "url": "https://www.nice.org.uk/guidance/CG159/chapter/Key-priorities-for-implementation",
+   "storyUrl": null,
+   "case": "A woman who feared seeming stupid ran through a prepared list of topics and watched how she came across. On video she saw she was \"just giving them a lecture\". When she dropped the list and said what came into her head, she came across as open and friendly.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627505",
+   "voice": "On a parenting forum, someone described their hands shaking in work meetings. It felt like the thing that gave them away, and the more they worried about it, the more it happened.",
+   "voiceUrl": "https://www.mumsnet.com/talk/am_i_being_unreasonable/4220111-ridiculous-meeting-anxiety-anyone-else",
+   "more": [
+    [
+     "Why it happens",
+     "Social anxiety runs in a loop. It starts with a prediction (\"I'll mess this up\"). That prediction makes you watch yourself from the inside: your voice, your face, your hands. To protect yourself, you reach for safety behaviors: staying quiet, rehearsing, avoiding eyes. With so much attention spent on yourself, less is left for the conversation, so you really do lose the thread. Afterwards, that stumble seems to prove the prediction, and the loop is stronger next time."
+    ],
+    [
+     "The evidence",
+     "This is the Clark and Wells model, the basis of the cognitive therapy that the UK's NICE guideline recommends as the first choice for adults with social anxiety. In trials, therapy built on this model, which targets self-focused attention and safety behaviors directly, has performed strongly compared with other treatments."
+    ],
+    [
+     "How to use it",
+     "You don't need to break every link at once. Pick one: shift your attention outward (look at faces, listen to the exact words being said), or drop one safety behavior (speak without your script). Then watch what really happens, rather than what your inside view tells you happened. Each loop you break weakens the next one."
+    ]
+   ],
+   "keep": "Break one link, and the loop loses its grip."
+  },
+  {
+   "id": 4,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "Safety behaviors feel helpful and keep the fear going",
+   "idea": "Rehearsing ten times, avoiding eyes, or speaking fast feels protective. In experiments, they made anxiety worse and made people come across less well. They also stop you learning that you'd have been fine without them.",
+   "l1": "List your three main safety behaviors.",
+   "l2": "Drop one in a low-stakes conversation and note what happened.",
+   "l3": "Drop your top one in a meeting.",
+   "src": "McManus, Sacadura and Clark, 2008",
+   "story": null,
+   "url": "https://ora.ox.ac.uk/objects/uuid:0abb384b-ee45-43ef-97be-6dbf43b8c3c7",
+   "storyUrl": null,
+   "case": "A man worried his hand would shake when drinking, so he turned his back to colleagues before each sip. On video he saw that turning away was what looked odd. Since it was a choice, he could stop doing it.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627505",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Safety behaviors are the small things you do to prevent the disaster you fear: rehearsing a sentence ten times, gripping a pen so your hands don't shake, speaking fast to get it over with, avoiding eye contact. They bring short-term relief. But they have two hidden costs: they keep your attention on yourself, and when nothing bad happens, you credit the safety behavior instead of learning that you were fine."
+    ],
+    [
+     "The evidence",
+     "In an experiment, socially anxious people had conversations twice: once using their usual safety behaviors, once dropping them. With safety behaviors, they felt more anxious, and the people they spoke to rated them less favourably. Other studies have found that exposure practice works better when safety behaviors are dropped at the same time."
+    ],
+    [
+     "How to use it",
+     "List your own safety behaviors. Common ones in meetings: a full script, staying behind the camera, letting someone else present. At the pharmacy: rehearsing the question while queuing, speaking very fast. Drop one at a time, the smallest first. Expect a bit more anxiety at first; that is the learning happening."
+    ]
+   ],
+   "keep": "The shield keeps the fear in, not out."
+  },
+  {
+   "id": 5,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "Avoiding brings relief, and relief teaches fear",
+   "idea": "Each time you stay silent, the relief tells your brain the situation was dangerous. Avoidance is rewarded, so it grows. Facing the situation is how the brain relearns that it is safe.",
+   "l1": "Notice one thing you avoided today and write it down.",
+   "l2": "Do one small thing you would normally avoid.",
+   "l3": "Do the avoided thing twice in one week.",
+   "src": "Learning theory behind exposure therapy; Craske and colleagues, 2014",
+   "story": "In 1967, Barbra Streisand forgot the words to songs at a Central Park concert in front of more than 100,000 people. Afraid it would happen again, she stopped giving paid concerts for 27 years and sang only at charity fundraisers. The avoidance lasted far longer than the mistake.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726",
+   "storyUrl": "https://playbill.com/article/how-did-liza-minnelli-help-barbra-streisand-overcome-stage-fright",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When you avoid something you fear, the anxiety drops immediately. That relief feels good, and the brain learns from anything that feels good. So it learns: \"avoiding worked, that situation was dangerous.\" Psychologists call this negative reinforcement. Each time you skip speaking, the urge to skip grows a little stronger, and the situation looks a little more dangerous."
+    ],
+    [
+     "The evidence",
+     "This is the learning principle behind exposure therapy, one of the best-supported psychological treatments for anxiety. Newer research by Michelle Craske and colleagues suggests that exposure works not by wearing the fear out, but by creating new learning that competes with the old: \"I spoke, and it was fine.\" Surprise helps: the bigger the gap between what you feared and what happened, the stronger the new learning."
+    ],
+    [
+     "How to use it",
+     "When you feel relief after avoiding something, name it honestly: \"That relief is the fear being fed.\" Then plan a small version of the same situation within a few days. Before doing it, write down what you expect to happen; afterwards, compare. That gap is the new learning, and the log in this app is built to capture it."
+    ]
+   ],
+   "keep": "Relief from avoiding feeds the fear; doing it starves it."
+  },
+  {
+   "id": 6,
+   "cat": "fear",
+   "ev": "Moderate",
+   "title": "Dread before is usually worse than the moment itself",
+   "idea": "Anxiety often peaks while you wait, then falls once you start. Logging both numbers shows you the gap in your own data.",
+   "l1": "Rate dread before and during one conversation.",
+   "l2": "Do it for every meeting this week.",
+   "l3": "Compare a month of before-and-during numbers on the Progress screen.",
+   "src": "Anticipatory anxiety findings; Clark and Wells, 1995",
+   "story": "Before headlining Glastonbury in 2016, Adele was so scared that she broke down in tears during an interview half an hour before her set. The presenter who interviewed her then watched her walk on stage and give an outstanding performance.",
+   "url": "https://researchers.westernsydney.edu.au/en/publications/anticipatory-processing-and-post-event-processing-in-social-anxie/",
+   "storyUrl": "https://uk.news.yahoo.com/adele-panic-stricken-glastonbury-2016-160148024.html",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Anticipation gives anxiety empty space to work in. Before the meeting, there is nothing to do except imagine what might go wrong, and imagination has no limits. Once you start speaking, your attention gets pulled into the task: the question in front of you, the next point. The real situation has edges; the imagined one doesn't."
+    ],
+    [
+     "The evidence",
+     "Researchers who measure anxiety over time during a feared task often see this shape: it climbs while waiting, peaks around the start, then falls during the task. It doesn't happen every time, and some people stay anxious throughout. That's why this card asks you to check your own data rather than take it on trust."
+    ],
+    [
+     "How to use it",
+     "Each time you log an action, you rate the dread before and the anxiety during. After a few logs, look at your Progress screen: if \"during\" is usually lower than \"before\", you have personal proof that waiting is the worst part. Use the waiting time for something concrete, like reading the agenda or preparing one sentence, rather than rehearsing disasters."
+    ]
+   ],
+   "keep": "The waiting is usually the worst part."
+  },
+  {
+   "id": 7,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "They liked you more than you think",
+   "idea": "After conversations with strangers, people consistently underestimated how much the other person liked them. Researchers called it the liking gap.",
+   "l1": "After a chat, rate how much you think they liked you.",
+   "l2": "Start one short conversation with someone new.",
+   "l3": "Ask a colleague for an honest view of how you come across.",
+   "src": "Boothby, Cooney, Sandstrom and Clark, 2018",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30183512/",
+   "storyUrl": null,
+   "case": "A patient in a social anxiety trial set a task: chat about sports predictions with strangers at a gym. They were 80% sure people would look scornful and turn away. Instead, people joined in with their own predictions.",
+   "caseUrl": "https://doi.org/10.1016/j.brat.2014.04.006",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "After a conversation, you replay your own awkward moments and you can't see what the other person was thinking. Into that gap, anxiety writes a harsh story: \"they were bored\". The other person, meanwhile, was busy worrying about how they came across. Each side underestimates how much the other enjoyed it."
+    ],
+    [
+     "The evidence",
+     "Erica Boothby and colleagues called this the liking gap. In several studies, including first-year students meeting each other and strangers in a lab, people consistently underestimated how much their conversation partner liked them and enjoyed the conversation. The gap appeared after short chats and in longer conversations, and among students who lived together it lasted for months."
+    ],
+    [
+     "How to use it",
+     "After a conversation, notice the automatic verdict (\"they were bored\") and label it: \"That's the liking gap talking.\" Look for actual evidence: did they ask you questions, laugh, stay longer? Then lean on the research: on average, they liked you more than you think."
+    ]
+   ],
+   "keep": "They liked you more than you think."
+  },
+  {
+   "id": 8,
+   "cat": "fear",
+   "ev": "Strong",
+   "title": "Replaying the meeting afterwards keeps it alive",
+   "idea": "Going over every word afterwards, focusing on what went wrong, keeps the anxiety for the next time. It feels like learning; it mostly rehearses shame.",
+   "l1": "Notice when you start replaying. Name it: \"replay\".",
+   "l2": "Give the replay 5 minutes on a timer, then stop.",
+   "l3": "Replace the replay with three written facts and one lesson.",
+   "src": "Brozovich and Heimberg, 2008",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18294745/",
+   "storyUrl": null,
+   "case": "After a work away-day, a man was sure he had messed up and that colleagues saw him as useless. Instead of avoiding them, he talked to them at the coffee break. To his surprise, they were chatty and told him he had done a good job.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9884534",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "After a social event, anxious minds go back over it: what you said, how you sounded, what they might have thought. It feels like learning. But the replay is biased: it zooms in on the awkward moments, fills gaps with the worst interpretation, and leaves out what went well. Each replay rehearses shame, and the memory gets worse than the event was."
+    ],
+    [
+     "The evidence",
+     "Researchers call this post-event processing. A review by Brozovich and Heimberg found it is common in social anxiety, that it tends to focus on negative self-images, and that it keeps anxiety high for future events. It is one of the processes that cognitive therapy for social anxiety targets on purpose."
+    ],
+    [
+     "How to use it",
+     "Give the review a fixed shape: write one thing that went fine, one thing to try differently, and stop. If the replay starts again later, notice it (\"replay again\") and turn your attention to something in the room. Logging the result in this app is a good container: rate it, write one note, close it."
+    ]
+   ],
+   "keep": "Note one lesson, then stop the tape."
+  },
+  {
+   "id": 9,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "One sentence, early",
+   "idea": "Waiting for the perfect moment builds pressure until the moment passes. One prepared sentence in the first 10 minutes gives your mind something to hold if it goes blank.",
+   "l1": "Say one prepared question in a small team meeting.",
+   "l2": "Say one prepared point in a cross-team meeting.",
+   "l3": "Say it with a senior person present.",
+   "src": "Practice based on exposure and dropping safety behaviors",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone shared what helped them: say something early in the meeting, even a small friendly remark. Once you've spoken once, it's easier to speak again.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/anxiety/work-meeting-anxiety/td-p/23121",
+   "more": [
+    [
+     "Why it happens",
+     "The longer you wait to speak in a meeting, the higher the bar for your first words gets. You start waiting for the perfect point, the perfect moment, the perfect sentence. Meanwhile pressure builds, the topic moves on, and the meeting ends without your voice in it. Each silent meeting makes the next one harder."
+    ],
+    [
+     "The evidence",
+     "There's no study on this exact rule, so this card is labelled as practice. It is built on two well-supported ideas: dropping safety behaviors like waiting and over-rehearsing, and graded exposure, which means doing a manageable version of what you fear, repeatedly."
+    ],
+    [
+     "How to use it",
+     "Before the meeting, write one sentence you can say in the first 10 minutes: a question about the agenda, a short status update, or agreement with a point plus a reason. Say it early, even if it's simple. For meetings in French, prepare the sentence in French and say it out loud once beforehand. Once your voice is in the room, everything after is easier."
+    ]
+   ],
+   "keep": "One sentence, early, beats a perfect one never said."
+  },
+  {
+   "id": 10,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "Headline, reason, ask",
+   "idea": "A three-part structure stops rambling and makes you sound decided. Example: \"I recommend we move the send to Tuesday. The reason is the overlap with the peak. I need a decision today.\"",
+   "l1": "Write your next update in this shape.",
+   "l2": "Say it aloud in a meeting.",
+   "l3": "Use it to answer an unplanned question.",
+   "src": "Common business communication practice",
+   "story": "In the 1960s Barbara Minto, the first woman MBA McKinsey hired, saw consultants burying their conclusions at the end. She taught them to give the answer first, then the reasons. Her \"Pyramid Principle\" is still taught to new consultants today.",
+   "url": null,
+   "storyUrl": "https://www.mckinsey.com/alumni/news-and-insights/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When you're nervous, you tend to start with context and work slowly towards your point, hoping to justify it before you make it. Listeners lose the thread, and you feel the room drift, which makes you more nervous. Leading with the point makes you sound decided, gives listeners something to hold, and keeps you from rambling."
+    ],
+    [
+     "The evidence",
+     "This is common business communication practice rather than a single study. It's the same structure Barbara Minto taught at McKinsey (answer first, then the reasons), and military writing calls it \"bottom line up front\". It works because a listener's attention is strongest at the start."
+    ],
+    [
+     "How to use it",
+     "Use three parts. Headline: \"I recommend we move the send to Tuesday.\" Reason: \"It overlaps with the peak.\" Ask: \"I need a decision today.\" Write it on a sticky note before a meeting. In French: \"Je propose... La raison... J'ai besoin de...\" If you get interrupted, come back to the headline."
+    ]
+   ],
+   "keep": "Headline first; the reason follows."
+  },
+  {
+   "id": 11,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "Drop the apology before you speak",
+   "idea": "\"Sorry, just a quick thing\" is a safety behavior. It signals that your point is a bother before anyone hears it. Starting directly is just as polite.",
+   "l1": "Start one message without \"sorry\" or \"just\".",
+   "l2": "Start one spoken point with \"One point on [topic].\"",
+   "l3": "Go a full week without an apology opener.",
+   "src": "Safety-behavior research (McManus and colleagues, 2008), applied",
+   "story": "In 2014 a Pantene ad called \"Not Sorry\" showed women apologising before every point, at work and at home, then replayed the same moments without the apology. The contrast was so clear that the ad went viral.",
+   "url": "https://ora.ox.ac.uk/objects/uuid:0abb384b-ee45-43ef-97be-6dbf43b8c3c7",
+   "storyUrl": "https://abcnews.com/Entertainment/pantene-commercial-asks-women/story?id=24191741",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Starting with \"Sorry, just a quick thing\" feels polite and safe. In practice, it's a small safety behavior: it lowers expectations so that if your point lands badly, you've already apologised. But it also tells listeners your point is minor before they've heard it, and it keeps you in a defensive posture."
+    ],
+    [
+     "The evidence",
+     "This card applies safety-behavior research (McManus and colleagues, 2008) to everyday language: protective habits tend to make people come across worse, not better. There's no direct study on apology openers, so the card is labelled as practice."
+    ],
+    [
+     "How to use it",
+     "Replace the apology with a direct opener: \"One point on the budget.\" \"A quick question about the timeline.\" \"I see this differently.\" You keep the politeness in your tone, not in apologising. Keep \"sorry\" for real mistakes; it means more when you only use it then."
+    ]
+   ],
+   "keep": "Polite is in your tone, not in apologies."
+  },
+  {
+   "id": 12,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "A clarifying question is the safest way in",
+   "idea": "\"Can I check I understood: you want X by Friday?\" helps the group, needs no new idea, and gets your voice into the room.",
+   "l1": "Ask one clarifying question in a 1:1.",
+   "l2": "Ask one in a team meeting.",
+   "l3": "Ask one in a meeting with your manager's manager.",
+   "src": "Practice",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": "A patient set a goal of giving a professional opinion to a coworker four times in a week. They were 95% sure the coworker would stare with contempt and walk away. The coworker responded, and agreed.",
+   "caseUrl": "https://doi.org/10.1016/j.brat.2014.04.006",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When you feel you have nothing new to add, staying silent feels like the only option. But meetings run on shared understanding, and checking it is valuable work. A clarifying question needs no new idea, carries almost no risk of being wrong, and often helps others who were confused too."
+    ],
+    [
+     "The evidence",
+     "This is practice rather than a specific study: it's a low-risk first step in graded exposure, a way of speaking up before you're ready to propose something bold. The therapy case on this card shows the same idea: a small, planned contribution where the feared reaction didn't come."
+    ],
+    [
+     "How to use it",
+     "Use the pattern \"Just to check I understood: ...?\" or \"So the next step is ... by Friday?\" Ask it early in the meeting. In French: \"Si je comprends bien, ...?\" Once you've asked one clarifying question comfortably, step up to sharing an opinion."
+    ]
+   ],
+   "keep": "A good question is a contribution."
+  },
+  {
+   "id": 13,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "A two-second pause is normal speech",
+   "idea": "When your mind blanks, silence feels endless from the inside. To listeners, a short pause sounds like thinking. Filling it with rushed words is what sounds nervous.",
+   "l1": "Practise pausing after each sentence while reading aloud.",
+   "l2": "In a meeting, pause once on purpose before you answer.",
+   "l3": "When you blank, say \"Let me gather my thought for a second\" and take it.",
+   "src": "Practice; links to the illusion of transparency (card 1)",
+   "story": "In his first court case, the young lawyer Gandhi stood up to cross-examine a witness and his mind went blank. He wrote that he could think of no question to ask, sat down, and handed the case to another lawyer. Years later, colleagues described him as an expert cross-examiner.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9731312/",
+   "storyUrl": "https://www.mkgandhi-sarvodaya.org/autobio/chap28.htm",
+   "case": "A woman feared she would freeze in front of an audience. In a therapy exercise she added a pause on purpose during a talk, then watched the recording. The pause looked far less noticeable, and far less of a disaster, than it had felt.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411446",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When your mind goes blank, time stretches: two seconds of silence can feel like twenty. Because you feel it so strongly, you assume listeners notice it just as much (the illusion of transparency from card 1). Panic then pushes you to fill the gap with rushed words, filler and apologies, which is what actually sounds nervous."
+    ],
+    [
+     "The evidence",
+     "There is no specific study on pauses for this card, so it's labelled as practice. It applies the illusion of transparency: people overestimate how visible their inner state is. Listeners commonly hear a short pause as someone thinking, not as someone failing."
+    ],
+    [
+     "How to use it",
+     "When you blank, stop, breathe out slowly and look at your notes or the slide. Say a bridge sentence if needed: \"Let me put it simply.\" or \"Where was I... yes, the timeline.\" Practise pausing on purpose in low-stakes conversations so the silence becomes familiar."
+    ]
+   ],
+   "keep": "To them, a pause sounds like thinking."
+  },
+  {
+   "id": 14,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "Follow up in writing within 2 hours",
+   "idea": "A short summary after the meeting puts your contribution on record. If you didn't speak well live, the written follow-up still shows your thinking.",
+   "l1": "Send a 3-line summary after one meeting.",
+   "l2": "Do it after every meeting where you spoke this week.",
+   "l3": "Include one recommendation, not just notes.",
+   "src": "Practice",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a workplace forum, someone said they stay quiet in meetings because they need time to think. Replies suggested saying you'll follow up, then sending your thoughts in a message afterwards.",
+   "voiceUrl": "https://www.teamblind.com/post/how-to-participate-in-meetings-when-you-have-slow-thinking-enuzqnui",
+   "more": [
+    [
+     "Why it happens",
+     "If you didn't say what you wanted in a meeting, the anxious mind treats it as a final loss. But meetings are only one channel. A short written follow-up lets you present your thinking calmly, at your own pace, and puts your contribution on record for everyone."
+    ],
+    [
+     "The evidence",
+     "This is practice rather than research. It works especially well for people who think better in writing, and it takes the pressure off the live moment: if the meeting goes badly, you still have a second chance."
+    ],
+    [
+     "How to use it",
+     "Within 2 hours, send a short message: \"Following today's meeting: 1) what we decided, 2) my suggestion on X, 3) next step and owner.\" Keep it to 5 lines. Over time, you'll find you say more in meetings because you know the follow-up is there."
+    ]
+   ],
+   "keep": "The meeting isn't your only chance to be heard."
+  },
+  {
+   "id": 15,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "Pre-wire the decision",
+   "idea": "Sending the decision-maker your proposal a day ahead means the meeting confirms something they already know. It lowers the stakes for you and helps them decide.",
+   "l1": "Send one 3-line pre-read before a meeting.",
+   "l2": "Ask \"Is there anything you want me to cover?\"",
+   "l3": "Pre-wire with someone senior you don't usually write to.",
+   "src": "Practice",
+   "story": "At Toyota, big changes go through \"nemawashi\": talking to each person concerned, one by one, before the formal meeting. In Japan, a senior person who first hears a proposal in the meeting may reject it just for being left out.",
+   "url": null,
+   "storyUrl": "https://en.wikipedia.org/wiki/Nemawashi",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Live meetings are high-pressure moments to propose something new: people react on the spot, and you have to defend in real time. If the decision-maker sees your idea for the first time in the room, they may hesitate simply because they're surprised. Sharing it beforehand removes the surprise."
+    ],
+    [
+     "The evidence",
+     "This is practice rather than a study. It's the logic of nemawashi, used at Toyota: talking to each person before the formal meeting, so the meeting confirms rather than debates."
+    ],
+    [
+     "How to use it",
+     "The day before, send the key person a short note: \"Tomorrow I'll suggest moving the send to Tuesday. The reason is X. Any concerns before then?\" Their reply tells you what to prepare for. In the meeting, you're presenting something already half-agreed."
+    ]
+   ],
+   "keep": "Let the meeting confirm, not surprise."
+  },
+  {
+   "id": 16,
+   "cat": "work",
+   "ev": "Practice",
+   "title": "\"I don't know yet. I'll send it by 3pm.\"",
+   "idea": "Not knowing is not failure. Inventing an answer is a risk to your credibility and goes against your values. A clear \"not yet\" plus a time, then delivering on time, builds more trust than a guess.",
+   "l1": "Say it once in a 1:1.",
+   "l2": "Say it in a meeting and deliver on time.",
+   "l3": "Say it to a senior person.",
+   "src": "Practice; trust research on integrity (Mayer, Davis and Schoorman, 1995)",
+   "story": "Nobel physicist Richard Feynman said in a 1981 BBC interview: \"I can live with doubt and uncertainty and not knowing. I think it's much more interesting to live not knowing than to have answers which might be wrong.\"",
+   "url": "https://www.jstor.org/stable/258792",
+   "storyUrl": "https://cosmolearning.org/documentaries/richard-feynman-the-pleasure-of-finding-things-out",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When someone asks you a question you can't answer, the pressure to reply on the spot is strong. Anxiety says that not knowing will look incompetent. So people guess, or invent a figure. That is a real risk: a wrong answer damages credibility, and it goes against your value of never deceiving."
+    ],
+    [
+     "The evidence",
+     "Trust research by Mayer, Davis and Schoorman describes trust as built from ability, good intentions and integrity. A clear \"I don't know yet\", followed by delivery on time, shows integrity and reliability. Guessing risks both ability and integrity if the guess turns out wrong."
+    ],
+    [
+     "How to use it",
+     "Use the exact pattern: \"I don't know yet. I'll send it by 3pm.\" Write the time down, then deliver before it. In French: \"Je n'ai pas le chiffre exact, je vous l'envoie avant 15h.\" Each kept promise makes the next \"not yet\" easier for you and more trusted by others."
+    ]
+   ],
+   "keep": "An honest \"not yet\" plus a time builds trust."
+  },
+  {
+   "id": 17,
+   "cat": "everyday",
+   "ev": "Practice",
+   "title": "The 90-second reset",
+   "idea": "When the thought \"he thinks I'm wasting his time\" arrives, run four steps: name it as a guess, check the facts, look outward, say your sentence. It uses the spotlight effect and outward attention from cards 2 and 3.",
+   "l1": "Read the four steps on a calm day.",
+   "l2": "Use them once at a counter.",
+   "l3": "Use them when the panic is already rising.",
+   "src": "Gilovich and colleagues, 2000; Clark and Wells, 1995",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10707330/",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "Someone on Reddit got confused about the queue at the pharmacy and felt stupid, but still collected their prescription. Another user replied that people at a pharmacy are often dealing with something hard, so a confused customer just looks like someone having a rough week.",
+   "voiceUrl": "https://www.reddit.com/r/NonZeroDay/comments/c25k5i/went_to_my_doctor_and_asked_for_help/",
+   "more": [
+    [
+     "Why it happens",
+     "In a stressful moment, like a pharmacist waiting or a manager asking you something, anxiety fires a thought (\"he thinks I'm wasting his time\") and turns your attention inward. You need a short routine you can run on the spot, one that brings your attention back out and gets your words out."
+    ],
+    [
+     "The evidence",
+     "This reset combines two ideas: the spotlight effect (card 2), meaning others notice far less than you think, and the outward-attention part of the Clark and Wells model (card 3). The four steps themselves are a practice tool, not a tested treatment."
+    ],
+    [
+     "How to use it",
+     "Run the four steps: 1) Name it: \"That's a guess, not a fact.\" 2) Check the facts: \"He's at work; questions are his job.\" 3) Look outward: his face, the shelves, the sounds. 4) Say your sentence plainly. Practise it a few times when calm, so it's ready under pressure. It's also on your Today screen."
+    ]
+   ],
+   "keep": "Name it, check it, look out, speak."
+  },
+  {
+   "id": 18,
+   "cat": "everyday",
+   "ev": "Practice",
+   "title": "Serving you is their job",
+   "idea": "A pharmacist or shop assistant answering your question is doing the job, not a favour. Your question is the normal part of their day, not the interruption.",
+   "l1": "Ask a staff member where one item is.",
+   "l2": "Ask a pharmacist one follow-up question about a product.",
+   "l3": "Ask a second question after the first answer.",
+   "src": "Practice; graded exposure",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone suggested small steps for anxiety at shops: first just stand next to someone you trust at the counter, practise in a quiet shop, and try one phone call a day.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/anxiety/social-phobias/td-p/85710",
+   "more": [
+    [
+     "Why it happens",
+     "Anxiety often frames your question as an imposition: \"I'm bothering him\". But a pharmacist, shop assistant or receptionist is paid to answer questions. Your question isn't an interruption to their job: it is the job."
+    ],
+    [
+     "The evidence",
+     "This is practice based on graded exposure. Asking simple questions in shops is a common early step in therapy for social anxiety because the stakes are low and the setting repeats often."
+    ],
+    [
+     "How to use it",
+     "Prepare your question in one sentence. Ask it at a normal pace, and let them answer fully before you thank them. If you feel the urge to apologise for asking, swap it for \"Thanks, that's helpful.\" Start with quieter shops or times, then build up."
+    ]
+   ],
+   "keep": "Your question is their job, not a favour."
+  },
+  {
+   "id": 19,
+   "cat": "everyday",
+   "ev": "Strong",
+   "title": "Talking to strangers goes better than predicted",
+   "idea": "Commuters predicted that talking to a stranger would be unpleasant. Those asked to do it reported a more pleasant journey than those who sat alone. People also underestimate how interested strangers are in talking.",
+   "l1": "Say \"Thank you, have a good day\" to a cashier with eye contact.",
+   "l2": "Make one short comment to a cashier or neighbour.",
+   "l3": "Have a 2-minute conversation with someone new.",
+   "src": "Epley and Schroeder, 2014; Sandstrom and Boothby, 2021",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25019381/",
+   "storyUrl": null,
+   "case": "A woman expected strangers to answer her irritably. As an experiment, she asked passers-by for directions while her therapist photographed it. The photo showed the stranger smiling and helping, and she pinned it up at home.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627505",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "People expect talking to strangers to be awkward or unwelcome, so they stay silent on trains, in queues and in waiting rooms. Part of the reason is that each person assumes the other doesn't want to talk, so nobody starts."
+    ],
+    [
+     "The evidence",
+     "In studies by Nicholas Epley and Juliana Schroeder, commuters in Chicago predicted that talking to a stranger would be less pleasant than sitting alone. Those asked to talk actually had a more pleasant journey, and none reported being rebuffed. Later work by Sandstrom and Boothby found people also underestimate how much they'll enjoy these chats and how interested the stranger will be."
+    ],
+    [
+     "How to use it",
+     "Start small: a comment on something shared (\"Busy today, isn't it?\"). If they answer briefly, that's fine; you've practised. If they engage, ask one follow-up question. Afterwards, log how pleasant it was compared with what you expected."
+    ]
+   ],
+   "keep": "Strangers are usually happier to talk than you predict."
+  },
+  {
+   "id": 20,
+   "cat": "everyday",
+   "ev": "Practice",
+   "title": "Take your time at the till",
+   "idea": "Rushing to pack your bag or pay so nobody waits is a safety behavior. Taking normal time teaches you that nothing bad happens.",
+   "l1": "Pack at a normal speed once.",
+   "l2": "Count your change before you leave the counter.",
+   "l3": "Ask the cashier a question while the queue waits.",
+   "src": "Safety-behavior research, applied",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone admitted that supermarket self-checkouts made them flustered and irritable. Their plan: slow down and learn the process instead of rushing.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/depression/anger-and-irritablity-and-self-service-checkouts/td-p/436829",
+   "more": [
+    [
+     "Why it happens",
+     "At the till, a queue behind you can feel like a group of judges. The urge is to rush: grab, pack, pay, flee. Rushing is a safety behavior. It makes things more chaotic, keeps your attention on how you look, and stops you learning that a normal pace is perfectly acceptable."
+    ],
+    [
+     "The evidence",
+     "This applies safety-behavior research: protective habits like rushing keep anxiety going and stop people discovering that the feared outcome doesn't happen. There's no specific study on supermarket tills, so the card is labelled as practice."
+    ],
+    [
+     "How to use it",
+     "Next time, pack at a normal, steady pace. Take the receipt, say thank you, and walk away calmly. Notice what the people behind you are actually doing: usually looking at their phones or their own shopping. Afterwards, log it: expected judgment versus what really happened."
+    ]
+   ],
+   "keep": "Normal pace. Nobody minds."
+  },
+  {
+   "id": 21,
+   "cat": "everyday",
+   "ev": "Practice",
+   "title": "Call instead of texting",
+   "idea": "Phone calls remove your control over timing, which is why they feel harder. That makes them good practice: short, private, and over quickly.",
+   "l1": "Call a shop to ask opening hours.",
+   "l2": "Call to book an appointment.",
+   "l3": "Call to ask about a problem with an order.",
+   "src": "Graded exposure",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": "Adam feared he would freeze if he hadn't rehearsed what to say. In therapy he practised by phoning a local shop about deliveries, without rehearsing and with his attention on the other person. The paper does not report how the call went.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411446",
+   "voice": "On a mental health forum, someone celebrated making a phone call while feeling anxious and sick. They burst into tears afterwards, and counted it as a success anyway.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/staying-well/share-your-achievements-small-or-big/td-p/53547/page/17",
+   "more": [
+    [
+     "Why it happens",
+     "Texting lets you control the timing: you can think, edit and reply when ready. A phone call takes that control away, so it feels riskier. That's why avoiding calls is so common, and also why calls are such good practice: short, private and over quickly."
+    ],
+    [
+     "The evidence",
+     "Phone calls are a standard step in graded exposure for social anxiety: a real interaction with real uncertainty, but no audience and a natural end point."
+    ],
+    [
+     "How to use it",
+     "Choose one call you'd normally replace with a text: booking an appointment, asking a shop a question. Write the one sentence you need on a note. Dial without rehearsing more than once. Notice how long it actually lasts. Then log it."
+    ]
+   ],
+   "keep": "Short, private and over quickly: perfect practice."
+  },
+  {
+   "id": 22,
+   "cat": "everyday",
+   "ev": "Practice",
+   "title": "Hold eye contact for one sentence",
+   "idea": "Avoiding eyes is a common safety behavior. You don't need to stare: hold contact for the length of one sentence, then look away naturally.",
+   "l1": "With a cashier.",
+   "l2": "With a colleague in a 1:1.",
+   "l3": "With each person in turn while you speak in a meeting.",
+   "src": "Safety-behavior research, applied",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": "A young man felt stared at in busy places, so he kept his hood up and his eyes on the floor. In an experiment he walked through town with his hood down, looking up and around. He discovered that his feeling of being stared at was misleading.",
+   "caseUrl": "https://doi.org/10.1080/16506073.2025.2518427",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Avoiding eye contact feels protective: if you don't see their judgment, it can't hurt. But it has costs. It can come across as distant or unsure, and it stops you seeing the real reactions, which are usually neutral or friendly, so the fear never gets corrected."
+    ],
+    [
+     "The evidence",
+     "This is safety-behavior research, applied: avoiding eyes is one of the most common safety behaviors in social anxiety, and dropping safety behaviors is a key part of effective therapy. The \"one sentence\" rule is a practical step, not a tested protocol."
+    ],
+    [
+     "How to use it",
+     "You don't need to stare. Hold eye contact for one sentence, then look away naturally, as people do. Start with people you're comfortable with, then shop staff, then colleagues in meetings. Notice what you actually see in their faces."
+    ]
+   ],
+   "keep": "One sentence of eye contact, then look away naturally."
+  },
+  {
+   "id": 23,
+   "cat": "everyday",
+   "ev": "Practice",
+   "title": "Return something",
+   "idea": "Returning an item means asking for something and possibly hearing no. It is small, legitimate, and exactly the kind of moment the fear says to avoid.",
+   "l1": "Ask a shop about its return policy.",
+   "l2": "Return an item you have a receipt for.",
+   "l3": "Ask for an exchange when it's not obvious you'll get one.",
+   "src": "Graded exposure",
+   "story": "After an investor turned him down, Jia Jiang gave himself 100 days of asking strangers for odd things, to get used to hearing no. On day three he asked a Krispy Kreme worker for doughnuts shaped like the Olympic rings, within 15 minutes. She made them, and didn't charge him.",
+   "url": null,
+   "storyUrl": "https://newsfeed.time.com/?p=184650",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Returning an item involves everything the fear dislikes: asking for something, explaining, and the chance of hearing no. That's exactly why it's useful practice. It's a legitimate request, the stakes are small, and shops handle returns every day."
+    ],
+    [
+     "The evidence",
+     "This is graded exposure: a real-life task that triggers the fear in a manageable way. Jia Jiang's story on this card shows the wider principle: asking repeatedly, and hearing no sometimes, takes the sting out of rejection."
+    ],
+    [
+     "How to use it",
+     "Choose something you really want to return. Say it plainly: \"I'd like to return this. I have the receipt.\" If they say no, ask once: \"Is there another option, like an exchange?\" Then accept the answer and leave. Either way, you practised asking."
+    ]
+   ],
+   "keep": "Asking is the practice; the answer is a bonus."
+  },
+  {
+   "id": 24,
+   "cat": "criticism",
+   "ev": "Practice",
+   "title": "Feedback on the work is not a verdict on you",
+   "idea": "\"This template has an error\" is about the template. Your mind translates it into \"I am incompetent.\" Separating the two is a skill you can practise.",
+   "l1": "Write one recent criticism. Under it, write what it says about the work only.",
+   "l2": "Do it right after the next criticism, before reacting.",
+   "l3": "Reply to criticism by restating the work point: \"So the issue is X. I'll fix it by Y.\"",
+   "src": "Cognitive restructuring, a core CBT technique",
+   "story": "At Pixar, early versions of every film are shown to a group of experienced storytellers, the Braintrust, who give blunt notes. Ed Catmull's rule: the film is under the microscope, not the filmmaker. Directors are even told they don't have to follow the notes.",
+   "url": null,
+   "storyUrl": "https://review.firstround.com/spark-creativity-with-these-tips-from-pixars-president/",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When someone criticises your work, the anxious mind translates it instantly: \"This template has an error\" becomes \"I'm incompetent\". The first is a fact about a file. The second is a judgment about your whole self. Merging the two turns small feedback into a threat."
+    ],
+    [
+     "The evidence",
+     "Separating facts from interpretations is the core of cognitive restructuring, one of the main techniques of CBT. Pixar's Braintrust, on this card, uses the same idea in a work setting: the notes are about the film, not the filmmaker."
+    ],
+    [
+     "How to use it",
+     "When you get feedback, write it down word for word. Next to it, write what your mind added (\"I'm useless\"). Then rewrite the feedback as a task: \"Fix the error in the template.\" Thank the person for the specific point."
+    ]
+   ],
+   "keep": "Feedback is about the work. You are more than the work."
+  },
+  {
+   "id": 25,
+   "cat": "criticism",
+   "ev": "Practice",
+   "title": "\"Tell me more\" before you defend",
+   "idea": "The urge to explain at once comes from threat. Asking a question first slows the threat response, gets you more information, and shows confidence.",
+   "l1": "Practise the line: \"Can you tell me more about what you'd change?\"",
+   "l2": "Use it once with a peer.",
+   "l3": "Use it with your manager on something you care about.",
+   "src": "Practice",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone said one of the most useful changes they made was to answer harsh comments with a question, which puts the issue back on the other person. Another member replied that with some people, questions made things more heated, so they walked away instead.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/staying-well/how-do-you-not-let-others-negative-comments-hurt-you/td-p/562866/page/2",
+   "more": [
+    [
+     "Why it happens",
+     "Criticism triggers a threat response: your body prepares to defend. That urge to explain immediately can make you look defensive, and you often defend against something they didn't mean. Asking a question first slows the threat response and gets you the real information."
+    ],
+    [
+     "The evidence",
+     "This card is practice, so there's no direct study on \"tell me more\". It draws on the idea that curiosity works against threat: in the forum example on this card, asking a question helped some people and inflamed things with others. Use judgment."
+    ],
+    [
+     "How to use it",
+     "When criticised, pause and ask one question: \"Tell me more?\" or \"Which part exactly?\" In French: \"Tu peux préciser ?\" Then listen to the full answer before you respond. If it's useful, say thanks. If you disagree, say so calmly after you've understood."
+    ]
+   ],
+   "keep": "Understand first, then answer."
+  },
+  {
+   "id": 26,
+   "cat": "criticism",
+   "ev": "Practice",
+   "title": "Ask for feedback on purpose",
+   "idea": "Asking for criticism on your own terms turns the feared event into a planned exercise: you choose when it comes. Studies at work find only a small link between seeking feedback and performance, so the gain here is practice, not reputation.",
+   "l1": "Ask one colleague: \"What's one thing I could do better in meetings?\"",
+   "l2": "Ask your manager the same.",
+   "l3": "Ask after a presentation, in front of the group.",
+   "src": "Graded exposure; Anseel and colleagues, 2015 (meta-analysis: small link with performance)",
+   "story": "In a 2013 TED talk, Bill Gates showed photos of himself playing bridge with his bridge coach, and said: \"We all need people who will give us feedback. That's how we improve.\"",
+   "url": "https://doi.org/10.1177/0149206313484521",
+   "storyUrl": "https://www.ted.com/talks/bill_gates_teachers_need_real_feedback",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Criticism usually arrives unexpectedly, which makes it feel like an ambush. Asking for it yourself puts you in control: you choose the person, the time and the topic. The feared event becomes a planned exercise."
+    ],
+    [
+     "The evidence",
+     "A meta-analysis by Anseel and colleagues found only a small link between seeking feedback and job performance, so the main benefit here is practice with a feared situation, not a big career boost. Asking for feedback is a graded exposure task."
+    ],
+    [
+     "How to use it",
+     "Pick a trusted colleague and a small piece of work. Ask: \"What's one thing you would change?\" A specific question gets a specific answer. Write the feedback down, thank them, and log how it felt compared with your expectation."
+    ]
+   ],
+   "keep": "Choose when criticism comes, and it loses its sting."
+  },
+  {
+   "id": 27,
+   "cat": "criticism",
+   "ev": "Practice",
+   "title": "Not everyone will approve, and that's survivable",
+   "idea": "The fear assumes everyone must think well of you. In any group, some people will disagree or dislike something you do. That is normal and rarely changes your standing.",
+   "l1": "Write the name of someone who disagrees with you and is still respected.",
+   "l2": "State one opinion you expect one person to disagree with.",
+   "l3": "Hold your view politely when challenged once.",
+   "src": "Rational emotive behavior therapy (Ellis)",
+   "story": "J.K. Rowling's first Harry Potter manuscript was turned down by 12 publishers before Bloomsbury accepted it. Twelve refusals did not decide what the book was worth.",
+   "url": null,
+   "storyUrl": "https://www.cbc.ca/1.4093971",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "The fear often runs on a hidden rule: \"Everyone must think well of me.\" No one can meet that rule, so it guarantees anxiety. In any group, a few people will disagree with you, dislike your style or misunderstand you, whatever you do."
+    ],
+    [
+     "The evidence",
+     "Albert Ellis's Rational Emotive Behavior Therapy calls rules like this \"demands\" and helps people replace them with preferences: \"I'd like people to approve of me, but I can handle it when some don't.\" This is a therapy approach rather than a single experiment."
+    ],
+    [
+     "How to use it",
+     "When you notice disapproval, put it in proportion: \"One person in this room disagrees. That's normal.\" Ask yourself: has their disapproval actually changed my position at work or with friends? Usually not. Keep your standards; drop the demand."
+    ]
+   ],
+   "keep": "Some disapproval is normal and survivable."
+  },
+  {
+   "id": 28,
+   "cat": "criticism",
+   "ev": "Strong",
+   "title": "Check the evidence",
+   "idea": "\"They think I'm a loser\" is a thought, not a fact. Writing the evidence for and against it, then a balanced version, reduces how much you believe it.",
+   "l1": "Do one thought record on paper (10 minutes).",
+   "l2": "Do one the same day as a hard meeting.",
+   "l3": "Do it in your head, live, in under a minute.",
+   "src": "Thought records, a standard CBT technique; NICE CG159",
+   "story": null,
+   "url": "https://www.nice.org.uk/guidance/CG159/chapter/Key-priorities-for-implementation",
+   "storyUrl": null,
+   "case": "An unemployed woman believed she was inadequate. In therapy she reviewed the successes in her own experiment logs, then turned her self-critical thoughts into predictions to test. She applied for a job, and later got it.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9884534",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Anxious thoughts arrive as facts: \"they think I'm a loser\". Because they feel true, we rarely check them. But they're guesses, usually built on a few signals, like a glance, a short reply or a frown, filled in with fear."
+    ],
+    [
+     "The evidence",
+     "Thought records, writing the thought, the evidence for and against, and a balanced alternative, are a standard CBT technique recommended in NICE's guideline for social anxiety. Writing it down matters: it slows the thought down enough to examine it."
+    ],
+    [
+     "How to use it",
+     "Write the thought. List the evidence for it in one column and the evidence against in the other. Then write a balanced version: \"One person frowned; two others asked follow-up questions.\" Rate how much you believe the original thought before and after."
+    ]
+   ],
+   "keep": "A thought is a guess until the evidence says otherwise."
+  },
+  {
+   "id": 29,
+   "cat": "criticism",
+   "ev": "Practice",
+   "title": "Worst, best, most likely",
+   "idea": "Anxiety jumps to the worst outcome. Writing the worst, the best and the most likely outcome puts the realistic one back on the table.",
+   "l1": "Do it for one upcoming meeting.",
+   "l2": "Afterwards, mark which one happened.",
+   "l3": "Do it for a situation you've been avoiding for weeks.",
+   "src": "Decatastrophizing, a CBT technique",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": "As an exercise, a patient rode a mall lift for 30 minutes calling out the floors loudly. They were 90% sure of angry looks, humiliation and tears. People looked puzzled, not angry. They felt embarrassed but didn't cry, stayed the full 30 minutes, and concluded that humiliation is temporary and bearable.",
+   "caseUrl": "https://doi.org/10.1016/j.brat.2014.04.006",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Anxiety jumps straight to the worst outcome and treats it as likely. Once you've imagined the disaster, it feels real, and the more likely outcomes get forgotten."
+    ],
+    [
+     "The evidence",
+     "Decatastrophising is a CBT technique: deliberately listing the worst, best and most likely outcomes. It doesn't deny the worst can happen; it puts it back in proportion next to the realistic one. The therapy case on this card shows the same principle tested in real life."
+    ],
+    [
+     "How to use it",
+     "Before a feared situation, write three lines. Worst: what you fear. Best: the ideal outcome. Most likely: what usually happens. Add: \"If the worst happened, I would...\" Afterwards, check which one actually happened."
+    ]
+   ],
+   "keep": "Put the most likely outcome back on the table."
+  },
+  {
+   "id": 30,
+   "cat": "criticism",
+   "ev": "Moderate",
+   "title": "Treat yourself as you'd treat a friend",
+   "idea": "Self-criticism after a hard moment feels like it keeps you sharp. Early trials suggest self-compassion training may reduce social anxiety symptoms, and it does not mean lowering your standards.",
+   "l1": "After a hard moment, write what you'd say to a friend in your place.",
+   "l2": "Say it to yourself, quietly, right after a meeting.",
+   "l3": "Do it after a public mistake.",
+   "src": "Teale Sapach and Carleton, 2022 (small randomized trial)",
+   "story": null,
+   "url": "https://www.pubmed.gov/36254613/",
+   "storyUrl": null,
+   "case": "Anna, 32, avoided friendships and treated herself harshly. In therapy she practised picturing a warm older woman who told her it was okay to be sad, and used that image when she was upset. Her therapist reports she became calmer, set limits, and avoided people less.",
+   "caseUrl": "https://self-compassion.org/wp-content/uploads/2015/03/Schanche.pdf",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "After a hard moment, many people talk to themselves harshly, believing it keeps them sharp and stops them repeating mistakes. In fact, harsh self-criticism adds shame on top of the original discomfort, and shame pushes people towards avoidance, not improvement."
+    ],
+    [
+     "The evidence",
+     "A small randomised trial by Teale Sapach and Carleton found that self-compassion training reduced social anxiety symptoms. A separate study by Breines and Chen (card 34) found that self-compassion after a failure increased motivation to improve. Self-compassion is about the tone of your inner voice, not lowering your standards."
+    ],
+    [
+     "How to use it",
+     "After a hard moment, ask: \"What would I say to a friend in this situation?\" Then say that to yourself, ideally in writing or quietly out loud: \"That was hard. You'll fix it. Next time, try X.\" Keep the lesson; drop the insult."
+    ]
+   ],
+   "keep": "Talk to yourself the way you'd talk to a friend."
+  },
+  {
+   "id": 31,
+   "cat": "failure",
+   "ev": "Strong",
+   "title": "Others judge your mistakes less harshly than you expect",
+   "idea": "In experiments, people who made a public blunder predicted others would judge them more harshly than the observers actually did. Observers took the whole situation into account; the person who erred saw only the mistake.",
+   "l1": "Recall a colleague's mistake from last month. How much do you still think about it?",
+   "l2": "After your next small mistake, guess what others thought, then ask one of them.",
+   "l3": "Make your guess and check it after a public mistake.",
+   "src": "Savitsky, Epley and Gilovich, 2001",
+   "story": "At the 2013 Oscars, Jennifer Lawrence tripped on the stairs on her way to collect the Best Actress award. The audience gave her a standing ovation, and she joked in her speech: \"You guys are just standing up because you feel bad that I fell.\"",
+   "url": "https://doi.org/10.1037/0022-3514.81.1.44",
+   "storyUrl": "https://abcnews.go.com/blogs/entertainment/2013/02/oscars-2013-jennifer-lawrence-trips-on-her-way-to-collect-best-actress-award",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "When you make a public mistake, you see it in close-up: the blunder fills your whole view. Observers see it in context: they know you're busy, that the room is noisy, that everyone slips sometimes. They also have their own concerns, so the moment takes up much less of their attention than of yours."
+    ],
+    [
+     "The evidence",
+     "In studies by Savitsky, Epley and Gilovich, people who experienced a public embarrassment, such as a failed test in front of others, predicted that observers would judge them harshly. Observers' actual ratings were consistently kinder. The researchers found that people underestimated how much observers took the situation into account."
+    ],
+    [
+     "How to use it",
+     "After a mistake, ask: \"How would I judge a colleague who did this?\" Usually: \"Bad luck, it happens.\" That's closer to how they see you. If needed, fix it briefly (card 32), then move on rather than apologising repeatedly."
+    ]
+   ],
+   "keep": "Others see your mistake in context; you see it in close-up."
+  },
+  {
+   "id": 32,
+   "cat": "failure",
+   "ev": "Practice",
+   "title": "Own a small mistake out loud",
+   "idea": "Saying \"I got that wrong, here's the fix\" is honest and short, and it ends the story. Hiding it keeps you anxious about being found out.",
+   "l1": "Admit one small error in a message, with the fix.",
+   "l2": "Admit one in a meeting, in one sentence.",
+   "l3": "Admit one to a senior person, with the fix and a date.",
+   "src": "Practice; integrity as a basis of trust (Mayer, Davis and Schoorman, 1995)",
+   "story": "In 2014, Microsoft's new CEO Satya Nadella told a conference of women in tech that they shouldn't ask for raises. That same evening he emailed every employee: \"I answered that question completely wrong.\" He named the mistake, stated his real view, and said he had learned a valuable lesson.",
+   "url": "https://www.jstor.org/stable/258792",
+   "storyUrl": "https://news.microsoft.com/?p=120383",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Hiding a small mistake keeps it alive: you worry about being found out, check whether anyone noticed, and carry it around. Owning it out loud is short and uncomfortable for a moment, and then it's finished."
+    ],
+    [
+     "The evidence",
+     "This is practice rather than one study. Trust research (Mayer, Davis and Schoorman) links trust to integrity, and admitting an error openly is a clear sign of integrity. It also fits your value of not deceiving."
+    ],
+    [
+     "How to use it",
+     "Use the short form: \"I got that wrong. Here's the fix.\" Don't over-apologise or explain at length; that turns a small mistake into a big moment. In French: \"Je me suis trompé, voici la correction.\" Then carry on with the meeting."
+    ]
+   ],
+   "keep": "Name it, fix it, move on."
+  },
+  {
+   "id": 33,
+   "cat": "failure",
+   "ev": "Practice",
+   "title": "Fail small, on purpose",
+   "idea": "Doing something mildly awkward on purpose shows you that embarrassment fades fast and nothing follows. It trains you to tolerate the feeling instead of avoiding it.",
+   "l1": "Ask a shop for something you know they don't sell.",
+   "l2": "Ask a question in a meeting you suspect is \"obvious\".",
+   "l3": "Ask for a small discount at a shop.",
+   "src": "Shame-attacking exercises from REBT (Ellis); graded exposure",
+   "story": "Jia Jiang spent 100 days making requests of strangers that he expected to be refused, starting with asking to borrow $100 and including a \"burger refill\". He did it to lose his fear of rejection, and found that simply asking often worked.",
+   "url": null,
+   "storyUrl": "https://www.ted.com/talks/jia_jiang_what_i_learned_from_100_days_of_rejection/transcript",
+   "case": "A woman who feared blushing tested it on purpose: she wore blusher to look red and walked to a local shop. Beforehand she was 60% sure people would stare or laugh. Afterwards: \"Nobody stared at me, a couple of people glanced but looked away. Nobody laughed.\" Her belief dropped to 10%.",
+   "caseUrl": "https://doi.org/10.1080/16506073.2025.2518427",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "The fear of embarrassment rests on a prediction: that the feeling will be unbearable and that something bad will follow. The only way to test it is to feel mild embarrassment on purpose, in a safe situation, and watch what happens."
+    ],
+    [
+     "The evidence",
+     "Albert Ellis developed \"shame-attacking exercises\" in Rational Emotive Behavior Therapy: small, harmless, slightly awkward acts done deliberately. They are a form of graded exposure, and they teach that embarrassment rises fast, fades fast and has few consequences."
+    ],
+    [
+     "How to use it",
+     "Choose something mildly awkward and honest: wear visibly mismatched socks, ask a stranger to recommend a café nearby, or pause for five full seconds in a conversation. Rate your embarrassment at the peak and two minutes later. Notice how fast it drops."
+    ]
+   ],
+   "keep": "Embarrassment peaks fast and fades fast."
+  },
+  {
+   "id": 34,
+   "cat": "failure",
+   "ev": "Moderate",
+   "title": "Kindness after failure raises motivation",
+   "idea": "In experiments, people who took a self-compassionate view after a failure studied longer for a retest than those who boosted their self-esteem. Being kind to yourself made them want to improve, not give up.",
+   "l1": "After a setback, write one kind, true sentence to yourself.",
+   "l2": "Then write one concrete thing you'll do differently.",
+   "l3": "Do it within an hour of a public failure.",
+   "src": "Breines and Chen, 2012",
+   "story": "In 2006 Ford was losing billions, yet every status chart in Alan Mulally's weekly meeting was green. When Mark Fields finally showed a red one, he expected to be fired. Mulally clapped and asked who could help. The next week, people started reporting real problems.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22645164/",
+   "storyUrl": "https://mitsloan.mit.edu/ideas-made-to-matter/retired-ford-chief-alan-mulally-automakers-dark-days-and-new-future",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "After a failure, many people believe harshness is what drives improvement: if you go easy on yourself, you'll get lazy. In practice, harshness makes failure feel threatening, so people avoid looking at it closely. Kindness makes it safe to look, learn and try again."
+    ],
+    [
+     "The evidence",
+     "In experiments by Breines and Chen, people who were encouraged to be self-compassionate after a failure or a personal weakness were more motivated to improve. In one study, after failing a hard test, the self-compassion group spent more time studying for a retest than the other groups. The Ford story on this card shows the same effect inside a company."
+    ],
+    [
+     "How to use it",
+     "After a setback, write two lines. First, the facts, kindly: \"I missed the deadline because I underestimated the work.\" Second, the next step: \"Next time I'll plan an extra day.\" If you lead a team, respond to bad news the way Mulally did: thank the person, then ask who can help."
+    ]
+   ],
+   "keep": "Kindness after failure makes improvement safer."
+  },
+  {
+   "id": 35,
+   "cat": "failure",
+   "ev": "Practice",
+   "title": "Judge past decisions by what you knew then",
+   "idea": "Hindsight makes past choices look obviously wrong. At the time you had less information. Reviewing a decision fairly means asking what you knew then, and what you learned.",
+   "l1": "Write one decision you regret and what you knew at the time.",
+   "l2": "Write one skill or lesson it gave you.",
+   "l3": "Close the file: one sentence on what you'll do differently now.",
+   "src": "Hindsight bias research (Fischhoff, 1975), applied",
+   "story": "In the 2015 Super Bowl, coach Pete Carroll called a pass from the 1-yard line instead of a run. It was intercepted, his team lost, and it was called the worst call in history. Decision expert Annie Duke uses it as the classic case of judging a decision only by how it turned out.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1743746",
+   "storyUrl": "https://www.the33rdteam.com/?p=8057",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Once you know how something turned out, it seems as if the result was obvious from the start. This is hindsight bias. It makes past decisions look foolish, even if they were reasonable with what you knew at the time. A related trap, outcome bias, judges a decision only by its result, not by its quality."
+    ],
+    [
+     "The evidence",
+     "Baruch Fischhoff showed in 1975 that once people learn an outcome, they believe they would have predicted it, and they overestimate how foreseeable it was. Later studies on outcome bias found that the same decision is judged better or worse depending only on how it turned out."
+    ],
+    [
+     "How to use it",
+     "When reviewing a past decision, ask three questions: What did I know then? What could I reasonably have found out? What did I learn that I'll use next time? Write the answers down. Judge the decision by the first two, and keep the third."
+    ]
+   ],
+   "keep": "Judge a decision by what you knew then."
+  },
+  {
+   "id": 36,
+   "cat": "failure",
+   "ev": "Moderate",
+   "title": "Compare yourself with last month, not with others",
+   "idea": "You see peers' titles, not their doubts or setbacks. Comparing upward with others often lowers mood. Your own numbers from last month are a fairer yardstick.",
+   "l1": "Check the Progress screen instead of LinkedIn once.",
+   "l2": "Write one way you're better than a month ago.",
+   "l3": "Mute one account that triggers comparison for a week.",
+   "src": "Social comparison research (Festinger, 1954; later studies, results mixed)",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone said Facebook made them feel they had achieved nothing, seeing others graduate and get jobs. They stopped using it and said they were a lot happier.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/anxiety/how-to-stop-comparing-self-to-others/td-p/179683/page/2",
+   "more": [
+    [
+     "Why it happens",
+     "You see other people's highlights: their promotions, their confident presentations, their posts. You don't see their doubts, their failures or the help they had. Comparing your inside with their outside is an unfair test that you will always lose."
+    ],
+    [
+     "The evidence",
+     "Leon Festinger's social comparison theory (1954) describes how people judge themselves against others. Later research is mixed, but several studies found that upward comparison on social media is linked to lower mood and self-esteem. This card is about a fairer comparison, not about never comparing."
+    ],
+    [
+     "How to use it",
+     "Once a month, compare yourself with yourself: How many times did you speak in meetings this month versus last month? How did your dread ratings change? Your Progress screen shows these numbers. When you catch yourself comparing with a colleague, add: \"I'm seeing their outside.\""
+    ]
+   ],
+   "keep": "Compare with your past self, not their highlights."
+  },
+  {
+   "id": 37,
+   "cat": "failure",
+   "ev": "Practice",
+   "title": "A failed attempt still counts",
+   "idea": "In this app, an action you tried and fumbled counts toward your streak and level. Exposure works through doing, not through doing perfectly.",
+   "l1": "Log one action that went badly, honestly.",
+   "l2": "Write what you'd change and repeat it within three days.",
+   "l3": "Repeat it a third time.",
+   "src": "Exposure therapy principles",
+   "story": "James Dyson built 5,127 prototypes before his bagless vacuum cleaner worked. In his words: \"There were 5,126 failures. But I learned from each one.\"",
+   "url": null,
+   "storyUrl": "https://www.fastcompany.com/59549/failure-doesnt-suck",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Perfectionism makes people count only flawless attempts, so most real practice feels like failure. That makes people stop practising. But exposure works through repetition and contact with the feared situation, not through perfect performance."
+    ],
+    [
+     "The evidence",
+     "In exposure therapy, the learning comes from doing the thing and finding that the feared outcome was smaller than expected, whether or not the performance was smooth. That's why this app counts a fumbled attempt: it's still a real exposure."
+    ],
+    [
+     "How to use it",
+     "When you log a fumbled attempt, choose \"Partly\" honestly, and write what you did manage. Look at the gap between what you expected and what happened. Next time, repeat the same level rather than jumping ahead."
+    ]
+   ],
+   "keep": "Fumbled practice is still practice."
+  },
+  {
+   "id": 38,
+   "cat": "pressure",
+   "ev": "Moderate",
+   "title": "Say \"I am excited\", not \"calm down\"",
+   "idea": "Calming down from high arousal is hard. In studies of public speaking and other tasks, people who relabelled their nerves as excitement performed better than those who tried to calm down. Later replications have been mixed, so treat it as a useful tool.",
+   "l1": "Say it aloud twice before a call.",
+   "l2": "Before a meeting.",
+   "l3": "Before a presentation.",
+   "src": "Brooks, 2014",
+   "story": "Simon Sinek noticed that Olympic athletes, asked if they were nervous, kept answering that they were excited. He started telling himself the same before big talks, and says it became almost automatic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24364682/",
+   "storyUrl": "https://amara.org/subtitles/A6qWnwai52cy/en/8/download/Simon%20Sinek%20on%20Training%20Your%20Mind%20to%20Perform%20Under%20Pressure.en.txt",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Before a talk, your heart races and your breathing speeds up. Most people try to calm down, but this high-energy state is hard to reverse in a few minutes. Excitement has almost the same body signals as anxiety. Changing the label is easier than changing the body."
+    ],
+    [
+     "The evidence",
+     "In experiments by Alison Wood Brooks, people who said \"I am excited\" before singing karaoke, giving a speech or taking a maths test performed better than those who said \"I am calm\" or nothing. Later replications have been mixed, so treat it as a promising technique rather than a proven one."
+    ],
+    [
+     "How to use it",
+     "Just before you speak, say quietly or in your head: \"I am excited.\" Notice the energy in your body and point it outward: at the topic, the people and the point you want to make. It doesn't need to feel true yet; the label shapes how you use the energy."
+    ]
+   ],
+   "keep": "Same energy, better label: \"I'm excited.\""
+  },
+  {
+   "id": 39,
+   "cat": "pressure",
+   "ev": "Moderate",
+   "title": "Your racing heart is fuel",
+   "idea": "People taught that stress arousal helps performance did better on exams and showed a healthier heart and blood-vessel response under social stress.",
+   "l1": "When your heart races, think: \"My body is sending energy to help me.\"",
+   "l2": "Say it before speaking in a meeting.",
+   "l3": "Say it during a hard conversation.",
+   "src": "Jamieson and colleagues, 2010 and 2012",
+   "story": "Bill Russell won 11 championships with the Boston Celtics and was known for throwing up from nerves before big games. His coach, Red Auerbach, treated it as a good sign: once, when he hadn't heard it, he kept the team off the court until Russell had thrown up.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3410434",
+   "storyUrl": "https://www.inquirer.com/philly/opinion/currents/20150605_The_most_prolific_winner_in_history_of_team_sports.html",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "A racing heart before a test or meeting feels like a sign that you're about to fail. In fact, the stress response gets you ready to perform: more blood flow, more oxygen, faster reactions. How you interpret it affects whether it helps or hurts."
+    ],
+    [
+     "The evidence",
+     "Jeremy Jamieson and colleagues taught students that stress arousal can improve performance. Before a practice exam, those students did better on the maths section than a comparison group. In a later study under social stress, the reappraisal group showed a healthier cardiovascular response, with more blood pumped and less constriction of the blood vessels."
+    ],
+    [
+     "How to use it",
+     "When you notice your heart racing, say to yourself: \"This is my body getting ready.\" Take one slow breath, then use the alertness: sit up, look at the people and start with your prepared sentence."
+    ]
+   ],
+   "keep": "Your racing heart is getting you ready."
+  },
+  {
+   "id": 40,
+   "cat": "pressure",
+   "ev": "Moderate",
+   "title": "Two inhales, one long exhale",
+   "idea": "Breathing in twice through the nose, then out slowly through the mouth, is called cyclic sighing. In one trial, 5 minutes a day improved mood more than mindfulness meditation. Before a meeting, one or two rounds can take the edge off.",
+   "l1": "5 minutes at home.",
+   "l2": "Three rounds before a meeting.",
+   "l3": "One round, unnoticed, during a meeting.",
+   "src": "Balban and colleagues, 2023 (single trial)",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone used a breathing exercise when they felt panicky and close to tears before a job interview. They said it really helped.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/anxiety/self-help-tips-for-managing-anxiety/td-p/50482/page/26",
+   "more": [
+    [
+     "Why it happens",
+     "Breathing is one of the few parts of the stress response you can control directly. A long, slow exhale is linked with activation of the calming branch of the nervous system. Cyclic sighing uses a double inhale to fill the lungs fully, then a long exhale."
+    ],
+    [
+     "The evidence",
+     "In a trial by Balban and colleagues (2023), people who did 5 minutes a day of cyclic sighing for a month reported a bigger improvement in mood than a group doing mindfulness meditation. It's a single trial, so the result is promising rather than settled."
+    ],
+    [
+     "How to use it",
+     "Breathe in through the nose, then take a second short breath in on top. Breathe out slowly through the mouth until your lungs are empty. Repeat one to three times before a meeting, in a corridor or at your desk. It's quiet and nobody will notice."
+    ]
+   ],
+   "keep": "Two breaths in, one long breath out."
+  },
+  {
+   "id": 41,
+   "cat": "pressure",
+   "ev": "Moderate",
+   "title": "Fighting the shake makes it louder",
+   "idea": "Trying hard not to think or feel something can make it come back more. Letting the shake be there, and carrying on, often lets it pass sooner.",
+   "l1": "Notice one symptom and say \"OK, you're here.\"",
+   "l2": "Keep speaking through the first shaky sentence.",
+   "l3": "Name it once, out loud: \"I'm a bit nervous, give me a second.\"",
+   "src": "Wegner, 1994; acceptance-based approaches",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8121959/",
+   "storyUrl": null,
+   "case": "Hussain feared looking shaky when he was the centre of attention, so he gripped things tightly. He gave a talk to a virtual audience holding things loosely and focusing outward. On the recording, he did not look shaky.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411446",
+   "voice": "On a support forum, someone was asked to read a long passage aloud at a group meeting. Their heart pounded and they wanted to hand it to someone else. Instead they acknowledged the feelings, breathed, and read it \"without losing it\". They felt so good they stayed to help stack the chairs.",
+   "voiceUrl": "https://healthunlocked.com/anxiety-depression-support/posts/149237652/a-social-anxiety-success",
+   "more": [
+    [
+     "Why it happens",
+     "Trying hard not to shake, blush or think about something keeps your attention locked on it. The mind keeps checking: \"Am I still shaking?\" That checking brings the thing back to mind again and again."
+    ],
+    [
+     "The evidence",
+     "Daniel Wegner's research on thought suppression found that trying not to think of something, like the famous white bear, often makes the thought come back more. Acceptance-based therapies build on this by teaching people to let sensations be there while carrying on with what matters."
+    ],
+    [
+     "How to use it",
+     "When you notice a shake or a blush, say to yourself: \"Okay, you can stay.\" Don't hide your hands or rush. Keep your attention on the task and the people. Often the sensation passes sooner once you stop fighting it."
+    ]
+   ],
+   "keep": "Let it be there, and carry on."
+  },
+  {
+   "id": 42,
+   "cat": "pressure",
+   "ev": "Practice",
+   "title": "Practise speaking with a pounding heart",
+   "idea": "Raise your heart rate on purpose, then speak. You learn the sensation is uncomfortable but safe, and that you can still talk through it.",
+   "l1": "30 jumping jacks, then read a paragraph aloud.",
+   "l2": "Then explain a work topic for 1 minute.",
+   "l3": "Then record a 2-minute talk and listen back.",
+   "src": "Interoceptive exposure, used in CBT for panic; applied here",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone with bad public-speaking anxiety gave a presentation anyway. They were nervous, got it done, and said they were proud of themselves.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/anxiety/bad-anxiety-with-public-speaking/td-p/48355",
+   "more": [
+    [
+     "Why it happens",
+     "Much of the fear in public speaking is fear of the body's own signals: a pounding heart, shaky breath, heat. If you've never spoken while those signals are strong, the brain predicts you can't. Creating them on purpose, in a safe setting, tests that prediction."
+    ],
+    [
+     "The evidence",
+     "Interoceptive exposure, deliberately bringing on feared body sensations, is a standard part of CBT for panic disorder. Applying it to social speaking is a reasonable extension, but there's less direct research on that use, so this card is marked accordingly."
+    ],
+    [
+     "How to use it",
+     "Jog on the spot or climb stairs for one minute until your heart is pounding. Then immediately read a paragraph out loud, or record yourself explaining your work for one minute. Notice that you can still talk. Later, try it before a low-stakes call."
+    ]
+   ],
+   "keep": "You can talk through a pounding heart."
+  },
+  {
+   "id": 43,
+   "cat": "pressure",
+   "ev": "Moderate",
+   "title": "Sleep is anxiety protection",
+   "idea": "In lab studies, one night without sleep raised anxiety the next day, and deep sleep lowered it. A meeting after a short night feels harder for a physical reason.",
+   "l1": "Note your sleep the night before your next big meeting.",
+   "l2": "Protect 7 hours before an important day.",
+   "l3": "Keep a fixed bedtime for a week and compare your dread ratings.",
+   "src": "Ben Simon and colleagues, 2020",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31685950/",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone wrote that after a few bad nights of sleep their anxiety went through the roof, and then worrying about not sleeping made it worse.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/anxiety/feeling-very-overwhelmed-can-t-sleep/td-p/46311",
+   "more": [
+    [
+     "Why it happens",
+     "Sleep affects how strongly the brain reacts to threat. After a poor night, emotional regions are more reactive and the brain regions that calm them down work less well. A meeting that would feel manageable after good sleep can feel threatening after a short night."
+    ],
+    [
+     "The evidence",
+     "Eti Ben Simon and colleagues (2020) found that one night without sleep raised anxiety the next day, and that deep non-REM sleep was linked with lower anxiety overnight. This is a well-designed study, though one study is not the last word."
+    ],
+    [
+     "How to use it",
+     "Before important meetings, protect your sleep: a regular bedtime, no screens in bed, no late caffeine. If you slept badly, remind yourself: \"Part of this anxiety is the short night, not the meeting.\" That alone can take the edge off."
+    ]
+   ],
+   "keep": "A short night makes the same meeting feel harder."
+  },
+  {
+   "id": 44,
+   "cat": "pressure",
+   "ev": "Strong",
+   "title": "Move your body most days",
+   "idea": "Large reviews find that physical activity reduces symptoms of anxiety and depression. A brisk walk counts.",
+   "l1": "A 10-minute walk today.",
+   "l2": "20 minutes, three times this week.",
+   "l3": "A walk or workout before every big meeting day.",
+   "src": "Singh and colleagues, 2023 (umbrella review)",
+   "story": null,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579187/",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, a mother of two who had lived with anxiety for years said the one thing that generally keeps her well is exercise.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/staying-well/something-that-is-working-for-me/td-p/121895",
+   "more": [
+    [
+     "Why it happens",
+     "Physical activity changes the body's stress systems over time and gives the mind a break from worry. A brisk walk also burns off some of the physical tension that comes with anxiety."
+    ],
+    [
+     "The evidence",
+     "A large umbrella review by Singh and colleagues (2023), covering many trials, found that physical activity reduced symptoms of anxiety and depression, with benefits across many types of exercise, including walking."
+    ],
+    [
+     "How to use it",
+     "Aim for a brisk walk most days: 20 to 30 minutes counts. Before a stressful meeting, a short walk round the block can help. Log how anxious you feel before and after a few walks and see whether it helps you."
+    ]
+   ],
+   "keep": "A brisk walk counts."
+  },
+  {
+   "id": 45,
+   "cat": "authority",
+   "ev": "Moderate",
+   "title": "Speak in statements, not hedges",
+   "idea": "In studies of courtroom testimony, witnesses who used many hedges, hesitations and a questioning tone (\"sort of\", \"um\", rising at the end) were rated as less credible than those who spoke plainly, even with the same facts.",
+   "l1": "Rewrite one email, removing \"maybe\", \"just\" and \"I think\".",
+   "l2": "Start one spoken point with \"My recommendation is...\"",
+   "l3": "Answer a question in a meeting with no hedge at all.",
+   "src": "Erickson, Lind, Johnson and O'Barr, 1978",
+   "story": "In 2015 Tami Reiss built a free email add-on called Just Not Sorry, after friends kept complaining that they softened every message. It underlines words like \"just\", \"sorry\" and \"I think\" as if they were spelling mistakes, so you can cut them before sending.",
+   "url": "https://scholars.duke.edu/publication/784538",
+   "storyUrl": "https://www.npr.org/2016/01/01/461714341/just-not-sorry-gmail-tackles-qualifying-words-in-professional-communication",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Under pressure, people soften their statements to protect themselves: \"I sort of think maybe...\", \"um\", a question tone at the end. It feels safer because you can't be completely wrong. But listeners hear uncertainty and give your point less weight."
+    ],
+    [
+     "The evidence",
+     "In courtroom studies by Erickson, Lind, Johnson and O'Barr (1978), witnesses using hedges, hesitations and rising intonation were rated as less credible and less convincing than witnesses who gave the same facts in plain statements."
+    ],
+    [
+     "How to use it",
+     "Replace hedges with statements: \"The data shows X\" instead of \"I think maybe X?\" If you're unsure, state the uncertainty clearly: \"I'm 70% sure; I'll confirm by Friday.\" That's honest and still confident. In French, watch for \"un peu\", \"peut-être\" and \"je pense que\"."
+    ]
+   ],
+   "keep": "State it plainly; be precise about uncertainty."
+  },
+  {
+   "id": 46,
+   "cat": "authority",
+   "ev": "Moderate",
+   "title": "Respect rests on competence and warmth",
+   "idea": "Research on how people judge others finds two main dimensions: can this person do the job, and do they mean well. You need both: expertise shown plainly, and care for the people in the room.",
+   "l1": "In one meeting, share one fact that shows expertise.",
+   "l2": "In the same meeting, credit one colleague by name.",
+   "l3": "Do both with a senior person present.",
+   "src": "Fiske, Cuddy and Glick, 2007",
+   "story": "In 1969 Fred Rogers asked a tough, impatient senator not to cut $20 million for public TV. He spoke calmly about what children need and what his show gave them. Six minutes later Senator Pastore said he had goosebumps, and that Rogers had just earned the $20 million.",
+   "url": "https://collaborate.princeton.edu/en/publications/universal-dimensions-of-social-cognition-warmth-and-competence/",
+   "storyUrl": "https://en.wikipedia.org/wiki/Fred_Rogers%27s_1969_United_States_Senate_testimony",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "People size up others quickly on two questions: can this person do the job, and do they mean well? Strong competence without warmth can come across as cold. Warmth without competence can come across as nice but not reliable. Respect needs both."
+    ],
+    [
+     "The evidence",
+     "Susan Fiske, Amy Cuddy and Peter Glick's research found that warmth and competence are two universal dimensions of social judgment, across many groups and cultures. People who score high on both are admired."
+    ],
+    [
+     "How to use it",
+     "Show competence plainly: a clear point, a number, delivering on time. Show warmth plainly: use people's names, ask how their part is going, credit others. You don't have to choose between them."
+    ]
+   ],
+   "keep": "Respect rests on doing the job well and meaning well."
+  },
+  {
+   "id": 47,
+   "cat": "authority",
+   "ev": "Moderate",
+   "title": "Do exactly what you said, when you said",
+   "idea": "Trust rests on ability, good intentions and integrity. Keeping small commitments on time is the fastest way to show integrity, and people remember it.",
+   "l1": "Make one small commitment with a time, and keep it.",
+   "l2": "Keep every commitment this week; log any you miss.",
+   "l3": "When you'll miss one, warn the person before the deadline.",
+   "src": "Mayer, Davis and Schoorman, 1995",
+   "story": "Long before prophethood, the people of Mecca called Muhammad, peace be upon him, al-Amin: the trustworthy. They left their valuables with him. Even when they became his enemies and he had to leave for Medina, he had Ali stay behind to return every deposit to its owner.",
+   "url": "https://www.jstor.org/stable/258792",
+   "storyUrl": "https://islamonline.net/en/prophet-muhammads-honesty-and-trustworthiness/",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "People watch for consistency between what you say and what you do. Small, everyday promises, like \"I'll send it by Friday\", are where your reliability is tested most often. Each kept promise is small proof; a broken one is remembered."
+    ],
+    [
+     "The evidence",
+     "Mayer, Davis and Schoorman's model, one of the most cited in trust research, describes trust as built on ability, good intentions and integrity. Keeping commitments is the most visible sign of integrity."
+    ],
+    [
+     "How to use it",
+     "Only promise what you can keep, with a clear time. Write every promise down. Deliver a little early if you can. If you'll miss a deadline, say so before it, not after. The story of al-Amin on this card shows how a reputation for trustworthiness is built."
+    ]
+   ],
+   "keep": "Do exactly what you said, when you said."
+  },
+  {
+   "id": 48,
+   "cat": "authority",
+   "ev": "Moderate",
+   "title": "Ask follow-up questions",
+   "idea": "In conversation studies, people who asked more questions, especially follow-up questions, were liked more. Questions also move attention off yourself.",
+   "l1": "Ask one follow-up question in a chat with a colleague.",
+   "l2": "Ask two in a 1:1.",
+   "l3": "Ask one in a meeting to draw out a quieter colleague.",
+   "src": "Huang, Yeomans, Brooks, Minson and Gino, 2017; repeated by the same team, 2019. Co-author Gino was later found to have committed misconduct in other papers, not this one.",
+   "story": null,
+   "url": "https://dash.harvard.edu/handle/1/35647952",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "A Reddit user wrote that two years earlier he couldn't order pizza by phone without rehearsing five times. His steps included starting small, asking questions instead of trying to seem interesting, and remembering that others mostly focus on themselves. He now speaks up in meetings and starts conversations with strangers.",
+   "voiceUrl": "https://www.upworthy.com/socially-anxious-man-details-his-2-year-process-for-finally-overcoming-his-shyness/",
+   "more": [
+    [
+     "Why it happens",
+     "Asking questions moves your attention off yourself and onto the other person, which reduces self-focus. Follow-up questions in particular show that you listened and care about what they said. People feel understood, and they like the person who made them feel that way."
+    ],
+    [
+     "The evidence",
+     "In conversation studies by Huang and colleagues (2017), people who asked more questions, especially follow-up questions, were liked more by their partners, including in speed-dating. One co-author, Francesca Gino, was later found to have committed misconduct in other papers; the main findings here were repeated by the same team."
+    ],
+    [
+     "How to use it",
+     "In your next conversation, ask one follow-up question based on something the person just said: \"What surprised you there?\" \"How did that go?\" Listen to the whole answer before thinking about your next line."
+    ]
+   ],
+   "keep": "Ask about what they just said."
+  },
+  {
+   "id": 49,
+   "cat": "authority",
+   "ev": "Practice",
+   "title": "Bring one number",
+   "idea": "One specific figure makes a point concrete and shows you've done the work: \"Open rate is 3 points above last month\" lands harder than \"It's going well\".",
+   "l1": "Add one number to your next written update.",
+   "l2": "Say one number in your next spoken update.",
+   "l3": "Answer a challenge with a number.",
+   "src": "Practice",
+   "story": "Back from the Crimean War, Florence Nightingale showed with one diagram that far more soldiers died of preventable disease than of wounds. The numbers helped persuade the government to reform army hospitals.",
+   "url": null,
+   "storyUrl": "https://www.scientificamerican.com/article/how-florence-nightingale-changed-data-visualization-forever/",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Vague statements like \"it's going well\" are easy to agree with and easy to forget. A specific figure makes the point concrete, shows you've done the work, and gives people something to remember and repeat."
+    ],
+    [
+     "The evidence",
+     "This card is practice rather than a single study. Concrete, specific details tend to make statements clearer and more convincing. Florence Nightingale's diagram, on this card, is a famous example of numbers changing a decision."
+    ],
+    [
+     "How to use it",
+     "Before a meeting, find one number that supports your main point: an open rate, a delay in days, a cost. Say it with its context: \"Open rate is 3 points above last month.\" One number is enough; too many and people lose the thread."
+    ]
+   ],
+   "keep": "One clear number beats a vague claim."
+  },
+  {
+   "id": 50,
+   "cat": "authority",
+   "ev": "Practice",
+   "title": "Disagree politely and clearly",
+   "idea": "Disagreeing well is a sign of engagement. Use: \"I see one point differently. [Point]. My concern is [reason]. Could we check [data]?\"",
+   "l1": "Write a disagreement you didn't voice last week, in this shape.",
+   "l2": "Say it with a peer.",
+   "l3": "Say it in a meeting with your manager present.",
+   "src": "Assertiveness training; graded exposure",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": "A man feared that disagreeing would make people see him as unlikeable. His therapist ran a short survey of other people about what makes someone likeable. The answers changed his idea of likeability and gave him the confidence to try disagreeing.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9884534",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Disagreeing feels risky: you might look difficult or be proven wrong. But silent disagreement doesn't disappear; it often surfaces later as frustration or mistakes. Disagreeing well, clearly and respectfully, is a sign of engagement."
+    ],
+    [
+     "The evidence",
+     "Assertiveness training, a part of many CBT programmes, teaches structured ways to express a different view without aggression. Practising it in small doses is a form of graded exposure."
+    ],
+    [
+     "How to use it",
+     "Use the structure: \"I see one point differently. [Your point]. My concern is [reason]. Could we check [data]?\" In French: \"Je vois un point différemment...\" Start with low-stakes topics. Notice that a polite disagreement rarely causes the reaction you feared."
+    ]
+   ],
+   "keep": "Disagree clearly, kindly and with a reason."
+  },
+  {
+   "id": 51,
+   "cat": "authority",
+   "ev": "Practice",
+   "title": "Own one topic",
+   "idea": "When one subject is consistently yours, people link it to you and come to you about it. Expertise in one area builds a reputation faster than being average in many.",
+   "l1": "Choose your topic and write why.",
+   "l2": "Give the update on it at the next meeting.",
+   "l3": "Offer a short session on it to the team.",
+   "src": "Practice",
+   "story": "For decades Katalin Karikó worked on one topic, mRNA, through rejected grants and demotions. Because she stayed with it, she became the person others turned to: she joined BioNTech, her work made the COVID vaccines possible, and she won the 2023 Nobel Prize.",
+   "url": null,
+   "storyUrl": "https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "People remember others by what they're associated with. If one topic is consistently yours, colleagues start to link it to you and come to you about it. That gives you a natural reason to speak in meetings, on ground where you feel solid."
+    ],
+    [
+     "The evidence",
+     "This is practice, not a study. It's a common career principle: depth in one area builds visible expertise, and Katalin Karikó's story on this card shows it at the extreme."
+    ],
+    [
+     "How to use it",
+     "Choose one topic connected to your work, for example deliverability, tracking or a tool you know well. Collect useful facts, share one short insight a week, and offer to explain it in meetings. Over time, your voice becomes expected on that topic."
+    ]
+   ],
+   "keep": "Own one topic, and people come to you."
+  },
+  {
+   "id": 52,
+   "cat": "authority",
+   "ev": "Practice",
+   "title": "Say no with a reason and an option",
+   "idea": "\"I can't take this by Friday because of X. I can do it by Tuesday, or drop Y.\" A clear no with an alternative protects your work and shows you understand priorities.",
+   "l1": "Write this sentence for a request you said yes to but shouldn't have.",
+   "l2": "Use it with a peer.",
+   "l3": "Use it with your manager.",
+   "src": "Assertiveness training",
+   "story": "When Steve Jobs returned to Apple in 1997, he cancelled projects that developers were attached to. Asked about one of them on stage, he answered: \"Focusing is about saying no.\" He accepted that saying no would upset some people.",
+   "url": null,
+   "storyUrl": "https://daringfireball.net/2014/02/working_backwards",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Anxiety makes saying no feel like a confrontation, so people agree and then struggle. A clear no with a reason and an option is not a rejection: it shows you understand priorities and protects the quality of your work."
+    ],
+    [
+     "The evidence",
+     "Assertiveness training teaches this pattern: state your limit, give a reason, offer an alternative. It's a standard part of many CBT programmes for social anxiety."
+    ],
+    [
+     "How to use it",
+     "Use: \"I can't take this by Friday because of X. I can do it by Tuesday, or drop Y.\" In French: \"Je ne peux pas d'ici vendredi à cause de X. Je peux mardi, ou alors on laisse Y de côté.\" Let the other person choose."
+    ]
+   ],
+   "keep": "A clear no with an option shows judgment."
+  },
+  {
+   "id": 53,
+   "cat": "myths",
+   "ev": "Strong",
+   "title": "Myth: power poses change your hormones",
+   "idea": "A famous 2010 study claimed two minutes of an expansive pose raised testosterone and lowered cortisol. A larger replication found no hormone change. At most, people report feeling slightly more powerful.",
+   "l1": "Before a meeting, prepare one sentence (card 9).",
+   "l2": "Stand or sit upright if it feels comfortable, without expecting a chemical boost.",
+   "l3": "Compare your logged results on days with and without preparation.",
+   "src": "Ranehill and colleagues, 2015",
+   "story": "Dana Carney, a co-author of the original 2010 power pose study, reviewed the newer evidence and wrote publicly in 2016: \"I do not believe that 'power pose' effects are real.\" Changing your view when the evidence changes is a strength.",
+   "url": "https://journals.sagepub.com/doi/10.1177/0956797614553946",
+   "storyUrl": "https://faculty.haas.berkeley.edu/dana_carney/pdf_my%20position%20on%20power%20poses.pdf",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Power poses became famous because they promised an easy fix: stand like a superhero for two minutes and your hormones change. If true, it would be powerful. Science needs repeated results, though, and this one didn't hold up."
+    ],
+    [
+     "The evidence",
+     "The 2010 study by Carney, Cuddy and Yap reported hormone changes after two minutes of an expansive pose. A larger replication by Ranehill and colleagues (2015), with about 200 people, found no effect on testosterone or cortisol. At most, poses may make people report feeling slightly more powerful."
+    ],
+    [
+     "How to use it",
+     "Don't rely on poses to fix nerves. If standing tall helps you feel ready, keep it, but pair it with things that have stronger evidence: preparation, one early sentence, a long exhale, and outward attention."
+    ]
+   ],
+   "keep": "Feeling more powerful isn't changing your hormones."
+  },
+  {
+   "id": 54,
+   "cat": "myths",
+   "ev": "Moderate",
+   "title": "Myth: just relax",
+   "idea": "Most people believe calming down is the best way to handle nerves, yet once arousal is high, calming down is hard. Working with the energy is usually easier.",
+   "l1": "Use \"I am excited\" (card 38) once.",
+   "l2": "Use the racing-heart reframe (card 39) once.",
+   "l3": "Track which works better for you over two weeks.",
+   "src": "Brooks, 2014",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24364682/",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone wrote that being told to calm down is useless when your anxiety is high. If they could just calm down, there would be no problem.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/welcome-and-orientation/is-it-all-just-in-my-head/td-p/5592",
+   "more": [
+    [
+     "Why it happens",
+     "\"Just relax\" sounds like obvious advice. But once your body is in a high-energy state, calming it down quickly is hard. Trying and failing to relax can add frustration on top of nerves."
+    ],
+    [
+     "The evidence",
+     "Alison Wood Brooks found that most people believe calming down is the best way to handle anxiety before a performance. In her experiments, reappraising nerves as excitement worked better than trying to calm down (card 38). Later replications have been mixed."
+    ],
+    [
+     "How to use it",
+     "When someone says \"just relax\", translate it: \"Use the energy.\" Breathe out slowly once (card 40), then put the energy into your opening sentence."
+    ]
+   ],
+   "keep": "Use the energy instead of fighting it."
+  },
+  {
+   "id": 55,
+   "cat": "myths",
+   "ev": "Practice",
+   "title": "Myth: picture the audience naked",
+   "idea": "There is no research support for this trick. It also keeps your attention on images in your head, when what helps is attention on the real people and what they say.",
+   "l1": "Look for one friendly face and speak to it.",
+   "l2": "Listen for one point you can build on.",
+   "l3": "Ask a question about what someone just said.",
+   "src": "Absence of evidence; Clark and Wells, 1995, on outward attention",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "A public speaking coach who used to be a nervous speaker wrote that she had tried imagining the audience naked. Her verdict: it doesn't work.",
+   "voiceUrl": "https://estherstanhope.squarespace.com/blog/2018/7/4/dont-imagine-the-audience-naked",
+   "more": [
+    [
+     "Why it happens",
+     "The tip says that picturing the audience naked will make them less intimidating. There's no evidence it works. It also does the opposite of what helps: it keeps your attention on images in your head, when you want it on real people and what they say."
+    ],
+    [
+     "The evidence",
+     "There is no research support for this trick. The Clark and Wells model (card 3) suggests that outward attention, on faces, reactions and the task, reduces social anxiety and helps performance. Imagery exercises like this pull attention inward."
+    ],
+    [
+     "How to use it",
+     "Instead of imagining anything, look at real faces. Find two or three friendly ones and speak to them. Notice their reactions: a nod, a note being taken. That is real information, and it's usually reassuring."
+    ]
+   ],
+   "keep": "Look at real people, not pictures in your head."
+  },
+  {
+   "id": 56,
+   "cat": "myths",
+   "ev": "Strong",
+   "title": "Myth: confidence comes first, then action",
+   "idea": "Research on self-efficacy finds the strongest source of belief in yourself is mastery experience: doing the thing. Waiting to feel confident before acting keeps you waiting.",
+   "l1": "Do one Level 1 action today without waiting to feel ready.",
+   "l2": "Note your confidence before and after.",
+   "l3": "Do a Level 2 action the same week.",
+   "src": "Bandura, 1977 and 1997",
+   "story": "Warren Buffett was so afraid of public speaking that he signed up for a speaking course, then cancelled his payment before it began. He signed up again and finished it in 1952. That course certificate is the one that hangs in his office, not his university degrees.",
+   "url": "https://doi.org/10.1037/0033-295X.84.2.191",
+   "storyUrl": "https://www.cnbc.com/2019/03/21/billionaire-warren-buffett-says-a-100-dollar-course-had-the-biggest-impact-on-his-success.html",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Many people wait to feel confident before they act. But confidence mostly comes from evidence: having done something and seen that you can. Waiting for the feeling first means waiting without new evidence, which can go on forever."
+    ],
+    [
+     "The evidence",
+     "Albert Bandura's research on self-efficacy found that the strongest source of belief in your ability is mastery experience: succeeding at a task, especially one you thought was hard. Encouragement and watching others help less."
+    ],
+    [
+     "How to use it",
+     "Do the smallest version of the action now, while still nervous. Afterwards, write down what you did. Each logged action in this app is a piece of mastery evidence; your confidence will follow the log."
+    ]
+   ],
+   "keep": "Action first; confidence follows."
+  },
+  {
+   "id": 57,
+   "cat": "myths",
+   "ev": "Moderate",
+   "title": "Myth: positive affirmations always help",
+   "idea": "In one set of studies, people with low self-esteem felt worse after repeating \"I am a lovable person\". A statement you don't believe can highlight the gap.",
+   "l1": "Replace an affirmation with one true fact from your evidence file.",
+   "l2": "Read three facts before a hard meeting.",
+   "l3": "Add one new fact after each logged action.",
+   "src": "Wood, Perunovic and Lee, 2009",
+   "story": null,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19493324/",
+   "storyUrl": null,
+   "case": null,
+   "caseUrl": null,
+   "voice": "On a mental health forum, someone said affirmations only work for them when they mean something. Repeating random positive lines feels superficial and empty.",
+   "voiceUrl": "https://forums.beyondblue.org.au/t5/depression/do-positive-affirmations-work-or-are-they-just-unicorn-wee-and/td-p/175167/page/2",
+   "more": [
+    [
+     "Why it happens",
+     "Repeating \"I am a lovable person\" sounds positive. But if you don't believe it, each repetition highlights the gap between the statement and how you feel. The mind may start arguing back with counter-evidence."
+    ],
+    [
+     "The evidence",
+     "Joanne Wood, Elaine Perunovic and John Lee (2009) found that people with low self-esteem felt worse after repeating \"I am a lovable person\", while people with high self-esteem felt only slightly better. Statements you don't believe can backfire."
+    ],
+    [
+     "How to use it",
+     "Use statements you can believe: \"I'm learning to speak up.\" \"I did it last week.\" \"I'm allowed to be nervous and still speak.\" Better still, point to evidence: your logged actions."
+    ]
+   ],
+   "keep": "Say what you can believe, and back it with evidence."
+  },
+  {
+   "id": 58,
+   "cat": "myths",
+   "ev": "Moderate",
+   "title": "Myth: quiet people can't lead",
+   "idea": "In one study, introverted leaders got better results than extraverted ones when their teams were proactive, because they listened and took up good ideas. Leading does not require being loud.",
+   "l1": "Write one strength of your quieter style.",
+   "l2": "In a meeting, take up a colleague's idea and move it forward.",
+   "l3": "Lead one agenda item in your own style.",
+   "src": "Grant, Gino and Hofmann, 2011 (single study). Co-author Gino was later found to have committed misconduct in other papers, not this one.",
+   "story": "As a student in London, Gandhi was so shy that at Vegetarian Society meetings he felt tongue-tied, and half a dozen people in a room could strike him dumb. He later wrote that his shyness was his \"shield and buckler\": it made him weigh every word. He went on to lead India's independence movement.",
+   "url": "https://core.ac.uk/download/475610468.pdf",
+   "storyUrl": "https://www.mkgandhi-sarvodaya.org/autobio/chap18.htm",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Many people believe a leader must be loud, quick and talkative. But leadership also means listening, taking up good ideas and creating space for others. Quieter people often do this naturally."
+    ],
+    [
+     "The evidence",
+     "Adam Grant, Francesca Gino and David Hofmann (2011) found that with proactive teams, introverted leaders got better results than extraverted ones, because they were more receptive to team members' ideas. It's a single study, and co-author Gino was later found to have committed misconduct in other papers, not this one."
+    ],
+    [
+     "How to use it",
+     "If you're quieter, lead through questions and listening: \"What do you think we should do?\" Then credit and act on good ideas. Speak clearly when it's time to decide."
+    ]
+   ],
+   "keep": "Listening is a way of leading."
+  },
+  {
+   "id": 59,
+   "cat": "myths",
+   "ev": "Strong",
+   "title": "Myth: avoiding is resting",
+   "idea": "Skipping the hard thing feels like recovery. It actually teaches the brain the situation is dangerous (card 5). Real rest is sleep, movement and time with people you're at ease with.",
+   "l1": "On a hard day, do the smallest action rather than none.",
+   "l2": "Use the weekly rest pass deliberately, not out of avoidance.",
+   "l3": "Notice and log one avoidance you turned into an action.",
+   "src": "Exposure research (Craske and colleagues, 2014)",
+   "story": "Laurence Olivier, often called the greatest actor of his time, had severe stage fright from 1964 to 1970, while he was running Britain's National Theatre. He kept performing through it, and it passed.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726",
+   "storyUrl": "https://lrb.co.uk/the-paper/v05/n02/craig-raine/everybody",
+   "case": null,
+   "caseUrl": null,
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "After avoiding something stressful, you feel lighter, and it's easy to call that rest. But that relief is the fear being fed (card 5). Real rest restores you; avoidance borrows calm now and charges interest later."
+    ],
+    [
+     "The evidence",
+     "Exposure research by Michelle Craske and colleagues shows that avoidance maintains fear, while approaching feared situations creates new learning. Real recovery, such as sleep, movement and time with people you're at ease with, has separate benefits for anxiety (cards 43 and 44)."
+    ],
+    [
+     "How to use it",
+     "Notice the difference: \"Am I resting, or avoiding?\" If you're avoiding, plan a small step soon. If you're tired, rest properly: sleep, walk or see a friend, then come back to the hard thing."
+    ]
+   ],
+   "keep": "Real rest restores you; avoidance only delays."
+  },
+  {
+   "id": 60,
+   "cat": "myths",
+   "ev": "Strong",
+   "title": "Myth: anxiety means danger",
+   "idea": "Anxiety is an alarm built to fire too often rather than too rarely. A pounding heart at a pharmacy counter is a false alarm. It is real and unpleasant, but it is not evidence.",
+   "l1": "When the alarm fires, say \"false alarm\" once.",
+   "l2": "Rate your fear before and after the situation.",
+   "l3": "Check your log: how often did the alarm match real danger?",
+   "src": "Cognitive models of anxiety; Clark and Wells, 1995",
+   "story": null,
+   "url": null,
+   "storyUrl": null,
+   "case": "A man felt he had said something stupid during a video call and that his face had frozen. On the recording, his face did not look frozen, and the other person did not seem to notice anything.",
+   "caseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411446",
+   "voice": null,
+   "voiceUrl": null,
+   "more": [
+    [
+     "Why it happens",
+     "Anxiety is an alarm system designed by evolution to be sensitive: it's better to react to ten false alarms than to miss one real threat. So it often fires in harmless situations, like at a pharmacy counter or in a meeting. The feeling is real, but it doesn't prove there's danger."
+    ],
+    [
+     "The evidence",
+     "Cognitive models of anxiety, including the Clark and Wells model, describe how people treat anxious feelings as evidence (\"I feel anxious, so something must be wrong\"). Psychiatrist Randolph Nesse described the \"smoke detector principle\": alarms are built to fire too often rather than too rarely."
+    ],
+    [
+     "How to use it",
+     "When the alarm fires, label it: \"False alarm. It's real and unpleasant, but it's not evidence.\" Look around for real signs of danger; usually there are none. Carry on with what you came to do."
+    ]
+   ],
+   "keep": "A feeling of danger is not evidence of danger."
+  }
+ ]
+}

@@ -1,0 +1,3703 @@
+{
+ "id": "s6e3",
+ "season": 6,
+ "number": 3,
+ "topic": "Your money",
+ "title": "Scarcity",
+ "intro": "Salma's company closes. Two weeks later your car needs a €900 repair. Suddenly money isn't an abstract topic: it's the only thing you can think about. This episode shows what that does to the mind, and why it isn't a character flaw.",
+ "stats": [
+  {
+   "key": "money",
+   "name": "Your money",
+   "start": 5
+  },
+  {
+   "key": "values",
+   "name": "What matters",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "bandwidth",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Tuesday, 8:15",
+     "props": [
+      "msg_salma_job"
+     ]
+    },
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Tuesday, 15:00",
+     "say": {
+      "who": "lina",
+      "text": "There are three errors in the client report. That's not like you. Are you okay?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Salma's company is closing; she has one month of pay left and her new rent to cover. You've been running numbers in your head all day: what if you lend her money, what if the car breaks, what if... And somewhere in the middle of that, you wrote a report with three mistakes you'd never normally make."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "Seriously, what's going on?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Nothing. I'll fix it.\"",
+       "answer": "Okay. Tell me if you need anything.",
+       "face": "worried"
+      },
+      {
+       "text": "\"Family money stuff. My head's full.\"",
+       "answer": "Ah. That explains it. Can I take something off your plate?",
+       "face": "thinking",
+       "stats": {
+        "values": 0.5
+       }
+      },
+      {
+       "text": "\"I'm just tired.\"",
+       "answer": "Go home on time tonight, at least.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "You still have the budget forecast to do today.",
+    "options": [
+     {
+      "text": "Do the forecast now. Work will take your mind off the money.",
+      "tag": "fell",
+      "set": {
+       "bandwidth": "pushed"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "Another mistake, found by Christian the next day.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Wednesday",
+       "say": {
+        "who": "christian",
+        "text": "This total is wrong by a factor of ten."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You finish at 20:00, exhausted. The next morning Christian finds a misplaced zero. Effort wasn't the problem; you just had no space left in your head."
+       }
+      ]
+     },
+     {
+      "text": "Write the worry down with a time to deal with it, and do easier tasks.",
+      "tag": "resisted",
+      "set": {
+       "bandwidth": "parked"
+      },
+      "stats": {
+       "money": 1,
+       "values": 1
+      },
+      "note": "\"Thursday 19:00: call Salma, look at numbers together.\"",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Notes · Tuesday 15:20",
+       "props": [
+        "msg_parked"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "On paper, the worry gets smaller: three questions and a time to answer them. You move the forecast to Thursday morning, when your head is clearer, and spend the afternoon on routine work. No more errors."
+       }
+      ]
+     },
+     {
+      "text": "Tell yourself to stop worrying. It's only a matter of focus.",
+      "tag": "mixed",
+      "set": {
+       "bandwidth": "forced"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "The worry kept coming back every few minutes.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You try. Every few minutes the thought comes back: rent, repair, Salma. Willpower doesn't switch off a worry, and the forecast takes twice as long."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "bandwidth",
+    "title": "Money worries take up mental space",
+    "body": "Worrying about money isn't just unpleasant: it occupies part of your attention, leaving less for everything else. People under financial pressure aren't less capable; they're working with less free mental capacity. This is why mistakes, forgetting and impulsive choices tend to rise in hard times.",
+    "research": "Mani, Mullainathan, Shafir and Zhao (2013) asked shoppers in a New Jersey mall to think about an expensive car repair before doing reasoning tests: lower-income participants scored much worse, while those thinking about a cheap repair did not. Sugarcane farmers in India scored better on the same tests after their harvest, when they had money, than before it. The authors compared the effect to losing about 13 IQ points or a night's sleep. Some later studies found smaller effects, so the size is debated, but the idea is widely supported.",
+    "better": "When money worries are loud, don't schedule your hardest thinking then. Write the problem down with a time to deal with it, ask for a second pair of eyes, and do routine tasks."
+   },
+   "next": "loan",
+   "film": {
+    "bg": "office",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "Tuesday, 8:15",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.24,
+       0.46
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Salma",
+       "lines": [
+        "They're closing the company.",
+        "Everyone's let go end of month.",
+        "I just signed the lease 😭"
+       ]
+      },
+      "sfx": "sting",
+      "secs": 7.275,
+      "fx": [
+       [
+        "msg4",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Salma's company is closing; she has one month of pay left and her new rent to cover."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       },
+       {
+        "who": "lina",
+        "face": "worried"
+       },
+       {
+        "who": "bruno",
+        "face": "neutral"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've been running numbers in your head all day: what if you lend her money, what if the car breaks, what if..."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "day",
+      "chars": [],
+      "card": "15:00",
+      "secs": 3.0,
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "There are three errors in the client report. That's not like you. Are you okay?"
+       }
+      ],
+      "who": "lina"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "And somewhere in the middle of that, you wrote a report with three mistakes you'd never normally make."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Wednesday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.51,
+        0.29
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "This total is wrong by a factor of ten."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You finish at 20:00, exhausted."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next morning Christian finds a misplaced zero."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Effort wasn't the problem; you just had no space left in your head."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Notes\nTuesday 15:20",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.35,
+        0.57
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Notes · Tue 15:20",
+        "lines": [
+         "> THU 19:00: call Salma, look at numbers",
+         "> 1. How much can I lend?",
+         "> 2. Her rent help options",
+         "> 3. My buffer?"
+        ]
+       },
+       "secs": 8.7125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetype",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On paper, the worry gets smaller: three questions and a time to answer them."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You move the forecast to Thursday morning, when your head is clearer, and spend the afternoon on routine work."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No more errors."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You try. Every few minutes the thought comes back: rent, repair, Salma."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Willpower doesn't switch off a worry, and the forecast takes twice as long."
+        }
+       ],
+       "pan": [
+        0.15,
+        0.22
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "loan",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Saturday · garage",
+     "props": [
+      "car"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_loan_ad"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "bonus": "planned"
+     },
+     "text": "The garage says €900 for the clutch. You've just lent Salma €600 and your savings pot is nearly empty. On your phone, an ad: \"€1,000 in 10 minutes. Only €105 a month.\" €105 sounds small."
+    },
+    {
+     "if": {},
+     "text": "The garage says €900 for the clutch. You've just lent Salma €600 and you have almost no savings. On your phone, an ad: \"€1,000 in 10 minutes. Only €105 a month.\" €105 sounds small."
+    }
+   ],
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) Just take the loan, everyone does. €105 is nothing."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"True, it's not much per month.\"",
+       "answer": "Exactly. Problem solved.",
+       "face": "happy",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"How many months, though?\"",
+       "answer": "No idea. Twelve? Does it matter?",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"I'll think about it.\"",
+       "answer": "Don't think too long, you need the car.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do?",
+    "options": [
+     {
+      "text": "Take the €1,000. €105 a month is manageable, and it's done tonight.",
+      "tag": "fell",
+      "set": {
+       "loan": "taken"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "€1,260 to repay for €1,000: about 45% a year.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "The contract, page 4",
+       "props": [
+        "msg_loan_terms"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Twelve payments of €105: €1,260 for €1,000. That's an interest rate of about 45% a year, hidden behind a small monthly number. And there's €100 you didn't need."
+       }
+      ]
+     },
+     {
+      "text": "Work out the full price first, then ask the garage for three payments.",
+      "tag": "resisted",
+      "set": {
+       "loan": "avoided"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "The garage agreed to three payments, no interest.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday, 12:00",
+       "props": [
+        "car"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The mechanic shrugs: three payments of €300 is fine, he's known your family for years. Salma, embarrassed but relieved, sends €150 the next week. No interest at all."
+       }
+      ]
+     },
+     {
+      "text": "Put it on the credit card for now, and sort it out next month.",
+      "tag": "mixed",
+      "set": {
+       "loan": "card"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "Cheaper than the app, still about 20% a year.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_card_debt"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Better than the app, but the card charges around 20% a year, and \"later\" has a way of becoming months. Without a plan to repay, it grows quietly."
+       }
+      ]
+     },
+     {
+      "text": "Call Hamza. He'd rather lend it to you than see you sign that.",
+      "tag": "resisted",
+      "needs": {
+       "trust:hamza": ">=5"
+      },
+      "lock": "Hamza would have to be close to you",
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"€900? Send me the garage's number.\" He pays them directly, before you can argue. \"No interest,\" he says. \"But you're washing the truck.\" You pay him back over four months, and you wash the truck twice."
+       }
+      ],
+      "note": "You washed the truck. Twice.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "smug",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "No interest. But you're washing the truck."
+       }
+      },
+      "trust": {
+       "hamza": 1
+      },
+      "set": {
+       "loan": "avoided"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "growth_bias",
+    "title": "Small monthly payments hide big costs",
+    "body": "We're bad at feeling how interest adds up over time. Shown a loan as a monthly payment, most people badly underestimate its real interest rate, which is why lenders advertise the monthly figure. The same blind spot makes us underestimate how fast savings grow.",
+    "research": "Stango and Zinman (2009), using US national survey data, found that most people underestimated the interest rate implied by a loan's amount, length and monthly payment, often by a lot. People with larger errors tended to borrow more, save less and have lower net worth. They called it \"exponential growth bias\".",
+    "better": "Before any loan, multiply the payment by the number of months and compare with what you borrow. Ask for the annual rate (APR in English, TAEG in French). Then ask if there's a cheaper option: instalments with the seller, family, or waiting."
+   },
+   "next": "x_bounced",
+   "game": {
+    "type": "gauge",
+    "title": "The full price",
+    "intro": "\"€1,000 in ten minutes. Only €105 a month.\" And in small print: twelve months.",
+    "q": "How much will you pay back in total?",
+    "min": 1000,
+    "max": 1500,
+    "answer": 1260,
+    "tol": 20,
+    "unit": "€",
+    "win": "€1,260. That's what \"only €105\" means.",
+    "lose": "€1,260: twelve times €105.",
+    "stat": "money"
+   },
+   "film": {
+    "bg": "street",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "card": "Saturday\nthe garage",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.53,
+       0.31
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_street3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "€900"
+       ],
+       "sub": "for the clutch"
+      },
+      "sfx": "hit",
+      "score": "",
+      "secs": 3.275
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The garage says €900 for the clutch."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've just lent Salma €600 and your savings pot is nearly empty."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "QuickCash",
+       "lines": [
+        "€1,000 in 10 minutes ⚡",
+        "Only €105/month!",
+        "No paperwork. Tap to apply."
+       ]
+      },
+      "secs": 6.68125,
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On your phone, an ad: \"€1,000 in 10 minutes. Only €105 a month.\""
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "€105 sounds small."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've just lent Salma €600 and you have almost no savings."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "QuickCash",
+       "lines": [
+        "€1,000 in 10 minutes ⚡",
+        "Only €105/month!",
+        "No paperwork. Tap to apply."
+       ]
+      },
+      "secs": 6.68125,
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "fx": [
+       [
+        "phonetap",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "On your phone, an ad: \"€1,000 in 10 minutes. Only €105 a month.\""
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "€105 sounds small."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "bonus": "planned"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "The contract, page 4",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.35,
+        0.57
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "QuickCash · contract",
+        "lines": [
+         "12 payments × €105",
+         "Total repaid: €1,260",
+         "APR: 44.9%"
+        ]
+       },
+       "secs": 6.15,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Twelve payments of €105: €1,260 for €1,000."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "That's an interest rate of about 45% a year, hidden behind a small monthly number."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "And there's €100 you didn't need."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "card": "Saturday, 12:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_street3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The mechanic shrugs: three payments of €300 is fine, he's known your family for years."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma, embarrassed but relieved, sends €150 the next week.",
+         "fx": [
+          [
+           "msg4",
+           33
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No interest at all."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Credit card",
+        "lines": [
+         "Balance · €900",
+         "Interest rate · 20.9% a year",
+         "Minimum payment · €27"
+        ]
+       },
+       "secs": 6.61875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Better than the app, but the card charges around 20% a year, and \"later\" has a way of becoming months."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Without a plan to repay, it grows quietly."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "No interest. But you're washing the truck."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "smug",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"€900? Send me the garage's number.\""
+        }
+       ],
+       "pan": [
+        0.61,
+        0.54
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He pays them directly, before you can argue."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"No interest,\" he says."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.69
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"But you're washing the truck.\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "smug",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You pay him back over four months, and you wash the truck twice."
+        }
+       ],
+       "pan": [
+        0.71,
+        0.64
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_bounced",
+   "echo": true,
+   "needs": {
+    "s6e2/car": "0"
+   },
+   "because": "You signed for the new car. €320 a month, for five years.",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "bruno",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Friday, 17:30",
+     "say": {
+      "who": "bruno",
+      "text": "My friend, the payment didn't go through. It happens. Just not twice, please."
+     },
+     "props": [
+      "car"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "€320 bounced, plus €20 for the bounce. The car is spotless, because you've hardly driven it: fuel comes after food. Bruno has lowered his voice, and it's the first time you've ever heard him do that."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do about the car?",
+    "options": [
+     {
+      "text": "Ask him to take it back, and lose what you've paid.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You leave in the tram with a plastic bag: the sunglasses, the parking disc, a coin. You've lost €1,900. The next month, for the first time this year, there's money left on the 30th."
+       }
+      ],
+      "note": "Money left, on the 30th."
+     },
+     {
+      "text": "Keep it, and sell the TV and the bike.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "The flat gets emptier, and the car stays beautiful. Hamza says it's the nicest one in the street. It is."
+       }
+      ],
+      "note": "It is the nicest one in the street."
+     },
+     {
+      "text": "Ask Hamza to lend you two months.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He sends it in ten minutes, without a question, and with a photo of his own SUV: \"Same, brother.\" You didn't know."
+       }
+      ],
+      "note": "\"Same, brother.\"",
+      "trust": {
+       "hamza": 1
+      }
+     }
+    ]
+   },
+   "next": "tunnel",
+   "film": {
+    "bg": "street",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 17:30",
+      "secs": 6.1625,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You signed for the new car. €320 a month, for five years.",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "My friend, the payment didn't go through. It happens. Just not twice, please."
+       }
+      ],
+      "who": "bruno",
+      "pan": [
+       0.24,
+       0.31
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "€320 bounced, plus €20 for the bounce."
+       }
+      ],
+      "pan": [
+       0.12,
+       0.19
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The car is spotless, because you've hardly driven it: fuel comes after food."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Bruno has lowered his voice, and it's the first time you've ever heard him do that."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "bruno",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You leave in the tram with a plastic bag: the sunglasses, the parking disc, a coin.",
+         "fx": [
+          [
+           "tram_doors",
+           10
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You've lost €1,900."
+        }
+       ],
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The next month, for the first time this year, there's money left on the 30th."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The flat gets emptier, and the car stays beautiful."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Hamza says it's the nicest one in the street. It is."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He sends it in ten minutes, without a question, and with a photo of his own SUV: \"Same, brother.\"",
+         "fx": [
+          [
+           "msg3",
+           3
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You didn't know."
+        }
+       ],
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tunnel",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Three weeks later",
+     "props": [
+      "phone"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_insurance"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "For three weeks, everything has been about the urgent: the car, Salma's rent, cutting the shopping. You've handled each fire well. Then a letter: your car insurance renewal was due ten days ago, unpaid, and there's a €60 late fee. You'd completely forgotten it existed."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(phone) Sorry I keep asking how much I owe you. I can't think about anything else."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Me neither, honestly.\"",
+       "answer": "We're a fun family right now.",
+       "face": "sad"
+      },
+      {
+       "text": "\"Let's both make a list of everything due this month, not just the urgent stuff.\"",
+       "answer": "Okay. I bet I've forgotten something too.",
+       "face": "thinking",
+       "stats": {
+        "money": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      },
+      {
+       "text": "\"Don't worry about it.\"",
+       "answer": "I can't not worry.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you handle the next weeks?",
+    "options": [
+     {
+      "text": "Take the most urgent thing each morning. It has worked so far.",
+      "tag": "fell",
+      "set": {
+       "tunnel": "fires"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "Next it was the dentist's bill.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "The following month",
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Each day's emergency gets solved, and something outside the tunnel gets missed: a dentist's bill, then a subscription renewal. Every miss costs a little more, which creates the next emergency."
+       }
+      ]
+     },
+     {
+      "text": "One hour to list what's due in the next three months, with reminders.",
+      "tag": "resisted",
+      "set": {
+       "tunnel": "list"
+      },
+      "stats": {
+       "money": 2
+      },
+      "note": "Eleven items, three you'd forgotten. €40 a month into a buffer.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Notes · Sunday",
+       "props": [
+        "msg_due_list"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "One hour, eleven items. Three of them you'd forgotten completely. Each gets a reminder a week before. It's boring, and it's the first time in a month you feel slightly in control."
+       }
+      ]
+     },
+     {
+      "text": "Pay the late fee, and promise yourself to be more organised.",
+      "tag": "mixed",
+      "set": {
+       "tunnel": "promise"
+      },
+      "stats": {
+       "money": 0
+      },
+      "note": "A promise is not a system.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The intention is sincere. But under pressure, your attention goes straight back into the tunnel, and promises don't send reminders."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "tunnelling",
+    "title": "Scarcity narrows your view",
+    "body": "When something is scarce, attention focuses on it. That makes us good at handling the urgent problem in front of us, and bad at seeing everything else: bills that aren't urgent yet, future costs, small things that later become big. The researchers call this \"tunnelling\".",
+    "research": "Shah, Mullainathan and Shafir (2012) gave people games in which they were either \"poor\" or \"rich\" in a resource (time or guesses). Poor players focused harder on each round and used their resources more efficiently, but also borrowed more from future rounds, and that borrowing hurt their overall results. Scarcity improved focus and worsened the long view at the same time.",
+    "better": "When money is tight, take things out of your head and into a system: a list of everything due, reminders a week ahead, and a small buffer, even €20 a month, so the next surprise isn't an emergency."
+   },
+   "next": "ostrich",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Three weeks later",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.64,
+       0.42
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.57,
+       0.5
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "AutoAssur",
+       "lines": [
+        "Your renewal was due on the 3rd.",
+        "Late payment fee: €60.",
+        "Please pay within 7 days."
+       ]
+      },
+      "secs": 7.11875,
+      "tr": "whip",
+      "sfx": "whoosh",
+      "fx": [
+       [
+        "msg8",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "For three weeks, everything has been about the urgent: the car, Salma's rent, cutting the shopping."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You've handled each fire well."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "Then a letter: your car insurance renewal was due ten days ago, unpaid, and there's a €60 late fee."
+       }
+      ],
+      "pan": [
+       0.65,
+       0.43
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You'd completely forgotten it existed."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "The following month",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.63,
+        0.41
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Each day's emergency gets solved, and something outside the tunnel gets missed: a dentist's bill, then a subscription renewal."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Every miss costs a little more, which creates the next emergency."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.49,
+        0.56
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Notes\nSunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.35,
+        0.57
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Notes · due soon",
+        "lines": [
+         "> Car insurance · 3rd · €48",
+         "> Dentist bill · 12th · €70",
+         "> Phone renewal · 20th · €15",
+         "> ...8 more, all with reminders"
+        ]
+       },
+       "secs": 8.93125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetype",
+         0.3
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "One hour, eleven items. Three of them you'd forgotten completely."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Each gets a reminder a week before."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's boring, and it's the first time in a month you feel slightly in control."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The intention is sincere."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "But under pressure, your attention goes straight back into the tunnel, and promises don't send reminders."
+        }
+       ],
+       "pan": [
+        0.7,
+        0.63
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ostrich",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Sunday, 23:00",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The banking app has a red dot. You know your account is low. You haven't opened the app for nine days. Not looking feels better; looking feels like it would make it real."
+    }
+   ],
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "(voice note from Montréal) Bro, Salma told me. Do you know where you stand? Like, exactly?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Not exactly. I don't want to look.\"",
+       "answer": "I get it. But not knowing is worse, trust me.",
+       "face": "worried",
+       "stats": {
+        "money": -0.5
+       }
+      },
+      {
+       "text": "\"No. I'll check tomorrow morning, with coffee.\"",
+       "answer": "Good. Call me after if you want.",
+       "face": "happy",
+       "stats": {
+        "money": 0.5
+       }
+      },
+      {
+       "text": "\"Roughly, yeah.\"",
+       "answer": "Roughly. Okay.",
+       "face": "thinking"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What about the app?",
+    "options": [
+     {
+      "text": "Leave it closed. You know it's low, and looking won't add a cent.",
+      "tag": "fell",
+      "set": {
+       "ostrich": "avoided"
+      },
+      "stats": {
+       "money": -2
+      },
+      "note": "A €35 overdraft fee you'd have avoided.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Twelve days later",
+       "props": [
+        "msg_overdraft"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You don't look. A direct debit goes through on an empty account: €35 fee. Avoiding the number didn't change it; it just meant you found out when it was more expensive."
+       }
+      ]
+     },
+     {
+      "text": "Open it at 9:00 with Salma on the phone, then every Sunday.",
+      "tag": "resisted",
+      "set": {
+       "ostrich": "weekly"
+      },
+      "stats": {
+       "money": 2,
+       "values": 1
+      },
+      "note": "€212 in the account. Bad, but known.",
+      "panel": {
+       "bg": "phone",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "Monday, 9:00",
+       "say": {
+        "who": "salma",
+        "text": "Okay, my turn. Oof. Okay. We've got this."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "€212. Worse than you hoped, better than you feared, and now you can plan: you move one payment date and pause a subscription. Salma does the same. The Sunday check becomes a habit you do together."
+       }
+      ],
+      "trust": {
+       "salma": 1
+      }
+     },
+     {
+      "text": "Hide the red dot in the settings. The stress is worse than the balance.",
+      "tag": "fell",
+      "set": {
+       "ostrich": "muted"
+      },
+      "stats": {
+       "money": -1
+      },
+      "note": "No more red dot. Same balance.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The anxiety drops for a few days. The balance doesn't change, and now you'll hear about problems even later."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "ostrich",
+    "title": "Not looking feels safer, and costs more",
+    "body": "When we expect bad news about money, we tend to avoid looking: unopened letters, unchecked accounts. It protects our mood in the short term, but problems grow while we're not watching, and fixing them later costs more.",
+    "research": "Karlsson, Loewenstein and Seppi (2009) found that investors in Sweden and the US checked their accounts less often when markets had gone down, and called it the \"ostrich effect\". With data on over a million retirement accounts, Sicherman, Loewenstein, Seppi and Utkus (2016) found logins fell by about 9.5% after a market decline.",
+    "better": "Replace \"I'll look when I feel ready\" with a fixed, short routine: one day a week, ten minutes, ideally with someone. A known bad number is easier to fix than an unknown one."
+   },
+   "next": null,
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "Sunday, 23:00",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.5,
+        "look": 1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.53,
+       0.46
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The banking app has a red dot. You know your account is low."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "You haven't opened the app for nine days."
+       }
+      ],
+      "pan": [
+       0.57,
+       0.35
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Not looking feels better; looking feels like it would make it real."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Twelve days later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Bank",
+        "lines": [
+         "Direct debit · Internet · €35",
+         "Account overdrawn",
+         "Overdraft fee · €35"
+        ]
+       },
+       "secs": 6.68125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You don't look. A direct debit goes through on an empty account: €35 fee."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Avoiding the number didn't change it; it just meant you found out when it was more expensive."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "Monday, 9:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.51,
+        0.29
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_night1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Okay, my turn. Oof. Okay. We've got this."
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "€212."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Worse than you hoped, better than you feared, and now you can plan: you move one payment date and pause a subscription."
+        }
+       ],
+       "pan": [
+        0.57,
+        0.35
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Salma does the same. The Sunday check becomes a habit you do together."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The anxiety drops for a few days."
+        }
+       ],
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The balance doesn't change, and now you'll hear about problems even later."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.14,
+        0.21
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your head",
+   "text": [
+    {
+     "if": {
+      "bandwidth": "parked"
+     },
+     "text": "You parked the worry on paper and protected your hardest thinking. Fewer mistakes, in a hard month."
+    },
+    {
+     "if": {},
+     "text": "You fought the worry with willpower and lost a few rounds. That's not weakness; that's bandwidth."
+    }
+   ]
+  },
+  {
+   "title": "The repair",
+   "text": [
+    {
+     "if": {
+      "loan": "avoided"
+     },
+     "text": "Instalments with the mechanic, no interest. You multiplied before you signed."
+    },
+    {
+     "if": {
+      "loan": "taken"
+     },
+     "text": "€1,260 for €1,000, at about 45% a year, behind \"only €105 a month\"."
+    },
+    {
+     "if": {},
+     "text": "On the credit card, quietly growing at 20% a year."
+    }
+   ]
+  },
+  {
+   "title": "Looking",
+   "text": [
+    {
+     "if": {
+      "ostrich": "weekly"
+     },
+     "text": "A list of everything due, and a Sunday check with Salma. The money is still tight; the fear is smaller."
+    },
+    {
+     "if": {
+      "ostrich": "avoided"
+     },
+     "text": "A closed app, a red dot, and an overdraft fee you found out about too late."
+    },
+    {
+     "if": {},
+     "text": "Some things under control, some still out of sight."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Mehdi is back, the one with the \"eight percent a month\" algorithm. This time he has stock tips, a trading app, and a very good month to show you.",
+ "cards": [
+  {
+   "id": 1110,
+   "title": "Worry takes bandwidth",
+   "ev": "Moderate",
+   "idea": "Money worries occupy mental space and make mistakes more likely. Park the worry on paper and protect your hard thinking.",
+   "more": [
+    [
+     "Why it happens",
+     "An unresolved, important problem keeps pulling attention back, leaving less capacity for other tasks."
+    ],
+    [
+     "The evidence",
+     "Mani et al. (2013): thinking about a costly repair lowered lower-income people's test scores; farmers scored better after harvest than before. Effect sizes are debated in later work."
+    ],
+    [
+     "How to use it",
+     "Write the problem down with a time to deal with it. Move demanding work away from peak-worry moments, and ask someone to double-check."
+    ]
+   ],
+   "keep": "It's not you, it's your bandwidth.",
+   "src": "Mani, Mullainathan, Shafir and Zhao, 2013",
+   "url": "https://doi.org/10.1126/science.1238041"
+  },
+  {
+   "id": 1111,
+   "title": "Multiply before you sign",
+   "ev": "Strong",
+   "idea": "We underestimate interest when a loan is shown as a monthly payment. Multiply by the number of months and ask for the annual rate.",
+   "more": [
+    [
+     "Why it happens",
+     "Compound growth is hard to feel intuitively; we think in straight lines."
+    ],
+    [
+     "The evidence",
+     "Stango and Zinman (2009): most people underestimated the rate implied by loan terms; bigger errors went with more borrowing and lower net worth."
+    ],
+    [
+     "How to use it",
+     "Payment × months − amount borrowed = the cost. Ask for the APR/TAEG. Look for instalments, family help or waiting."
+    ]
+   ],
+   "keep": "\"Only per month\" is never the whole price.",
+   "src": "Stango and Zinman, 2009",
+   "url": "https://doi.org/10.1111/j.1540-6261.2009.01518.x"
+  },
+  {
+   "id": 1112,
+   "title": "Get out of the tunnel",
+   "ev": "Moderate",
+   "idea": "Scarcity focuses us on the urgent and hides everything else. A list, reminders and a small buffer widen the view.",
+   "more": [
+    [
+     "Why it happens",
+     "Scarce resources capture attention, improving focus on the immediate problem and neglecting future ones."
+    ],
+    [
+     "The evidence",
+     "Shah, Mullainathan and Shafir (2012): \"poor\" players in games focused better but borrowed more from the future, which hurt their overall results."
+    ],
+    [
+     "How to use it",
+     "List everything due for three months, set reminders a week ahead, and build a buffer, however small."
+    ]
+   ],
+   "keep": "Put the future in a list, not in your head.",
+   "src": "Shah, Mullainathan and Shafir, 2012",
+   "url": "https://doi.org/10.1126/science.1222426"
+  },
+  {
+   "id": 1113,
+   "title": "Look, on a schedule",
+   "ev": "Strong",
+   "idea": "We avoid checking money when we expect bad news. A short, fixed weekly check makes looking routine instead of scary.",
+   "more": [
+    [
+     "Why it happens",
+     "Looking makes bad news feel real; avoiding it protects our mood for now."
+    ],
+    [
+     "The evidence",
+     "Karlsson, Loewenstein and Seppi (2009) named the ostrich effect. Sicherman et al. (2016): retirement account logins fell about 9.5% after market declines."
+    ],
+    [
+     "How to use it",
+     "Same day, same time, ten minutes, ideally with someone. Open letters the day they arrive."
+    ]
+   ],
+   "keep": "A known number can be fixed.",
+   "src": "Karlsson, Loewenstein and Seppi, 2009; Sicherman et al., 2016",
+   "url": "https://doi.org/10.1007/s11166-009-9060-6"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Mani et al.'s study, when did sugarcane farmers score better on reasoning tests?",
+   "options": [
+    "Before the harvest, when money was short",
+    "After the harvest, when they had money",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "The same farmers did better after harvest, suggesting money worries take mental capacity."
+  },
+  {
+   "q": "A loan of €1,000 is repaid at €105 a month for 12 months. What's the real cost?",
+   "options": [
+    "€105",
+    "€260 in interest, about 45% a year",
+    "Nothing, it's a small payment"
+   ],
+   "answer": 1,
+   "why": "12 × €105 = €1,260. Small monthly payments hide big rates."
+  },
+  {
+   "q": "What did Shah, Mullainathan and Shafir find about scarcity?",
+   "options": [
+    "It makes people lazy",
+    "It improves focus on the present but leads to borrowing from the future",
+    "It has no effect"
+   ],
+   "answer": 1,
+   "why": "Poor players focused better and borrowed more, hurting their overall results."
+  },
+  {
+   "q": "What happens to investors' account logins after a market fall?",
+   "options": [
+    "They rise sharply",
+    "They fall: the ostrich effect",
+    "They stay the same"
+   ],
+   "answer": 1,
+   "why": "Logins fell about 9.5% after declines (Sicherman et al., 2016)."
+  },
+  {
+   "q": "Which habit best fights the ostrich effect?",
+   "options": [
+    "Checking only when you feel ready",
+    "A fixed, short weekly money check",
+    "Turning off notifications"
+   ],
+   "answer": 1,
+   "why": "A routine removes the decision to look, so avoidance doesn't win."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "The end of the winter",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.17,
+     0.39
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You parked the worry on paper and protected your hardest thinking."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bandwidth": "parked"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Fewer mistakes, in a hard month."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bandwidth": "parked"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.17,
+     0.39
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You fought the worry with willpower and lost a few rounds."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "bandwidth": "parked"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "That's not weakness; that's bandwidth."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "bandwidth": "parked"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.18,
+     0.4
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Instalments with the mechanic, no interest."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "avoided"
+      },
+      {
+       "loan": "taken"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You multiplied before you signed."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "avoided"
+      },
+      {
+       "loan": "taken"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.74,
+     0.52
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "€1,260 for €1,000, at about 45% a year, behind \"only €105 a month\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "avoided"
+      },
+      {
+       "loan": "taken"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "On the credit card, quietly growing at 20% a year."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "avoided"
+      },
+      {
+       "loan": "taken"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A list of everything due, and a Sunday check with Salma."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "ostrich": "weekly"
+      },
+      {
+       "ostrich": "avoided"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The money is still tight; the fear is smaller."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "ostrich": "weekly"
+      },
+      {
+       "ostrich": "avoided"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A closed app, a red dot, and an overdraft fee you found out about too late."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "ostrich": "weekly"
+      },
+      {
+       "ostrich": "avoided"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some things under control, some still out of sight."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "ostrich": "weekly"
+      },
+      {
+       "ostrich": "avoided"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.72,
+     0.5
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

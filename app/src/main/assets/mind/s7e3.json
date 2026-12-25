@@ -1,0 +1,3465 @@
+{
+ "id": "s7e3",
+ "season": 7,
+ "number": 3,
+ "topic": "Your conversations",
+ "title": "No",
+ "intro": "Your calendar for next month looks empty, so you said yes to everything. Now next month is this month. This episode is about the small word anxious people find hardest, and what actually happens when you say it.",
+ "stats": [
+  {
+   "key": "connection",
+   "name": "Your connections",
+   "start": 5
+  },
+  {
+   "key": "courage",
+   "name": "Your courage",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "volunteer",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 9:15",
+     "say": {
+      "who": "christian",
+      "text": "The partner fair on the 14th of next month. Saturday. I need someone on the stand all day. You're free, aren't you?"
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The 14th of next month. Your calendar is empty that far ahead. It feels like future-you will have loads of time. Right now you have no time at all: two projects, Spanish, Salma's move. But next month is different. Probably."
+    }
+   ],
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "It's only one day. And it's good visibility."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Sure, sounds fine.\"",
+       "answer": "Perfect. I'll put your name down.",
+       "face": "happy",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"Can I check what that week looks like first? I'll tell you by tomorrow.\"",
+       "answer": "Fine. Tomorrow.",
+       "face": "neutral",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you answer?",
+    "options": [
+     {
+      "text": "\"Yes, no problem.\" By then the two projects will be finished.",
+      "tag": "fell",
+      "set": {
+       "volunteer": "yes"
+      },
+      "stats": {
+       "courage": -1,
+       "connection": -1
+      },
+      "note": "The 14th arrived. It wasn't calmer.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Saturday the 14th"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "The 14th arrives. It is not calmer. It's the weekend between two deadlines, and you spend it at a stand, exhausted and resentful, answering questions about brochures."
+       }
+      ]
+     },
+     {
+      "text": "Ask yourself if you'd say yes for this Saturday. If not, say no now.",
+      "tag": "resisted",
+      "set": {
+       "volunteer": "no"
+      },
+      "stats": {
+       "courage": 2
+      },
+      "note": "\"I can't that day, but I can prepare the material.\" He agreed.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "Hm. The material would help, actually. Okay, I'll ask Julien for the stand."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "If it were this Saturday, you'd say no. So you say: \"I can't do the whole day, but I can prepare the brochures and the demo.\" He agrees in five seconds. Julien wanted the visibility anyway."
+       }
+      ]
+     },
+     {
+      "text": "Say yes, to be nice. If it gets too much, you'll find a way out.",
+      "tag": "mixed",
+      "set": {
+       "volunteer": "later"
+      },
+      "stats": {
+       "courage": -1
+      },
+      "note": "A last-minute excuse cost more than an early no.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "Two days before",
+       "say": {
+        "who": "christian",
+        "text": "Two days before? Seriously?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Two days before, you invent a family event. Christian scrambles to replace you, and is far more annoyed than he would have been with an honest no a month earlier."
+       }
+      ],
+      "trust": {
+       "christian": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "yes_damn",
+    "title": "Future you isn't less busy",
+    "body": "We say yes to things in the distant future that we'd never accept for tomorrow, because we imagine we'll have more free time then. We won't: future weeks fill up just like this one. When the date arrives, we think \"yes... damn!\".",
+    "research": "Zauberman and Lynch (2005) found that people expect to have more spare time in the future than now, much more than they expect to have more money, so they overcommit their time for later. They called it the \"yes... damn!\" effect: agreeing to future time costs, then regretting it when they arrive.",
+    "better": "Before agreeing to something weeks away, ask: \"Would I say yes if it were this Saturday?\" If not, say no now, kindly, or offer a smaller part."
+   },
+   "next": "birthday",
+   "game": {
+    "type": "search",
+    "title": "The 14th",
+    "intro": "Next month looks empty. Is it? Three looks at your calendar.",
+    "bg": "office",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.15,
+      "y": 0.54,
+      "name": "This month, same week",
+      "clue": "It looked empty a month ago too.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.7,
+      "name": "The 12th",
+      "clue": "Dentist. You'd forgotten the dentist.",
+      "good": true
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "The font",
+      "clue": "Someone has changed the calendar to Comic Sans.",
+      "good": false
+     },
+     {
+      "x": 0.74,
+      "y": 0.66,
+      "name": "The 15th",
+      "clue": "\"FINAL DEADLINE\", in red.",
+      "good": true
+     },
+     {
+      "x": 0.88,
+      "y": 0.54,
+      "name": "The 21st",
+      "clue": "World Hedgehog Day.",
+      "good": false
+     }
+    ],
+    "win": "It isn't empty. You just haven't filled it in yet.",
+    "lose": "Dentist on the 12th, a deadline on the 15th. It only looked empty.",
+    "stat": "courage"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 9:15",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The partner fair on the 14th of next month. Saturday. I need someone on the stand all day. You're free, aren't you?"
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "The 14th of next month",
+       "lines": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "empty, empty, empty"
+       ]
+      },
+      "secs": 6.4625,
+      "fx": [
+       [
+        "paper1",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       },
+       {
+        "who": "ines",
+        "face": "happy"
+       },
+       {
+        "who": "julien",
+        "face": "worried"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The 14th of next month. Your calendar is empty that far ahead."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It feels like future-you will have loads of time."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Right now you have no time at all: two projects, Spanish, Salma's move."
+       }
+      ],
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But next month is different. Probably."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "day",
+       "chars": [],
+       "card": "Saturday the 14th",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.57,
+        0.35
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_hall",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The 14th arrives. It is not calmer."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It's the weekend between two deadlines, and you spend it at a stand, exhausted and resentful, answering questions about brochures."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.53,
+        0.46
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hm. The material would help, actually. Okay, I'll ask Julien for the stand."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "If it were this Saturday, you'd say no."
+        }
+       ],
+       "pan": [
+        0.21,
+        0.28
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "So you say: \"I can't do the whole day, but I can prepare the brochures and the demo.\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He agrees in five seconds. Julien wanted the visibility anyway."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two days before",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.28,
+        0.5
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two days before? Seriously?"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Two days before, you invent a family event."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Christian scrambles to replace you, and is far more annoyed than he would have been with an honest no a month earlier."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "birthday",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Wednesday",
+     "props": [
+      "msg_ines_party"
+     ]
+    },
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Inès is throwing a karaoke party for her birthday on Saturday, your first free evening in two weeks. You're exhausted, and karaoke is your personal nightmare. But she'll be hurt. She'll think you don't care. She might not invite you next time."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(text) Are you going to Inès's karaoke? I'm dreading it too, ha."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"I'll go. Can't say no to a birthday.\"",
+       "answer": "Okay... then I'll go too, I guess.",
+       "face": "worried",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"I think I'll pass. I'll take her for coffee next week instead.\"",
+       "answer": "Oh, that's a good idea. Maybe I'll do the same.",
+       "face": "thinking",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you reply to Inès?",
+    "options": [
+     {
+      "text": "Go anyway. It's one evening, and she'd be there for you.",
+      "tag": "fell",
+      "set": {
+       "birthday": "went"
+      },
+      "stats": {
+       "courage": -1,
+       "connection": -1
+      },
+      "note": "You left at 22:00, drained. She barely noticed you were there.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "Saturday, 21:30",
+       "say": {
+        "who": "ines",
+        "text": "Thanks for coming! Are you singing?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Thirty people, loud music. You talk to Inès for two minutes, refuse to sing three times, and leave at 22:00, more drained than before. Your only free evening, gone."
+       }
+      ]
+     },
+     {
+      "text": "\"I'm exhausted, and karaoke isn't me. Birthday coffee next week?\"",
+      "tag": "resisted",
+      "set": {
+       "birthday": "declined"
+      },
+      "stats": {
+       "courage": 2,
+       "connection": 1
+      },
+      "note": "Inès: \"Ha, I know you hate karaoke. Coffee Tuesday!\"",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_ines_reply"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She replies in a minute: \"Haha, I KNOW you hate karaoke 😂 Coffee Tuesday!\" No drama at all. Tuesday's coffee is a real conversation, the kind you'd never have had at a party."
+       }
+      ]
+     },
+     {
+      "text": "Answer on Sunday: \"Oh no, I only just saw this! How was it?\"",
+      "tag": "mixed",
+      "set": {
+       "birthday": "ignored"
+      },
+      "stats": {
+       "courage": -1
+      },
+      "note": "Silence hurt more than a no would have.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Sunday",
+       "props": [
+        "msg_ines_seen"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She can see you read it. On Sunday, your \"sorry, didn't see it!\" sounds exactly as believable as it is. A clear, kind no would have been easier for both of you."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "decline",
+    "title": "Saying no costs less than we fear",
+    "body": "When we decline an invitation, we imagine the other person angry, hurt, and never inviting us again. Inviters are usually much more understanding than that: they think less about the refusal than we do, and are more likely to accept that we're tired or busy.",
+    "research": "Givi and Kirk (2024) studied over 2,000 participants across five experiments, including real couples. In a pilot, 77% said they had accepted an invitation they didn't want because they feared the consequences of declining. Invitees consistently overestimated how angry or disappointed inviters would be, and how much it would affect future invitations.",
+    "better": "Decline kindly and honestly, and offer something you'd genuinely enjoy instead. Most people take a warm \"no\" much better than you expect."
+   },
+   "next": "maybe",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Wednesday",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Inès",
+       "lines": [
+        "KARAOKE BIRTHDAY 🎤🎂",
+        "Saturday 21:00, Le Mic",
+        "You're coming right?? 🥺"
+       ]
+      },
+      "secs": 6.65,
+      "fx": [
+       [
+        "msg1",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Inès is throwing a karaoke party for her birthday on Saturday, your first free evening in two weeks."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're exhausted, and karaoke is your personal nightmare."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But she'll be hurt. She'll think you don't care."
+       }
+      ],
+      "tr": "dissolve"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She might not invite you next time."
+       }
+      ],
+      "tr": "fade",
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Saturday, 21:30",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.33,
+        0.55
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_hall",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thanks for coming! Are you singing?"
+        }
+       ],
+       "who": "ines"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty people, loud music.",
+         "fx": [
+          [
+           "cheer",
+           15
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You talk to Inès for two minutes, refuse to sing three times, and leave at 22:00, more drained than before."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your only free evening, gone."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Inès",
+        "lines": [
+         "> I'm exhausted and karaoke isn't my thing, but birthday coffee next week? ☕",
+         "Haha I KNOW you hate karaoke 😂",
+         "Coffee Tuesday!"
+        ]
+       },
+       "secs": 8.43125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_light",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She replies in a minute: \"Haha, I KNOW you hate karaoke 😂 Coffee Tuesday!\"",
+         "fx": [
+          [
+           "msg1",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "No drama at all."
+        }
+       ],
+       "pan": [
+        0.12,
+        0.34
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Tuesday's coffee is a real conversation, the kind you'd never have had at a party."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Sunday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Inès",
+        "lines": [
+         "You're coming right?? 🥺",
+         "Seen Wednesday 19:02",
+         "> Sorry, didn't see it!"
+        ]
+       },
+       "secs": 6.7125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "sent",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She can see you read it."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "On Sunday, your \"sorry, didn't see it!\" sounds exactly as believable as it is."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A clear, kind no would have been easier for both of you."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "maybe",
+   "panels": [
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "Thursday",
+     "props": [
+      "msg_nabil_bbq"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Nabil is organising a barbecue on Sunday and needs numbers for the food. You know you won't go: Sunday is your Spanish revision day. But \"no\" feels harsh. \"Maybe!\" feels so much friendlier. It keeps the door open."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "(group chat) Need numbers by Friday for the meat! 🍖"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Maybe! Will confirm.\"",
+       "answer": "Okay 👍 let me know!",
+       "face": "neutral",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"Can't this time, Spanish exam prep. Have a great one!\"",
+       "answer": "No worries! Good luck with the exam 💪",
+       "face": "happy",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What's your answer to Nabil?",
+    "options": [
+     {
+      "text": "\"Maybe!\" It's friendlier, and you never know, you might go.",
+      "tag": "fell",
+      "set": {
+       "maybe": "maybe"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Nabil bought meat for you, and messaged twice.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Saturday night",
+       "props": [
+        "msg_nabil_chase"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nabil counts you as half a person, buys extra, and messages you twice on Saturday to check. On Sunday he throws away your share. Your \"maybe\" cost him more effort than a no."
+       }
+      ]
+     },
+     {
+      "text": "\"Can't this time, I've got an exam to prepare. Have a great one!\"",
+      "tag": "resisted",
+      "set": {
+       "maybe": "no"
+      },
+      "stats": {
+       "connection": 1,
+       "courage": 1
+      },
+      "note": "Nabil: \"Thanks for telling me early!\"",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_nabil_thanks"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "\"No worries, thanks for telling me early! Good luck 💪\". He plans the right amount, and invites you to the next one in a month."
+       }
+      ]
+     },
+     {
+      "text": "Don't answer. With twenty people in the group, he won't notice.",
+      "tag": "mixed",
+      "set": {
+       "maybe": "silent"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "He didn't understand. He waited.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_nabil_chase"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He doesn't understand; he waits, then asks again. Silence is a \"maybe\" with extra steps."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "maybe",
+    "title": "\"Maybe\" is often worse than \"no\"",
+    "body": "We say \"maybe\" because it feels kinder and keeps our options open. For the person organising, a maybe is often harder than a no: they can't plan, they have to chase, and they may prepare for someone who never comes. A quick, warm no is often the more considerate answer.",
+    "research": "Givi, Kirk, Grossman and Sedikides (2025) found that invitees think a \"maybe\" is what inviters would prefer over a \"no\", partly because a maybe serves the invitee's own interests (keeping options open). Inviters, however, were more bothered by maybes than invitees expected, and often preferred a clear answer.",
+    "better": "If you know you won't go, say so early and warmly. Save \"maybe\" for genuine uncertainty, with a date: \"I'll confirm by Friday noon\"."
+   },
+   "next": "x_pitch",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Thursday",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "BBQ Sunday 🔥",
+       "lines": [
+        "Nabil: Need numbers by Friday for the meat! 🍖",
+        "Karim: I'm in",
+        "Lina: in!"
+       ]
+      },
+      "secs": 6.74375,
+      "fx": [
+       [
+        "msg7",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Nabil is organising a barbecue on Sunday and needs numbers for the food."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You know you won't go: Sunday is your Spanish revision day."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But \"no\" feels harsh."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"Maybe!\" feels so much friendlier. It keeps the door open."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Saturday night",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Nabil",
+        "lines": [
+         "So are you coming? 😄",
+         "Need to know for the meat!",
+         "Bro??"
+        ]
+       },
+       "secs": 6.24375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg7",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nabil counts you as half a person, buys extra, and messages you twice on Saturday to check.",
+         "fx": [
+          [
+           "msg7",
+           51
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "On Sunday he throws away your share."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Your \"maybe\" cost him more effort than a no."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.21,
+        0.43
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Nabil",
+        "lines": [
+         "> Can't this time, exam prep. Have a great one!",
+         "No worries, thanks for telling me early!",
+         "Good luck 💪"
+        ]
+       },
+       "secs": 7.7125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_light",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"No worries, thanks for telling me early! Good luck 💪\"."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He plans the right amount, and invites you to the next one in a month."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Nabil",
+        "lines": [
+         "So are you coming? 😄",
+         "Need to know for the meat!",
+         "Bro??"
+        ]
+       },
+       "secs": 6.24375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "score": "score_think",
+       "fx": [
+        [
+         "msg7",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He doesn't understand; he waits, then asks again."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Silence is a \"maybe\" with extra steps."
+        }
+       ],
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_pitch",
+   "echo": true,
+   "needs": {
+    "s7e2/listen": "0"
+   },
+   "because": "Hamza called you upset, and you gave him five ideas.",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.5,
+       "face": "happy",
+       "look": 0
+      }
+     ],
+     "caption": "Tuesday · Mum calls",
+     "say": {
+      "who": "mum",
+      "text": "Did Hamza tell you? He found a place for the truck! ...He didn't tell you."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "He found it nine days ago. It wasn't one of your five ideas. Mum is already changing the subject, a little too fast, and asking what you had for dinner."
+    }
+   ],
+   "choice": {
+    "prompt": "What do you do about Hamza?",
+    "options": [
+     {
+      "text": "Call him: \"Tell me all about it.\" And only listen.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He's careful for ten minutes. Then he forgets to be careful, and talks for forty. At the end he asks: \"No advice?\" \"No advice,\" you say. It's harder than it sounds."
+       }
+      ],
+      "note": "\"No advice?\"",
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "Go and queue at the truck on Saturday.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He sees you when it's your turn to order. He gives you too much sauce and won't let you pay, and there's a line, so neither of you can say anything."
+       }
+      ],
+      "note": "Too much sauce.",
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "Wait until he tells you himself.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "He tells you at the end of the month, in the family group, between two photos of Salma's curtains."
+       }
+      ],
+      "note": "Between two photos of curtains.",
+      "trust": {
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "next": "message",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "Tuesday\nMum calls",
+      "secs": 5.85,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "Hamza called you upset, and you gave him five ideas.",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Did Hamza tell you? He found a place for the truck! ...He didn't tell you."
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "He found it nine days ago. It wasn't one of your five ideas."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Mum is already changing the subject, a little too fast, and asking what you had for dinner."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He's careful for ten minutes."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Then he forgets to be careful, and talks for forty."
+        }
+       ],
+       "pan": [
+        0.24,
+        0.46
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At the end he asks: \"No advice?\""
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"No advice,\" you say. It's harder than it sounds."
+        }
+       ],
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He sees you when it's your turn to order."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He gives you too much sauce and won't let you pay, and there's a line, so neither of you can say anything."
+        }
+       ],
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He tells you at the end of the month, in the family group, between two photos of Salma's curtains."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "message",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "angry",
+       "look": 0
+      }
+     ],
+     "caption": "Friday, 17:40",
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "props": [
+      "msg_julien_late"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Julien sends the Paris campaign files at 17:40 on a Friday, three days late, which means your weekend just got shorter. You type: \"Great timing as always, Julien 👍\". In your head it's light, a gentle tease between friends. You're about to hit send."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(next desk) You look like you're about to send something you'll regret."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"It's just a joke. He'll get it.\"",
+       "answer": "If you say so...",
+       "face": "worried",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"Read this. How does it sound to you?\"",
+       "answer": "...Honestly? Like you're furious.",
+       "face": "thinking",
+       "stats": {
+        "connection": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "What do you send?",
+    "options": [
+     {
+      "text": "Send it as it is. After two years, Julien knows your humour.",
+      "tag": "fell",
+      "set": {
+       "message": "sarcasm"
+      },
+      "stats": {
+       "connection": -2
+      },
+      "note": "Julien read it as anger. He apologised all weekend.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "Friday, 18:05",
+       "props": [
+        "msg_julien_hurt"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Julien replies twenty minutes later, stiff: \"Sorry. Family emergency this week. Won't happen again.\" He was dealing with his father in hospital. Your \"gentle tease\" arrived as a slap."
+       }
+      ]
+     },
+     {
+      "text": "\"Got them, thanks! It's tight for Monday. Fifteen minutes first thing?\"",
+      "tag": "resisted",
+      "set": {
+       "message": "plain"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "Julien explained: his father had been in hospital.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_julien_ok"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He calls back: his father was in hospital all week, he's sorry for the delay. You sort out Monday in ten minutes. You're very glad the sarcastic version is still in your drafts."
+       }
+      ]
+     },
+     {
+      "text": "Send it with three laughing emojis, so that the tone is clear.",
+      "tag": "mixed",
+      "set": {
+       "message": "emoji"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Ambiguous: was it a joke or not?",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "props": [
+        "msg_julien_unsure"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "He replies \"haha sorry...\" and you can't tell if he's hurt. Emojis help a little, but a joke about a real problem, in writing, stays ambiguous."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "email_tone",
+    "title": "Your tone doesn't travel by text",
+    "body": "When we write, we \"hear\" our own tone (playful, sarcastic, gentle) and assume the reader will too. Without voice and face, they often don't. We're much more confident than we should be that written tone comes across, especially for sarcasm and humour.",
+    "research": "Kruger, Epley, Parker and Ng (2005) had people send statements, some sarcastic and some serious, by email or by voice. Senders expected about 78% to be correctly understood either way. Voice messages were understood about 73% of the time; emails only about 56%, close to chance, while readers were confident they'd understood.",
+    "bar": {
+     "a": "tone understood by voice (%)",
+     "av": 73,
+     "b": "tone understood by email (%)",
+     "bv": 56,
+     "max": 90
+    },
+    "better": "In writing, say what you mean plainly. Keep sarcasm and teasing for voice or face-to-face. When it's sensitive, read it as if you were the person receiving it on a bad day, or call."
+   },
+   "next": null,
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "Friday, 17:40",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "Julien",
+       "lines": [
+        "Here are the Paris files, sorry for the delay",
+        "📎 campaign_paris_v3.zip",
+        "Friday 17:40"
+       ]
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 7.15,
+      "fx": [
+       [
+        "msg1",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ],
+       [
+        "pop",
+        1.4
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Julien sends the Paris campaign files at 17:40 on a Friday, three days late, which means your weekend just got shorter."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You type: \"Great timing as always, Julien 👍\".",
+        "fx": [
+         [
+          "typing1",
+          0
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "In your head it's light, a gentle tease between friends."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "clinic",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "sad"
+       }
+      ],
+      "secs": 1.8,
+      "tr": "dissolve",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You're about to hit send."
+       }
+      ],
+      "tr": "fade"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Friday, 18:05",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Julien",
+        "lines": [
+         "> Great timing as always, Julien 👍",
+         "Sorry. Family emergency this week.",
+         "Won't happen again."
+        ]
+       },
+       "secs": 7.36875,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Julien replies twenty minutes later, stiff: \"Sorry. Family emergency this week. Won't happen again.\"",
+         "fx": [
+          [
+           "msg1",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "He was dealing with his father in hospital."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Your \"gentle tease\" arrived as a slap."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Julien",
+        "lines": [
+         "> Got them, thanks! Tight for Monday, 15-min call first thing?",
+         "Of course. Sorry, my dad was in hospital.",
+         "Calling you now"
+        ]
+       },
+       "secs": 8.3375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He calls back: his father was in hospital all week, he's sorry for the delay.",
+         "fx": [
+          [
+           "ring",
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "You sort out Monday in ten minutes."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You're very glad the sarcastic version is still in your drafts."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "Later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.26,
+        0.48
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "Julien",
+        "lines": [
+         "> Great timing as always 😂😂😂",
+         "haha sorry..."
+        ]
+       },
+       "secs": 5.18125,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "sent",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He replies \"haha sorry...\" and you can't tell if he's hurt.",
+         "fx": [
+          [
+           "msg1",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Emojis help a little, but a joke about a real problem, in writing, stays ambiguous."
+        }
+       ],
+       "pan": [
+        0.19,
+        0.41
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Your Saturdays",
+   "text": [
+    {
+     "if": {
+      "volunteer": "no",
+      "birthday": "declined"
+     },
+     "text": "A month of kind, early noes. Your free evenings stayed free, and nobody was hurt."
+    },
+    {
+     "if": {},
+     "text": "Some yeses you regretted, some noes that went better than you feared."
+    }
+   ]
+  },
+  {
+   "title": "Inès and Nabil",
+   "text": [
+    {
+     "if": {
+      "birthday": "declined",
+      "maybe": "no"
+     },
+     "text": "Birthday coffee with Inès on Tuesday, and a clear no to Nabil he thanked you for."
+    },
+    {
+     "if": {
+      "birthday": "went",
+      "maybe": "maybe"
+     },
+     "text": "A karaoke night you hated, and a maybe Nabil had to chase."
+    },
+    {
+     "if": {},
+     "text": "Mixed messages, mostly forgiven."
+    }
+   ]
+  },
+  {
+   "title": "Julien",
+   "text": [
+    {
+     "if": {
+      "message": "plain"
+     },
+     "text": "A plain message and a phone call. You found out about his father before you made it worse."
+    },
+    {
+     "if": {
+      "message": "sarcasm"
+     },
+     "text": "A sarcastic message that landed on the worst week of his year."
+    },
+    {
+     "if": {},
+     "text": "A joke he couldn't quite read."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: Nadia's presentation has a mistake in it that nobody's mentioning, you trip on stage at the partner fair, and there's an old friend you've been meaning to call for two years.",
+ "cards": [
+  {
+   "id": 1130,
+   "title": "Would you say yes for this Saturday?",
+   "ev": "Moderate",
+   "idea": "We overcommit future time, imagining we'll be less busy then. We won't.",
+   "more": [
+    [
+     "Why it happens",
+     "Future time feels more abundant than present time, more than future money does."
+    ],
+    [
+     "The evidence",
+     "Zauberman and Lynch (2005): people expect more time slack in the future than money slack, and accept future time costs they later regret."
+    ],
+    [
+     "How to use it",
+     "Test every future yes against this weekend. If it's a no now, it's a no then."
+    ]
+   ],
+   "keep": "Future you is just as busy.",
+   "src": "Zauberman and Lynch, 2005",
+   "url": "https://doi.org/10.1037/0096-3445.134.1.23"
+  },
+  {
+   "id": 1131,
+   "title": "A warm no is fine",
+   "ev": "Strong",
+   "idea": "Inviters are much less upset by a declined invitation than invitees fear.",
+   "more": [
+    [
+     "Why it happens",
+     "We focus on the refusal; they focus on the whole relationship, and understand being tired or busy."
+    ],
+    [
+     "The evidence",
+     "Givi and Kirk (2024): across 2,000+ participants, invitees overestimated inviters' anger and disappointment; 77% had accepted unwanted invitations out of fear."
+    ],
+    [
+     "How to use it",
+     "Decline kindly and honestly, and offer something you'd enjoy instead."
+    ]
+   ],
+   "keep": "They'll understand more than you think.",
+   "src": "Givi and Kirk, 2024",
+   "url": "https://www.apa.org/news/press/releases/2023/12/say-no-invitation"
+  },
+  {
+   "id": 1132,
+   "title": "Don't say \"maybe\"",
+   "ev": "Moderate",
+   "idea": "A maybe often costs the organiser more than a no. Decide, early and warmly.",
+   "more": [
+    [
+     "Why it happens",
+     "\"Maybe\" protects our options and feels softer, so we assume they prefer it."
+    ],
+    [
+     "The evidence",
+     "Givi, Kirk, Grossman and Sedikides (2025): invitees overestimated how much inviters prefer a maybe to a no."
+    ],
+    [
+     "How to use it",
+     "Say no early when you know. If unsure, give a date: \"I'll confirm by Friday noon.\""
+    ]
+   ],
+   "keep": "A clear answer is a kind answer.",
+   "src": "Givi, Kirk, Grossman and Sedikides, 2025",
+   "url": "https://www.southampton.ac.uk/~crsi/Givi,%20Kirk,%20Grossman,%20&%20Sedikides,%202025,%20JESP.pdf"
+  },
+  {
+   "id": 1133,
+   "title": "Tone doesn't travel by text",
+   "ev": "Strong",
+   "idea": "We think readers will catch our sarcasm or humour. In writing, they often don't.",
+   "more": [
+    [
+     "Why it happens",
+     "We hear our own intended tone as we write, and forget the reader can't."
+    ],
+    [
+     "The evidence",
+     "Kruger et al. (2005): senders expected 78% accuracy; tone was understood 73% of the time by voice but only 56% by email."
+    ],
+    [
+     "How to use it",
+     "Write plainly. Save sarcasm for voice. For anything sensitive, call."
+    ]
+   ],
+   "keep": "If it needs a tone of voice, use your voice.",
+   "src": "Kruger, Epley, Parker and Ng, 2005",
+   "url": "https://doi.org/10.1037/0022-3514.89.6.925"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why do we accept future commitments we later regret?",
+   "options": [
+    "We expect to have more free time in the future than we will",
+    "We like being busy",
+    "We forget about them"
+   ],
+   "answer": 0,
+   "why": "Zauberman and Lynch (2005): the \"yes... damn!\" effect."
+  },
+  {
+   "q": "When you decline an invitation, the inviter is usually...",
+   "options": [
+    "Much angrier than you expect",
+    "Less upset than you expect",
+    "Never invites you again"
+   ],
+   "answer": 1,
+   "why": "Givi and Kirk (2024)."
+  },
+  {
+   "q": "Why can \"maybe\" be worse than \"no\" for an organiser?",
+   "options": [
+    "It's rude",
+    "They can't plan, and may prepare or chase for nothing",
+    "It isn't"
+   ],
+   "answer": 1,
+   "why": "Givi et al. (2025): invitees overestimate how much inviters prefer maybes."
+  },
+  {
+   "q": "How well was sarcasm understood by email in Kruger et al.'s study?",
+   "options": [
+    "About 90%",
+    "About 56%, near chance",
+    "About 78%"
+   ],
+   "answer": 1,
+   "why": "Senders expected 78%; email readers managed about 56%."
+  },
+  {
+   "q": "Best test before agreeing to something weeks away?",
+   "options": [
+    "\"Will I be less busy then?\"",
+    "\"Would I say yes if it were this Saturday?\"",
+    "\"Will they be upset?\""
+   ],
+   "answer": 1,
+   "why": "It removes the illusion of future free time."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "park",
+    "grade": "evening",
+    "chars": [],
+    "card": "A month later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "park",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A month of kind, early noes."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "volunteer": "no",
+       "birthday": "declined"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "park",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "Your free evenings stayed free, and nobody was hurt."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "volunteer": "no",
+       "birthday": "declined"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Some yeses you regretted, some noes that went better than you feared."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "volunteer": "no",
+       "birthday": "declined"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Birthday coffee with Inès on Tuesday, and a clear no to Nabil he thanked you for."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "birthday": "declined",
+       "maybe": "no"
+      },
+      {
+       "birthday": "went",
+       "maybe": "maybe"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A karaoke night you hated, and a maybe Nabil had to chase."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "birthday": "declined",
+       "maybe": "no"
+      },
+      {
+       "birthday": "went",
+       "maybe": "maybe"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Mixed messages, mostly forgiven."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "birthday": "declined",
+       "maybe": "no"
+      },
+      {
+       "birthday": "went",
+       "maybe": "maybe"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A plain message and a phone call."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "message": "plain"
+      },
+      {
+       "message": "sarcasm"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "You found out about his father before you made it worse."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "message": "plain"
+      },
+      {
+       "message": "sarcasm"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "clinic",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A sarcastic message that landed on the worst week of his year."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "message": "plain"
+      },
+      {
+       "message": "sarcasm"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A joke he couldn't quite read."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "message": "plain"
+      },
+      {
+       "message": "sarcasm"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.49,
+     0.71
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

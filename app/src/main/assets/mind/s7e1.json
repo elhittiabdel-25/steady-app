@@ -1,0 +1,3874 @@
+{
+ "id": "s7e1",
+ "season": 7,
+ "number": 1,
+ "topic": "Your conversations",
+ "title": "Strangers",
+ "intro": "The team is moving to a new office across town, and a new colleague, Nadia, starts on Monday. New tram, new café, new faces. Most people expect talking to strangers to be awkward and pointless. This season tests that expectation, again and again.",
+ "stats": [
+  {
+   "key": "connection",
+   "name": "Your connections",
+   "start": 5
+  },
+  {
+   "key": "courage",
+   "name": "Your courage",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tram",
+   "panels": [
+    {
+     "bg": "tram",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "nadia",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 8:20 · line 2",
+     "props": [
+      "phone"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Twenty minutes to the new office. The woman next to you has the same company lanyard as you, half hidden under her scarf, and is studying a map of the new building. Your headphones are in your hand. Putting them on would be so easy."
+    }
+   ],
+   "talk": [
+    {
+     "who": "nadia",
+     "line": [
+      {
+       "if": {},
+       "text": "(to herself) Third floor, east wing... where is the east wing?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "Put your headphones on.",
+       "face": "thinking",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"East wing is the side with the car park. I think. I'm new too.\"",
+       "answer": "Oh! Thank you. So we can be lost together.",
+       "face": "happy",
+       "stats": {
+        "courage": 0.5
+       },
+       "trust": {
+        "nadia": 1
+       }
+      },
+      {
+       "text": "Smile, but say nothing.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Twenty minutes of tram left. What do you do?",
+    "options": [
+     {
+      "text": "Headphones on. She's busy with her map, and mornings are for quiet.",
+      "tag": "fell",
+      "set": {
+       "tram": "quiet"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "You met her properly three weeks later.",
+      "panel": {
+       "bg": "tram",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "A quiet ride. At the office you discover she's Nadia, the new analyst on your team. The first week, you're both too shy to go beyond \"bonjour\"."
+       }
+      ],
+      "trust": {
+       "nadia": -1
+      }
+     },
+     {
+      "text": "\"Are you going to the Rocher building too? Is it your first day?\"",
+      "tag": "resisted",
+      "set": {
+       "tram": "talked"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 1
+      },
+      "note": "Nadia. New analyst. Your team.",
+      "panel": {
+       "bg": "tram",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Nadia. Analyst, data team. You're the marketing person? Karim talked about you!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She's Nadia, the new analyst on your team, from Lyon, and as nervous as you are. By the time you arrive you know her favourite bakery, her cat's name, and that she hates video calls. The ride felt like five minutes."
+       }
+      ],
+      "trust": {
+       "nadia": 2
+      }
+     },
+     {
+      "text": "Say something about the late tram, and leave it at that.",
+      "tag": "mixed",
+      "set": {
+       "tram": "brief"
+      },
+      "stats": {
+       "connection": 1
+      },
+      "note": "A start, at least.",
+      "panel": {
+       "bg": "tram",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "nadia",
+        "text": "Always, apparently. Welcome to Line 2."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She laughs, says something friendly back, and then you both look at your phones. Pleasant, a little frustrating: it felt like there was more to say."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "solitude",
+    "title": "Talking to strangers goes better than we expect",
+    "body": "On public transport, most people choose silence, assuming a conversation would be awkward, unwanted or unpleasant. When people actually talk, the experience is usually much better than they predicted, for both sides. We misjudge how willing others are to talk.",
+    "research": "Epley and Schroeder (2014) asked Chicago commuters on trains and buses to either talk to a stranger, keep to themselves, or travel as usual. People predicted that talking would be the least pleasant option. In fact, those who talked reported the most positive journeys, and they had expected others to be much less interested in talking than they were.",
+    "better": "When a small opening appears (a shared situation, a lanyard, a question), take it with one easy question. Most strangers are more willing to talk than you think."
+   },
+   "next": "barista",
+   "game": {
+    "type": "search",
+    "title": "The woman with the map",
+    "intro": "Twenty minutes. You can look three times before it gets strange.",
+    "bg": "tram",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.16,
+      "y": 0.52,
+      "name": "Lanyard",
+      "clue": "Your company's logo, half hidden under a scarf.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.7,
+      "name": "Her shoes",
+      "clue": "New. She'll regret those by noon.",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "The map",
+      "clue": "The Rocher building, circled in red. She's holding it upside down.",
+      "good": true
+     },
+     {
+      "x": 0.72,
+      "y": 0.66,
+      "name": "Window",
+      "clue": "Rain, then no rain.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "Her face",
+      "clue": "She looked at your lanyard too. Twice.",
+      "good": true
+     }
+    ],
+    "win": "Same company, lost, and curious about you as well.",
+    "lose": "She works where you do, she's lost, and she'd already noticed you.",
+    "stat": "courage"
+   },
+   "film": {
+    "bg": "tram",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 8:20\nline 2",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "tram_doors",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "nadia",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Twenty minutes to the new office."
+       }
+      ],
+      "pan": [
+       0.81,
+       0.74
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The woman next to you has the same company lanyard as you, half hidden under her scarf, and is studying a map of the new building."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       },
+       {
+        "who": "lea",
+        "face": "happy"
+       },
+       {
+        "who": "karl",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.6,
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your headphones are in your hand. Putting them on would be so easy."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "tram",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "wide",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A quiet ride."
+        }
+       ],
+       "score": "score_tense",
+       "pan": [
+        0.52,
+        0.45
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "At the office you discover she's Nadia, the new analyst on your team."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The first week, you're both too shy to go beyond \"bonjour\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nadia. Analyst, data team. You're the marketing person? Karim talked about you!"
+        }
+       ],
+       "who": "nadia",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She's Nadia, the new analyst on your team, from Lyon, and as nervous as you are."
+        }
+       ],
+       "pan": [
+        0.18,
+        0.25
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "By the time you arrive you know her favourite bakery, her cat's name, and that she hates video calls."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "The ride felt like five minutes."
+        }
+       ],
+       "pan": [
+        0.23,
+        0.3
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Always, apparently. Welcome to Line 2."
+        }
+       ],
+       "who": "nadia",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She laughs, says something friendly back, and then you both look at your phones.",
+         "fx": [
+          [
+           "laugh_f1",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.5,
+        0.43
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "tram",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Pleasant, a little frustrating: it felt like there was more to say."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "barista",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "lea",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "Monday, 8:45 · the café downstairs",
+     "say": {
+      "who": "lea",
+      "text": "Hi! What can I get you?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "Your new café is busy. The barista, Léa, has freckles and a name badge that says \"ask me about the cinnamon buns\". You recognise her: she bought your old bike, years ago. There's a queue behind you. The efficient thing is to order, pay and go."
+    }
+   ],
+   "talk": [
+    {
+     "who": "lea",
+     "line": [
+      {
+       "if": {},
+       "text": "Wait... the bike guy? With the blue bike?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Er, no. Just a flat white, please.\"",
+       "answer": "Oh. Sorry, my mistake!",
+       "face": "surprised",
+       "stats": {
+        "connection": -0.5
+       }
+      },
+      {
+       "text": "\"Yes! Is it still alive?\"",
+       "answer": "Still alive! I ride it here every day.",
+       "face": "happy",
+       "stats": {
+        "connection": 0.5
+       }
+      },
+      {
+       "text": "\"Maybe.\" (Look at your phone.)",
+       "answer": "Okay! Flat white?",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you handle your coffee mornings from now on?",
+    "options": [
+     {
+      "text": "Order, tap, leave. There's a queue, and she has work to do.",
+      "tag": "fell",
+      "set": {
+       "barista": "fast"
+      },
+      "stats": {
+       "connection": -1
+      },
+      "note": "Fast coffee, same grey mornings.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "Every morning"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Smooth and anonymous. Each morning feels the same as the one before, and you don't notice what you're missing."
+       }
+      ]
+     },
+     {
+      "text": "Look up, smile, and say one line about her day or the bike.",
+      "tag": "resisted",
+      "set": {
+       "barista": "chat"
+      },
+      "stats": {
+       "connection": 2
+      },
+      "note": "Léa starts your flat white when she sees you.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "lea",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Two weeks later",
+       "say": {
+        "who": "lea",
+        "text": "Flat white's already on. How was the presentation?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It costs half a minute. Within two weeks, Léa remembers your presentation and asks how it went. You notice you start the day in a better mood, and feel a bit less like a stranger in this new neighbourhood."
+       }
+      ]
+     },
+     {
+      "text": "Chat this once, since she knows you, and then back to normal.",
+      "tag": "mixed",
+      "set": {
+       "barista": "once"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "Friendly once. Then a stranger again.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "lea",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Nice, once. Then the habit of efficiency takes over, and the small connection fades."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "efficiency",
+    "title": "Tiny interactions count",
+    "body": "We tend to treat service encounters as transactions to finish quickly. But brief, genuine moments of contact with people we don't know well (a smile, eye contact, a few words) measurably improve mood and the feeling of belonging.",
+    "research": "Sandstrom and Dunn (2014) sent customers into a busy Starbucks. Half were told to be efficient; half to have a genuine interaction with the barista: smile, make eye contact, have a brief conversation. Those who connected left in a better mood and felt a stronger sense of belonging, even though the interaction lasted only seconds longer.",
+    "better": "Make your daily transactions slightly human: eye contact, a smile, one sentence. It costs seconds and builds the sense that you belong somewhere."
+   },
+   "next": "x_headphones",
+   "film": {
+    "bg": "cafe",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "card": "Monday, 8:45\nthe café downstairs",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.32,
+       0.54
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Hi! What can I get you?"
+       }
+      ],
+      "who": "lea",
+      "pan": [
+       0.34,
+       0.41
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Your new café is busy."
+       }
+      ],
+      "pan": [
+       0.45,
+       0.52
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The barista, Léa, has freckles and a name badge that says \"ask me about the cinnamon buns\"."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You recognise her: she bought your old bike, years ago."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "There's a queue behind you. The efficient thing is to order, pay and go."
+       }
+      ],
+      "pan": [
+       0.27,
+       0.34
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lea",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [],
+       "card": "Every morning",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.27,
+        0.49
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Smooth and anonymous."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Each morning feels the same as the one before, and you don't notice what you're missing."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.15,
+        0.22
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [],
+       "card": "Two weeks later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Flat white's already on. How was the presentation?"
+        }
+       ],
+       "who": "lea"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It costs half a minute."
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Within two weeks, Léa remembers your presentation and asks how it went."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You notice you start the day in a better mood, and feel a bit less like a stranger in this new neighbourhood."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nice, once."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "lea",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Then the habit of efficiency takes over, and the small connection fades."
+        }
+       ],
+       "pan": [
+        0.36,
+        0.43
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_headphones",
+   "echo": true,
+   "needs": {
+    "s7e1/tram": "0"
+   },
+   "because": "You put your headphones on, that first morning.",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.2,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "nadia",
+       "x": 0.5,
+       "face": "surprised",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.82,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "9:30 · the new team",
+     "say": {
+      "who": "christian",
+      "text": "Everyone, this is Nadia. She'll be sitting right next to you. Have you two met?"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "It's the woman with the map. She got off one stop too early that morning, and you saw it through the window. She recognises the headphones round your neck before she recognises you."
+    }
+   ],
+   "choice": {
+    "prompt": "Everyone's looking. What do you say?",
+    "options": [
+     {
+      "text": "\"I saw you were lost, and I didn't say anything. Sorry.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "There's a small silence, and then she laughs out loud. \"I walked for twenty-five minutes!\" She tells the story for weeks. In her version, you're quite funny."
+       }
+      ],
+      "note": "In her version, you're quite funny.",
+      "trust": {
+       "nadia": 1
+      }
+     },
+     {
+      "text": "\"No, I don't think so. Welcome!\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "She raises an eyebrow and shakes your hand. It takes until Thursday before she mentions trams."
+       }
+      ],
+      "note": "She mentioned trams on Thursday.",
+      "trust": {
+       "nadia": -1
+      }
+     },
+     {
+      "text": "Say hello, and explain it to her later, alone.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "You practise it all morning. At noon you say it, badly. She listens to the end and gives you half of her map. \"Fold three,\" she says. \"The canteen's hidden.\""
+       }
+      ],
+      "note": "She gave you half of the map."
+     }
+    ]
+   },
+   "next": "lunch",
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "9:30\nthe new team",
+      "secs": 5.5375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "You put your headphones on, that first morning.",
+      "pan": [
+       0.28,
+       0.5
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "nadia",
+        "face": "surprised",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Everyone, this is Nadia. She'll be sitting right next to you. Have you two met?"
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.21,
+       0.28
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "nadia",
+        "face": "surprised",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "It's the woman with the map."
+       }
+      ],
+      "pan": [
+       0.15,
+       0.22
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She got off one stop too early that morning, and you saw it through the window."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "nadia",
+        "face": "surprised",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She recognises the headphones round your neck before she recognises you."
+       }
+      ],
+      "pan": [
+       0.38,
+       0.45
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "There's a small silence, and then she laughs out loud.",
+         "fx": [
+          [
+           "laugh_f2",
+           38
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"I walked for twenty-five minutes!\""
+        }
+       ],
+       "pan": [
+        0.67,
+        0.45
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She tells the story for weeks. In her version, you're quite funny."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She raises an eyebrow and shakes your hand."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "It takes until Thursday before she mentions trams."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.42
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You practise it all morning. At noon you say it, badly."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "She listens to the end and gives you half of her map."
+        }
+       ],
+       "pan": [
+        0.36,
+        0.58
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"Fold three,\" she says."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"The canteen's hidden.\""
+        }
+       ],
+       "pan": [
+        0.4,
+        0.62
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lunch",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "nadia",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Wednesday, 13:30 · after lunch"
+    },
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.5,
+       "face": "worried",
+       "look": 0
+      }
+     ],
+     "caption": "Wednesday, 23:00"
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "tram": "talked"
+     },
+     "text": "You had lunch with Nadia and Karim. You talked about Lyon, about cats, about the terrible coffee machine. Now, at night, you replay it: you interrupted Karim once, you told a joke that didn't land, and there was a silence after your story about the bike. She must think you're boring."
+    },
+    {
+     "if": {},
+     "text": "You finally had lunch with Nadia and Karim. You talked about Lyon, about cats, about the terrible coffee machine. Now, at night, you replay it: you interrupted Karim once, you told a joke that didn't land, and there was a silence after your story about the bike. She must think you're boring."
+    }
+   ],
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "(text) So? The new colleague? Nice?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Nice. But I was awkward. She probably thinks I'm weird.\"",
+       "answer": "You always say that. Nobody ever thinks you're weird.",
+       "face": "thinking",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"Nice! I think it went okay, actually.\"",
+       "answer": "Look at you! Invite her for coffee.",
+       "face": "happy",
+       "stats": {
+        "courage": 0.5
+       }
+      },
+      {
+       "text": "\"Don't know.\"",
+       "answer": "Helpful 😂",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "Nadia suggests lunch again on Friday. What do you do?",
+    "options": [
+     {
+      "text": "Find an excuse. She's being polite, and you were bad company.",
+      "tag": "fell",
+      "set": {
+       "lunch": "excuse"
+      },
+      "stats": {
+       "connection": -2,
+       "courage": -1
+      },
+      "note": "She asked Karim instead. And wondered if she'd said something wrong.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "Friday",
+       "say": {
+        "who": "nadia",
+        "text": "Oh, okay. No problem. Another time maybe."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "She goes with Karim. Later, Karim tells you she asked whether you didn't like her. She had been worried about the same silence as you."
+       }
+      ],
+      "trust": {
+       "nadia": -2
+      }
+     },
+     {
+      "text": "\"People usually like me more than I think.\" Say yes to Friday.",
+      "tag": "resisted",
+      "set": {
+       "lunch": "yes"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 2
+      },
+      "note": "Friday lunch is now a tradition.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "Friday",
+       "say": {
+        "who": "nadia",
+        "text": "I told my sister I met two normal people here. High praise from me."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Friday's lunch is easier. Nadia mentions she was worried she talked too much on Wednesday. You both laugh: you'd been worrying about opposite things. Friday lunch becomes a tradition."
+       }
+      ],
+      "trust": {
+       "nadia": 2
+      }
+     },
+     {
+      "text": "Say yes, but listen more and talk less, to avoid mistakes.",
+      "tag": "mixed",
+      "set": {
+       "lunch": "careful"
+      },
+      "stats": {
+       "connection": 0
+      },
+      "note": "No mistakes. Not much of you either.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "nadia",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "You avoid every possible awkward moment, and the conversation stays flat. Trying not to be boring made you less interesting."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "liking_gap",
+    "title": "People like us more than we think",
+    "body": "After talking with someone new, we tend to underestimate how much they liked us and enjoyed our company. We replay our own awkward moments, while the other person barely noticed them and was busy worrying about their own.",
+    "research": "Boothby, Cooney, Sandstrom and Clark (2018) asked strangers to chat, then rate how much they liked their partner and how much they thought their partner liked them. Consistently, people thought they were liked less than they actually were. This \"liking gap\" appeared in the lab, among new university room-mates, and at workshops, and lasted for months among room-mates.",
+    "better": "After a conversation, assume you were probably liked more than you feel you were. Act on that: accept the next invitation, or make one yourself."
+   },
+   "next": "party",
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [],
+      "card": "Wednesday, 13:30",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.16,
+       0.38
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "karim",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You had lunch with Nadia and Karim."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.16,
+       0.23
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You talked about Lyon, about cats, about the terrible coffee machine."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "23:00",
+      "tr": "fade",
+      "score": "",
+      "secs": 3.0,
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.17,
+       0.39
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now, at night, you replay it: you interrupted Karim once,"
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "you told a joke that didn't land, and there was a silence after your story about the bike."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.4,
+      "tr": "dissolve",
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She must think you're boring."
+       }
+      ],
+      "tr": "fade",
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "karim",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You finally had lunch with Nadia and Karim."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.12,
+       0.19
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "You talked about Lyon, about cats, about the terrible coffee machine."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "23:00",
+      "tr": "fade",
+      "score": "",
+      "secs": 3.0,
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.69,
+       0.47
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Now, at night, you replay it: you interrupted Karim once,"
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "you told a joke that didn't land, and there was a silence after your story about the bike."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "tr": "hold"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.4,
+      "tr": "dissolve",
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "She must think you're boring."
+       }
+      ],
+      "tr": "fade",
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "tram": "talked"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Oh, okay. No problem. Another time maybe."
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She goes with Karim."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "Later, Karim tells you she asked whether you didn't like her."
+        }
+       ],
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "She had been worried about the same silence as you."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [],
+       "card": "Friday",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.32,
+        0.54
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "I told my sister I met two normal people here. High praise from me."
+        }
+       ],
+       "who": "nadia"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Friday's lunch is easier."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.52
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nadia mentions she was worried she talked too much on Wednesday."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You both laugh: you'd been worrying about opposite things.",
+         "fx": [
+          [
+           "laugh_f3",
+           4
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "karim",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Friday lunch becomes a tradition."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.34
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "nadia",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "You avoid every possible awkward moment, and the conversation stays flat."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.34,
+        0.41
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Trying not to be boring made you less interesting."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "party",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "karl",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "Thursday, 19:00 · office opening drinks",
+     "say": {
+      "who": "karl",
+      "text": "...and then I said, Tangier? My mother's from there too! Small world! Anyway, so the insurance..."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "The opening party. Karl, the salesman you met at the airport years ago, is now a supplier, and he's been talking about insurance for twenty minutes. Across the room, Nadia and Julien are laughing; you'd like to join them. But leaving Karl feels rude. Maybe he's enjoying this, and maybe he'd be hurt."
+    }
+   ],
+   "talk": [
+    {
+     "who": "karl",
+     "line": [
+      {
+       "if": {},
+       "text": "You're not getting bored, are you? Ha!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"No, no! Go on.\"",
+       "answer": "Good! So the premium...",
+       "face": "happy",
+       "stats": {
+        "courage": -0.5
+       }
+      },
+      {
+       "text": "\"Not at all. I'll have to go and say hello to my team in a minute though.\"",
+       "answer": "Of course, of course!",
+       "face": "neutral",
+       "stats": {
+        "courage": 0.5
+       }
+      }
+     ]
+    }
+   ],
+   "choice": {
+    "prompt": "How do you end this?",
+    "options": [
+     {
+      "text": "Hear him out. Leaving in the middle of his story would be rude.",
+      "tag": "fell",
+      "set": {
+       "party": "stayed"
+      },
+      "stats": {
+       "connection": -1,
+       "courage": -1
+      },
+      "note": "Forty minutes. Karl had wanted to leave after ten.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karl",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "Forty minutes later",
+       "say": {
+        "who": "karl",
+        "text": "Well! I should... my train, actually."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Forty minutes. When Karl finally mentions his train, he looks relieved. He had been trying to leave for half an hour, but thought you were enjoying it. Nadia and Julien have gone."
+       }
+      ]
+     },
+     {
+      "text": "\"Karl, it was good to catch up. I'm going to say hi to my team!\"",
+      "tag": "resisted",
+      "set": {
+       "party": "ended"
+      },
+      "stats": {
+       "connection": 2,
+       "courage": 1
+      },
+      "note": "Karl looked relieved. You caught the end of Julien's story.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "julien",
+        "text": "There you are! You have to hear the rest of this."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "Karl smiles, almost relieved: \"Of course! Great to see you.\" Thirty seconds later you're laughing at Julien's story about the Paris office coffee machine. Nobody was hurt; two people got what they wanted."
+       }
+      ]
+     },
+     {
+      "text": "Look at your phone. \"Sorry, I really have to take this one.\"",
+      "tag": "mixed",
+      "set": {
+       "party": "fake"
+      },
+      "stats": {
+       "connection": 0,
+       "courage": -1
+      },
+      "note": "It worked. You felt a bit silly.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "It works, but you spend the next ten minutes pretending to be on the phone in the corridor, in case Karl sees you. A simple, kind sentence would have been easier."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "ending",
+    "title": "Conversations rarely end when anyone wants",
+    "body": "Most conversations end either before or after the moment we'd like. Because politeness hides what each person wants, nobody knows when the other wants to leave, and we're bad at guessing. Often both people want to go and both stay, out of courtesy.",
+    "research": "Mastroianni and colleagues (2021) studied 932 conversations. Only about 2% ended when both people wanted them to, and only about 30% when even one person wanted. People were poor at guessing when their partner wanted to stop, often off by around 64%. Many conversations ran longer than either person wished.",
+    "bar": {
+     "a": "conversations ending when both wanted (%)",
+     "av": 2,
+     "b": "ending when at least one wanted (%)",
+     "bv": 30,
+     "max": 40
+    },
+    "better": "You can't read the other person's mind, so don't try. When you're ready to move on, end warmly and clearly: thank them, name what's next, leave. They'll most likely be fine, or relieved."
+   },
+   "next": null,
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "Thursday, 19:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.5,
+       0.28
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "...and then I said, Tangier? My mother's from there too! Small world! Anyway, so the insurance..."
+       }
+      ],
+      "who": "karl"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "The opening party. Karl, the salesman you met at the airport years ago,"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "is now a supplier, and he's been talking about insurance for twenty minutes."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nadia",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Across the room, Nadia and Julien are laughing; you'd like to join them.",
+        "fx": [
+         [
+          "laughs2",
+          34
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.76,
+       0.69
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "But leaving Karl feels rude."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Maybe he's enjoying this, and maybe he'd be hurt."
+       }
+      ],
+      "score": ""
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [],
+       "card": "Forty minutes later",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.39,
+        0.61
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Well! I should... my train, actually."
+        }
+       ],
+       "who": "karl"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Forty minutes. When Karl finally mentions his train, he looks relieved."
+        }
+       ],
+       "pan": [
+        0.34,
+        0.41
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "He had been trying to leave for half an hour, but thought you were enjoying it."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nadia and Julien have gone."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.14,
+        0.21
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "There you are! You have to hear the rest of this."
+        }
+       ],
+       "who": "julien",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "nadia",
+         "face": "happy",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Karl smiles, almost relieved: \"Of course! Great to see you.\""
+        }
+       ],
+       "pan": [
+        0.15,
+        0.22
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Thirty seconds later you're laughing at Julien's story about the Paris office coffee machine.",
+         "fx": [
+          [
+           "laughs2",
+           28
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Nobody was hurt; two people got what they wanted."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "It works, but you spend the next ten minutes pretending to be on the phone in the corridor, in case Karl sees you."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "A simple, kind sentence would have been easier."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "Nadia",
+   "text": [
+    {
+     "if": {
+      "tram": "talked",
+      "lunch": "yes"
+     },
+     "text": "A tram ride, a Friday lunch tradition, and the first new friend you've made in years."
+    },
+    {
+     "if": {
+      "lunch": "yes"
+     },
+     "text": "You almost lost her to your own worries. Friday lunches happened anyway."
+    },
+    {
+     "if": {},
+     "text": "A polite colleague. The friendship is still waiting for someone to make a move."
+    }
+   ]
+  },
+  {
+   "title": "Small moments",
+   "text": [
+    {
+     "if": {
+      "barista": "chat"
+     },
+     "text": "Léa starts your flat white when she sees you. The new neighbourhood feels like yours."
+    },
+    {
+     "if": {},
+     "text": "Fast coffee, anonymous mornings."
+    }
+   ]
+  },
+  {
+   "title": "The party",
+   "text": [
+    {
+     "if": {
+      "party": "ended"
+     },
+     "text": "You ended a conversation kindly, and found the one you wanted."
+    },
+    {
+     "if": {
+      "party": "stayed"
+     },
+     "text": "Forty minutes with Karl, who wanted to leave as much as you did."
+    },
+    {
+     "if": {},
+     "text": "A fake phone call, and ten minutes in the corridor."
+    }
+   ]
+  }
+ ],
+ "teaser": "Next: dinner with Nadia and her friends. You've prepared topics, rehearsed stories, and you're terrified of silences. The research says you're preparing the wrong thing.",
+ "cards": [
+  {
+   "id": 1122,
+   "title": "Talk to the stranger",
+   "ev": "Strong",
+   "idea": "We expect conversations with strangers to be awkward and unwanted. They usually go much better, for both people.",
+   "more": [
+    [
+     "Why it happens",
+     "We underestimate how interested others are in talking, and overestimate the risk of rejection."
+    ],
+    [
+     "The evidence",
+     "Epley and Schroeder (2014): commuters who talked to strangers had more positive journeys than those who kept to themselves, despite predicting the opposite."
+    ],
+    [
+     "How to use it",
+     "Use small openings: a shared situation, a lanyard, a question. One easy line is enough."
+    ]
+   ],
+   "keep": "They're more willing than you think.",
+   "src": "Epley and Schroeder, 2014",
+   "url": "https://doi.org/10.1037/a0037323"
+  },
+  {
+   "id": 1123,
+   "title": "Thirty human seconds",
+   "ev": "Moderate",
+   "idea": "A smile, eye contact and a sentence with the barista measurably improve mood and belonging.",
+   "more": [
+    [
+     "Why it happens",
+     "Even tiny social contacts meet a basic need to belong; efficiency removes them."
+    ],
+    [
+     "The evidence",
+     "Sandstrom and Dunn (2014): Starbucks customers told to have a genuine moment with the barista felt better and more connected than those told to be efficient."
+    ],
+    [
+     "How to use it",
+     "Make your daily transactions slightly human. It costs seconds."
+    ]
+   ],
+   "keep": "Small talk is not small.",
+   "src": "Sandstrom and Dunn, 2014",
+   "url": "https://doi.org/10.1177/1948550613502990"
+  },
+  {
+   "id": 1124,
+   "title": "You were liked more than you think",
+   "ev": "Strong",
+   "idea": "After meeting someone, we underestimate how much they liked us. Act as if it went better than it felt.",
+   "more": [
+    [
+     "Why it happens",
+     "We replay our own awkward moments; the other person barely noticed, busy with their own."
+    ],
+    [
+     "The evidence",
+     "Boothby et al. (2018): strangers, room-mates and workshop participants consistently underestimated how much others liked them, for months."
+    ],
+    [
+     "How to use it",
+     "Don't cancel the second meeting because of the first one's awkward bits. Accept, or invite."
+    ]
+   ],
+   "keep": "Your awkward moment was their forgettable one.",
+   "src": "Boothby, Cooney, Sandstrom and Clark, 2018",
+   "url": "https://doi.org/10.1177/0956797618783714"
+  },
+  {
+   "id": 1125,
+   "title": "End it kindly, clearly",
+   "ev": "Strong",
+   "idea": "Only 2% of conversations end when both people want. Don't guess; end warmly when you're ready.",
+   "more": [
+    [
+     "Why it happens",
+     "Politeness hides what each person wants, so nobody can coordinate the ending."
+    ],
+    [
+     "The evidence",
+     "Mastroianni et al. (2021): of 932 conversations, about 2% ended when both wanted, and about 30% when at least one did."
+    ],
+    [
+     "How to use it",
+     "\"Really nice talking. I'm going to [next thing]. Enjoy!\" Clear, kind, done."
+    ]
+   ],
+   "keep": "Leaving kindly is a gift to both.",
+   "src": "Mastroianni et al., 2021",
+   "url": "https://doi.org/10.1073/pnas.2011809118"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Commuters were asked to talk to a stranger or keep to themselves. What happened?",
+   "options": [
+    "Talking felt worse, as they predicted",
+    "Talking felt better, though they predicted the opposite",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "Epley and Schroeder (2014): people underestimate how much others want to talk."
+  },
+  {
+   "q": "What did a brief genuine moment with a barista do?",
+   "options": [
+    "Nothing measurable",
+    "Improved mood and sense of belonging",
+    "Made people late"
+   ],
+   "answer": 1,
+   "why": "Sandstrom and Dunn (2014)."
+  },
+  {
+   "q": "After a first conversation, people usually think their partner liked them...",
+   "options": [
+    "More than they really did",
+    "Less than they really did",
+    "Exactly as much"
+   ],
+   "answer": 1,
+   "why": "The liking gap (Boothby et al., 2018)."
+  },
+  {
+   "q": "About what share of conversations end when both people want them to?",
+   "options": [
+    "About 2%",
+    "About 50%",
+    "About 90%"
+   ],
+   "answer": 0,
+   "why": "Mastroianni et al. (2021)."
+  },
+  {
+   "q": "The best way out of a conversation that's gone on too long?",
+   "options": [
+    "Wait until the other person stops",
+    "A fake phone call",
+    "End warmly and clearly: thank them and say what you're doing next"
+   ],
+   "answer": 2,
+   "why": "You can't read their mind; they may well want to stop too."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "card": "A few months later",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.51,
+     0.29
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A tram ride, a Friday lunch tradition, and the first new friend you've made in years."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tram": "talked",
+       "lunch": "yes"
+      },
+      {
+       "lunch": "yes"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You almost lost her to your own worries. Friday lunches happened anyway."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tram": "talked",
+       "lunch": "yes"
+      },
+      {
+       "lunch": "yes"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A polite colleague."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "tram": "talked",
+       "lunch": "yes"
+      },
+      {
+       "lunch": "yes"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The friendship is still waiting for someone to make a move."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "tram": "talked",
+       "lunch": "yes"
+      },
+      {
+       "lunch": "yes"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.39,
+     0.61
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lea",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Léa starts your flat white when she sees you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "barista": "chat"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "The new neighbourhood feels like yours."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "barista": "chat"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.53,
+     0.31
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lea",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Fast coffee, anonymous mornings."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "barista": "chat"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nadia",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "You ended a conversation kindly, and found the one you wanted."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "party": "ended"
+      },
+      {
+       "party": "stayed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "Forty minutes with Karl, who wanted to leave as much as you did."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "party": "ended"
+      },
+      {
+       "party": "stayed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "building",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "A fake phone call, and ten minutes in the corridor."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "party": "ended"
+      },
+      {
+       "party": "stayed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "building",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.44,
+     0.66
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}
