@@ -274,7 +274,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
 
     /** whoever listens, seen from behind, close to the lens and out of focus */
     private fun shoulder(s: Setup, o: Person, key: Light, set: Int, ex: Float, ey: Float, ez: Float, asp: Float) {
-        val b = near!!; val a = o.actor; share(key, o.light); own(o.light, o); val l = o.light; for (k in 0..2) { l.lc[k] *= .22f; l.sc[k] *= .30f; l.rc[k] *= .75f }; l.w = b.w.toFloat(); l.h = b.h.toFloat(); l.hatch = 0f
+        val b = near!!; val a = o.actor; share(key, o.light); own(o.light, o); val l = o.light; for (k in 0..2) { l.lc[k] *= .62f; l.sc[k] *= .52f; l.rc[k] *= 1.1f }; l.w = b.w.toFloat(); l.h = b.h.toFloat(); l.hatch = 0f
         bones(o.model, a.pose.out, a.body.bones.size); express(o.model, set, a.face)
         G.glEnable(G.GL_DEPTH_TEST); G.glDepthMask(true); G.glDisable(G.GL_BLEND); G.glBindFramebuffer(G.GL_FRAMEBUFFER, b.multi); G.glViewport(0, 0, b.w, b.h); G.glClearColor(0f, 0f, 0f, 0f); G.glClear(G.GL_COLOR_BUFFER_BIT or G.GL_DEPTH_BUFFER_BIT)
         G.glActiveTexture(G.GL_TEXTURE3); G.glBindTexture(G.GL_TEXTURE_2D, noise); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, shadow[1]); wear(o.model); draw(o.model, BODY, l, false, set)

@@ -23,6 +23,7 @@ def shot(name):
     d = adb("exec-out", "screencap", "-p").stdout
     open(f"{OUT}/{name}.png", "wb").write(d)
 eps = {json.load(open(f))["id"]: json.load(open(f)) for f in sorted(glob.glob("app/src/main/assets/mind/*.json"))}
+sh("wm size 720x1600"); sh("wm density 280")  # the same layout as on a real phone, with half the dots to draw
 sh("settings put global window_animation_scale 1"); sh(f"pm grant {PKG} android.permission.POST_NOTIFICATIONS")
 sh("settings put secure immersive_mode_confirmations confirmed"); sh("settings put global hide_error_dialogs 1"); sh("pm disable-user --user 0 com.google.android.apps.nexuslauncher"); time.sleep(60)
 adb("logcat", "-c")
