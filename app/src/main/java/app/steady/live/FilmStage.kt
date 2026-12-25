@@ -128,7 +128,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     fun goesOn(n: Setup): Boolean { val o = s; return n.hold && o != null && o.kind == n.kind && o.place == n.place && o.cast.firstOrNull()?.who == n.cast.firstOrNull()?.who }
 
     fun cut(n: Setup) {
-        val on = goesOn(n); s = n; lastT = 0f
+        val on = goesOn(n); if (!on) from = n; s = n; lastT = 0f
         for (p in n.cast + listOfNotNull(n.over)) people[p.who]?.let { q ->
             q.actor.others = if (n.kind == "wide") n.cast.filter { it.who != p.who }.mapNotNull { people[it.who]?.actor } else emptyList(); q.actor.weight = p.weight; q.actor.begin(p.keys, if (p.who == n.speaker) n.speech else null, n.seed, n.length, on, p.phone); q.actor.step(.0001f)
         }
@@ -180,8 +180,10 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
 
     // ------------------------------------------------------------ one picture
 
+    /** @param s who is there and what they do; the camera is the one of the shot it began with */
     private fun draw(s: Setup, age: Float, camAge: Float, say: Float, look: Finish, screen: Int, sweep: Float) {
         if (s.kind == "title") { title(s, age, look, screen); return }
+        val b0 = from ?: s
         val asp = w / h.toFloat(); val gr = Sets.grade(s.grade); val pl = Sets.place(s.place); val dt = (age - lastT).coerceIn(0f, .1f); lastT = age; val set = frames % 3
         val q = 1 - exp(-camAge / 5.5f); val cast = s.cast.filter { it.who in people }; val clock = look.clock
         // ---- acting
@@ -189,17 +191,17 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         // ---- how much of the painting we see
         val pic = places[s.place] ?: return; pic.used = frames; val pa = pic.w / pic.h.toFloat(); val wide = s.kind == "wide"
         val base = when (s.kind) { "close" -> 1.5f; "medium", "insert" -> 1.28f; "ots" -> 1.36f; else -> 1.08f }
-        val z0 = s.zoomA + (s.zoomB - s.zoomA) * q; val zoom = base * (1 + (z0 - 1) * (if (s.soft) .5f else 1f))
+        val z0 = b0.zoomA + (b0.zoomB - b0.zoomA) * q; val zoom = base * (1 + (z0 - 1) * (if (s.soft) .5f else 1f))
         val hx = .006f * (sin(clock * .83f) + .6f * sin(clock * 1.9f + 1)); val hy = .0042f * sin(clock * 1.13f + 2)
-        var pan = s.panA + (s.panB - s.panA) * q
+        var pan = b0.panA + (b0.panB - b0.panA) * q
         val fu = asp / (pa * zoom); val fv = 1 / zoom
-        if (wide && cast.isNotEmpty()) { val spot = pl.spots[(s.seed ushr 3) % pl.spots.size]; val drift = (s.panB - s.panA).coerceIn(-.10f, .10f) * .5f * (q - .5f); pan = ((spot - fu / 2) / (1 - fu)).coerceIn(.01f, .99f); crop[0] = pan * (1 - fu) + drift * fu } else crop[0] = pan * (1 - fu)
+        if (wide && cast.isNotEmpty()) { val spot = pl.spots[(b0.seed ushr 3) % pl.spots.size]; val drift = (b0.panB - b0.panA).coerceIn(-.10f, .10f) * .5f * (q - .5f); pan = ((spot - fu / 2) / (1 - fu)).coerceIn(.01f, .99f); crop[0] = pan * (1 - fu) + drift * fu } else crop[0] = pan * (1 - fu)
         crop[0] = crop[0] - hx * fu; crop[1] = (1 - fv) / 2 + hy * fv; crop[2] = fu; crop[3] = fv
         // ---- the camera
-        val main = cast.firstOrNull()?.let { people[it.who] }; val c = s.cam; val vp = floor.vp; var tv = 0f; var ex = 0f; var ey = 0f; var ez = 40f; var dist = 40f
+        val main = cast.firstOrNull()?.let { people[it.who] }; val c = b0.cam; val vp = floor.vp; var tv = 0f; var ex = 0f; var ey = 0f; var ez = 40f; var dist = 40f
         if (wide && cast.isNotEmpty()) {
             // people stand on the painted floor: the painter's horizon is ours, and the crop of the picture moves them along
-            val mid = base * (1 + ((s.zoomA + s.zoomB) / 2 - 1)); val fum = asp / (pa * mid); val fvm = 1 / mid; val u0 = (pl.spots[(s.seed ushr 3) % pl.spots.size] - fum / 2).coerceIn(.01f * (1 - fum), .99f * (1 - fum)); val v0 = (1 - fvm) / 2
+            val mid = base * (1 + ((b0.zoomA + b0.zoomB) / 2 - 1)); val fum = asp / (pa * mid); val fvm = 1 / mid; val u0 = (pl.spots[(b0.seed ushr 3) % pl.spots.size] - fum / 2).coerceIn(.01f * (1 - fum), .99f * (1 - fum)); val v0 = (1 - fvm) / 2
             val tall = tall(cast.size) / 17.6f; val yh = (pl.horizon - v0) / fvm; ey = (pl.feet - yh) / tall; dist = DEEP; ez = dist; tv = 1 / (2 * tall * dist)
             lensOf(tv, asp, 1 - 2 * yh); look(view, 0f, ey, ez, 0f, ey, 0f, 0f); times(proj, view, tmp)
             val kx = fum / fu; val ky = fvm / fv; val bx = kx + 2 * (u0 - crop[0]) / fu - 1; val by = 1 - 2 * (v0 - crop[1]) / fv - ky

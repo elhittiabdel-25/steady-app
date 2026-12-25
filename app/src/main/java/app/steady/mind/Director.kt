@@ -177,9 +177,9 @@ internal object Director {
 
     /**
      * @param where episode, scene and moment, e.g. "s2e1/call/open1"; @param words what is written under the picture; @param say the voice that is heard with it, or null;
-     * @param seconds how long the shot is expected to last; @param screen somebody is about to read a phone, or has just done so
+     * @param again how many shots of the same person, just as close, came right before this one; @param seconds how long the shot is expected to last; @param screen somebody is about to read a phone, or has just done so
      */
-    fun setup(s: Shot, f: FilmScene, where: String, words: String, say: Speech?, seconds: Float, seed: Int, screen: Boolean): Setup {
+    fun setup(s: Shot, f: FilmScene, where: String, words: String, say: Speech?, seconds: Float, seed: Int, screen: Boolean, again: Int = 0): Setup {
         val r = Random(seed * 31L + 7); val side = sides(f); val hold = s.tr == "hold"; val wide = s.shot == "wide"
         val speaks = s.who?.takeIf { !s.thought && words.isNotEmpty() && !words.trimStart().startsWith("(") }
         val T = max(seconds, say?.length ?: 0f)
@@ -194,15 +194,30 @@ internal object Director {
         val sd = s.chars.firstOrNull()?.let { side[it.who] } ?: 1; val turn = (if (r.nextFloat() < .5f) 1 else -1) * (.6f + .5f * r.nextFloat()); val long = min(1f, T / 4f)
         // closer when it hurts, a little further when it doesn't
         val tight = when (s.chars.firstOrNull()?.face) { "angry", "sad", "worried" -> .94f; "happy", "neutral" -> 1.04f; else -> 1f }
+        val v = if (s.chars.isEmpty() || s.shot != "close" && s.shot != "medium" || cast.any { it.phone }) VIEW[0] else view(s.chars[0].face, again, r.nextFloat()); val va = v[0] * sd; val ve = v[1]; val vd = v[2]; val vy = v[3]
         val cam = when (s.shot) {
-            "medium" -> Cam(floatArrayOf(.05f * turn, -.05f * turn * long), floatArrayOf(.04f, .01f), floatArrayOf(20.8f, 19.4f), 30f, .5f - sd * .065f, .268f)
+            "medium" -> Cam(floatArrayOf(.05f * turn + va, -.05f * turn * long + va), floatArrayOf(.04f + ve * .6f, .01f + ve * .6f), floatArrayOf(20.8f * vd, 19.4f * vd), 30f, .5f - sd * .065f, .268f + vy)
             "ots" -> Cam(floatArrayOf(sd * .05f, sd * .01f), floatArrayOf(.03f, .02f), floatArrayOf(15.6f, 14.8f), 26f, .5f - sd * .11f, .285f)
-            else -> Cam(floatArrayOf(.05f * turn, -.035f * turn * long), floatArrayOf(.02f, -.02f), floatArrayOf(12.7f * tight, 11.9f * tight), 23f, .5f - sd * .025f, .295f)
+            else -> Cam(floatArrayOf(.05f * turn + va, -.035f * turn * long + va), floatArrayOf(.02f + ve, -.02f + ve), floatArrayOf(12.7f * tight * vd, 11.9f * tight * vd), 23f, .5f - sd * .025f, .295f + vy)
         }
+        // seen from somewhere else, another part of the place is behind them
+        fun behind(p: Float) = if (v[4] == 0f) p else (p + v[4] * sd).let { if (it < .02f || it > .98f) p - v[4] * sd else it }.coerceIn(0f, 1f)
         val over = s.over?.takeIf { s.shot == "ots" && cast.isNotEmpty() && it != cast[0].who }?.let { w -> Part(w, listOf(Key(0f, "neutral", 5f, listOf(Ch.HY to -sd * .10f, Ch.HP to .02f)), Key(T * .5f, null, 4f, listOf(Ch.HP to .07f, Ch.HR to .03f)), Key(T * .5f + .5f, null, 4f, listOf(Ch.HP to .01f))), sd.toFloat(), 8f) }
         val loud = say != null && s.chars.firstOrNull { it.who == speaks }?.face == "angry"
-        return Setup(s.shot, s.bg, s.grade, f.weather == "rain" && s.bg == f.bg, cast, over, cam, s.panA, s.panB, s.zoomA, s.zoomB, speaks, if (speaks != null) say else null, T, seed, hold, if (s.sfx == "hit") .10f else if (loud) .03f else 0f)
+        return Setup(s.shot, s.bg, s.grade, f.weather == "rain" && s.bg == f.bg, cast, over, cam, behind(s.panA), behind(s.panB), s.zoomA, s.zoomB, speaks, if (speaks != null) say else null, T, seed, hold, if (s.sfx == "hit") .10f else if (loud) .03f else 0f)
     }
+
+    /** where the camera stands: how far round to the side they look to, how high, how far away, how much lower the eyes are in the frame, how much the place behind them moves */
+    private val VIEW = arrayOf(floatArrayOf(0f, 0f, 1f, 0f, 0f), floatArrayOf(.30f, .01f, .84f, .022f, .20f), floatArrayOf(-.34f, -.03f, 1.10f, -.006f, -.22f), floatArrayOf(.05f, -.16f, .95f, .010f, 0f), floatArrayOf(.04f, .15f, 1.03f, .004f, 0f))
+    /** The angle says how they feel: strong from below, small from above, close and open when they worry, from the side when they think. The same face twice in a row never comes from the same spot. */
+    private fun view(face: String, again: Int, r: Float): FloatArray = VIEW[if (again % 3 == 1) 1 else if (again % 3 == 2) 2 else when (face) {
+        "angry" -> if (r < .45f) 3 else 0
+        "smug" -> if (r < .35f) 3 else if (r < .5f) 2 else 0
+        "sad" -> if (r < .40f) 4 else if (r < .55f) 1 else 0
+        "worried" -> if (r < .25f) 1 else if (r < .45f) 4 else 0
+        "thinking" -> if (r < .35f) 2 else 0
+        else -> if (r < .18f) 1 else if (r < .36f) 2 else 0
+    }]
 
     /** the title: eyes that look straight at you */
     private fun stare(k: Role): List<Key> { k.key(0f, k.face, 6f, Ch.HP to .03f, Ch.HR to k.f(.05f), Ch.HY to k.f(.10f)); k.key(1.2f + k.r.nextFloat(), null, 9f, Ch.GX to k.f(.22f)); k.key(2.4f + k.r.nextFloat() * .6f, k.face, 8f, Ch.GX to 0f, Ch.HP to .06f, *(if (k.face == "angry") arrayOf(Ch.BD to 1.3f) else emptyArray())); return k.keys }

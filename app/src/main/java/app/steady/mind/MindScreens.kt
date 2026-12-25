@@ -98,8 +98,8 @@ fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}) {
         Text("Play through real situations, see where your choices lead, and learn the psychology behind them. Your choices are remembered across the whole story.", style = Body)
 
         Panel(border = Pal.amber, onClick = { go(Screen.MindLive) }) {
-            Eyebrow("New · test", Pal.amberSoft)
-            Text("The call, live in 3D", color = Pal.text, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
+            Eyebrow("Short scene", Pal.amberSoft)
+            Text("The call", color = Pal.text, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
             Text("Hamza calls, and reacts to what you answer. Two minutes, best with headphones. Your story doesn't change.", color = Pal.text2, fontSize = 14.sp, lineHeight = 20.sp)
         }
 

@@ -45,7 +45,7 @@
      "caption": "Friday, 17:40 · your desk",
      "say": {
       "who": "christian",
-      "text": "Open with the Dupont family. Four trips booked after our emails. That's the story."
+      "text": "Open with the Dupont family. Four orders after our emails. That's the story."
      },
      "props": [
       "laptop"
@@ -63,7 +63,7 @@
    "text": [
     {
      "if": {},
-     "text": "The Duponts are real, and their story is lovely. But across 180,000 customers, the repeat booking rate this quarter is 11.2%, the same as last year. The campaign didn't move it."
+     "text": "The Duponts are real, and their story is lovely. But across 180,000 customers, the repeat order rate this quarter is 11.2%, the same as last year. The campaign didn't move it."
     }
    ],
    "choice": {
@@ -272,7 +272,7 @@
       "text": [
        {
         "if": {},
-        "text": "Open with the Dupont family. Four trips booked after our emails. That's the story."
+        "text": "Open with the Dupont family. Four orders after our emails. That's the story."
        }
       ],
       "who": "christian",
@@ -331,7 +331,7 @@
       "chars": [],
       "insert": {
        "kind": "bars",
-       "title": "Repeat bookings",
+       "title": "Repeat orders",
        "lines": [
         "Last year|11.2",
         "This quarter|11.2"
@@ -356,7 +356,7 @@
       "text": [
        {
         "if": {},
-        "text": "But across 180,000 customers, the repeat booking rate this quarter is 11.2%, the same as last year."
+        "text": "But across 180,000 customers, the repeat order rate this quarter is 11.2%, the same as last year."
        }
       ]
      },
@@ -1564,7 +1564,7 @@
     "face": "happy",
     "fact": "Your old notes: DataNova launched this tool eight months ago.",
     "lines": [
-     "It reads your booking history, night after night.",
+     "It reads your order history, night after night.",
      "Our clients have used it for five years, and they never leave.",
      "You'd see the first results within a month.",
      "I'd be happy to train your team myself."

@@ -41,7 +41,7 @@ if mode in ("all", "shots"):
         s = [x for x in e["scenes"] if not x.get("echo")][i % 3]
         targets += [(eid, s["id"], ["last", "choice", "outcome0", "outcome1", "debrief", "talk"][i % 6])]
     for eid, sc, step in targets:
-        start(eid, f"{sc}/{step}"); time.sleep(7); shot(f"{eid}_{sc}_{step}")
+        clear(); start(eid, f"{sc}/{step}"); ready(); time.sleep(4); shot(f"{eid}_{sc}_{step}")
     # play each kind of game by touch
     w, h = [int(x) for x in sh("wm size").strip().split()[-1].split("x")]
     def tap(x, y): sh(f"input tap {int(w*x)} {int(h*y)}")

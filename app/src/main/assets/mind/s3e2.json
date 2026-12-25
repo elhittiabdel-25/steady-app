@@ -1539,7 +1539,7 @@
    "text": [
     {
      "if": {},
-     "text": "120,000 confirmation texts haven't gone out. People are standing at airport counters without a booking code. Lina is asking the room. Nobody else in the room knows that you knew."
+     "text": "120,000 confirmation texts haven't gone out. People are standing at pick-up counters without a code. Lina is asking the room. Nobody else in the room knows that you knew."
     }
    ],
    "choice": {
@@ -1682,7 +1682,7 @@
       "text": [
        {
         "if": {},
-        "text": "People are standing at airport counters without a booking code."
+        "text": "People are standing at pick-up counters without a code."
        }
       ]
      },

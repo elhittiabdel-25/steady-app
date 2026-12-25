@@ -161,9 +161,12 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
         withContext(Dispatchers.IO) { film.book }
         while (true) withFrameNanos { film.voice = if (speaker.speaking && speaker.partKey == "words") speaker.position() ?: -1f else -1f; if (film.problem != null) broken = true }
     }
+    /** the shot before, and how often the same face came in a row */
+    val before = remember { arrayOfNulls<Shot>(1) }; val again = remember { intArrayOf(0) }
     LaunchedEffect(stageKey) {
+        again[0] = if (before[0]?.let { it.shot == shot.shot && it.bg == shot.bg && it.chars.firstOrNull()?.who == shot.chars.firstOrNull()?.who } == true) again[0] + 1 else 0; before[0] = shot
         val say = shot.who?.takeIf { !shot.thought && words.isNotEmpty() }?.let { w -> film.book?.get(speaker.keyOf(w, words)) ?: Speech.ofText(words, .3f + words.length / 15f) }
-        film.show(stageKey, Director.setup(shot, f, "${e.id}/${s.id}/" + (if (seg in setOf("out", "note", "debrief")) "out$picked$i" else if (seg == "choice") "pre$i" else "$seg$i"), words, say, maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + words.length / 14.5f), stageKey, screen), shot.tr, (narrate || actors) && recorded)
+        film.show(stageKey, Director.setup(shot, f, "${e.id}/${s.id}/" + (if (seg in setOf("out", "note", "debrief")) "out$picked$i" else if (seg == "choice") "pre$i" else "$seg$i"), words, say, maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + words.length / 14.5f), stageKey, screen, again[0]), shot.tr, (narrate || actors) && recorded)
         // who comes next: read while this shot plays
         val soon = Director.needs(list.drop(i) + (when (seg) { "prev" -> f.open; "open", "talk", "game" -> f.pre.ifEmpty { f.open }.take(4); "pre", "choice" -> f.outcomes.flatMap { it.take(3) }; else -> emptyList() }) + (m.nextScene(e, sceneIdx)?.takeIf { seg !in setOf("prev", "open") }?.let { e.scenes[it].film?.open?.take(5) } ?: emptyList()) + (if (seg == "open") s.talk.map { plain("ots", it.who, "neutral") } else emptyList()), 6)
         film.keep(soon.toSet()); film.want(soon)

@@ -1297,7 +1297,7 @@
      "caption": "Thursday, 8:40",
      "say": {
       "who": "christian",
-      "text": "That exercise of yours. The directors want it. For the whole new booking site. Tomorrow at eight."
+      "text": "That exercise of yours. The directors want it. For the whole new website. Tomorrow at eight."
      }
     }
    ],
@@ -1397,7 +1397,7 @@
       "text": [
        {
         "if": {},
-        "text": "That exercise of yours. The directors want it. For the whole new booking site. Tomorrow at eight."
+        "text": "That exercise of yours. The directors want it. For the whole new website. Tomorrow at eight."
        }
       ],
       "who": "christian",

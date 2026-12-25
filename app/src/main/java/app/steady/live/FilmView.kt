@@ -63,6 +63,8 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
         if (android.os.Build.VERSION.SDK_INT >= 30) runCatching { holder.surface.setFrameRate(60f, android.view.Surface.FRAME_RATE_COMPATIBILITY_DEFAULT) }
     }
     private var newW = 0; private var newH = 0
+    /** another sharpness is waiting; since when we have been in the dark for it; dark pictures still to come */
+    private var refit = false; private var refitAt = 0L; private var blind = 0
     override fun onSurfaceChanged(gl: GL10?, w: Int, h: Int) { newW = w; newH = h }
     private fun black() { G.glBindFramebuffer(G.GL_FRAMEBUFFER, 0); G.glClearColor(0f, 0f, 0f, 1f); G.glClear(G.GL_COLOR_BUFFER_BIT) }
 
@@ -70,10 +72,14 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
 
     private fun draw() {
         if (problem != null) { black(); return }
-        if (newW > 0) { stage.resize(newW, newH); newW = 0 }
+        val sized = newW > 0; if (sized) { stage.resize(newW, newH); newW = 0 }
         stage.step(); if (!stage.awake) { black(); return }
         val t = System.nanoTime(); val gone = if (last == 0L) 0f else (t - last) / 1e9f; last = t; val dt = min(gone, .1f)
         if (gone in .001f..0.5f && now != null) { pictures++; seconds += gone; if (gone > .027f) slow++ }
+        // another sharpness only comes while a fade is dark: nobody sees the picture change its size
+        if (refit && move == MOVE_FADE && age >= OUT) { refit = false; refitAt = t; post { fit() } }
+        if (refitAt != 0L) { if (sized) { refitAt = 0L; blind = 3 } else if (t - refitAt < 500_000_000L) { black(); return } else refitAt = 0L }
+        if (blind > 0) { blind--; black(); return }
         if (!paused) { age += dt; camAge += dt; clock += dt; if (move == MOVE_FADE && age < OUT) { /* the old picture goes dark first */ } }
         lowNow += (low - lowNow) * (1 - exp(-dt * 6)); darkNow += (dark - darkNow) * (1 - exp(-dt * (if (now == null) 3f else 7f)))
         next?.let { n -> if (stage.ready(n.s)) { next = null; cut(n) } else if (age > 4f && (age * 10).toInt() % 50 == 0 && !waiting) { waiting = true; Log.i(TAG, "waiting for ${stage.needs(n.s).filter { !stage.has(it) }}") } }
@@ -98,7 +104,7 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
         if (!stage.goesOn(n.s)) camAge = 0f
         stage.cut(n.s); said = -1f; voice = -1f; now = n; stage.tidy(soon + stage.needs(n.s)); post { onCut(n.id) }
         // too slow for this phone: a little less sharp from the next shot on
-        if (++shots % 6 == 0 && pictures > 120) { val late = slow / pictures.toFloat(); if (late > .35f && sharpness > .55f) { sharpness = (sharpness - .15f).coerceAtLeast(.55f); prefs.edit().putFloat("sharpness", sharpness).apply(); post { fit() } }; Log.i(TAG, "$average pictures a second, ${(late * 100).toInt()}% late, sharpness $sharpness, ${stage.w}x${stage.h}"); pictures = 0; seconds = 0.0; slow = 0 }
+        if (++shots % 6 == 0 && pictures > 120) { val late = slow / pictures.toFloat(); if (late > .35f && sharpness > .55f) { sharpness = (sharpness - .15f).coerceAtLeast(.55f); prefs.edit().putFloat("sharpness", sharpness).apply(); refit = true }; Log.i(TAG, "$average pictures a second, ${(late * 100).toInt()}% late, sharpness $sharpness, ${stage.w}x${stage.h}"); pictures = 0; seconds = 0.0; slow = 0 }
         if (shots == 1) Log.i(TAG, "first picture ${stage.w}x${stage.h} ${G.glGetString(G.GL_RENDERER)} gl ${G.glGetError()}")
     }
 

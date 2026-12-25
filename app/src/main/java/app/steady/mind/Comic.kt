@@ -724,7 +724,7 @@ private fun DrawScope.background(kind: String, props: List<String>, tm: TextMeas
             rectF(48f, 26f, 264f, 156f, Color(0xFFF7F9FB))
             rectF(150f, 190f, 60f, 16f, Color(0xFF55606C)); rectF(120f, 206f, 120f, 6f, Color(0xFF55606C))
             if ("slides_numbers" in props) {
-                text(tm, "Q3 · repeat booking rate", 58f, 32f, k, 9f, Color(0xFF333333), bold = true)
+                text(tm, "Q3 · repeat order rate", 58f, 32f, k, 9f, Color(0xFF333333), bold = true)
                 text(tm, "11.2%", 120f, 70f, k, 34f, Color(0xFF1F5FA8), bold = true)
                 text(tm, "same as last year (11.2%)", 104f, 128f, k, 10f, Color(0xFF555555))
                 text(tm, "180,000 customers", 124f, 150f, k, 9f, Color(0xFF888888))
