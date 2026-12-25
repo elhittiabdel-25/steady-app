@@ -35,7 +35,8 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
     @Volatile private var next: Cut? = null
     private var now: Cut? = null; private var age = 0f; private var camAge = 0f; private var clock = 0f; private var said = -1f; private var last = 0L; private var move = 0; private var lowNow = .42f; private var darkNow = 1f
     private var reader: Thread? = null; private var pw = 0; private var ph = 0
-    private var sharpness = prefs.getFloat("sharpness", 1f)
+    /** every episode begins one step sharper than the last one ended: a phone that was hot or busy once isn't punished for ever */
+    private var sharpness = min(1f, prefs.getFloat("sharpness", 1f) + .15f)
 
     // how smooth it is
     private var pictures = 0; private var seconds = 0.0; private var slow = 0; private var shots = 0
@@ -45,12 +46,12 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
         setEGLContextClientVersion(3); setEGLConfigChooser(FourSamples()); preserveEGLContextOnPause = true; setRenderer(this); renderMode = RENDERMODE_CONTINUOUSLY
     }
 
-    fun show(id: Int, s: Setup, tr: String, voiced: Boolean) { stage.want(stage.needs(s)); next = Cut(id, s, tr, voiced) }
+    fun show(id: Int, s: Setup, tr: String, voiced: Boolean) { stage.needs(s).let { stage.want(it); stage.hurry(it, soon) }; next = Cut(id, s, tr, voiced) }
     /** People ("@you") and places that come soon. */
     fun want(names: List<String>) = stage.want(names)
     @Volatile private var soon: Set<String> = emptySet()
     fun keep(names: Set<String>) { soon = names }
-    fun close() { reader?.interrupt(); reader = null }
+    fun close() { reader?.interrupt(); reader = null; stage.leave() }
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) { super.onSizeChanged(w, h, oldw, oldh); pw = w; ph = h; fit() }
     private fun fit() { if (pw > 0 && ph > 0) { val k = min(1f, 1080f / pw) * sharpness; holder.setFixedSize((pw * k).toInt(), (ph * k).toInt()) } }

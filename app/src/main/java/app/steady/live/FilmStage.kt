@@ -35,10 +35,13 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     private val packs = java.util.concurrent.ConcurrentHashMap<String, Pack>(); private val dots = java.util.concurrent.ConcurrentHashMap<String, Triple<Int, Int, ByteBuffer>>()
     private val asked = java.util.concurrent.ConcurrentHashMap<String, Boolean>()
     private val wanted = java.util.concurrent.LinkedBlockingDeque<String>()
+    /** what has been read lies in the app's memory until the graphics chip has it: never more than one person or place at a time */
+    @Volatile private var room = java.util.concurrent.Semaphore(1)
+    @Volatile private var over = false
 
     /** From the beginning, also after the phone has thrown our pictures away. */
     fun begin() {
-        people.clear(); places.clear(); phone = null; back.fill(null); near = null; keep = IntArray(2); keeps = false; awake = false; asked.clear(); packs.clear(); dots.clear(); wanted.clear(); jobs.clear()
+        people.clear(); places.clear(); phone = null; back.fill(null); near = null; keep = IntArray(2); keeps = false; awake = false; asked.clear(); packs.clear(); dots.clear(); wanted.clear(); jobs.clear(); synchronized(arrived) { arrived.clear() }; room = java.util.concurrent.Semaphore(1)
         jobs += { wake(); true }
         for (k in listOf("copy", "paint", "blur", "blurnear", "kept", "finish")) jobs += { prog("full.vert", "$k.frag"); true }
         jobs += { prog("full.vert", "blur.frag", "FAR" to 1); prog("dot.vert", "dot.frag"); prog("floor.vert", "floor.frag"); true }
@@ -56,32 +59,46 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
 
     /** People ("@you") and places that are needed soon, the most urgent first. Safe from any thread. */
     fun want(names: List<String>) { for (k in names) if (asked.putIfAbsent(k, true) == null) wanted.add(k) }
+    /** These first, and nobody else who isn't needed any more ([stay]): for somebody who taps through the story quickly. */
+    fun hurry(first: List<String>, stay: Set<String>) {
+        for (k in wanted.toList()) if (k !in first && k !in stay && wanted.remove(k)) asked.remove(k)
+        for (k in first.reversed()) if (wanted.remove(k)) wanted.addFirst(k)
+    }
+    /** The episode is over: let go of everything that waits. */
+    fun leave() { over = true; wanted.clear(); packs.clear(); dots.clear() }
     fun has(k: String) = if (k == "phone") phone != null else if (k[0] == '@') people.containsKey(k.drop(1)) else places.containsKey(k)
     fun ready(s: Setup) = awake && s.people.all { it in people } && (s.kind == "title" || s.place in places) && (s.cast.none { it.phone } || phone != null)
     fun needs(s: Setup) = s.people.map { "@$it" } + (if (s.kind == "title") emptyList() else listOf(s.place)) + (if (s.cast.any { it.phone }) listOf("phone") else emptyList())
 
     /** Reads what is wanted, one after the other. For a thread of its own; returns when it is interrupted. */
     fun fetch() {
+        val mine = room
         try {
-            while (true) {
-                val k = wanted.take()
-                if (k == "phone" || k[0] == '@') packs[k] = Pack(open((if (k == "phone") k else "cast/" + k.drop(1)) + ".bin"), unpack)
-                else unpack(art("$k.webp").use { it.readBytes() }).let { p ->
-                    val d = ByteBuffer.allocateDirect(p.w * p.h * 4).order(ByteOrder.LITTLE_ENDIAN); val row = IntArray(p.w * 32); var y = 0
-                    while (y < p.h) { val n = min(32, p.h - y); p.rows(y, n, row); for (i in 0 until p.w * n) { val q = row[i]; row[i] = (q and -0xff0100) or (q shr 16 and 255) or (q and 255 shl 16) }; d.position(y * p.w * 4); d.asIntBuffer().put(row, 0, p.w * n); y += n }
-                    d.clear(); dots[k] = Triple(p.w, p.h, d); p.close()
-                }
+            while (!over) {
+                val k = wanted.take(); mine.acquire(); if (mine !== room || over) return
+                read(k); if (mine !== room || over) return
                 synchronized(arrived) { arrived += k }
             }
         } catch (e: InterruptedException) { }
+    }
+    private fun read(k: String) {
+        for (n in 1..5) try {
+            if (k == "phone" || k[0] == '@') packs[k] = Pack(open((if (k == "phone") k else "cast/" + k.drop(1)) + ".bin"), unpack)
+            else unpack(art("$k.webp").use { it.readBytes() }).let { p ->
+                val d = ByteBuffer.allocateDirect(p.w * p.h * 4).order(ByteOrder.LITTLE_ENDIAN); val row = IntArray(p.w * 32); var y = 0
+                while (y < p.h) { val m = min(32, p.h - y); p.rows(y, m, row); for (i in 0 until p.w * m) { val q = row[i]; row[i] = (q and -0xff0100) or (q shr 16 and 255) or (q and 255 shl 16) }; d.position(y * p.w * 4); d.asIntBuffer().put(row, 0, p.w * m); y += m }
+                d.clear(); dots[k] = Triple(p.w, p.h, d); p.close()
+            }
+            return
+        } catch (e: OutOfMemoryError) { if (n == 5) throw e; System.gc(); Thread.sleep(300L * n) }   // the phone is short of memory: a moment later there is room again
     }
     private val arrived = ArrayDeque<String>()
 
     /** Does one small job of bringing things to the graphics chip. Call it between two pictures. */
     fun step() {
         if (jobs.isEmpty()) synchronized(arrived) { arrived.removeFirstOrNull() }?.let { k ->
-            dots.remove(k)?.let { (a, b, d) -> jobs += { places[k] = Picture(painting(a, b, d), a, b).also { it.used = frames }; true }; return@let }
-            packs[k]?.let { p -> for (j in bring(k != "phone", false, { p }) { m -> if (k == "phone") phone = m else people[k.drop(1)] = Person(m, Actor(k.drop(1), Body(p), p.head.optJSONObject("grip")?.let(::Grip))).also { it.used = frames }; packs.remove(k) }) jobs += j }
+            dots.remove(k)?.let { (a, b, d) -> jobs += { places[k] = Picture(painting(a, b, d), a, b).also { it.used = frames }; room.release(); true }; return@let }
+            packs[k]?.let { p -> for (j in bring(k != "phone", false, { p }) { m -> if (k == "phone") phone = m else people[k.drop(1)] = Person(m, Actor(k.drop(1), Body(p), p.head.optJSONObject("grip")?.let(::Grip))).also { it.used = frames }; packs.remove(k); room.release() }) jobs += j }
         }
         jobs.firstOrNull()?.let { if (it()) jobs.removeFirst() }
     }
@@ -315,7 +332,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     }
 
     private companion object {
-        const val PEOPLE = 7; const val PLACES = 3
+        const val PEOPLE = 6; const val PLACES = 3
         /** how far the camera is from people seen from head to foot */
         const val DEEP = 52f
         val ZERO = FloatArray(4); val ALL = floatArrayOf(0f, 0f, 1f, 0f, 1f, 1f, 0f, 1f)

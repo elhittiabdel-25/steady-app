@@ -34,7 +34,7 @@ internal class Prog(val id: Int) {
     fun m4(n: String, v: FloatArray) = G.glUniformMatrix4fv(loc(n), 1, true, v, 0)
 }
 
-internal class Draw(val moving: Boolean, val first: Int, val n: Int, val mat: Int, val tex: Int, val wri: Int, val casts: Boolean, val inked: Boolean, val farOnly: Boolean, val uvs: FloatArray, val wuv: FloatArray?, val body: Prog, val hull: Prog, val depth: Prog)
+internal class Draw(val moving: Boolean, val first: Int, val n: Int, val mat: Int, val tex: Int, val wri: Int, val casts: Boolean, val inked: Boolean, val farOnly: Boolean, val uvs: FloatArray, val wuv: FloatArray?, val body: Prog, val hull: Prog, val depth: Prog, /** the lighter shape: from where, how many */ val far: IntArray?)
 
 /** Everything a program needs to know about the light and the camera. */
 internal class Light {
@@ -181,7 +181,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
         val mat = d.getInt("mat"); val t = d.getInt("tex"); val wr = d.getInt("wri"); val hairy = if (mat == 2) 2 else 1; val sk = if (skinned) 1 else 0
         return Draw(d.getString("g") == "M", d.getInt("first"), d.getInt("n"), mat, t, wr, d.getBoolean("cast"), d.getBoolean("ow"), d.optBoolean("med"), d.getJSONArray("uvs").floats(), d.optJSONArray("wuv")?.floats(),
             prog("body.vert", "body.frag", "MAT" to mat, "TEX" to (if (t >= 0 && mat != 5) 1 else 0), "WRI" to (if (wr >= 0) 1 else 0), "BONES" to sk, "ROOM" to (if (isRoom) 1 else 0)),
-            prog("hull.vert", "hull.frag", "MAT" to hairy, "BONES" to sk), prog("depth.vert", "depth.frag", "MAT" to hairy, "BONES" to sk))
+            prog("hull.vert", "hull.frag", "MAT" to hairy, "BONES" to sk), prog("depth.vert", "depth.frag", "MAT" to hairy, "BONES" to sk), d.optJSONArray("far")?.ints())
     }
 
     internal fun model(p: Pack, skinned: Boolean, draws: List<Draw>, tex: IntArray): Model {
@@ -272,7 +272,8 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
             }
             val va = if (d.moving) m.moving[set] else m.still[0]
             if (va != now) { G.glBindVertexArray(va); now = va }
-            G.glDrawElements(G.GL_TRIANGLES, d.n, G.GL_UNSIGNED_INT, d.first * 4)
+            val f = if (near) null else d.far
+            G.glDrawElements(G.GL_TRIANGLES, f?.get(1) ?: d.n, G.GL_UNSIGNED_INT, (f?.get(0) ?: d.first) * 4)
         }
     }
 

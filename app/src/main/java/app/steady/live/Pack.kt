@@ -76,12 +76,14 @@ class Pack(stream: InputStream, private val picture: (ByteArray) -> Dots) {
         for (i in 0 until n) { b.putShort(uv[i].toShort()); b.putShort(uv[n + i].toShort()); for (k in 0..7) b.put(c[k * n + i].toByte()); for (k in 0..7) b.put(w[k * n + i].toByte()) }
         b.flip(); made[g + "b"] = b
         // triangles: how far back is each corner from the newest point
-        val t = s.getInt("t"); val d = ByteBuffer.allocateDirect(t * 4).order(ByteOrder.LITTLE_ENDIAN); val at = from + part(g + "i")!!.getInt(0); val far = from + part(g + "j")!!.getInt(0); val fars = part(g + "j")!!.getInt(1) / 3; val q = all.array(); var new = 0; var f = 0
+        val t = s.getInt("t"); val lighter = part(g + "k")?.let { it.getInt(1) / 3 } ?: 0; val d = ByteBuffer.allocateDirect((t + lighter) * 4).order(ByteOrder.LITTLE_ENDIAN); val at = from + part(g + "i")!!.getInt(0); val far = from + part(g + "j")!!.getInt(0); val fars = part(g + "j")!!.getInt(1) / 3; val q = all.array(); var new = 0; var f = 0
         for (i in 0 until t) {
             var k = q[at + i].toInt() and 255
             if (k == 255) { k = (q[far + f].toInt() and 255) or ((q[far + fars + f].toInt() and 255) shl 8) or ((q[far + 2 * fars + f].toInt() and 255) shl 16); f++ }
             d.putInt(new - k); if (k == 0) new++
         }
+        // and the lighter shape for wide shots (castfar.py): the step from one corner to the next
+        if (lighter > 0) { val o = from + part(g + "k")!!.getInt(0); var v = 0; for (i in 0 until lighter) { val u = (q[o + i].toInt() and 255) or ((q[o + lighter + i].toInt() and 255) shl 8) or ((q[o + 2 * lighter + i].toInt() and 255) shl 16); v += (u ushr 1) xor -(u and 1); d.putInt(v) } }
         d.flip(); made[g + "i"] = d
     }
 
