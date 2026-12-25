@@ -94,6 +94,8 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     }
     private val arrived = ArrayDeque<String>()
 
+    /** something is waiting for [step] */
+    val busy: Boolean get() = jobs.isNotEmpty() || synchronized(arrived) { arrived.isNotEmpty() }
     /** Does one small job of bringing things to the graphics chip. Call it between two pictures. */
     fun step() {
         if (jobs.isEmpty()) synchronized(arrived) { arrived.removeFirstOrNull() }?.let { k ->

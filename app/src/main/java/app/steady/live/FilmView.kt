@@ -42,16 +42,17 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
     private var pictures = 0; private var seconds = 0.0; private var slow = 0; private var shots = 0
     val average: Int get() = if (seconds > 0) (pictures / seconds).toInt() else 0
 
-    init {
-        setEGLContextClientVersion(3); setEGLConfigChooser(FourSamples()); preserveEGLContextOnPause = true; setRenderer(this); renderMode = RENDERMODE_CONTINUOUSLY
-    }
+    private val pace: Pace
+    init { setEGLContextClientVersion(3); setEGLConfigChooser(FourSamples()); preserveEGLContextOnPause = true; setRenderer(this); pace = Pace(this) }
+    override fun onPause() { pace.go(false); super.onPause() }
+    override fun onResume() { super.onResume(); pace.go(true) }
 
     fun show(id: Int, s: Setup, tr: String, voiced: Boolean) { stage.needs(s).let { stage.want(it); stage.hurry(it, soon) }; next = Cut(id, s, tr, voiced) }
     /** People ("@you") and places that come soon. */
     fun want(names: List<String>) = stage.want(names)
     @Volatile private var soon: Set<String> = emptySet()
     fun keep(names: Set<String>) { soon = names }
-    fun close() { reader?.interrupt(); reader = null; stage.leave() }
+    fun close() { pace.stop(); reader?.interrupt(); reader = null; stage.leave() }
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) { super.onSizeChanged(w, h, oldw, oldh); pw = w; ph = h; fit() }
     private fun fit() { if (pw > 0 && ph > 0) { val k = min(1f, 1080f / pw) * sharpness; holder.setFixedSize((pw * k).toInt(), (ph * k).toInt()) } }
@@ -73,7 +74,10 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
     private fun draw() {
         if (problem != null) { black(); return }
         val sized = newW > 0; if (sized) { stage.resize(newW, newH); newW = 0 }
-        stage.step(); if (!stage.awake) { black(); return }
+        // while somebody waits for a picture, as many small jobs as fit between two of them; otherwise one
+        val from = System.nanoTime(); val room = if (now == null) 12_000_000L else if (next != null) 5_000_000L else 0L
+        do stage.step() while (stage.busy && System.nanoTime() - from < room)
+        if (!stage.awake) { black(); return }
         val t = System.nanoTime(); val gone = if (last == 0L) 0f else (t - last) / 1e9f; last = t; val dt = min(gone, .1f)
         if (gone in .001f..0.5f && now != null) { pictures++; seconds += gone; if (gone > .027f) slow++ }
         // another sharpness only comes while a fade is dark: nobody sees the picture change its size

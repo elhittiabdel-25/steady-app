@@ -57,6 +57,9 @@ class LiveView(ctx: Context, private val names: List<String>, still: String? = n
         setRenderer(this)
         renderMode = RENDERMODE_CONTINUOUSLY
     }
+    private val pace = if (hold == null) Pace(this) else null
+    override fun onPause() { pace?.go(false); super.onPause() }
+    override fun onResume() { super.onResume(); pace?.go(true) }
 
     /** Files are read on a thread of their own, again if the phone threw our pictures away while we were in the background. */
     private fun fetch() {
@@ -117,7 +120,7 @@ class LiveView(ctx: Context, private val names: List<String>, still: String? = n
 
     private val one: java.nio.ByteBuffer = java.nio.ByteBuffer.allocateDirect(4)
     fun freshCount() { pictures = 0; seconds = 0.0; slow.fill(0) }
-    fun close() { sound.release() }
+    fun close() { pace?.stop(); sound.release() }
 
     private companion object { const val TAG = "SteadyLive"; const val TRIES = 12; const val BUDGET = 12.5f }
 }
