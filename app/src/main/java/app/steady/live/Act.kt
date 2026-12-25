@@ -200,6 +200,8 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
     /** in the world: between the eyes, chest */
     val eyes = FloatArray(3); val chest = FloatArray(3)
     private val c = FloatArray(Ch.N)
+    /** how much each hand is at the chin */
+    private val chinK = FloatArray(2)
 
     private var baseX = 0f; private var baseZ = 0f; private var baseTurn = 0f; private var sunk = 0f
     /** where this person stands on the set, and how they are turned */
@@ -210,7 +212,7 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
         keys = k.sortedBy { it.t }; next = 0; late = 0f; idleAt = 0f; back = null; speech = say; now = 0f; rnd = java.util.Random(seed * 7919L + who.hashCode()); if (!keep) phase = rnd.nextFloat() * 6f; phone = holds && grip != null
         if (!keep) {
             goal.fill(0f); goal[Ch.PUP] = 1f; goal[Ch.BREATH] = 1f; goal[Ch.PH] = 5.45f; hg.fill(Hand.all.getValue("hang")); while (next < keys.size && keys[next].t <= 0f) take(keys[next++])
-            goal.copyInto(x); v.fill(0f); fresh = true; lag = 0f; lagV = 0f; blinks.clear(); for (s in 0..1) { place(s, h[s]); hv[s].fill(0f) }; shape(0f, -1f); fresh = false; for (s in 0..1) place(s, h[s])
+            goal.copyInto(x); v.fill(0f); fresh = true; for (s in 0..1) chinK[s] = if (hg[s].from == 2) 1f else 0f; lag = 0f; lagV = 0f; blinks.clear(); for (s in 0..1) { place(s, h[s]); hv[s].fill(0f) }; shape(0f, -1f); fresh = false; for (s in 0..1) place(s, h[s])
         }
         blinks.clear(); var t = .35f + rnd.nextFloat() * 1.8f; while (t < length + 30) { blinks += t; if (rnd.nextFloat() < .14f) blinks += t + .30f; t += 1.7f + rnd.nextFloat() * 3.1f }
     }
@@ -240,16 +242,22 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
     private fun wide(y: Float) = row(y, 1)
     private fun belly(y: Float) = row(y, 3) + row(y, 2)
 
-    // nothing is planned any more (you are choosing, or reading): people who wait look aside and back, tilt their head, shift their weight
-    private var idleAt = 0f; private var back: List<Pair<Int, Float>>? = null
+    // nothing is planned any more (you are choosing, or reading): people who wait look aside and back, tilt their head, shift their weight, breathe in, raise a brow, press their lips together
+    private var idleAt = 0f; private var back: List<Pair<Int, Float>>? = null; private var backAt = 7f
     private fun idle() {
         if (next < keys.size || now < idleAt) return
-        back?.let { b -> back = null; take(Key(now, null, 7f, b)); idleAt = now + 2.0f + rnd.nextFloat() * 3.2f; return }
+        back?.let { b -> back = null; take(Key(now, null, backAt, b)); idleAt = now + 1.8f + rnd.nextFloat() * 3.0f; return }
         if (idleAt == 0f) { idleAt = now + 1.4f + rnd.nextFloat() * 2f; return }
-        val r = rnd.nextFloat(); val q = rnd.nextFloat() - .5f
-        val to = if (r < .5f) { val sg = if (goal[Ch.HY] > 0) -1f else 1f; listOf(Ch.HY to goal[Ch.HY] + sg * .15f, Ch.GX to (goal[Ch.GX] + sg * .33f).coerceIn(-.42f, .42f), Ch.GY to goal[Ch.GY] + q * .25f) }
-        else if (r < .75f) listOf(Ch.HR to goal[Ch.HR] + q * .16f, Ch.HP to goal[Ch.HP] + .05f) else listOf(Ch.SIDE to goal[Ch.SIDE] + q * .12f, Ch.TWIST to goal[Ch.TWIST] + q * .14f, Ch.SHL to goal[Ch.SHL] + .05f, Ch.SHR to goal[Ch.SHR] + .05f)
-        back = to.map { it.first to goal[it.first] }; take(Key(now, null, 7f, to)); idleAt = now + .8f + rnd.nextFloat() * 1.2f
+        val r = rnd.nextFloat(); val q = rnd.nextFloat() - .5f; backAt = 7f; var stays = .8f + rnd.nextFloat() * 1.2f; fun more(c: Int, a: Float) = c to goal[c] + a
+        val to = when {
+            r < .40f -> { val sg = if (goal[Ch.HY] > 0) -1f else 1f; listOf(more(Ch.HY, sg * .15f), Ch.GX to (goal[Ch.GX] + sg * .33f).coerceIn(-.42f, .42f), more(Ch.GY, q * .25f)) }
+            r < .58f -> listOf(more(Ch.HR, q * .16f), more(Ch.HP, .05f))
+            r < .73f -> listOf(more(Ch.SIDE, q * .12f), more(Ch.TWIST, q * .14f), more(Ch.SHL, .05f), more(Ch.SHR, .05f))
+            r < .84f -> { backAt = 3.6f; stays = .9f; listOf(more(Ch.SHL, .11f), more(Ch.SHR, .11f), more(Ch.HP, -.05f), more(Ch.LEAN, -.02f)) }
+            r < .93f -> { stays *= .6f; listOf(more(Ch.BU, .34f), more(Ch.HP, -.03f), more(Ch.HR, q * .10f)) }
+            else -> listOf(more(Ch["cr"], .38f), more(Ch["de"], .14f), more(Ch.HP, .04f))
+        }
+        back = to.map { it.first to goal[it.first] }; take(Key(now, null, backAt.coerceAtMost(7f), to)); idleAt = now + stays
     }
 
     /** the springs move on to the moment [t] of the shot */
@@ -262,6 +270,7 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
             val w = speed * .88f; for (s in 0..1) { val a = h[s]; val b = hv[s]; val g = aim[s]; for (i in 0 until Hand.N) { b[i] += (w * w * (g[i] - a[i]) - 1.4f * w * b[i]) * dt; a[i] += b[i] * dt } }
         }
         now = t
+        for (s in 0..1) chinK[s] += ((if (hg[s].from == 2) 1f else 0f) - chinK[s]) * (1 - exp(-gone * 7))
         // loose things follow late
         val turn = x[Ch.HY] + x[Ch.RY]; val vel = ((turn - lastTurn) / gone).let { if (abs(it) > 12) 0f else it }; lastTurn = turn; lagV += (-vel * 22 - lag * 150 - lagV * 10) * min(gone, .033f); lag = (lag + lagV * min(gone, .033f)).coerceIn(-1f, 1f)
     }
@@ -301,7 +310,8 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
             V.turn(p.turn, sh * 9, body.off[i * 3], body.off[i * 3 + 1], body.off[i * 3 + 2], from); for (k in 0..2) from[k] += p.at[sh * 3 + k]
             V.turn(p.turn, body3, so * a[0], a[1] + .03f * br - .42f * c[Ch.BOB] * (if (a[1] > -3.4f) 1f else .15f), a[2], w); for (k in 0..2) w[k] += from[k]
             V.turn(p.turn, body3, so * a[3], a[4], a[5], f); V.turn(p.turn, body3, so * a[6], a[7], a[8], q); p.handTurn(s, f, q, m); clear(s, w, m)
-            V.turn(p.turn, body3, so * .75f, -.85f, -.75f, pole); p.reach(s, w, pole, m)
+            // with a hand at the chin the elbow is in front of the ribs, not behind them
+            val z = chinK[s]; V.turn(p.turn, body3, so * (.75f - .20f * z), -.85f - .15f * z, -.75f + 1.10f * z, pole); p.reach(s, w, pole, m)
             // the forearm goes round the body as well
             for (k in 0..2) f[k] = (w[k] + p.elbow[k]) / 2; if (out(this, f, .12f, q)) { for (k in 0..2) w[k] += q[k] * 1.8f; p.reach(s, w, pole, m) }
             p.fingers(s, a, 9, a[24], a[25], a[26])
