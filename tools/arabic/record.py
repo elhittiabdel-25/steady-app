@@ -34,7 +34,8 @@ WHO=dict(
  lea=('f',f'A woman in her early twenties with a high, fresh, curious voice, {MSA}'),
  sophie=('f',f'A woman of about fifty with a low, elegant, unhurried, commanding voice, a director, {MSA}'),
  khadija=('f',f'A woman in her sixties with a loud, expressive, affectionate voice, an aunt, {MSA}'),
- examiner=('f','A woman in her forties with a clear, kind teacher voice, speaking Castilian Spanish'))
+ examiner=('f','A woman in her forties with a clear, kind teacher voice, speaking Castilian Spanish'),
+ narrator=('f',f'A woman in her thirties with a warm, low, captivating narrator voice, confident and clear, {MSA}'))
 REF="صباح الخير. أعمل هنا منذ ثلاث سنوات، وأحب هذه المدينة كثيرًا. الجو جميل اليوم، وأظن أننا سننتهي من العمل مبكرًا. ماذا عنك؟ هل كل شيء بخير؟"
 REFS=dict(examiner="Buenos días. Trabajo aquí desde hace tres años, y me gusta mucho esta ciudad. Hoy hace buen tiempo, y creo que terminaremos pronto. ¿Y usted? ¿Todo bien?")
 #            how it is said                                                     louder(dB)
@@ -161,7 +162,31 @@ def lines(part,parts,limit=5.3*3600):
         except Exception as e: print('!! letters',repr(e)[:200]); ph=[]
         J[l['key']]=dict(who=w,text=l['text'],say=l['say'],mood=l['mood'],sec=round(len(y)/SR,3),err=c,heard=h,q=round(q,2),voice=round(v,2),tries=a+1,ph=ph); json.dump(J,open(os.path.join(OUT,f'info_{part}.json'),'w'),ensure_ascii=False)
         print(f"{i+1}/{len(todo)} {l['key']} err {c} after {a+1} | {l['say'][:60]}",flush=True)
+# ---- single pieces: Hamza's call (each has its place in the film, so the length matters) and the video about the game
+CALL=[('you','neutral, a little careful','أهلًا يا حمزة.',.925),('hamza','cold, tense, holding back anger','أمي أخبرتني بكل شيء.',1.525),('hamza','angry, raised voice','أنت تقرّر عنها،',1.525),('hamza','furious, shouting','ولست هنا أبدًا!',1.85),('hamza','furious, shouting','من تظن نفسك؟',1.6),
+ ('you','angry, raised voice, fast','أين كنت أنت حين احتاجت إلى المساعدة؟',1.95),('you','furious, shouting, fast','أنت تتّصل مرتين في السنة!',1.6),('hamza','hurt, disbelieving','مرتين في السنة؟',1.1),('hamza','bitter, quiet, ironic','يا سلام.',.7),('hamza','quiet, hurt','حسنًا.',.8),('hamza','cold, final','انتهى الكلام.',1.),
+ ('you','quiet, stopping himself','انتظر.',.6),('you','quiet, honest, breathing out','أنا غاضب الآن،',1.4),('you','quiet, honest, slow','ولا أريد أن أقول كلامًا أندم عليه.',2.3),('hamza','quiet, tired','نعم.',.75),('hamza','quiet, hurt, honest','أنا غاضب.',1.),('hamza','worried, soft, sad','أنا قلق عليها، هذا كل ما في الأمر.',2.5),('hamza','annoyed, on the phone','ألو؟',.6),('hamza','hurt, on the phone','ألو؟',.7)]
+V='confident, intriguing film trailer narration, brisk pace'
+PROMO=[('narrator',V,'أخوك غاضب. ماذا تقول له؟',2.3),('narrator',V,'جملة واحدة، وأغلق الخط.',2.),('narrator',V,'حاول من جديد.',1.),('narrator','warm, reassuring narration, brisk pace','سَمِّ ما تشعر به، يهدأ دماغك. هذا علم حقيقي.',3.6),
+ ('narrator','energetic film trailer narration, brisk pace','خمس وأربعون حلقة: في العمل، والمال، والعائلة، والأصدقاء.',4.),('narrator','energetic, mysterious film trailer narration, brisk pace','وفي كل حلقة فخ يقع فيه عقلك كل يوم.',2.7),('narrator','warm, inspiring narration, brisk pace','الناس يتذكرون ما تختاره، وأنت تبدأ في فهم نفسك.',3.4),('narrator','confident, slow, final film trailer narration','قرارات.',.9),('narrator','warm, confident, inspiring narration','عِشِ القصة، وافهم عقلك.',2.),('narrator','warm, inviting narration','قريبًا على متجر التطبيقات.',1.8)]
+def pieces(name,takes=6,of=0,parts=1):
+    """several takes of every piece; the best two are kept: right words, right voice, right length"""
+    import soundfile as sf; E={}; J=[]
+    for n,(w,st,x0,want) in enumerate(dict(call=CALL,promo=PROMO)[name]):
+        if n%parts!=of: continue
+        ref=os.path.join(H,'voices',w+'.wav'); T=[]
+        if w not in E: E[w]=voice(sf.read(ref,dtype='float32')[0])
+        for a in range(takes):
+            t=time.time(); x=trim(say(f'({st}){x0}',1000*(n+1)+a*37,reference_wav_path=ref)); sec=len(x)/SR; c,h=cer(x,x0); q=quality(x)[0]; v=float(voice(x)@E[w]); sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.3*max(0.,abs(np.log(sec/want))-.08); T.append((sc,x,c,h,q,v,sec,a)); print(f'{n:02d} {w} take {a} err {c:.2f} q {q:.2f} voice {v:.2f} {sec:.2f}s (wanted {want}) {time.time()-t:.0f}s | {h[:60]}',flush=True)
+        T.sort(key=lambda z:-z[0])
+        for r,(sc,x,c,h,q,v,sec,a) in enumerate(T[:2]):
+            f=f'{name}_{n:02d}_{r}.wav'; sf.write(os.path.join(OUT,f),x,SR)
+            try: ph=letters(x,x0,'ar')
+            except Exception as e: print('!! letters',repr(e)[:200]); ph=[]
+            J.append(dict(n=n,rank=r,who=w,text=x0,file=f,sec=round(sec,3),err=c,heard=h,q=round(q,2),voice=round(v,2),ph=ph))
+        json.dump(J,open(os.path.join(OUT,f'pieces_{name}_{of}.json'),'w'),ensure_ascii=False)
 if __name__=='__main__':
+    if sys.argv[1]=='pieces': pieces(sys.argv[2],int(os.environ.get('TAKES','6')),int(sys.argv[3]),int(sys.argv[4]))
     if sys.argv[1]=='design':
         # the same number gives similar voices to different people, so everybody gets numbers of their own ("new:3" = the third set)
         a=sys.argv[3] if len(sys.argv)>3 else 'new:3'; design(sys.argv[2],[int(a[4:])*1000+10*list(WHO).index(sys.argv[2])+j for j in range(4)] if a.startswith('new:') else [int(x) for x in a.split(',')])
