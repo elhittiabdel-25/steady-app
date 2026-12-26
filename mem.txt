@@ -1,0 +1,4 @@
+MemTotal:        2534552 kB
+MemFree:          285264 kB
+MemAvailable:    1192756 kB
+Buffers:           22424 kB
