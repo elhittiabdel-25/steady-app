@@ -45,10 +45,11 @@ MARKS=re.compile('[\u064B-\u0652\u0670\u0640]')
 def norm(t):
     t=MARKS.sub('',t.lower()); t=re.sub('[أإآٱ]','ا',t); t=t.replace('ة','ه').replace('ى','ي').replace('ؤ','و').replace('ئ','ي').replace('ء','').replace('گ','ك').replace('ڤ','ف'); return re.sub(r'[^\u0600-\u06FFa-záéíóúñü0-9]','',re.sub('[،؛؟]','',t))
 def dist(a,b):
-    p=list(range(len(b)+1))
+    p=[0]
+    for y in b: p.append(p[-1]+(y!='#'))
     for i,x in enumerate(a,1):
         q=[i]
-        for j,y in enumerate(b,1): q.append(min(p[j]+1,q[-1]+1,p[j-1]+(x!=y)))
+        for j,y in enumerate(b,1): q.append(min(p[j],q[-1],p[j-1]) if y=='#' else min(p[j]+1,q[-1]+1,p[j-1]+(x!=y)))   # '#': a number written in figures, which may stand for any words
         p=q
     return p[-1]
 _asr=None
@@ -60,8 +61,12 @@ def heard(x,lang):
     from scipy.signal import resample_poly
     y=resample_poly(x,1,3).astype('float32'); y=np.concatenate([np.zeros(4000,'float32'),y/max(1e-6,np.abs(y).max())*.6,np.zeros(8000,'float32')]); s,_=_asr.transcribe(y,language=lang,beam_size=5,condition_on_previous_text=False,without_timestamps=True); return ' '.join(q.text for q in s).strip()
 DIG={'0':'صفر','1':'واحد','2':'اثنان','3':'ثلاثه','4':'اربعه','5':'خمسه','6':'سته','7':'سبعه','8':'ثمانيه','9':'تسعه'}
+HUM=re.compile(r'(?<![\u0600-\u06FF])(?:[إا]?ا?مم+|هه+|آه|أه|ام|أوه|اوه|آخ|همم*)(?![\u0600-\u06FF])')   # sounds that a recogniser writes any way it likes
 def cer(x,text,lang='ar'):
-    h=heard(x,lang); a=norm(text); b=norm(h); return round(dist(a,b)/max(1,len(a)),3),h
+    """how much of the text is heard wrong"""
+    h=heard(x,lang); a=norm(HUM.sub(' ',text)) or norm(text); q=HUM.sub(' ',h)
+    if not re.search(r'\d',text): q=re.sub(r'\d+(?:[.,٫٬:]\d+)*\s*[%٪]?','\uE000',q)
+    b=''.join('#' if i else norm(t) for i,t in enumerate(re.split('(\uE000)',q)) for i in [t=='\uE000']); return round(dist(a,b)/max(1,len(a)),3),h
 def quality(x):
     from speechmos import dnsmos; from scipy.signal import resample_poly
     y=resample_poly(x,1,3).astype('float32'); y=y/max(1e-6,np.abs(y).max())*.7; y=np.tile(y,int(np.ceil(16000*1.2/len(y)))) if len(y)<16000*1.2 else y; r=dnsmos.run(y,16000); return float(r['sig_mos']),float(r['ovrl_mos'])
@@ -170,7 +175,7 @@ def speak(l,ref,emb,most=4):
         sec=len(x)/SR; c,h=cer(x,l['say'],lang); q=quality(x)[0]; v=float(voice(x)@emb); r=n/max(sec-.12,.1); pace=0 if 7<=r<=19 or n<9 and sec<1.6 else min(1.,(7-r)/3 if r<7 else (r-19)/5)
         sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.2*pace; print(f"  {l['who']:9} take {a+1} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
         if best is None or sc>best[0]: best=(sc,x,c,h,q,v,a,sec)
-        if c<=max(.03,1.01/n) and q>2.8 and v>(.38 if sec<1.4 else .46 if sec<2.4 else .55) and pace==0: break   # a short word says little about whose voice it is
+        if c<=max((.03,.045,.06,.06)[a],1.01/n) and q>2.8 and v>(.38 if sec<1.4 else .46 if sec<2.4 else .55) and pace==0: break   # a short word says little about whose voice it is
     return best
 def lines(part,parts,limit=5.3*3600):
     import soundfile as sf; t0=time.time(); L=json.load(open(os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
