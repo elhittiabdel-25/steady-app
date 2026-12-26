@@ -1,0 +1,15 @@
+name: Sounds
+# Gets the single sounds of the game straight from their makers on freesound.org; the result goes to the branch "sounds".
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -q ffmpeg > /dev/null; pip install -q numpy scipy
+          python3 tools/sound/originals.py /tmp/o tools/sound/originals_list.json
+          git config user.name steady; git config user.email steady@users.noreply.github.com
+          git checkout --orphan sounds; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "sounds"; git push -qf origin sounds
