@@ -1,0 +1,59 @@
+name: Voices test
+# Lets free voice engines speak the same Arabic lines; the sound goes to the branch "voices-test".
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  invent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { who: [you, hamza, mum, nadia, christian, yassine, salma] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q voxcpm faster-whisper soundfile
+      - run: python tools/arabic/voice_test.py voxcpm ${{ matrix.who }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "voxcpm-${{ matrix.who }}", path: out }
+  others:
+    needs: invent
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { engine: [silma, chatterbox, supertonic] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "voxcpm-*", path: refs, merge-multiple: true }
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo apt-get install -y -q ffmpeg > /dev/null
+          case ${{ matrix.engine }} in
+            silma) pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio torchvision; pip install -q silma-tts ;;
+            chatterbox) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.6.0 torchaudio==2.6.0; pip install -q "git+https://github.com/resemble-ai/chatterbox.git" ;;
+            supertonic) pip install -q supertonic ;;
+          esac
+          pip install -q faster-whisper soundfile
+      - run: python tools/arabic/voice_test.py ${{ matrix.engine }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "other-${{ matrix.engine }}", path: out }
+  collect:
+    needs: [invent, others]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: all, merge-multiple: true }
+      - run: |
+          sudo apt-get install -y -q ffmpeg > /dev/null; mkdir -p /tmp/o; cp all/*.json all/*.txt /tmp/o/ || true
+          for f in all/*.wav; do ffmpeg -loglevel error -y -i $f -ac 1 -ar 24000 /tmp/o/$(basename $f .wav).flac; done
+          git config user.name steady; git config user.email steady@users.noreply.github.com
+          git checkout --orphan voices-test; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "voices test"; git push -qf origin voices-test
