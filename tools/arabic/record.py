@@ -66,13 +66,13 @@ def quality(x):
     from speechmos import dnsmos; from scipy.signal import resample_poly
     y=resample_poly(x,1,3).astype('float32'); y=y/max(1e-6,np.abs(y).max())*.7; y=np.tile(y,int(np.ceil(16000*1.2/len(y)))) if len(y)<16000*1.2 else y; r=dnsmos.run(y,16000); return float(r['sig_mos']),float(r['ovrl_mos'])
 _enc=None
-def voice(x):
+def voice(x,sr=SR):
     """a fingerprint of the voice (3D-Speaker CAM++, Apache 2.0)"""
     global _enc
     import sherpa_onnx
     if _enc is None: _enc=sherpa_onnx.SpeakerEmbeddingExtractor(sherpa_onnx.SpeakerEmbeddingExtractorConfig(model=os.environ.get('SPK','spk.onnx'),num_threads=4))
     from scipy.signal import resample_poly
-    y=resample_poly(x,1,3).astype('float32'); s=_enc.create_stream(); s.accept_waveform(16000,y); s.input_finished(); e=np.array(_enc.compute(s)); return e/np.linalg.norm(e)
+    y=resample_poly(x,1,sr//16000).astype('float32') if sr%16000==0 else resample_poly(x,2,sr//8000).astype('float32'); s=_enc.create_stream(); s.accept_waveform(16000,y); s.input_finished(); e=np.array(_enc.compute(s)); return e/np.linalg.norm(e)
 def pitch(x):
     import librosa
     from scipy.signal import resample_poly
@@ -133,7 +133,7 @@ def letters(x,text,lang):
     for q in range(1,T):
         e=P[q,Y]; a=D[q-1]; b=np.r_[-1e9,a[:-1]]; c=np.r_[-1e9,-1e9,a[:-2]]; ok=np.array([j%2==1 and j>1 and Y[j]!=Y[j-2] for j in range(S)]); c=np.where(ok,c,-1e9); Z=np.stack([a,b,c]); K[q]=Z.argmax(0); D[q]=Z.max(0)+e
     j=S-1 if D[-1,-1]>=D[-1,-2] else S-2; first={}
-    for q in range(T-1,-1,-1): first[j]=q; j-=K[q,j]
+    for q in range(T-1,-1,-1): first[j]=q; j-=int(K[q,j])
     sec=len(x)/SR/T; return [[c,round(first[2*n+1]*sec,3)] for n,c in enumerate(ch) if 2*n+1 in first]
 def speak(l,ref,emb,most=4):
     """one line, said until everything is right (at most four times); keeps the best"""
@@ -145,7 +145,7 @@ def speak(l,ref,emb,most=4):
         sec=len(x)/SR; c,h=cer(x,l['say'],lang); q=quality(x)[0]; v=float(voice(x)@emb); r=n/max(sec-.12,.1); pace=0 if 7<=r<=19 or n<9 and sec<1.6 else min(1.,(7-r)/3 if r<7 else (r-19)/5)
         sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.2*pace; print(f"  {l['who']:9} take {a+1} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
         if best is None or sc>best[0]: best=(sc,x,c,h,q,v,a,sec)
-        if c<=max(.03,1.01/n) and q>2.9 and v>.60 and pace==0: break
+        if c<=max(.03,1.01/n) and q>2.8 and v>(.38 if sec<1.4 else .46 if sec<2.4 else .55) and pace==0: break   # a short word says little about whose voice it is
     return best
 def lines(part,parts,limit=5.3*3600):
     import soundfile as sf; t0=time.time(); L=json.load(open(os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
@@ -153,7 +153,7 @@ def lines(part,parts,limit=5.3*3600):
     for i,l in enumerate(todo):
         if time.time()-t0>limit: print('out of time at',i); break
         w=l['who']; ref=os.path.join(H,'voices',w+'.wav')
-        if w not in E: E[w]=voice(sf.read(ref,dtype='float32')[0])
+        if w not in E: E[w]=voice(*sf.read(ref,dtype='float32'))
         b=speak(l,ref,E[w])
         if b is None: continue
         sc,x,c,h,q,v,a,sec=b; y=finish(x,MOOD[l['mood']][1]*l['k']); f=os.path.join(OUT,l['key']+'.ogg')
@@ -167,7 +167,7 @@ CALL=[('you','neutral, a little careful','أهلًا يا حمزة.',.925),('ham
  ('you','angry, raised voice, fast','أين كنت أنت حين احتاجت إلى المساعدة؟',1.95),('you','furious, shouting, fast','أنت تتّصل مرتين في السنة!',1.6),('hamza','hurt, disbelieving','مرتين في السنة؟',1.1),('hamza','bitter, quiet, ironic','يا سلام.',.7),('hamza','quiet, hurt','حسنًا.',.8),('hamza','cold, final','انتهى الكلام.',1.),
  ('you','quiet, stopping himself','انتظر.',.6),('you','quiet, honest, breathing out','أنا غاضب الآن،',1.4),('you','quiet, honest, slow','ولا أريد أن أقول كلامًا أندم عليه.',2.3),('hamza','quiet, tired','نعم.',.75),('hamza','quiet, hurt, honest','أنا غاضب.',1.),('hamza','worried, soft, sad','أنا قلق عليها، هذا كل ما في الأمر.',2.5),('hamza','annoyed, on the phone','ألو؟',.6),('hamza','hurt, on the phone','ألو؟',.7)]
 V='confident, intriguing film trailer narration, brisk pace'
-PROMO=[('narrator',V,'أخوك غاضب. ماذا تقول له؟',2.3),('narrator',V,'جملة واحدة، وأغلق الخط.',2.),('narrator',V,'حاول من جديد.',1.),('narrator','warm, reassuring narration, brisk pace','سَمِّ ما تشعر به، يهدأ دماغك. هذا علم حقيقي.',3.6),
+PROMO=[('narrator',V,'أخوك غاضب. ماذا تقول له؟',2.3),('narrator',V,'جملة واحدة، وأغلق الخط.',2.),('narrator',V,'حاول من جديد.',1.),('narrator','warm, reassuring narration, brisk pace','سَمِّ شعورك، يهدأ جهاز الإنذار في دماغك. هذا علم حقيقي.',4.2),
  ('narrator','energetic film trailer narration, brisk pace','خمس وأربعون حلقة: في العمل، والمال، والعائلة، والأصدقاء.',4.),('narrator','energetic, mysterious film trailer narration, brisk pace','وفي كل حلقة فخ يقع فيه عقلك كل يوم.',2.7),('narrator','warm, inspiring narration, brisk pace','الناس يتذكرون ما تختاره، وأنت تبدأ في فهم نفسك.',3.4),('narrator','confident, slow, final film trailer narration','قرارات.',.9),('narrator','warm, confident, inspiring narration','عِشِ القصة، وافهم عقلك.',2.),('narrator','warm, inviting narration','قريبًا على متجر التطبيقات.',1.8)]
 def pieces(name,takes=6,of=0,parts=1):
     """several takes of every piece; the best two are kept: right words, right voice, right length"""
@@ -175,7 +175,7 @@ def pieces(name,takes=6,of=0,parts=1):
     for n,(w,st,x0,want) in enumerate(dict(call=CALL,promo=PROMO)[name]):
         if n%parts!=of: continue
         ref=os.path.join(H,'voices',w+'.wav'); T=[]
-        if w not in E: E[w]=voice(sf.read(ref,dtype='float32')[0])
+        if w not in E: E[w]=voice(*sf.read(ref,dtype='float32'))
         for a in range(takes):
             t=time.time(); x=trim(say(f'({st}){x0}',1000*(n+1)+a*37,reference_wav_path=ref)); sec=len(x)/SR; c,h=cer(x,x0); q=quality(x)[0]; v=float(voice(x)@E[w]); sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.3*max(0.,abs(np.log(sec/want))-.08); T.append((sc,x,c,h,q,v,sec,a)); print(f'{n:02d} {w} take {a} err {c:.2f} q {q:.2f} voice {v:.2f} {sec:.2f}s (wanted {want}) {time.time()-t:.0f}s | {h[:60]}',flush=True)
         T.sort(key=lambda z:-z[0])

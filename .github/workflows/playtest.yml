@@ -44,4 +44,4 @@ jobs:
           mkdir -p /tmp/r && cp -r playtest-out/* /tmp/r/ 2>/dev/null || true
           git config user.name "playtest" && git config user.email "bot@users.noreply.github.com"
           git checkout --orphan "$B" && git rm -rqf . && git clean -fdxq
-          cp /tmp/r/* . && git add -A && git commit -qm "Playtest of ${GITHUB_SHA::7}" && git push -qf origin "$B"
+          cp -r /tmp/r/. . && git add -A && git commit -qm "Playtest of ${GITHUB_SHA::7}" && git push -qf origin "$B"

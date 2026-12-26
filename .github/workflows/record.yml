@@ -42,7 +42,7 @@ jobs:
           sudo apt-get install -y -q ffmpeg > /dev/null; mkdir -p /tmp/o; cp all/*.json /tmp/o/ || true
           for f in all/*.wav; do ffmpeg -loglevel error -y -i $f -ac 1 /tmp/o/$(basename $f .wav).flac; done
           git config user.name steady; git config user.email steady@users.noreply.github.com
-          git checkout --orphan ar-cast; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "voices to choose from"; git push -qf origin ar-cast
+          git checkout --orphan ar-cast; git rm -rfq . ; rm -rf all; cp /tmp/o/* .; git add -A; git commit -qm "voices to choose from"; git push -qf origin ar-cast
   lines:
     if: github.event.inputs.what == 'lines'
     runs-on: ubuntu-latest
@@ -58,14 +58,14 @@ jobs:
           pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0
           pip install -q voxcpm faster-whisper soundfile speechmos librosa sherpa-onnx "setuptools<81" torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0
           curl -sSL --retry 5 -o spk.onnx https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx; ls -la spk.onnx
-          for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f ${f%.flac}.wav; done
+          for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f -ar 48000 ${f%.flac}.wav; done
       - run: python tools/arabic/record.py lines ${{ matrix.part }} ${{ github.event.inputs.of }}
         env: { WHO: "${{ github.event.inputs.only }}" }
       - name: Keep what was recorded
         if: always()
         run: |
           git config user.name steady; git config user.email steady@users.noreply.github.com; mkdir -p /tmp/o; cp out/* /tmp/o/
-          git checkout --orphan ar-voices-${{ matrix.part }}; git rm -rfq . ; rm -rf out; cp /tmp/o/* .; git add -A; git commit -qm "lines, part ${{ matrix.part }}"; git push -qf origin ar-voices-${{ matrix.part }}
+          git checkout --orphan ar-voices-${{ matrix.part }}; git rm -rfq . ; git clean -fdxq; cp /tmp/o/* .; git add -A; git commit -qm "lines, part ${{ matrix.part }}"; git push -qf origin ar-voices-${{ matrix.part }}
   pieces:
     if: github.event.inputs.what == 'pieces'
     runs-on: ubuntu-latest
@@ -81,7 +81,7 @@ jobs:
           pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0
           pip install -q voxcpm faster-whisper soundfile speechmos librosa sherpa-onnx "setuptools<81" torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0
           curl -sSL --retry 5 -o spk.onnx https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx
-          for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f ${f%.flac}.wav; done
+          for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f -ar 48000 ${f%.flac}.wav; done
       - run: python tools/arabic/record.py pieces ${{ matrix.name }} ${{ matrix.part }} 3
       - uses: actions/upload-artifact@v4
         if: always()
