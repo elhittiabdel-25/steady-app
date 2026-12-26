@@ -44,7 +44,7 @@ class Ambience(private val ctx: Context) {
         current = name ?: return
         try {
             // each mood has a few pieces, so the same one doesn't come back every scene
-            val afd = ctx.assets.openFd("sound/" + (if (name.startsWith("score")) name + (1..3).random() else name) + ".ogg")
+            val afd = ctx.assets.openFd(app.steady.data.Lang.file(ctx, "sound/" + (if (name.startsWith("score")) name + (1..3).random() else name) + ".ogg"))
             player = MediaPlayer().apply {
                 setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build())
                 setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)

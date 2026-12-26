@@ -28,7 +28,9 @@ def ready(limit=120):
 def shot(name):
     d = adb("exec-out", "screencap", "-p").stdout
     open(f"{OUT}/{name}.png", "wb").write(d)
-eps = {json.load(open(f))["id"]: json.load(open(f)) for f in sorted(glob.glob("app/src/main/assets/mind/*.json"))}
+A = "app/src/main/assets/" + ("ar/" if LANG == "ar" else "")
+eps = {json.load(open(f))["id"]: json.load(open(f)) for f in sorted(glob.glob(A + "mind/*.json"))}
+WORDS = json.load(open(A + "words.json")) if LANG == "ar" else {}
 sh("wm size 720x1600"); sh("wm density 280")  # the same layout as on a real phone, with half the dots to draw
 sh("settings put global window_animation_scale 1"); sh(f"pm grant {PKG} android.permission.POST_NOTIFICATIONS")
 sh("settings put secure immersive_mode_confirmations confirmed"); sh("settings put global hide_error_dialogs 1"); sh("pm disable-user --user 0 com.google.android.apps.nexuslauncher"); time.sleep(60)
@@ -62,7 +64,7 @@ if mode in ("all", "shots"):
         m = re.search(r'text="' + text + r'[^"]*"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', x)
         return ((int(m[1]) + int(m[3])) // 2, (int(m[2]) + int(m[4])) // 2) if m else None
     def press(text):
-        b = bounds(text)
+        b = bounds(re.escape(WORDS.get(text, text)))
         if b: sh(f"input tap {b[0]} {b[1]}")
         return bool(b)
     for eid, sc, words in [("s1e1", "abtest", ["Start"]), ("s1e4", "souk", ["Start talking"]), ("s2e1", "call", ["Start"])]:
@@ -73,9 +75,10 @@ if mode in ("all", "shots"):
         else: time.sleep(3)
         time.sleep(1.5); shot(f"play_{eid}_{sc}_b")
     start("s1e1", "estimate/game"); time.sleep(2)
-    for x in ("Old ticket", "Calendar", "Sticky note"): press(x)
+    g = next(x for x in eps["s1e1"]["scenes"] if x["id"] == "estimate")["game"]
+    for x in g["spots"][:3]: press(x["name"])
     time.sleep(1.5); shot("play_search_end")
-    start("s1e2", "pitch/game"); time.sleep(2); press("“Our clients"); time.sleep(1.5); shot("play_catch_end")
+    start("s1e2", "pitch/game"); time.sleep(2); press(WORDS.get("“Our clients", "“Our clients")); time.sleep(1.5); shot("play_catch_end")
 if mode == "peek":
     start("s1e1"); time.sleep(25)
     for at in ["s2e2/x/sunday/open1", "s2e2/x/bike/open7", "s2e5/x/dinner/open1", "s2e5/x/balcony/open3", "s3e1/x/collapse/open3", "s3e2/x/order/open2", "s3e3/x/roux/open2", "s4e1/x/resolutions/open2",
@@ -172,4 +175,9 @@ for n in range(0, len(files), N):
         x, y = (j % 5) * cw, (j // 5) * ch
         d.text((x + 6, y + 5), nm, fill="white"); sheet.paste(im, (x, y + 22))
     sheet.save(f"{OUT}/sheet_{n // N:02d}.jpg", quality=80)
+if mode in ("shots", "screens"):   # some of them in full size
+    os.makedirs(f"{OUT}/full", exist_ok=True)
+    for f in files:
+        try: Image.open(f).convert("RGB").save(f"{OUT}/full/{os.path.basename(f)[:-4]}.jpg", quality=86)
+        except Exception: pass
 for f in files: os.remove(f)
