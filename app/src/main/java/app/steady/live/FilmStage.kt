@@ -41,7 +41,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
 
     /** From the beginning, also after the phone has thrown our pictures away. */
     fun begin() {
-        people.clear(); places.clear(); phone = null; back.fill(null); near = null; keep = IntArray(2); keeps = false; awake = false; asked.clear(); packs.clear(); dots.clear(); wanted.clear(); jobs.clear(); synchronized(arrived) { arrived.clear() }; room = java.util.concurrent.Semaphore(1)
+        people.clear(); places.clear(); phone = null; back.fill(null); near = null; keep = IntArray(2); keeps = false; awake = false; wanted.clear(); asked.clear(); packs.clear(); dots.clear(); jobs.clear(); synchronized(arrived) { arrived.clear() }; room = java.util.concurrent.Semaphore(1)
         jobs += { wake(); true }
         for (k in listOf("copy", "paint", "blur", "blurnear", "kept", "finish")) jobs += { prog("full.vert", "$k.frag"); true }
         jobs += { prog("full.vert", "blur.frag", "FAR" to 1); prog("dot.vert", "dot.frag"); prog("floor.vert", "floor.frag"); true }
@@ -61,7 +61,8 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     fun want(names: List<String>) { for (k in names) if (asked.putIfAbsent(k, true) == null) wanted.add(k) }
     /** These first, and nobody else who isn't needed any more ([stay]): for somebody who taps through the story quickly. */
     fun hurry(first: List<String>, stay: Set<String>) {
-        for (k in wanted.toList()) if (k !in first && k !in stay && wanted.remove(k)) asked.remove(k)
+        // a copy made in one go: the reading thread takes things out at the same time
+        for (k in wanted.toTypedArray()) if (k !in first && k !in stay && wanted.remove(k)) asked.remove(k)
         for (k in first.reversed()) if (wanted.remove(k)) wanted.addFirst(k)
     }
     /** The episode is over: let go of everything that waits. */
@@ -99,6 +100,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     /** Does one small job of bringing things to the graphics chip. Call it between two pictures. */
     fun step() {
         if (jobs.isEmpty()) synchronized(arrived) { arrived.removeFirstOrNull() }?.let { k ->
+            if (has(k)) { dots.remove(k); packs.remove(k); room.release(); return@let }   // asked for twice at the same moment
             dots.remove(k)?.let { (a, b, d) -> jobs += { places[k] = Picture(painting(a, b, d), a, b).also { it.used = frames }; room.release(); true }; return@let }
             packs[k]?.let { p -> for (j in bring(k != "phone", false, { p }) { m -> if (k == "phone") phone = m else people[k.drop(1)] = Person(m, Actor(k.drop(1), Body(p), p.head.optJSONObject("grip")?.let(::Grip))).also { it.used = frames }; packs.remove(k); room.release() }) jobs += j }
         }

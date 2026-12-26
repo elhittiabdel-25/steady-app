@@ -32,7 +32,8 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
     @Volatile var dark = 0f
 
     private class Cut(val id: Int, val s: Setup, val tr: String, val voiced: Boolean)
-    @Volatile private var next: Cut? = null
+    /** the interface puts it here, the drawing thread takes it: whoever is second doesn't undo what the first one did */
+    private val next = java.util.concurrent.atomic.AtomicReference<Cut?>()
     private var now: Cut? = null; private var age = 0f; private var camAge = 0f; private var clock = 0f; private var said = -1f; private var last = 0L; private var move = 0; private var lowNow = .42f; private var darkNow = 1f
     private var reader: Thread? = null; private var pw = 0; private var ph = 0
     /** every episode begins one step sharper than the last one ended: a phone that was hot or busy once isn't punished for ever */
@@ -47,7 +48,7 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
     override fun onPause() { pace.go(false); super.onPause() }
     override fun onResume() { super.onResume(); pace.go(true) }
 
-    fun show(id: Int, s: Setup, tr: String, voiced: Boolean) { stage.needs(s).let { stage.want(it); stage.hurry(it, soon) }; next = Cut(id, s, tr, voiced) }
+    fun show(id: Int, s: Setup, tr: String, voiced: Boolean) { stage.needs(s).let { stage.want(it); stage.hurry(it, soon) }; next.set(Cut(id, s, tr, voiced)) }
     /** People ("@you") and places that come soon. */
     fun want(names: List<String>) = stage.want(names)
     @Volatile private var soon: Set<String> = emptySet()
@@ -59,7 +60,7 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
 
     override fun onSurfaceCreated(gl: GL10?, config: EGLConfig?) {
         // also after the phone has thrown our pictures away: everything is fetched again and the running shot comes back
-        reader?.interrupt(); stage.begin(); now?.let { if (next == null) next = Cut(it.id, it.s, "cut", it.voiced) }; now = null; next?.let { stage.want(stage.needs(it.s)) }
+        reader?.interrupt(); stage.begin(); now?.let { next.compareAndSet(null, Cut(it.id, it.s, "cut", it.voiced)) }; now = null; next.get()?.let { stage.want(stage.needs(it.s)) }
         reader = Thread({ try { stage.fetch() } catch (e: Throwable) { Log.e(TAG, "reading", e); problem = e.toString() } }, "FilmReader").also { it.priority = Thread.NORM_PRIORITY - 1; it.start() }
         if (android.os.Build.VERSION.SDK_INT >= 30) runCatching { holder.surface.setFrameRate(60f, android.view.Surface.FRAME_RATE_COMPATIBILITY_DEFAULT) }
     }
@@ -75,7 +76,7 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
         if (problem != null) { black(); return }
         val sized = newW > 0; if (sized) { stage.resize(newW, newH); newW = 0 }
         // while somebody waits for a picture, as many small jobs as fit between two of them; otherwise one
-        val from = System.nanoTime(); val room = if (now == null) 12_000_000L else if (next != null) 5_000_000L else 0L
+        val from = System.nanoTime(); val room = if (now == null) 12_000_000L else if (next.get() != null) 5_000_000L else 0L
         do stage.step() while (stage.busy && System.nanoTime() - from < room)
         if (!stage.awake) { black(); return }
         val t = System.nanoTime(); val gone = if (last == 0L) 0f else (t - last) / 1e9f; last = t; val dt = min(gone, .1f)
@@ -86,7 +87,7 @@ class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
         if (blind > 0) { blind--; black(); return }
         if (!paused) { age += dt; camAge += dt; clock += dt; if (move == MOVE_FADE && age < OUT) { /* the old picture goes dark first */ } }
         lowNow += (low - lowNow) * (1 - exp(-dt * 6)); darkNow += (dark - darkNow) * (1 - exp(-dt * (if (now == null) 3f else 7f)))
-        next?.let { n -> if (stage.ready(n.s)) { next = null; cut(n) } else if (age > 4f && (age * 10).toInt() % 50 == 0 && !waiting) { waiting = true; Log.i(TAG, "waiting for ${stage.needs(n.s).filter { !stage.has(it) }}") } }
+        next.get()?.let { n -> if (stage.ready(n.s)) { if (next.compareAndSet(n, null)) cut(n) } else { stage.want(stage.needs(n.s)); if (age > 4f && (age * 10).toInt() % 50 == 0 && !waiting) { waiting = true; Log.i(TAG, "waiting for ${stage.needs(n.s).filter { !stage.has(it) }}") } } }
         val c = now; if (c == null) { black(); return }
         // the voice has its own clock: follow it without jumps
         val v = voice; said = if (!c.voiced) age - .25f else if (v < 0f) (if (said >= 0f) said + (if (paused) 0f else dt) else -1f) else if (said < 0f || abs(v - said) > .15f) v else said + (if (paused) 0f else dt) + (v - said) * .08f

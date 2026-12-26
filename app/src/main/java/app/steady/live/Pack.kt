@@ -87,18 +87,27 @@ class Pack(stream: InputStream, private val picture: (ByteArray) -> Dots) {
         d.flip(); made[g + "i"] = d
     }
 
-    /** A picture in all its sizes, each half as large as the one before. */
+    /** A picture in all its sizes, each half as large as the one before. It is cut in strips, and several hands work on them at the same time. */
     private fun sizes(i: Int, t: JSONObject) {
-        val a = part("tex$i")!!; val pic = picture(all.array().copyOfRange(from + a.getInt(0), from + a.getInt(0) + a.getInt(1))); val etc = t.getString("fmt") == "etc"; var w = pic.w; var h = pic.h; val n = ArrayList<Int>()
-        var x = w; var y = h; while (true) { n += if (etc) Etc.size(x, y) else x * y * 4; if (x == 1 && y == 1) break; x = max(1, x / 2); y = max(1, y / 2) }
-        val d = ByteBuffer.allocateDirect(n.sum()).order(ByteOrder.LITTLE_ENDIAN); val some = 64; val strip = IntArray(w * some); var half = IntArray(max(1, w / 2) * max(1, h / 2))
-        for (r in 0 until h step some) { val k = min(some, h - r); pic.rows(r, k, strip); put(strip, w, k, d, etc, r); smaller(strip, w, k, half, r / 2, h) }
-        pic.close(); var at = n[0]; var last = strip
-        for (l in 1 until n.size) {
-            val sw = w; val sh = h; w = max(1, w / 2); h = max(1, h / 2)
-            if (l > 1) { last = half; half = IntArray(w * h); smaller(last, sw, sh, half, 0, sh) }
-            d.position(at); val s = d.slice().order(ByteOrder.LITTLE_ENDIAN); put(half, w, h, s, etc, 0); at += n[l]
+        val a = part("tex$i")!!; val pic = picture(all.array().copyOfRange(from + a.getInt(0), from + a.getInt(0) + a.getInt(1))); val etc = t.getString("fmt") == "etc"
+        val w = ArrayList<Int>(); val h = ArrayList<Int>(); val n = ArrayList<Int>(); var x = pic.w; var y = pic.h
+        while (true) { w += x; h += y; n += if (etc) Etc.size(x, y) else x * y * 4; if (x == 1 && y == 1) break; x = max(1, x / 2); y = max(1, y / 2) }
+        val d = ByteBuffer.allocateDirect(n.sum()).order(ByteOrder.LITTLE_ENDIAN); var at = 0; val level = n.map { q -> d.position(at); at += q; d.slice().order(ByteOrder.LITTLE_ENDIAN) }
+        // a strip of 64 rows is good for five sizes (64, 32, 16, 8, 4 rows); what is left goes on from the whole picture
+        val deep = if (w[0] % STRIP == 0 && h[0] % STRIP == 0) 4 else 0; var kept = IntArray(if (deep + 1 < n.size) w[deep + 1] * h[deep + 1] else 1)
+        val turn = java.util.concurrent.atomic.AtomicInteger(); val into = kept
+        fun work() {
+            val own = IntArray(w[0] * STRIP)
+            while (true) {
+                val r = turn.getAndIncrement() * STRIP; if (r >= h[0]) return
+                var p = own; var k = min(STRIP, h[0] - r); var row = r; pic.rows(r, k, p)
+                for (l in 0..deep) { put(p, w[l], k, level[l], etc, row); if (l == deep) smaller(p, w[l], k, into, row / 2, h[l]) else { val q = IntArray(w[l + 1] * (k / 2)); smaller(p, w[l], k, q, 0, k); p = q; k /= 2; row /= 2 } }
+            }
         }
+        val others = if (h[0] > 4 * STRIP) List(HANDS) { hands.submit { work() } } else emptyList()
+        try { work() } finally { for (o in others) try { o.get() } catch (e: java.util.concurrent.ExecutionException) { throw e.cause ?: e } }
+        pic.close()
+        for (l in deep + 1 until n.size) { put(kept, w[l], h[l], level[l], etc, 0); if (l + 1 < n.size) kept = IntArray(w[l + 1] * h[l + 1]).also { smaller(kept, w[l], h[l], it, 0, h[l]) } }
         d.clear(); made["tex$i"] = d; t.put("w", pic.w); t.put("h", pic.h); t.put("n", org.json.JSONArray(n))
     }
 
@@ -118,5 +127,12 @@ class Pack(stream: InputStream, private val picture: (ByteArray) -> Dots) {
                 to[o++] = rb or (ag shl 8)
             }
         }
+    }
+
+    private companion object {
+        const val STRIP = 64
+        /** who helps the reading thread with the large pictures */
+        val HANDS = (Runtime.getRuntime().availableProcessors() / 2).coerceIn(1, 3)
+        val hands: java.util.concurrent.ExecutorService by lazy { java.util.concurrent.Executors.newFixedThreadPool(HANDS) { r -> Thread(r, "Pack").also { it.isDaemon = true; it.priority = Thread.NORM_PRIORITY - 1 } } }
     }
 }

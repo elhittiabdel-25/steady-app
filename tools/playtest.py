@@ -5,9 +5,14 @@ PKG = "app.steady.personal"; OUT = "playtest-out"; os.makedirs(OUT, exist_ok=Tru
 def adb(*a, **k): return subprocess.run(["adb", *a], capture_output=True, **k)
 def sh(c): return adb("shell", c).stdout.decode(errors="replace")
 KEEP = re.compile(r"AndroidRuntime|Steady(Auto|Live|Voice|Film)|ANR in|WATCHDOG|lowmemorykiller|lmkd|Fatal signal|am_(anr|crash|kill|proc_died|proc_start|low_memory)|Process app\.steady|boot_progress_(start|system_run)|has died|app\.steady.*(exit|died|kill)", re.I)
-KEPT = []
+KEPT = []; CRASHES = []
+def crashes():
+    """every crash or freeze of our own app since the last look, with where it happened"""
+    ev = [l for l in adb("logcat", "-d", "-b", "events").stdout.decode(errors="replace").splitlines() if re.search(r"am_(crash|anr)", l) and PKG in l]
+    if ev: CRASHES.extend(ev); CRASHES.extend(l for l in adb("logcat", "-d", "-b", "crash").stdout.decode(errors="replace").splitlines()[-60:]); print("CRASH", *ev, sep="\n")
 def clear():
     """a fresh log, after keeping what matters of the old one"""
+    crashes()
     KEPT.extend(l for l in adb("logcat", "-d", "-b", "main,system,events,crash").stdout.decode(errors="replace").splitlines() if KEEP.search(l)); adb("logcat", "-c")
 def start(ep, at=None, auto=False, slow=False, told=False):
     sh(f"am force-stop {PKG}")
@@ -129,7 +134,7 @@ if mode in ("all", "auto", "film", "peek") or mode.startswith("from-"):  # from-
         if "ALL DONE" in log or "FATAL" in log or mode in ("film", "peek") and done >= 3: break
         if done and done % 9 == 0: shot(f"auto_{done:02d}")
     print("episodes finished by the test player:", done, "in", int(time.time() - t0), "s")
-clear(); open(f"{OUT}/log.txt", "w").write("\n".join(l for l in KEPT if "AndroidRuntime: " not in l or "FATAL" in l or "steady" in l.lower() or "at " in l)[-200000:]); open(f"{OUT}/mem.txt", "w").write(sh("cat /proc/meminfo | head -4"))
+clear(); open(f"{OUT}/crashes.txt", "w").write("\n".join(CRASHES) or "none"); open(f"{OUT}/log.txt", "w").write("\n".join(l for l in KEPT if "AndroidRuntime: " not in l or "FATAL" in l or "steady" in l.lower() or "at " in l)[-200000:]); open(f"{OUT}/mem.txt", "w").write(sh("cat /proc/meminfo | head -4"))
 from PIL import Image, ImageDraw
 files = sorted(glob.glob(f"{OUT}/*.png")); N = 10
 for n in range(0, len(files), N):
