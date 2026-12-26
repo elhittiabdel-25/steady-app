@@ -1,0 +1,67 @@
+[
+{
+"clip": "1-17124-A-43",
+"id": "17124",
+"title": "Freesound - car sharp horn.wav by cognito perceptu",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/17/17124_57789-hq.mp3",
+"at": 0.0,
+"match": 0.996,
+"how": "wave",
+"long": 0.7
+},
+{
+"clip": "1-19026-A-43",
+"id": "19026",
+"title": "Freesound - claxon.wav by han1",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/19/19026_45540-hq.mp3",
+"at": 0.0,
+"match": 1.0,
+"how": "wave",
+"long": 1.9
+},
+{
+"clip": "1-30043-A-26",
+"id": "30043",
+"title": "Freesound - small group laugh 6.flac by tim.kahn",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/30/30043_7037-hq.mp3",
+"at": 0.0,
+"match": 0.998,
+"how": "wave",
+"long": 3.2
+},
+{
+"clip": "4-59579-B-20",
+"id": "59579",
+"title": "Freesound - babycrying2.mp3 by morgantj",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/59/59579_27178-hq.mp3",
+"at": 4.283,
+"match": 0.497,
+"how": "loudness",
+"long": 24.0
+},
+{
+"clip": "5-221518-A-21",
+"id": "221518",
+"title": "Freesound - woman sneeze by Danieka",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/221/221518_4119778-hq.mp3",
+"at": -0.011,
+"match": 0.999,
+"how": "wave",
+"long": 5.4
+}
+]
