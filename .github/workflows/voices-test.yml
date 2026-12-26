@@ -13,8 +13,9 @@ jobs:
         with: { python-version: "3.11" }
       - run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
-          pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio
-          pip install -q voxcpm faster-whisper soundfile
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0
+          pip install -q voxcpm faster-whisper soundfile torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0
+          python -c "import torch, voxcpm; print(torch.__version__)"
       - run: python tools/arabic/voice_test.py voxcpm ${{ matrix.who }}
       - uses: actions/upload-artifact@v4
         if: always()
@@ -35,7 +36,7 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           sudo apt-get install -y -q ffmpeg > /dev/null
           case ${{ matrix.engine }} in
-            silma) pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio torchvision; pip install -q silma-tts ;;
+            silma) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0 torchvision==0.23.0; pip install -q silma-tts torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0 ;;
             chatterbox) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.6.0 torchaudio==2.6.0; pip install -q "git+https://github.com/resemble-ai/chatterbox.git" ;;
             supertonic) pip install -q supertonic ;;
           esac
