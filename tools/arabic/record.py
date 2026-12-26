@@ -66,13 +66,12 @@ def quality(x):
     y=resample_poly(x,1,3).astype('float32'); y=y/max(1e-6,np.abs(y).max())*.7; y=np.tile(y,int(np.ceil(16000*1.2/len(y)))) if len(y)<16000*1.2 else y; r=dnsmos.run(y,16000); return float(r['sig_mos']),float(r['ovrl_mos'])
 _enc=None
 def voice(x):
-    """a fingerprint of the voice"""
+    """a fingerprint of the voice (3D-Speaker CAM++, Apache 2.0)"""
     global _enc
-    if _enc is None:
-        from resemblyzer import VoiceEncoder
-        _enc=VoiceEncoder('cpu',verbose=False)
+    import sherpa_onnx
+    if _enc is None: _enc=sherpa_onnx.SpeakerEmbeddingExtractor(sherpa_onnx.SpeakerEmbeddingExtractorConfig(model=os.environ.get('SPK','spk.onnx'),num_threads=4))
     from scipy.signal import resample_poly
-    y=resample_poly(x,1,3).astype('float32'); y=y/max(1e-6,np.abs(y).max())*.5; y=np.tile(y,int(np.ceil(16000*1.7/len(y)))) if len(y)<16000*1.7 else y; e=_enc.embed_utterance(y); return e/np.linalg.norm(e)
+    y=resample_poly(x,1,3).astype('float32'); s=_enc.create_stream(); s.accept_waveform(16000,y); s.input_finished(); e=np.array(_enc.compute(s)); return e/np.linalg.norm(e)
 def pitch(x):
     import librosa
     from scipy.signal import resample_poly
@@ -143,9 +142,9 @@ def speak(l,ref,emb,most=4):
         try: x=trim(say(f"({st}){l['say']}" if a<3 else l['say'],s0+a*7919,reference_wav_path=ref))
         except Exception as e: print('!!',l['key'],repr(e)[:200],flush=True); continue
         sec=len(x)/SR; c,h=cer(x,l['say'],lang); q=quality(x)[0]; v=float(voice(x)@emb); r=n/max(sec-.12,.1); pace=0 if 7<=r<=19 or n<9 and sec<1.6 else min(1.,(7-r)/3 if r<7 else (r-19)/5)
-        sc=-3*min(c,1.)+.35*min(q,3.7)+1.6*min(v,.82)-1.2*pace; print(f"  {l['who']:9} take {a+1} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
+        sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.2*pace; print(f"  {l['who']:9} take {a+1} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
         if best is None or sc>best[0]: best=(sc,x,c,h,q,v,a,sec)
-        if c<=max(.03,1.01/n) and q>3.1 and v>.70 and pace==0: break
+        if c<=max(.03,1.01/n) and q>2.9 and v>.60 and pace==0: break
     return best
 def lines(part,parts,limit=5.3*3600):
     import soundfile as sf; t0=time.time(); L=json.load(open(os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
@@ -163,5 +162,7 @@ def lines(part,parts,limit=5.3*3600):
         J[l['key']]=dict(who=w,text=l['text'],say=l['say'],mood=l['mood'],sec=round(len(y)/SR,3),err=c,heard=h,q=round(q,2),voice=round(v,2),tries=a+1,ph=ph); json.dump(J,open(os.path.join(OUT,f'info_{part}.json'),'w'),ensure_ascii=False)
         print(f"{i+1}/{len(todo)} {l['key']} err {c} after {a+1} | {l['say'][:60]}",flush=True)
 if __name__=='__main__':
-    if sys.argv[1]=='design': design(sys.argv[2],[int(x) for x in (sys.argv[3] if len(sys.argv)>3 else '101,102,103,104').split(',')])
+    if sys.argv[1]=='design':
+        # the same number gives similar voices to different people, so everybody gets numbers of their own ("new:3" = the third set)
+        a=sys.argv[3] if len(sys.argv)>3 else 'new:3'; design(sys.argv[2],[int(a[4:])*1000+10*list(WHO).index(sys.argv[2])+j for j in range(4)] if a.startswith('new:') else [int(x) for x in a.split(',')])
     elif sys.argv[1]=='lines': lines(int(sys.argv[2]),int(sys.argv[3]))
