@@ -1,0 +1,42 @@
+name: Arabic voices
+# design: invents the voices of the Arabic version (branch "ar-cast"). lines: records every line with them (branches "ar-voices-<n>").
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: "design or lines", default: "design" }
+      who: { description: "design: JSON list of people", default: '["ines","karim","lina","julien","nabil","mehdi","bruno","marc","karl","theo","vendor","farid","witness","alaoui","roux","durand","bennani","lea","sophie","khadija","examiner","you","hamza","mum","salma","nadia","yassine","christian"]' }
+      seeds: { description: "design: which attempts", default: "101,102,103,104" }
+      parts: { description: "lines: JSON list of parts", default: "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]" }
+permissions: { contents: write }
+jobs:
+  design:
+    if: github.event.inputs.what == 'design'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { who: "${{ fromJSON(github.event.inputs.who) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0
+          pip install -q voxcpm faster-whisper soundfile speechmos librosa resemblyzer "setuptools<81" torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0
+          python -c "import voxcpm, speechmos, resemblyzer"
+      - run: python tools/arabic/record.py design ${{ matrix.who }} ${{ github.event.inputs.seeds }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "cast-${{ matrix.who }}", path: out }
+  cast:
+    needs: design
+    if: always() && github.event.inputs.what == 'design'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: all, merge-multiple: true, pattern: "cast-*" }
+      - run: |
+          sudo apt-get install -y -q ffmpeg > /dev/null; mkdir -p /tmp/o; cp all/*.json /tmp/o/ || true
+          for f in all/*.wav; do ffmpeg -loglevel error -y -i $f -ac 1 /tmp/o/$(basename $f .wav).flac; done
+          git config user.name steady; git config user.email steady@users.noreply.github.com
+          git checkout --orphan ar-cast; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "voices to choose from"; git push -qf origin ar-cast

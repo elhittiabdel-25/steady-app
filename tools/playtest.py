@@ -115,7 +115,7 @@ if mode == "screens":
         if l.count("finished s") >= 7 or "FATAL" in l: break
     clear(); start("mind"); time.sleep(12)
     for n in range(9): shot(f"01_home_{n}"); swipe()
-    for k, (page, n) in enumerate([("card:1", 3), ("card:7", 2), ("quiz:s1e1", 1), ("case", 1), ("patterns", 3), ("achievements", 3), ("people", 3), ("replay:s1e1", 3), ("voices", 2), ("credits", 3)]):
+    for k, (page, n) in enumerate([("card:1001", 3), ("card:1022", 2), ("quiz:s1e1", 1), ("case", 1), ("patterns", 3), ("achievements", 3), ("people", 3), ("replay:s1e1", 3), ("voices", 2), ("credits", 3)]):
         clear(); start(page); time.sleep(7)
         for i in range(n): shot(f"{k + 2:02d}_{page.replace(':', '_')}_{i}"); swipe()
 if mode in ("all", "live", "call"):  # "call": only played through
