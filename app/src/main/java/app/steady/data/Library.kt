@@ -64,6 +64,7 @@ class Library(val lessons: List<Lesson>) {
 
     companion object {
         fun load(ctx: Context): Library {
+            if (app.steady.BuildConfig.GAME_ONLY) return Library(emptyList())
             val text = ctx.assets.open(Lang.file(ctx, "cards.json")).bufferedReader().use { it.readText() }
             val arr = JSONObject(text).getJSONArray("cards")
             val list = (0 until arr.length()).map { i ->

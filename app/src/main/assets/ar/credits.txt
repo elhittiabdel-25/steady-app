@@ -22,7 +22,6 @@ Blanket (github.com/rafaelmardojai/blanket): الطيور من kvgarlic، رخص
 “20100423.hungry.cats.05” by dobroide, freesound.org/s/95698, CC BY 4.0
 “Fill Cup of Tea (Stereo Mic)” by Erbsland-Music, freesound.org/s/186693, CC BY 4.0
 “wedding cars” by ERH, freesound.org/s/28808, CC BY 4.0
-“Footsteps - Wood” by Fewes, freesound.org/s/234263, CC BY 3.0
 “female_short_laugh_02” by fmaudio, freesound.org/s/152912, CC BY 4.0
 “Female_laugh_04” by fmaudio, freesound.org/s/152997, CC BY 4.0
 “Shop Door Knocks Original” by fogma, freesound.org/s/26188, CC BY 3.0
@@ -36,13 +35,11 @@ Blanket (github.com/rafaelmardojai/blanket): الطيور من kvgarlic، رخص
 “babycrying2” by morgantj, freesound.org/s/59579, CC BY 4.0
 “Child Laughing (wav file)” by OBXJohn, freesound.org/s/242932, CC BY 4.0
 “Diesel_start_idle2” by phenoxy, freesound.org/s/195451, CC BY 4.0
-“footsteps_down_stairs_5” by sinatra314, freesound.org/s/209472, CC BY 3.0
-“footsteps_up_stairs_3” by sinatra314, freesound.org/s/209476, CC BY 3.0
 “small group laugh 2” by tim.kahn, freesound.org/s/30039, CC BY 4.0
 “small group laugh 6” by tim.kahn, freesound.org/s/30043, CC BY 4.0
 “Train departs from the station” by toam, freesound.org/s/198600, CC BY 3.0
 “breath” by UncleSigmund, freesound.org/s/30709, CC BY 4.0
-وشكرًا أيضًا لمن قدّموا أصواتهم هديةً للجميع (CC0): 3bagbrew، AlaskaRobotics، aneolus، cidchili، clif_creates، cognito perceptu، Danieka، donut-kiss، Eneasz، issalcake، JarredGibb، JohnsonBrandEditing، justingregoire، loisgwenllian، m1a2t3z4، mlsulli، moxobna، Mydo1، OwlStorm، PickleJones، poorenglishjuggler، RutgerMuller، Ryding، snakebarney، SpliceSound، Walter_Odington.
+وشكرًا أيضًا لمن قدّموا أصواتهم هديةً للجميع (CC0): 3bagbrew، AlaskaRobotics، aneolus، cidchili، clif_creates، cognito perceptu، Danieka، donut-kiss، Eneasz، issalcake، JarredGibb، justingregoire، loisgwenllian، m1a2t3z4، moxobna، OwlStorm، PickleJones، poorenglishjuggler، snakebarney، Walter_Odington.
 # الرخص
 CC BY 4.0: creativecommons.org/licenses/by/4.0
 CC BY 3.0: creativecommons.org/licenses/by/3.0

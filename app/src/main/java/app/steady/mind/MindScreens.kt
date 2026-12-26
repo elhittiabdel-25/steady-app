@@ -95,7 +95,7 @@ fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}, onRe
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        if (!Lang.ar) Text("Mind", style = Heading, fontSize = 28.sp)
+        if (!Lang.ar && !app.steady.BuildConfig.GAME_ONLY) Text("Mind", style = Heading, fontSize = 28.sp)
         Text("Play through real situations, see where your choices lead, and learn the psychology behind them. Your choices are remembered across the whole story.", style = Body)
 
         Panel(border = Pal.amber, onClick = { go(Screen.MindLive) }) {
@@ -1076,7 +1076,7 @@ fun MindPatterns(m: MindStore, back: () -> Unit) {
         ) {
             val resisted = picks.count { it.tag == "resisted" }
             Text("You saw through $resisted of ${picks.size} traps", style = Heading, fontSize = 24.sp)
-            Text("Every decision you make in Mind is kept here, grouped by the mental trap it tested. Over the seasons, this shows which traps catch you most.", style = Body)
+            Text("Every decision you make in the game is kept here, grouped by the mental trap it tested. Over the seasons, this shows which traps catch you most.", style = Body)
             picks.groupBy { it.bias }.forEach { (_, list) ->
                 Panel {
                     Text(list.first().biasTitle, color = Pal.text, fontSize = 16.sp, fontWeight = FontWeight.Medium)

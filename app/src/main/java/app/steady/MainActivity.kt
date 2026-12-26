@@ -57,7 +57,7 @@ class MainActivity : ComponentActivity() {
         val store = Store(this, lib)
         speaker = Speaker(this)
         val mind = MindStore(this, Episodes.loadAll(this))
-        if (store.remindersOn && store.onboarded && !app.steady.data.Lang.ar) nudge()
+        if (store.remindersOn && store.onboarded && !app.steady.data.Lang.ar && !BuildConfig.GAME_ONLY) nudge()
         // test runs only (debug builds): open an episode at a given moment, or let it play itself
         val debug = applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0
         val open = if (debug) intent.getStringExtra("ep") else null

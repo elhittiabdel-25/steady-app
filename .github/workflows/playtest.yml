@@ -3,7 +3,7 @@ name: Playtest
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "all, shots, auto, film, tour, voices, call, screens, from-s2e1; in Arabic: ar-tour ...", default: "film" }
+      mode: { description: "all, shots, auto, film, tour, voices, call, screens, from-s2e1; in Arabic: ar-tour ...; the Google Play version: game-ar-tour", default: "film" }
 permissions:
   contents: write
 jobs:
@@ -16,7 +16,7 @@ jobs:
         with: { distribution: temurin, java-version: "17" }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.14.3" }
-      - run: gradle :app:assembleDebug --no-daemon -q
+      - run: gradle :app:assembleDebug ${{ startsWith(github.event.inputs.mode, 'game-') && '-Pgame' || '' }} --no-daemon -q
       - run: pip install pillow
       - name: Free disk space on the runner
         run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/.ghcup /opt/hostedtoolcache/CodeQL; df -h /

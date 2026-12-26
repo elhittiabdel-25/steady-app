@@ -57,7 +57,7 @@ fun VoiceScreen(speaker: Speaker, mind: MindStore, back: () -> Unit) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text("Read episodes aloud automatically", color = Pal.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                            Text("In Mind, each scene is read as it appears. Tap Stop to pause.", color = Pal.quiet, fontSize = 12.sp)
+                            Text("In the game, each scene is read as it appears. Tap Stop to pause.", color = Pal.quiet, fontSize = 12.sp)
                         }
                         Switch(
                             checked = mind.autoNarrate, onCheckedChange = { mind.setAutoRead(it) },
@@ -69,7 +69,7 @@ fun VoiceScreen(speaker: Speaker, mind: MindStore, back: () -> Unit) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text("Sound effects and vibration", color = Pal.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                            Text("In Mind: choices, timers, the moments they'll remember.", color = Pal.quiet, fontSize = 12.sp)
+                            Text("In the game: choices, timers, the moments they'll remember.", color = Pal.quiet, fontSize = 12.sp)
                         }
                         Switch(
                             checked = mind.effects, onCheckedChange = { mind.switchEffects(it) },
@@ -81,7 +81,7 @@ fun VoiceScreen(speaker: Speaker, mind: MindStore, back: () -> Unit) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text("Ambience and music", color = Pal.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                            Text("In Mind: the sound of each place during the story, soft music during the debriefs.", color = Pal.quiet, fontSize = 12.sp)
+                            Text("In the game: the sound of each place during the story, soft music during the debriefs.", color = Pal.quiet, fontSize = 12.sp)
                         }
                         Switch(
                             checked = mind.ambient, onCheckedChange = { mind.switchAmbient(it) },
@@ -93,7 +93,7 @@ fun VoiceScreen(speaker: Speaker, mind: MindStore, back: () -> Unit) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text("3D films", color = Pal.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                            Text("In Mind: the episodes are played by living 3D people. Off: simple drawn panels, for a phone that gets hot or slow.", color = Pal.quiet, fontSize = 12.sp)
+                            Text("In the game: the episodes are played by living 3D people. Off: simple drawn panels, for a phone that gets hot or slow.", color = Pal.quiet, fontSize = 12.sp)
                         }
                         Switch(
                             checked = mind.painted, onCheckedChange = { mind.switchPainted(it) },
@@ -130,7 +130,7 @@ fun VoiceScreen(speaker: Speaker, mind: MindStore, back: () -> Unit) {
                     }
                 }
                 Eyebrow("Narrator", modifier = Modifier.padding(top = 8.dp))
-                RoleRow("Narrator", "Steady cards, and the story's narration and your lines", speaker.labelOf(speaker.selected)) { picking = "narrator" }
+                RoleRow("Narrator", if (app.steady.BuildConfig.GAME_ONLY) "The story's narration and your lines" else "Steady cards, and the story's narration and your lines", speaker.labelOf(speaker.selected)) { picking = "narrator" }
                 Eyebrow("Story characters", modifier = Modifier.padding(top = 8.dp))
                 speaker.roles.forEach { r ->
                     RoleRow(r.name, null, speaker.labelOf(speaker.castVoice(r.who))) { picking = r.who }

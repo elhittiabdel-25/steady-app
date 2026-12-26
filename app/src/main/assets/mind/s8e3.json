@@ -1863,13 +1863,7 @@
       "text": [
        {
         "if": {},
-        "text": "You hear steps, and then the steps stop, very close, on the other side.",
-        "fx": [
-         [
-          "steps_in",
-          4
-         ]
-        ]
+        "text": "You hear steps, and then the steps stop, very close, on the other side."
        }
       ],
       "score": "",
@@ -2701,13 +2695,7 @@
        "text": [
         {
          "if": {},
-         "text": "Fifteen minutes around the block, mostly in silence.",
-         "fx": [
-          [
-           "steps_street",
-           16
-          ]
-         ]
+         "text": "Fifteen minutes around the block, mostly in silence."
         }
        ],
        "score": "score_think",

@@ -1908,13 +1908,7 @@
       "text": [
        {
         "if": {},
-        "text": "You're still taking it in when the buyer for your road bike arrives.",
-        "fx": [
-         [
-          "steps_in",
-          55
-         ]
-        ]
+        "text": "You're still taking it in when the buyer for your road bike arrives."
        }
       ],
       "pan": [

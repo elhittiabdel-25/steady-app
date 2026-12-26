@@ -1869,13 +1869,7 @@
        "text": [
         {
          "if": {},
-         "text": "The walk wakes you up enough.",
-         "fx": [
-          [
-           "steps_street",
-           0
-          ]
-         ]
+         "text": "The walk wakes you up enough."
         }
        ]
       },

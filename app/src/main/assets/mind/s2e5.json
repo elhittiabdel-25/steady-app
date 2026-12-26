@@ -888,13 +888,7 @@
        "text": [
         {
          "if": {},
-         "text": "He goes for a long walk alone.",
-         "fx": [
-          [
-           "steps_out",
-           12
-          ]
-         ]
+         "text": "He goes for a long walk alone."
         }
        ]
       }
@@ -1441,13 +1435,7 @@
        "text": [
         {
          "if": {},
-         "text": "You walk around the block twice. Your heart slows.",
-         "fx": [
-          [
-           "steps_street",
-           4
-          ]
-         ]
+         "text": "You walk around the block twice. Your heart slows."
         }
        ]
       },

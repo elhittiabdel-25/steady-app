@@ -1,5 +1,6 @@
 package app.steady.speech
 
+import app.steady.BuildConfig
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
@@ -435,7 +436,7 @@ class Speaker(ctx: Context) {
      */
     fun play(ids: List<Int>, start: Int, title: (Int) -> String, parts: (Int) -> List<Part>, locked: Boolean = true) {
         gen++
-        stay = locked
+        stay = locked && !BuildConfig.GAME_ONLY // the game has no service for the locked screen
         hush()
         silence()
         pendingVoiceRestore?.let { use(it) }

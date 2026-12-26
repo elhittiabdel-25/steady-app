@@ -1,0 +1,37 @@
+name: Bundle
+# The app bundle for Google Play: only the game. It carries a stand-in name and a temporary key; both are replaced elsewhere.
+on: { workflow_dispatch: }
+permissions: { contents: write }
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - run: gradle :app:bundleRelease -Pgame --no-daemon -q
+      - name: Check it, and what a phone would download
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release download -R google/bundletool -p "bundletool-all-*.jar" -O bundletool.jar
+          cp app/build/outputs/bundle/release/app-release.aab app.aab
+          python3 - <<'PY'
+          import zipfile
+          i = zipfile.ZipFile("app.aab"); o = zipfile.ZipFile("named.aab", "w", zipfile.ZIP_DEFLATED)
+          for n in i.infolist():
+              if n.filename.startswith("META-INF/"): continue
+              d = i.read(n)
+              if n.filename.endswith((".pb", "AndroidManifest.xml")): d = d.replace(b"app.steady.game", b"com.app.testing")
+              o.writestr(n, d)
+          o.close()
+          PY
+          java -jar bundletool.jar validate --bundle named.aab > validate.txt
+          java -jar bundletool.jar dump manifest --bundle named.aab | tee manifest.txt
+          java -jar bundletool.jar build-apks --bundle named.aab --output a.apks
+          java -jar bundletool.jar get-size total --apks a.apks | tee size.txt
+      - name: Publish the bundle
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "bundle-${{ github.run_number }}" app.aab manifest.txt size.txt validate.txt --prerelease --title "Bundle ${{ github.run_number }}" --notes "Not signed for release."

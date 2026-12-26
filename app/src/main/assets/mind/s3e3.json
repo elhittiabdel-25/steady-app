@@ -1124,13 +1124,7 @@
        "text": [
         {
          "if": {},
-         "text": "You say hello to the same people on the stairs all week.",
-         "fx": [
-          [
-           "steps_stairs",
-           33
-          ]
-         ]
+         "text": "You say hello to the same people on the stairs all week."
         }
        ],
        "pan": [
@@ -3127,13 +3121,7 @@
     "text": [
      {
       "if": {},
-      "text": "Headphones after eleven, his choice. He nods at you on the stairs now.",
-      "fx": [
-       [
-        "steps_stairs",
-        52
-       ]
-      ]
+      "text": "Headphones after eleven, his choice. He nods at you on the stairs now."
      }
     ],
     "tr": "dissolve",

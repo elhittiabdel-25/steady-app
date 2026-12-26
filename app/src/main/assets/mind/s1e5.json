@@ -2910,13 +2910,7 @@
        "text": [
         {
          "if": {},
-         "text": "It's true, and part of him knows it. But he leaves angry.",
-         "fx": [
-          [
-           "steps_out",
-           41
-          ]
-         ]
+         "text": "It's true, and part of him knows it. But he leaves angry."
         }
        ]
       },

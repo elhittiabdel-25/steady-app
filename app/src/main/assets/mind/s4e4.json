@@ -497,13 +497,7 @@
        "text": [
         {
          "if": {},
-         "text": "You walk there with Lina, slowly. Thirty minutes, nothing heroic.",
-         "fx": [
-          [
-           "steps_street",
-           4
-          ]
-         ]
+         "text": "You walk there with Lina, slowly. Thirty minutes, nothing heroic."
         }
        ],
        "case": {

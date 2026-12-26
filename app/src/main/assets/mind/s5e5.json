@@ -1778,13 +1778,7 @@
        "text": [
         {
          "if": {},
-         "text": "Twenty minutes later you walk back in together, and you're already planning a toast.",
-         "fx": [
-          [
-           "steps_in",
-           25
-          ]
-         ]
+         "text": "Twenty minutes later you walk back in together, and you're already planning a toast."
         }
        ],
        "pan": [

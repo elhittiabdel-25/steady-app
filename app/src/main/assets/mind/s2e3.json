@@ -1338,13 +1338,7 @@
        "text": [
         {
          "if": {},
-         "text": "You walk in, sweating, one minute before the music.",
-         "fx": [
-          [
-           "steps_in",
-           4
-          ]
-         ]
+         "text": "You walk in, sweating, one minute before the music."
         }
        ],
        "pan": [

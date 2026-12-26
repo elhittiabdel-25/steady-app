@@ -525,13 +525,7 @@
        "text": [
         {
          "if": {},
-         "text": "You walk in with it, not against it.",
-         "fx": [
-          [
-           "steps_in",
-           4
-          ]
-         ]
+         "text": "You walk in with it, not against it."
         }
        ]
       }
@@ -593,13 +587,7 @@
        "text": [
         {
          "if": {},
-         "text": "You walk in tense, having spent fifteen minutes feeding the worry.",
-         "fx": [
-          [
-           "steps_in",
-           4
-          ]
-         ]
+         "text": "You walk in tense, having spent fifteen minutes feeding the worry."
         }
        ],
        "pan": [

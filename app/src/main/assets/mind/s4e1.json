@@ -1230,13 +1230,7 @@
        "text": [
         {
          "if": {},
-         "text": "By week three you're walking to the gym before you've decided to.",
-         "fx": [
-          [
-           "steps_street",
-           21
-          ]
-         ]
+         "text": "By week three you're walking to the gym before you've decided to."
         }
        ],
        "case": {
@@ -1308,13 +1302,7 @@
        "text": [
         {
          "if": {},
-         "text": "By week three you're walking to the gym before you've really decided to.",
-         "fx": [
-          [
-           "steps_street",
-           21
-          ]
-         ]
+         "text": "By week three you're walking to the gym before you've really decided to."
         }
        ],
        "case": {

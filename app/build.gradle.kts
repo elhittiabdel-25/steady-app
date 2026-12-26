@@ -10,16 +10,21 @@ plugins {
 // Minutes since the end of 2023: a newer build always has a higher number, wherever it is made, so a new APK installs over the old one and keeps your data.
 val buildNumber = ((System.currentTimeMillis() / 1000 - 1_700_000_000L) / 60).toInt()
 
+// -Pgame builds the version for Google Play: only the game, without the daily practice, under its own name
+val game = project.hasProperty("game")
+
 android {
     namespace = "app.steady"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "app.steady.personal"
+        // a stand-in, as long as the real name, which is written into the finished bundle when it gets its key: tools/bundle.sh
+        applicationId = if (game) "app.steady.game" else "app.steady.personal"
+        buildConfigField("boolean", "GAME_ONLY", "$game")
         minSdk = 26
         targetSdk = 36
         versionCode = buildNumber
-        versionName = "2.0.${System.getenv("GITHUB_RUN_NUMBER") ?: "0"}"
+        versionName = "${if (game) "1.0" else "2.0"}.${System.getenv("GITHUB_RUN_NUMBER") ?: "0"}"
     }
 
     // One permanent key, so every new version installs as an update and keeps your data. Without the key here (it is never published),
@@ -40,7 +45,7 @@ android {
 
     buildTypes {
         release {
-            // Private app, installed directly, not for Google Play.
+            // Signed for real afterwards, away from here: tools/sign.sh (the private app), tools/bundle.sh (Google Play).
             isMinifyEnabled = false
             signingConfig = signingConfigs.getByName(if (own) "steady" else "debug")
         }
@@ -52,6 +57,11 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
+    }
+    if (game) {
+        sourceSets["main"].manifest.srcFile("src/game/AndroidManifest.xml")
+        androidResources.ignoreAssetsPattern = "!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~:!cards.json"
     }
 }
 

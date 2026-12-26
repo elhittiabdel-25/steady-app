@@ -1262,13 +1262,7 @@
       "text": [
        {
         "if": {},
-        "text": "Salma arrives out of breath, eight months pregnant, eyes red.",
-        "fx": [
-         [
-          "steps_in",
-          14
-         ]
-        ]
+        "text": "Salma arrives out of breath, eight months pregnant, eyes red."
        }
       ]
      },

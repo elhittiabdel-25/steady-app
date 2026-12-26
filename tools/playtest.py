@@ -6,7 +6,9 @@ def adb(*a, **k): return subprocess.run(["adb", *a], capture_output=True, **k)
 def sh(c): return adb("shell", c).stdout.decode(errors="replace")
 KEEP = re.compile(r"AndroidRuntime|Steady(Auto|Live|Voice|Film|Arabic)|ANR in|WATCHDOG|lowmemorykiller|lmkd|Fatal signal|am_(anr|crash|kill|proc_died|proc_start|low_memory)|Process app\.steady|boot_progress_(start|system_run)|has died|app\.steady.*(exit|died|kill)", re.I)
 KEPT = []; CRASHES = []
-mode = sys.argv[1] if len(sys.argv) > 1 else "all"; LANG = "ar" if mode.startswith("ar-") else "en"; mode = mode.removeprefix("ar-")  # ar-tour: the same tour, in Arabic
+mode = sys.argv[1] if len(sys.argv) > 1 else "all"
+if mode.startswith("game-"): PKG = "app.steady.game"; mode = mode.removeprefix("game-")  # the version for Google Play; before "ar-": game-ar-tour
+LANG = "ar" if mode.startswith("ar-") else "en"; mode = mode.removeprefix("ar-")  # ar-tour: the same tour, in Arabic
 def crashes():
     """every crash or freeze of our own app since the last look, with where it happened"""
     ev = [l for l in adb("logcat", "-d", "-b", "events").stdout.decode(errors="replace").splitlines() if re.search(r"am_(crash|anr)", l) and PKG in l]

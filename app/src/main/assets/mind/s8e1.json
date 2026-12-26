@@ -1435,13 +1435,7 @@
        "text": [
         {
          "if": {},
-         "text": "You walk in with the same fast breathing, plus a bad news story in your head.",
-         "fx": [
-          [
-           "steps_in",
-           0
-          ]
-         ]
+         "text": "You walk in with the same fast breathing, plus a bad news story in your head."
         }
        ],
        "sfx": "sting",
@@ -1521,13 +1515,7 @@
        "text": [
         {
          "if": {},
-         "text": "You're still nervous when you walk in, but your voice is steadier than you expected.",
-         "fx": [
-          [
-           "steps_in",
-           26
-          ]
-         ]
+         "text": "You're still nervous when you walk in, but your voice is steadier than you expected."
         }
        ]
       }

@@ -2806,13 +2806,7 @@
        "text": [
         {
          "if": {},
-         "text": "Three months. You walk out with everything they taught you.",
-         "fx": [
-          [
-           "steps_out",
-           18
-          ]
-         ]
+         "text": "Three months. You walk out with everything they taught you."
         }
        ],
        "score": "score_light",

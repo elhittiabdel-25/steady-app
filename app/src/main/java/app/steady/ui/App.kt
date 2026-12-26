@@ -87,8 +87,9 @@ sealed interface Screen {
 
 private val tabs = listOf(Screen.Today, Screen.Cards, Screen.Progress, Screen.MindHome)
 
-/** In Arabic the app is only the game: the daily practice ("Steady") is written in English. */
-private val MindStore.space get() = if (Lang.ar) "mind" else mode
+/** In Arabic, and in the version for Google Play, the app is only the game: the daily practice ("Steady") is written in English. */
+private val onlyGame get() = Lang.ar || app.steady.BuildConfig.GAME_ONLY
+private val MindStore.space get() = if (onlyGame) "mind" else mode
 
 @Composable
 fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onReminders: (Boolean) -> Unit, onBackup: () -> Unit = {}, onRestore: () -> Unit = {}, onLanguage: (Boolean) -> Unit = {}, open: String? = null) {
@@ -176,7 +177,7 @@ private fun opened(name: String): Screen = when (name.substringBefore(':')) {
 /** Switch between the two spaces: Steady (daily practice) and Mind (episodes). */
 @Composable
 private fun ModeSwitch(mode: String, onLanguage: () -> Unit, onChange: (String) -> Unit) = Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 12.dp, top = 8.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-    if (Lang.ar) Text("Steady ", style = Heading, fontSize = 28.sp, modifier = Modifier.weight(1f)) else Row(
+    if (onlyGame) Text("Steady ", style = Heading, fontSize = 28.sp, modifier = Modifier.weight(1f)) else Row(
         Modifier.weight(1f).clip(RoundedCornerShape(50)).background(Pal.panel).padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
