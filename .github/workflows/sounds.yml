@@ -1,15 +1,21 @@
 name: Sounds
-# Gets the single sounds of the game straight from their makers on freesound.org; the result goes to the branch "sounds".
-on: { workflow_dispatch: {} }
+# "single": gets the single sounds of the game straight from their makers on freesound.org (branch "sounds"). "background": people heard in the background (branch "background").
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: "single or background", default: "single" }
 permissions: { contents: write }
 jobs:
   get:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
       - run: |
-          sudo apt-get install -y -q ffmpeg > /dev/null; pip install -q numpy scipy
-          python3 tools/sound/originals.py /tmp/o tools/sound/originals_list.json
+          sudo apt-get install -y -q ffmpeg > /dev/null; W="${{ github.event.inputs.what }}"
+          if [ "$W" = background ]; then pip install -q supertonic soundfile; python3 tools/sound/background.py /tmp/o; B=background
+          else pip install -q numpy scipy; python3 tools/sound/originals.py /tmp/o tools/sound/originals_list.json; B=sounds; fi
           git config user.name steady; git config user.email steady@users.noreply.github.com
-          git checkout --orphan sounds; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "sounds"; git push -qf origin sounds
+          git checkout --orphan $B; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "$B"; git push -qf origin $B
