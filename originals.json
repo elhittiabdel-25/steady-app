@@ -1,0 +1,685 @@
+[
+{
+"clip": "1-115920-A-22",
+"id": "115920",
+"title": "Freesound - Clapping, Medium Audience, slow to fast.wav by issalcake",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/115/115920_1282583-hq.mp3",
+"at": 1.844,
+"match": 0.995,
+"long": 15.2
+},
+{
+"clip": "1-155858-C-25",
+"id": "155858",
+"title": "Freesound - Footsteps in Factory Hall on Wood and Concrete.wav by RutgerMuller",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/155/155858_179538-hq.mp3",
+"at": 29.169,
+"match": 1.0,
+"long": 108.2
+},
+{
+"clip": "1-155858-E-25",
+"id": "155858",
+"title": "Freesound - Footsteps in Factory Hall on Wood and Concrete.wav by RutgerMuller",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/155/155858_179538-hq.mp3",
+"at": 58.894,
+"match": 1.0,
+"long": 108.2
+},
+{
+"clip": "1-17124-A-43",
+"id": "17124",
+"title": "Freesound - car sharp horn.wav by cognito perceptu",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/17/17124_57789-hq.mp3",
+"error": "ValueError('operands could not be broadcast together with shapes (28864,) (57880,) ')"
+},
+{
+"clip": "1-18631-A-23",
+"id": "18631",
+"title": "Freesound - female deep breathing.aif by Walter_Odington",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/18/18631_48671-hq.mp3",
+"at": 1.916,
+"match": 0.998,
+"long": 10.0
+},
+{
+"clip": "1-19026-A-43",
+"id": "19026",
+"title": "Freesound - claxon.wav by han1",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/19/19026_45540-hq.mp3",
+"error": "ValueError('operands could not be broadcast together with shapes (84887,) (169777,) ')"
+},
+{
+"clip": "1-26188-A-30",
+"id": "26188",
+"title": "Freesound - Shop Door Knocks Original.wav by fogma",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/26/26188_93683-hq.mp3",
+"at": 6.924,
+"match": 1.0,
+"long": 20.8
+},
+{
+"clip": "1-28808-A-43",
+"id": "28808",
+"title": "Freesound - wedding cars.wav by ERH",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/28/28808_215874-hq.mp3",
+"at": 2.365,
+"match": 0.997,
+"long": 34.1
+},
+{
+"clip": "1-30039-A-26",
+"id": "30039",
+"title": "Freesound - small group laugh 2.flac by tim.kahn",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/30/30039_7037-hq.mp3",
+"at": 0.612,
+"match": 0.999,
+"long": 6.4
+},
+{
+"clip": "1-30043-A-26",
+"id": "30043",
+"title": "Freesound - small group laugh 6.flac by tim.kahn",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/30/30043_7037-hq.mp3",
+"error": "ValueError('operands could not be broadcast together with shapes (142696,) (286582,) ')"
+},
+{
+"clip": "1-30709-B-23",
+"id": "30709",
+"title": "Freesound - breath.wav by UncleSigmund",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/30/30709_95609-hq.mp3",
+"at": 15.169,
+"match": 0.996,
+"long": 51.4
+},
+{
+"clip": "1-36164-B-26",
+"id": "36164",
+"title": "Freesound - laughs2.wav by moxobna",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/36/36164_43834-hq.mp3",
+"at": 85.615,
+"match": 0.996,
+"long": 206.2
+},
+{
+"clip": "1-61534-A-27",
+"id": "61534",
+"title": "Freesound - brushing teeth.wav by cognito perceptu",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/61/61534_57789-hq.mp3",
+"at": 8.827,
+"match": 0.991,
+"long": 36.8
+},
+{
+"clip": "1-73123-A-26",
+"id": "73123",
+"title": "Freesound - 0524laugh.wav by moxobna",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/73/73123_43834-hq.mp3",
+"at": 18.067,
+"match": 0.997,
+"long": 163.1
+},
+{
+"clip": "2-102414-D-17",
+"id": "102414",
+"title": "Freesound - WATER POURING MULTIPLE.mp3 by deankonidaris",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/102/102414_1673012-hq.mp3",
+"at": 51.221,
+"match": 0.995,
+"long": 73.8
+},
+{
+"clip": "2-112213-A-39",
+"id": "112213",
+"title": "Freesound - Window breaking.MP3 by m1a2t3z4",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/112/112213_1329392-hq.mp3",
+"at": 2.355,
+"match": 0.996,
+"long": 12.7
+},
+{
+"clip": "2-151079-A-20",
+"id": "151079",
+"title": "Freesound - 01 baby with hiccups.wav by PickleJones",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/151/151079_2661659-hq.mp3",
+"at": 16.466,
+"match": 0.997,
+"long": 38.3
+},
+{
+"clip": "2-209472-A-25",
+"id": "209472",
+"title": "Freesound - footsteps_down_stairs_5.WAV by sinatra314",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/209/209472_523848-hq.mp3",
+"at": 1.917,
+"match": 0.994,
+"long": 6.8
+},
+{
+"clip": "2-209476-A-25",
+"id": "209476",
+"title": "Freesound - footsteps_up_stairs_3.WAV by sinatra314",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/209/209476_523848-hq.mp3",
+"at": 1.931,
+"match": 0.997,
+"long": 8.2
+},
+{
+"clip": "2-54962-A-23",
+"id": "54962",
+"title": "Freesound - Breath human Sci2.wav by cidchili",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/54/54962_506609-hq.mp3",
+"at": 0.0,
+"match": 0.997,
+"long": 3.0
+},
+{
+"clip": "2-59565-A-46",
+"id": "59565",
+"title": "Freesound - church_bell.mp3 by 3bagbrew",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/59/59565_571436-hq.mp3",
+"at": 11.743,
+"match": 1.0,
+"long": 72.0
+},
+{
+"clip": "2-78651-A-44",
+"id": "78651",
+"title": "Freesound - Moped Motor.wav by JustinBW",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/78/78651_1022651-hq.mp3",
+"at": 4.925,
+"match": 1.0,
+"long": 39.8
+},
+{
+"clip": "2-87795-A-24",
+"id": "87795",
+"title": "Freesound - tos2(16.01.2009).ogg by aneolus",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/87/87795_1015798-hq.mp3",
+"at": 2.633,
+"match": 0.982,
+"long": 7.7
+},
+{
+"clip": "3-119459-A-26",
+"id": "119459",
+"title": "Freesound - Male Laughter.wav by Eneasz",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/119/119459_2103700-hq.mp3",
+"at": 1.032,
+"match": 1.0,
+"long": 5.5
+},
+{
+"clip": "3-126113-A-26",
+"id": "126113",
+"title": "Freesound - laugh.WAV by klankbeeld",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/126/126113_1648170-hq.mp3",
+"at": 2.035,
+"match": 0.999,
+"long": 7.0
+},
+{
+"clip": "3-130330-A-22",
+"id": "130330",
+"title": "Freesound - Polite Clapping with no Yelling by donut-kiss",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/130/130330_2368837-hq.mp3",
+"at": 2.221,
+"match": 0.972,
+"long": 6.3
+},
+{
+"clip": "3-138114-A-22",
+"id": "138114",
+"title": "Freesound - Small Crowd Clapping 2 by snakebarney",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/138/138114_1572282-hq.mp3",
+"at": 1.671,
+"match": 0.998,
+"long": 9.5
+},
+{
+"clip": "3-142604-A-24",
+"id": "142604",
+"title": "Freesound - cough1.mp3 by loisgwenllian",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/142/142604_1986643-hq.mp3",
+"at": 1.293,
+"match": 0.993,
+"long": 7.2
+},
+{
+"clip": "3-151206-A-23",
+"id": "151206",
+"title": "Freesound - Female Breathing heavily by OwlStorm",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/151/151206_140737-hq.mp3",
+"at": 9.281,
+"match": 0.988,
+"long": 16.1
+},
+{
+"clip": "3-152912-A-26",
+"id": "152912",
+"title": "Freesound - female_short_laugh_02 by fmaudio",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/152/152912_2771835-hq.mp3",
+"at": 0.636,
+"match": 0.982,
+"long": 2.5
+},
+{
+"clip": "3-152997-A-26",
+"id": "152997",
+"title": "Freesound - Female_laugh_04.wav by fmaudio",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/152/152997_2771835-hq.mp3",
+"at": 0.754,
+"match": 0.996,
+"long": 6.1
+},
+{
+"clip": "3-164593-A-15",
+"id": "164593",
+"title": "Freesound - Water splash 2.wav by deleted_user_2104797",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/164/164593_2104797-hq.mp3",
+"at": 0.0,
+"match": 1.0,
+"long": 2.5
+},
+{
+"clip": "3-94343-A-25",
+"id": "94343",
+"title": "Freesound - Fotsteg på asfalt.wav by Ryding",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/94/94343_981397-hq.mp3",
+"at": 5.116,
+"match": 1.0,
+"long": 25.6
+},
+{
+"clip": "3-95698-A-5",
+"id": "95698",
+"title": "Freesound - 20100423.hungry.cats.05.wav by dobroide",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/95/95698_8043-hq.mp3",
+"at": 3.224,
+"match": 0.998,
+"long": 6.8
+},
+{
+"clip": "4-155650-A-24",
+"id": "155650",
+"title": "Freesound - Cough by poorenglishjuggler",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/155/155650_1565010-hq.mp3",
+"at": 0.0,
+"match": 0.996,
+"long": 9.9
+},
+{
+"clip": "4-159609-A-14",
+"id": "159609",
+"title": "Freesound - Sylvia communis (slavka gray). by urupin",
+"licence": [
+"creativecommons.org/licenses/by-nc/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/159/159609_2462-hq.mp3",
+"at": 19.891,
+"match": 0.997,
+"long": 64.3
+},
+{
+"clip": "4-159609-B-14",
+"id": "159609",
+"title": "Freesound - Sylvia communis (slavka gray). by urupin",
+"licence": [
+"creativecommons.org/licenses/by-nc/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/159/159609_2462-hq.mp3",
+"at": 56.742,
+"match": 0.997,
+"long": 64.3
+},
+{
+"clip": "4-186693-A-17",
+"id": "186693",
+"title": "Freesound - Fill Cup of Tea (Stereo Mic) by Erbsland-Music",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/186/186693_522747-hq.mp3",
+"at": 0.0,
+"match": 0.998,
+"long": 12.0
+},
+{
+"clip": "4-187504-B-17",
+"id": "187504",
+"title": "Freesound - ds-001-teacup-pouring-steering.flac by datSilencer",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/187/187504_3104519-hq.mp3",
+"at": 16.916,
+"match": 1.0,
+"long": 113.6
+},
+{
+"clip": "4-195451-A-44",
+"id": "195451",
+"title": "Freesound - Diesel_start_idle2.wav by phenoxy",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/195/195451_1860118-hq.mp3",
+"at": 1.979,
+"match": 0.998,
+"long": 49.4
+},
+{
+"clip": "4-198962-A-25",
+"id": "198962",
+"title": "Freesound - footsteps on wood by Mydo1",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/198/198962_3138963-hq.mp3",
+"at": 1.983,
+"match": 1.0,
+"long": 17.0
+},
+{
+"clip": "4-210000-A-23",
+"id": "210000",
+"title": "Freesound - Man breathing.wav by jason130178",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/210/210000_3172805-hq.mp3",
+"at": 0.0,
+"match": 0.994,
+"long": 29.9
+},
+{
+"clip": "4-218304-A-25",
+"id": "218304",
+"title": "Freesound - 01-21 Footsteps, sneakers on gravel and leaves.wav by SpliceSound",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/218/218304_1480854-hq.mp3",
+"at": 2.157,
+"match": 0.986,
+"long": 41.3
+},
+{
+"clip": "4-59579-B-20",
+"id": "59579",
+"title": "Freesound - babycrying2.mp3 by morgantj",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/59/59579_27178-hq.mp3",
+"at": 21.82,
+"match": 0.178,
+"long": 24.0
+},
+{
+"clip": "5-179866-A-43",
+"id": "179866",
+"error": "<HTTPError 404: 'Not Found'>"
+},
+{
+"clip": "5-181458-A-33",
+"id": "181458",
+"title": "Freesound - door_thick_creak_medium-perspective_INT by matucha",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/181/181458_739478-hq.mp3",
+"at": 11.622,
+"match": 1.0,
+"long": 31.1
+},
+{
+"clip": "5-198600-A-45",
+"id": "198600",
+"title": "Freesound - Train departs from the station by toam",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/198/198600_2214556-hq.mp3",
+"at": 54.711,
+"match": 0.997,
+"long": 65.4
+},
+{
+"clip": "5-205589-A-17",
+"id": "205589",
+"title": "Freesound - WATER_INTO_GLASS_CLOSE_01.wav by justingregoire",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/205/205589_2328350-hq.mp3",
+"at": 0.0,
+"match": 0.997,
+"long": 30.3
+},
+{
+"clip": "5-219044-A-46",
+"id": "219044",
+"title": "Freesound - Church Clock Strikes 12.wav by JarredGibb",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/219/219044_4056007-hq.mp3",
+"at": 26.841,
+"match": 1.0,
+"long": 32.1
+},
+{
+"clip": "5-221518-A-21",
+"id": "221518",
+"title": "Freesound - woman sneeze by Danieka",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/221/221518_4119778-hq.mp3",
+"at": 2.076,
+"match": -0.11,
+"long": 5.4
+},
+{
+"clip": "5-221567-A-22",
+"id": "221567",
+"title": "Freesound - cheering and clapping crowd 2 by AlaskaRobotics",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/221/221567_1282865-hq.mp3",
+"at": 3.869,
+"match": 0.984,
+"long": 8.4
+},
+{
+"clip": "5-234263-A-25",
+"id": "234263",
+"title": "Freesound - Footsteps - Wood by Fewes",
+"licence": [
+"creativecommons.org/licenses/by/3.0"
+],
+"preview": "https://cdn.freesound.org/previews/234/234263_859715-hq.mp3",
+"at": 1.786,
+"match": 1.0,
+"long": 3.5
+},
+{
+"clip": "5-234855-A-25",
+"id": "234855",
+"title": "Freesound - Footsteps_Carpet.wav by mlsulli",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/234/234855_3883507-hq.mp3",
+"at": 1.251,
+"match": 0.991,
+"long": 26.2
+},
+{
+"clip": "5-242491-A-14",
+"id": "242491",
+"title": "Freesound - voice of birds recorded in the forest by moloch777",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/242/242491_4289480-hq.mp3",
+"at": 23.373,
+"match": 0.999,
+"long": 78.2
+},
+{
+"clip": "5-242932-B-26",
+"id": "242932",
+"title": "Freesound - Child Laughing (wav file) by OBXJohn",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/242/242932_3719168-hq.mp3",
+"at": 6.461,
+"match": 1.0,
+"long": 13.4
+},
+{
+"clip": "5-243459-A-14",
+"id": "243459",
+"title": "Freesound - BIRDS by Julien Nicolas",
+"licence": [
+"creativecommons.org/licenses/by/4.0"
+],
+"preview": "https://cdn.freesound.org/previews/243/243459_1688566-hq.mp3",
+"at": 9.012,
+"match": 0.991,
+"long": 80.1
+},
+{
+"clip": "5-244310-A-25",
+"id": "244310",
+"title": "Freesound - Walking on pavement.wav by JohnsonBrandEditing",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/244/244310_3229685-hq.mp3",
+"at": 15.455,
+"match": 0.996,
+"long": 53.0
+},
+{
+"clip": "5-251957-A-47",
+"id": "251957",
+"title": "Freesound - Jet Plane 3 by clif_creates",
+"licence": [
+"creativecommons.org/publicdomain/zero/1.0"
+],
+"preview": "https://cdn.freesound.org/previews/251/251957_3530854-hq.mp3",
+"at": 5.178,
+"match": 0.999,
+"long": 18.9
+}
+]
