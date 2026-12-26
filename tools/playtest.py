@@ -34,6 +34,12 @@ sh("settings put secure immersive_mode_confirmations confirmed"); sh("settings p
 adb("logcat", "-c")
 mode = sys.argv[1] if len(sys.argv) > 1 else "all"
 targets = []
+if mode == "talks":
+    # straight into a conversation: does the picture come, and how long does it take?
+    for eid, at in [("s1e1", "estimate/talk"), ("s2e1", "night/talk"), ("s3e2", None), ("s8e1", None)]:
+        if at is None: at = next(s["id"] for s in eps[eid]["scenes"] if s.get("talk")) + "/talk"
+        clear(); start(eid, at); ready(); t0 = time.time()
+        for n in (1, 5, 10, 18, 28): time.sleep(max(0, t0 + n - time.time())); shot(f"{eid}_{at.replace('/', '_')}_{n:02d}")
 if mode in ("all", "shots"):
     seen = {}
     for i, (eid, e) in enumerate(eps.items()):
