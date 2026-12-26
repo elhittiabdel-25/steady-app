@@ -114,6 +114,20 @@ _r=np.random.default_rng(5); _t=np.arange(int(.20*SR))/SR; ROOM=_r.normal(size=l
 def finish(x,gain):
     from scipy import signal as sg
     x=sg.sosfilt(sg.butter(2,70,'hp',fs=SR,output='sos'),np.asarray(x,float)); a=lambda y:np.sqrt(np.mean(y[np.abs(y)>np.abs(y).max()*.03]**2)+1e-12); x=comp(x/a(x)*.11); x=x/a(x)*.205*10**(gain*.5/20); x=x+.07*sg.fftconvolve(x,ROOM)[:len(x)]; k=.80; m=np.abs(x)>k; x[m]=np.sign(x[m])*(k+(1-k)*np.tanh((np.abs(x[m])-k)/(1-k))); return np.r_[np.zeros(int(.02*SR)),x,np.zeros(int(.05*SR))].astype('float32')
+def clean(x,ph):
+    """takes off sounds before the first and after the last word (the voice model sometimes adds a breath or a syllable); second result: something is wrong in the middle"""
+    if not ph: return x,False
+    L=[t for c,t in ph if c not in ' |']; n=len(x)/SR; g=still(x,.16); e=[0.]+[q for a,b in g for q in(a,b)]+[n]; S=[(e[i],e[i+1]) for i in range(0,len(e),2)]; k=[sum(a-.07<=t<=b+.03 for t in L) for a,b in S]; bad=False
+    while len(S)>1 and k[-1]==0: S.pop(); k.pop()
+    while len(S)>1 and k[0]==0: S.pop(0); k.pop(0)
+    if 0 in k: bad=True
+    for (c1,t1),(c2,t2) in zip(ph,ph[1:]):
+        if c1 not in ' |' and c2 not in ' |' and any(b-a>=.28 and t1<a and b<=t2+.07 for a,b in g): bad=True
+    i=max(0,int((S[0][0]-.03)*SR)) if S[0][0]>0 else 0; j=min(len(x),int((S[-1][1]+.10)*SR)) if S[-1][1]<n else len(x); y=x[i:j].copy()
+    clean.start=i/SR
+    if i: q=int(.012*SR); y[:q]*=np.linspace(0,1,q)
+    if j<len(x): q=int(.05*SR); y[-q:]*=np.linspace(1,0,q)
+    return y,bad
 # ---- pace: the recordings come out slow; people who talk to each other are quicker
 RATE=dict(neutral=12.5,happy=13.,angry=13.,annoyed=13.,surprised=12.5,worried=12.5,smug=12.,thinking=11.,sad=10.5,low=10.8); CALM=dict(mum=.92,roux=.9,witness=.9,alaoui=.95,khadija=.96)
 def still(x,least=.12):
@@ -122,9 +136,11 @@ def still(x,least=.12):
     while i<n:
         j=i
         while j<n and on[j]==on[i]: j+=1
-        if not on[i] and i>0 and j<n and (j-i)*.01>least: o.append((i*.01,j*.01))
+        if not on[i] and i>0 and j<n:
+            if o and i*.01-o[-1][1]<.035: o[-1]=(o[-1][0],j*.01)      # a click in the middle of a silence is no sound
+            else: o.append((i*.01,j*.01))
         i=j
-    return o
+    return [(a,b) for a,b in o if b-a>least]
 def tempo(x,k):
     """k times as fast, the same voice"""
     for f in (f'rubberband=tempo={k:.4f}:pitchq=quality:formant=preserved',f'atempo={k:.4f}'):
@@ -172,10 +188,12 @@ def speak(l,ref,emb,most=4):
         t=time.time()
         try: x=trim(say(f"({st}){l['say']}" if a<3 else l['say'],s0+a*7919,reference_wav_path=ref))
         except Exception as e: print('!!',l['key'],repr(e)[:200],flush=True); continue
+        try: x,bad=clean(x,letters(x,l['say'],lang))
+        except Exception as e: print('!! clean',repr(e)[:200]); bad=False
         sec=len(x)/SR; c,h=cer(x,l['say'],lang); q=quality(x)[0]; v=float(voice(x)@emb); r=n/max(sec-.12,.1); pace=0 if 7<=r<=19 or n<9 and sec<1.6 else min(1.,(7-r)/3 if r<7 else (r-19)/5)
-        sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.2*pace; print(f"  {l['who']:9} take {a+1} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
+        sc=-3*min(c,1.)+.35*min(q,3.6)+1.4*min(v,.75)-1.2*pace-1.1*bad; print(f"  {l['who']:9} take {a+1}{' STRAY' if bad else ''} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
         if best is None or sc>best[0]: best=(sc,x,c,h,q,v,a,sec)
-        if c<=max((.03,.045,.06,.06)[a],1.01/n) and q>2.8 and v>(.38 if sec<1.4 else .46 if sec<2.4 else .55) and pace==0: break   # a short word says little about whose voice it is
+        if c<=max((.03,.045,.06,.06)[a],1.01/n) and q>2.8 and v>(.38 if sec<1.4 else .46 if sec<2.4 else .55) and pace==0 and not bad: break   # a short word says little about whose voice it is
     return best
 def lines(part,parts,limit=5.3*3600):
     import soundfile as sf; t0=time.time(); L=json.load(open(os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
@@ -199,10 +217,12 @@ CALL=[('you','neutral, a little careful','أهلًا يا حمزة.',.925),('ham
 V='confident, intriguing film trailer narration, brisk pace'
 PROMO=[('narrator',V,'أخوك غاضب. ماذا تقول له؟',2.3),('narrator',V,'جملة واحدة، وأغلق الخط.',2.),('narrator',V,'حاول من جديد.',1.),('narrator','warm, reassuring narration, brisk pace','سَمِّ شعورك، يهدأ جهاز الإنذار في دماغك. هذا علم حقيقي.',4.2),
  ('narrator','energetic film trailer narration, brisk pace','خمس وأربعون حلقة: في العمل، والمال، والعائلة، والأصدقاء.',4.),('narrator','energetic, mysterious film trailer narration, brisk pace','وفي كل حلقة فخ يقع فيه عقلك كل يوم.',2.7),('narrator','warm, inspiring narration, brisk pace','الناس يتذكرون ما تختاره، وأنت تبدأ في فهم نفسك.',3.4),('narrator','confident, slow, final film trailer narration','قرارات.',.9),('narrator','warm, confident, inspiring narration','عِشِ القصة، وافهم عقلك.',2.),('narrator','warm, inviting narration','قريبًا على متجر التطبيقات.',1.8)]
+# the name of the game, said together with the line after it, so that it sounds like the end of a trailer and not like a word on its own
+NAME=[('narrator','confident, warm, final film trailer narration','قرارات. عِشِ القصة، وافهم عقلك.',3.4),('narrator','confident film trailer narration','«قرارات». قصةٌ تعيشها، وعقلٌ تفهمه.',3.4),('narrator','warm, confident narration','هذه لعبة قرارات. عِشِ القصة، وافهم عقلك.',3.8)]
 def pieces(name,takes=6,of=0,parts=1):
     """several takes of every piece; the best two are kept: right words, right voice, right length"""
     import soundfile as sf; E={}; J=[]
-    for n,(w,st,x0,want) in enumerate(dict(call=CALL,promo=PROMO)[name]):
+    for n,(w,st,x0,want) in enumerate(dict(call=CALL,promo=PROMO,name=NAME)[name]):
         if n%parts!=of: continue
         ref=os.path.join(H,'voices',w+'.wav'); T=[]
         if w not in E: E[w]=voice(*sf.read(ref,dtype='float32'))

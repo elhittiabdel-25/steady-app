@@ -9,6 +9,7 @@ on:
       parts: { description: "lines: JSON list of parts", default: "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]" }
       of: { description: "lines: how many parts there are", default: "20" }
       only: { description: "lines: only these people (you,hamza)", default: "" }
+      piece: { description: "pieces: which (JSON list)", default: '["call","promo"]' }
 permissions: { contents: write }
 jobs:
   design:
@@ -70,7 +71,7 @@ jobs:
     if: github.event.inputs.what == 'pieces'
     runs-on: ubuntu-latest
     timeout-minutes: 300
-    strategy: { fail-fast: false, matrix: { name: [call, promo], part: [0, 1, 2] } }
+    strategy: { fail-fast: false, matrix: { name: "${{ fromJSON(github.event.inputs.piece) }}", part: [0, 1, 2] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
