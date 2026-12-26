@@ -24,7 +24,7 @@ def main(src,out):
         T.sort(key=lambda z:z[0]); bad,p,x,sr=T[0]; print('  stray sound in the middle' if bad else '',end='')
         sec=len(x)/sr; S=C.sounds(p['ph'],sec); a,b=S[0][1],min(S[-1][2],sec); a=max(0.,a); room=end-t; k=1.
         if b-a>room: k=min(1.22,(b-a)/room); x=faster(x,sr,k); S=[[s,u/k,v/k,w] for s,u,v,w in S]; a/=k; b/=k
-        y=resample_poly(x,1,sr//24000).astype('float32'); g=np.sqrt(np.mean(y[np.abs(y)>np.abs(y).max()*.05]**2)); y=y/g*LEVEL[mood]; m=np.abs(y).max(); y=y*min(1.,.97/m); sf.write(os.path.join(out,f'{n:02d}.wav'),y,24000)
+        y=resample_poly(x,1,sr//24000).astype('float32'); g=np.sqrt(np.mean(y[np.abs(y)>np.abs(y).max()*.05]**2)); y=y/g*LEVEL[mood]; m=np.abs(y).max(); y=np.r_[y*min(1.,.97/m),np.zeros(3600,'float32')]; sf.write(os.path.join(out,f'{n:02d}.wav'),y,24000)
         W=[]; ws=p['text'].replace('،','').replace('.','').replace('؟','').replace('!','').split(); L=[[]]
         for c,u in p['ph']:
             if c in' |': L.append([])

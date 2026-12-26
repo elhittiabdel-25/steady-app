@@ -31,7 +31,7 @@ fun TextStyle.local(): TextStyle = if (!Lang.ar) this else copy(
 
 /** Straight quotation marks of the stories become the ones Arabic readers know. */
 private val quotes = Regex("\"([^\"\n]+)\"")
-fun local(s: String): String { val x = Lang.t(s); return if (Lang.ar && '"' in x) quotes.replace(x, "«$1»") else x }
+fun local(s: String): String { val x = Lang.t(s); return if (Lang.ar && x.any { it == '"' || it == '“' }) quotes.replace(x, "«$1»").replace('“', '«').replace('”', '»') else x }
 
 /** Every text of the app goes through here: this is where it becomes Arabic. */
 @Composable
