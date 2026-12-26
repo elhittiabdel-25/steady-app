@@ -16,6 +16,6 @@ jobs:
       - run: |
           sudo apt-get install -y -q ffmpeg > /dev/null; W="${{ github.event.inputs.what }}"
           if [ "$W" = background ]; then pip install -q supertonic soundfile; python3 tools/sound/background.py /tmp/o; B=background
-          else pip install -q numpy scipy; python3 tools/sound/originals.py /tmp/o tools/sound/originals_list.json; B=sounds; fi
+          else pip install -q numpy scipy; python3 tools/sound/originals.py /tmp/o tools/sound/originals_${{ github.event.inputs.what == 'again' && 'again' || 'list' }}.json; B=sounds; if [ "$W" = again ]; then B=sounds-again; fi; fi
           git config user.name steady; git config user.email steady@users.noreply.github.com
           git checkout --orphan $B; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "$B"; git push -qf origin $B

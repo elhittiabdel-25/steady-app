@@ -97,5 +97,71 @@ def design(who,seeds):
         t=time.time(); x=trim(say(f'({d}){rt}',s)); c,h=cer(x,rt,'es' if who=='examiner' else 'ar'); q=quality(x); p=pitch(x); sf.write(f'{OUT}/cand_{who}_{s}.wav',x,SR)
         L.append(dict(who=who,seed=s,sec=round(len(x)/SR,2),cer=c,q=round(q[0],2),ovr=round(q[1],2),f0=p[0],span=p[1],took=round(time.time()-t),heard=h,emb=[round(float(v),4) for v in voice(x)])); print({k:v for k,v in L[-1].items() if k!='emb'},flush=True)
     json.dump(L,open(f'{OUT}/design_{who}.json','w'),ensure_ascii=False)
+# ---- the lines of the story
+def lang_of(l): return 'ar' if re.search('[\u0621-\u064A]',l['say']) else 'es' if l['who']=='examiner' or re.search('[¿¡ñ]',l['say']) else 'en'
+def style(l): e=next((v for k,v in EMOJI.items() if k in l['text']),None); return e or MOOD[l['mood']][0]
+def comp(x,th=-24.,ratio=2.2,att=.004,rel=.09):
+    """evens out the loudness a little, so that soft words are heard on a phone"""
+    n=int(SR*.0025); e=np.sqrt(np.convolve(x**2,np.ones(n)/n,'same')+1e-12); db=20*np.log10(e); g=-(np.maximum(0,db-th)*(1-1/ratio)); s=24; ka,kr=np.exp(-s/(SR*att)),np.exp(-s/(SR*rel)); y=np.empty(len(g)); q=0.
+    for i in range(0,len(g),s): v=g[i]; k=ka if v<q else kr; q=v+(q-v)*k; y[i:i+s]=q
+    return x*10**(y/20)
+_r=np.random.default_rng(5); _t=np.arange(int(.20*SR))/SR; ROOM=_r.normal(size=len(_t))*np.exp(-_t*32)*(_t>.006); ROOM=np.convolve(ROOM,np.ones(9)/9,'same'); ROOM/=np.sqrt((ROOM**2).sum())   # a small furnished room, barely there
+def finish(x,gain):
+    from scipy import signal as sg
+    x=sg.sosfilt(sg.butter(2,70,'hp',fs=SR,output='sos'),np.asarray(x,float)); a=lambda y:np.sqrt(np.mean(y[np.abs(y)>np.abs(y).max()*.03]**2)+1e-12); x=comp(x/a(x)*.11); x=x/a(x)*.205*10**(gain*.5/20); x=x+.07*sg.fftconvolve(x,ROOM)[:len(x)]; k=.80; m=np.abs(x)>k; x[m]=np.sign(x[m])*(k+(1-k)*np.tanh((np.abs(x[m])-k)/(1-k))); return np.r_[np.zeros(int(.02*SR)),x,np.zeros(int(.05*SR))].astype('float32')
+_al={}
+def letters(x,text,lang):
+    """when each letter is heard: [letter, second]. A recogniser that writes letter by letter is led along the known text (CTC)."""
+    import torch; from transformers import AutoModelForCTC,Wav2Vec2CTCTokenizer
+    from scipy.signal import resample_poly
+    k='ar' if lang=='ar' else 'en'
+    if k not in _al: n={'ar':'jonatasgrosman/wav2vec2-large-xlsr-53-arabic','en':'facebook/wav2vec2-base-960h'}[k]; _al[k]=(AutoModelForCTC.from_pretrained(n).eval(),Wav2Vec2CTCTokenizer.from_pretrained(n))
+    m,tk=_al[k]; V=tk.get_vocab(); y=resample_poly(x,1,3).astype('float32'); y=(y-y.mean())/(y.std()+1e-7)
+    with torch.no_grad(): P=torch.log_softmax(m(torch.from_numpy(y)[None]).logits[0],-1).numpy()
+    if k=='ar': s=MARKS.sub('',text); alt={'ٱ':'ا','أ':'ا','إ':'ا','آ':'ا','ؤ':'و','ئ':'ي','ى':'ي','ة':'ه','ء':None}
+    else:
+        import unicodedata; s=''.join(c for c in unicodedata.normalize('NFD',text) if not unicodedata.combining(c)).upper(); alt={}
+    ids=[];ch=[]
+    for c in re.sub(r'\s+',' ',re.sub(r"[^\w\s]",' ',s)).strip():
+        c2='|' if c==' ' else c
+        if c2 not in V: c2=alt.get(c2)
+        if c2 and c2 in V: ids.append(V[c2]); ch.append(c)
+    if not ids: return []
+    B=tk.pad_token_id; Y=[B]
+    for i in ids: Y+= [i,B]
+    T,S=len(P),len(Y); D=np.full((T,S),-1e9); K=np.zeros((T,S),np.int8); D[0,0]=P[0,B]; D[0,1]=P[0,Y[1]]
+    for q in range(1,T):
+        e=P[q,Y]; a=D[q-1]; b=np.r_[-1e9,a[:-1]]; c=np.r_[-1e9,-1e9,a[:-2]]; ok=np.array([j%2==1 and j>1 and Y[j]!=Y[j-2] for j in range(S)]); c=np.where(ok,c,-1e9); Z=np.stack([a,b,c]); K[q]=Z.argmax(0); D[q]=Z.max(0)+e
+    j=S-1 if D[-1,-1]>=D[-1,-2] else S-2; first={}
+    for q in range(T-1,-1,-1): first[j]=q; j-=K[q,j]
+    sec=len(x)/SR/T; return [[c,round(first[2*n+1]*sec,3)] for n,c in enumerate(ch) if 2*n+1 in first]
+def speak(l,ref,emb,most=4):
+    """one line, said until everything is right (at most four times); keeps the best"""
+    lang=lang_of(l); st=style(l); n=len(norm(l['say'])); s0=int(l['key'][:7],16); best=None
+    for a in range(most):
+        t=time.time()
+        try: x=trim(say(f"({st}){l['say']}" if a<3 else l['say'],s0+a*7919,reference_wav_path=ref))
+        except Exception as e: print('!!',l['key'],repr(e)[:200],flush=True); continue
+        sec=len(x)/SR; c,h=cer(x,l['say'],lang); q=quality(x)[0]; v=float(voice(x)@emb); r=n/max(sec-.12,.1); pace=0 if 7<=r<=19 or n<9 and sec<1.6 else min(1.,(7-r)/3 if r<7 else (r-19)/5)
+        sc=-3*min(c,1.)+.35*min(q,3.7)+1.6*min(v,.82)-1.2*pace; print(f"  {l['who']:9} take {a+1} err {c:.2f} q {q:.2f} voice {v:.2f} {r:4.1f} letters/s {sec:.2f}s in {time.time()-t:.0f}s | {h[:70]}",flush=True)
+        if best is None or sc>best[0]: best=(sc,x,c,h,q,v,a,sec)
+        if c<=max(.03,1.01/n) and q>3.1 and v>.70 and pace==0: break
+    return best
+def lines(part,parts,limit=5.3*3600):
+    import soundfile as sf; t0=time.time(); L=json.load(open(os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
+    todo=[l for l in L if int(l['key'][:8],16)%parts==part and l['key'] not in have and (not only or l['who'] in only)]; todo.sort(key=lambda l:l['who']); print(len(todo),'lines here',flush=True)
+    for i,l in enumerate(todo):
+        if time.time()-t0>limit: print('out of time at',i); break
+        w=l['who']; ref=os.path.join(H,'voices',w+'.wav')
+        if w not in E: E[w]=voice(sf.read(ref,dtype='float32')[0])
+        b=speak(l,ref,E[w])
+        if b is None: continue
+        sc,x,c,h,q,v,a,sec=b; y=finish(x,MOOD[l['mood']][1]*l['k']); f=os.path.join(OUT,l['key']+'.ogg')
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-c:a','libopus','-b:a','30k','-application','audio','-frame_duration','60','-vbr','on',f],input=y.astype('<f4').tobytes(),check=True)
+        try: ph=letters(y,l['say'],lang_of(l))
+        except Exception as e: print('!! letters',repr(e)[:200]); ph=[]
+        J[l['key']]=dict(who=w,text=l['text'],say=l['say'],mood=l['mood'],sec=round(len(y)/SR,3),err=c,heard=h,q=round(q,2),voice=round(v,2),tries=a+1,ph=ph); json.dump(J,open(os.path.join(OUT,f'info_{part}.json'),'w'),ensure_ascii=False)
+        print(f"{i+1}/{len(todo)} {l['key']} err {c} after {a+1} | {l['say'][:60]}",flush=True)
 if __name__=='__main__':
     if sys.argv[1]=='design': design(sys.argv[2],[int(x) for x in (sys.argv[3] if len(sys.argv)>3 else '101,102,103,104').split(',')])
+    elif sys.argv[1]=='lines': lines(int(sys.argv[2]),int(sys.argv[3]))

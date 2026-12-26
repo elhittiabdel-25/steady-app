@@ -19,8 +19,10 @@ def main(out,lst):
             t=re.search(r'<title>(.*?)</title>',page,re.S); r['title']=html.unescape(t[1]).strip() if t else ''
             r['licence']=sorted(set(re.findall(r'creativecommons\.org/(?:licenses|publicdomain)/[a-z+-]+(?:/\d\.\d)?',page)))[:3]; r['preview']=m[0]
             x=pcm(get(m[0])); y=pcm(get(f'https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/{name}.wav')); n=np.where(np.abs(y)>1e-4)[0]; y0=y; y=y[:n[-1]+1] if len(n) else y
-            c=fftconvolve(x,y[::-1],'full')[len(y)-1:] if len(x)>=len(y) else fftconvolve(np.r_[x,np.zeros(len(y))],y[::-1],'full')[len(y)-1:]
-            e=np.sqrt(np.maximum(np.convolve(np.r_[x,np.zeros(len(y))]**2,np.ones(1),'same').cumsum(),0)); e=np.r_[0,e**2]; w=np.sqrt(np.maximum(e[len(y):len(y)+len(c)][:len(c)]-e[:len(c)],1e-9)); c=c[:len(w)]/(w*np.sqrt((y**2).sum())+1e-9); k=int(np.argmax(np.abs(c))); r.update(at=round(k/SR,3),match=round(float(c[k]),3),long=round(len(x)/SR,1))
+            X=np.r_[np.zeros(len(y)),x,np.zeros(len(y))]; c=fftconvolve(X,y[::-1],'valid'); e=np.r_[0,np.cumsum(X**2)]; c=c/(np.sqrt(np.maximum(e[len(y):]-e[:-len(y)],1e-9))*np.sqrt((y**2).sum())+1e-9); k=int(np.argmax(np.abs(c))); how='wave'
+            if abs(c[k])<.6:   # another mix of the two sides: compare how loud it is from moment to moment instead
+                h=441; f=lambda v:np.sqrt((v[:len(v)//h*h].reshape(-1,h)**2).mean(1)); p,q=f(X),f(y); q0=q-q.mean(); d=np.array([((p[i:i+len(q)]-p[i:i+len(q)].mean())*q0).sum()/(np.std(p[i:i+len(q)])*np.std(q)*len(q)+1e-9) for i in range(len(p)-len(q)+1)]); k=int(np.argmax(d))*h; c=np.zeros(len(X)); c[k]=d.max(); how='loudness'
+            r.update(at=round((k-len(y))/SR,3),match=round(float(c[k]),3),how=how,long=round(len(x)/SR,1)); x=X
             z=x[k:k+len(y0)]; z=np.pad(z,(0,len(y0)-len(z))); g=np.sqrt((y**2).sum()/max((z[:len(y)]**2).sum(),1e-9)); z=z*g
             subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-sample_fmt','s16',f'{out}/{name}.flac'],input=z.astype('<f4').tobytes(),check=True)
         except Exception as e: r['error']=repr(e)[:200]

@@ -7,6 +7,8 @@ on:
       who: { description: "design: JSON list of people", default: '["ines","karim","lina","julien","nabil","mehdi","bruno","marc","karl","theo","vendor","farid","witness","alaoui","roux","durand","bennani","lea","sophie","khadija","examiner","you","hamza","mum","salma","nadia","yassine","christian"]' }
       seeds: { description: "design: which attempts", default: "101,102,103,104" }
       parts: { description: "lines: JSON list of parts", default: "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]" }
+      of: { description: "lines: how many parts there are", default: "20" }
+      only: { description: "lines: only these people (you,hamza)", default: "" }
 permissions: { contents: write }
 jobs:
   design:
@@ -40,3 +42,25 @@ jobs:
           for f in all/*.wav; do ffmpeg -loglevel error -y -i $f -ac 1 /tmp/o/$(basename $f .wav).flac; done
           git config user.name steady; git config user.email steady@users.noreply.github.com
           git checkout --orphan ar-cast; git rm -rfq . ; cp /tmp/o/* .; git add -A; git commit -qm "voices to choose from"; git push -qf origin ar-cast
+  lines:
+    if: github.event.inputs.what == 'lines'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy: { fail-fast: false, matrix: { part: "${{ fromJSON(github.event.inputs.parts) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo apt-get install -y -q ffmpeg > /dev/null
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0
+          pip install -q voxcpm faster-whisper soundfile speechmos librosa resemblyzer "setuptools<81" torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0
+          for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f ${f%.flac}.wav; done
+      - run: python tools/arabic/record.py lines ${{ matrix.part }} ${{ github.event.inputs.of }}
+        env: { WHO: "${{ github.event.inputs.only }}" }
+      - name: Keep what was recorded
+        if: always()
+        run: |
+          git config user.name steady; git config user.email steady@users.noreply.github.com; mkdir -p /tmp/o; cp out/* /tmp/o/
+          git checkout --orphan ar-voices-${{ matrix.part }}; git rm -rfq . ; rm -rf out; cp /tmp/o/* .; git add -A; git commit -qm "lines, part ${{ matrix.part }}"; git push -qf origin ar-voices-${{ matrix.part }}
