@@ -9,6 +9,7 @@ on:
       parts: { description: "lines: JSON list of parts", default: "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]" }
       of: { description: "lines: how many parts there are", default: "20" }
       only: { description: "lines: only these people (you,hamza)", default: "" }
+      again: { description: "lines: 1, 2… for a second, third attempt at what was not good enough", default: "0" }
       piece: { description: "pieces: which (JSON list)", default: '["call","promo"]' }
 permissions: { contents: write }
 jobs:
@@ -61,7 +62,7 @@ jobs:
           curl -sSL --retry 5 -o spk.onnx https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx; ls -la spk.onnx
           for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f -ar 48000 ${f%.flac}.wav; done
       - run: python tools/arabic/record.py lines ${{ matrix.part }} ${{ github.event.inputs.of }}
-        env: { WHO: "${{ github.event.inputs.only }}" }
+        env: { WHO: "${{ github.event.inputs.only }}", PASS: "${{ github.event.inputs.again }}" }
       - name: Keep what was recorded
         if: always()
         run: |

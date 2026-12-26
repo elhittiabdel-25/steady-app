@@ -6,7 +6,7 @@ What is only a sum of other sentences is put together by the script. Amounts are
 import sys, os, re, json, glob
 R=os.path.dirname(os.path.abspath(__file__)); A=os.path.join(R,'..','..','app','src','main','assets'); W=os.path.join(R,'work'); M=os.path.join(R,'memory'); os.makedirs(W,exist_ok=True); os.makedirs(M,exist_ok=True)
 SKIP={'id','weather','bias','bg','shot','tr','grade','sfx','fx','kind','tag','type','ev','url','stat','score','key','next','who','face','props','look','x','y','pan','zoom','side','over','of','is','if','set','stats','trust','src','case','part','move','style','icon','app','from','to','amb','music'}
-LATIN=re.compile(r'[A-Za-zÀ-ÿ]{2}')
+LATIN=re.compile(r'[A-Za-zÀ-ÿ]{2}|\b[ap]\.m\.')
 def variants(t): return [v['text'] for v in t] if isinstance(t,list) and t and isinstance(t[0],dict) and 'text' in t[0] else [t] if isinstance(t,str) else list(t) if isinstance(t,list) else []
 class Walk:
     """every text of an episode, in reading order, with a hint of what it is"""

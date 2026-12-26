@@ -206,7 +206,6 @@ fun LiveScene(m: MindStore, back: () -> Unit) {
                 Spacer(Modifier.height(2.dp))
                 PrimaryButton("Try another answer", Modifier.fillMaxWidth()) { m.sound("tap"); again() }
                 SecondaryButton("Play the call again", Modifier.fillMaxWidth()) { m.sound("tap"); begin() }
-                Text("On this phone: ${live.average} pictures a second, ${live.slowest} at the slowest moment" + (if (live.sharpness < 1f) ", sharpness ${(live.sharpness * 100).toInt()}%" else ""), color = Pal.quiet, fontSize = 12.sp, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
             }
         }
 

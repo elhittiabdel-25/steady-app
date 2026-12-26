@@ -72,19 +72,43 @@ def pack(S,e,d):
     for i in range(1,len(w)): w[i-1][2]=w[i][1]
     at=lambda a,b:float(np.mean(e[max(0,int(a*100)):max(1,int(b*100)+1)])) if int(a*100)<len(e) else 0.
     return round(max(0.,w[0][1])*100),[(N[s]|(128 if st else 0),max(1,min(255,round((b-a)*100))),int(np.clip(at(a,b)/top,0,1.55)*160)) for s,a,b,st in w]
+_rec=None
+def recorder():
+    """record.py of this folder (tools/voice has a file of the same name)"""
+    global _rec
+    if _rec is None:
+        import importlib.util as U; q=U.spec_from_file_location('ar_record',os.path.join(H,'record.py')); _rec=U.module_from_spec(q); q.loader.exec_module(_rec)
+    return _rec
+def tidy(f,v):
+    """takes a stray sound off the ends of a recording; second result: what is wrong with it"""
+    R=recorder(); x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(R.SR),'-f','f32le','-'],capture_output=True).stdout,'<f4').copy(); y,bad=R.clean(x,v['ph']); wrong=[]
+    if bad: wrong.append('stray sound')
+    if not v['ph']: wrong.append('no letters')
+    lang='ar' if re.search('[\u0621-\u064A]',v['say']) else 'x'
+    if lang=='ar':
+        R.heard=lambda a,b,h=v['heard']:h; v['err']=R.cer(None,v['say'])[0]; n=len(R.norm(v['say']))
+        if v['err']>max(.085,1.6/n): wrong.append('words')
+    if v['voice']<(.30 if v['sec']<1.6 else .42): wrong.append('voice')
+    if len(x)-len(y)>.10*R.SR:
+        o=R.clean.start; y=np.r_[y,np.zeros(int(.05*R.SR),'float32')]; g=f+'.cut.ogg'
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(R.SR),'-ac','1','-i','-','-c:a','libopus','-b:a','30k','-application','audio','-frame_duration','60','-vbr','on',g],input=y.astype('<f4').tobytes(),check=True); v['ph']=[[c,round(t-o,3)] for c,t in v['ph']]; v['sec']=round(len(y)/R.SR,3); v['cut']=round((len(x)-len(y))/R.SR,2); return g,wrong
+    return f,wrong
 def main(dirs):
-    J={}; src={}
+    """of several recordings of a line the best one is taken; what is not good enough goes into again.json and is left out of have.json, so the next run of the recorder says it again"""
+    J={}; src={}; os.environ.setdefault('OUT','/tmp/rec'); sys.path.insert(0,H); import lines as L; want={l['key'] for l in L.lines()}; vo=os.path.join(AR,'voice'); os.makedirs(vo,exist_ok=True); os.makedirs(os.path.join(AR,'live'),exist_ok=True)
     for d in dirs:
         for f in sorted(glob.glob(os.path.join(d,'info_*.json'))):
             for k,v in json.load(open(f)).items():
                 o=os.path.join(d,k+'.ogg')
-                if os.path.exists(o) and (k not in J or v['err']<=J[k]['err'] or d!=os.path.dirname(src[k])): J[k]=v; src[k]=o
-    sys.path.insert(0,H); import lines as L; want={l['key'] for l in L.lines()}; vo=os.path.join(AR,'voice'); os.makedirs(vo,exist_ok=True); os.makedirs(os.path.join(AR,'live'),exist_ok=True)
-    for k in J:
-        if k in want: shutil.copy(src[k],os.path.join(vo,k+'.ogg'))
-    rec=os.path.join(H,'recorded.json'); R=json.load(open(rec)) if os.path.exists(rec) else {}; R.update({k:v for k,v in J.items() if k in want}); R={k:v for k,v in R.items() if k in want and os.path.exists(os.path.join(vo,k+'.ogg'))}
+                if k not in want or not os.path.exists(o): continue
+                g,wrong=tidy(o,v); v['wrong']=wrong; mark=(len(wrong),v['err'],-v['voice'])
+                if k not in J or mark<J[k][0]: J[k]=(mark,v); src[k]=g
+    J={k:v for k,(m,v) in J.items()}
+    for k in J: shutil.copy(src[k],os.path.join(vo,k+'.ogg'))
+    rec=os.path.join(H,'recorded.json'); R=json.load(open(rec)) if os.path.exists(rec) else {}; R.update(J); R={k:v for k,v in R.items() if k in want and os.path.exists(os.path.join(vo,k+'.ogg'))}
     for f in glob.glob(os.path.join(vo,'*.ogg')):
         if os.path.basename(f)[:-4] not in R: os.remove(f)
+    again={k:v['wrong'] for k,v in R.items() if v.get('wrong')}; json.dump(again,open(os.path.join(H,'again.json'),'w'),indent=0)
     M={}; P={}; low=[]
     for k,v in sorted(R.items()):
         e=env(os.path.join(vo,k+'.ogg')); S=sounds(v['ph'],v['sec'])
@@ -97,6 +121,6 @@ def main(dirs):
     for f in range(3):
         for k in ks: A+=bytes(x[f] for x in P[k][1])
     open(os.path.join(AR,'live','lips.bin'),'wb').write(b'LIPS'+struct.pack('<I',len(ks))+bytes(B)+bytes(A))
-    json.dump(sorted(R),open(os.path.join(H,'have.json'),'w')); size=sum(os.path.getsize(f) for f in glob.glob(os.path.join(vo,'*.ogg')))
-    print(len(R),'of',len(want),'lines,',round(size/1e6,1),'MB,',len(ks),'with lips; loose fit:',len(low)); [print('  ',x) for x in low[:20]]
+    json.dump(sorted(k for k in R if k not in again),open(os.path.join(H,'have.json'),'w')); size=sum(os.path.getsize(f) for f in glob.glob(os.path.join(vo,'*.ogg')))
+    print(len(again),'to be said again:',*[(v,R[k]['who'],R[k]['say'][:50],R[k]['heard'][:50]) for k,v in list(again.items())[:40]],sep='\n   '); print('shortened:',sum('cut' in v for v in R.values())); print(len(R),'of',len(want),'lines,',round(size/1e6,1),'MB,',len(ks),'with lips; loose fit:',len(low)); [print('  ',x) for x in low[:20]]
 if __name__=='__main__': main(sys.argv[1:])

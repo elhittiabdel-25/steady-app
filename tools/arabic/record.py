@@ -183,7 +183,7 @@ def letters(x,text,lang):
     sec=len(x)/SR/T; return [[c,round(first[2*n+1]*sec,3)] for n,c in enumerate(ch) if 2*n+1 in first]
 def speak(l,ref,emb,most=4):
     """one line, said until everything is right (at most four times); keeps the best"""
-    lang=lang_of(l); st=style(l); n=len(norm(l['say'])); s0=int(l['key'][:7],16); best=None
+    lang=lang_of(l); st=style(l); n=len(norm(l['say'])); s0=int(l['key'][:7],16)+1013*int(os.environ.get('PASS') or 0); best=None
     for a in range(most):
         t=time.time()
         try: x=trim(say(f"({st}){l['say']}" if a<3 else l['say'],s0+a*7919,reference_wav_path=ref))
