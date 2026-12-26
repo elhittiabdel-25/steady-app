@@ -1,0 +1,132 @@
+[
+{
+"engine": "voxcpm",
+"who": "hamza",
+"kind": "design",
+"seed": 11,
+"sec": 13.76,
+"took": 539,
+"cer": 0.047,
+"heard": "طبعا كل خير أعمل هنا منذ ثلاث سنوات وأحب هذه المدينة كثيرا الجو جميل اليوم وأظن أننا سننتهي من العمل مبكرا"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"kind": "design",
+"seed": 12,
+"sec": 11.2,
+"took": 495,
+"cer": 0.047,
+"heard": "صباح الخير، أعمل هنا منذ ثلاث سنوات، وأحب هذه المدينة كثيرة، الجو جميل يوم، وأظن أننا سننتهي من العمل مبكرة"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"kind": "design",
+"seed": 13,
+"sec": 13.12,
+"took": 524,
+"cer": 0.0,
+"heard": "صباح الخير  أعمل هنا منذ ثلاث سنوات  وأحب هذه المدينة كثيرا  الجو جميل اليوم  وأظن أننا سننتهي من العمل مبكرا"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 0,
+"kind": "marks",
+"sec": 3.36,
+"took": 192,
+"cer": 0.2,
+"heard": "أخبرتني بكل شيء"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 0,
+"kind": "plain",
+"sec": 2.08,
+"took": 127,
+"cer": 0.0,
+"heard": "أمي أخبرتني بكل شيء"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 1,
+"kind": "marks",
+"sec": 5.44,
+"took": 281,
+"cer": 0.0,
+"heard": "أنت تقرر عنها  ولست هنا أبداً  من تظن نفسك؟"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 1,
+"kind": "plain",
+"sec": 5.44,
+"took": 268,
+"cer": 0.0,
+"heard": "أنت تقرر عنها  ولست هنا أبداً  من تظن نفسك"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 2,
+"kind": "marks",
+"sec": 1.44,
+"took": 106,
+"cer": 0.0,
+"heard": "هل تسمعني أصلا؟"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 2,
+"kind": "plain",
+"sec": 1.92,
+"took": 115,
+"cer": 0.0,
+"heard": "هل تسمعني أصلاً؟"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 4,
+"kind": "marks",
+"sec": 3.04,
+"took": 171,
+"cer": 0.0,
+"heard": "حسناً ثانية واحدة"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 4,
+"kind": "plain",
+"sec": 3.04,
+"took": 167,
+"cer": 0.071,
+"heard": "حسننا  ثانية واحدة"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 6,
+"kind": "marks",
+"sec": 5.6,
+"took": 292,
+"cer": 0.0,
+"heard": "نعم أنا غاضب أنا قلق عليها  هذا كل ما في الأمر"
+},
+{
+"engine": "voxcpm",
+"who": "hamza",
+"line": 6,
+"kind": "plain",
+"sec": 4.96,
+"took": 238,
+"cer": 0.0,
+"heard": "نعم أنا غاضب أنا قلق عليها هذا كل ما في الأمر"
+}
+]

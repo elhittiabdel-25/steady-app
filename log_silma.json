@@ -1,0 +1,342 @@
+[
+{
+"engine": "silma",
+"who": "hamza",
+"line": 0,
+"kind": "marks",
+"sec": 2.85,
+"took": 136,
+"cer": 0.0,
+"heard": "أمي أخبرتني بكل شيء."
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 0,
+"kind": "plain",
+"sec": 2.66,
+"took": 92,
+"cer": 0.0,
+"heard": "أمي أخبرتني بكل شيء"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 1,
+"kind": "marks",
+"sec": 6.75,
+"took": 127,
+"cer": 0.0,
+"heard": "أنت تقرر عنها ولست هنا أبداً من تظن نفسك"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 1,
+"kind": "plain",
+"sec": 6.86,
+"took": 129,
+"cer": 0.0,
+"heard": "أنت تقرر عنها ولست هنا أبدا من تظن نفسك"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 2,
+"kind": "marks",
+"sec": 2.2,
+"took": 84,
+"cer": 0.0,
+"heard": "هل تسمعني أصلاً؟"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 2,
+"kind": "plain",
+"sec": 2.2,
+"took": 85,
+"cer": 0.0,
+"heard": "هل تسمعني أصلاً؟"
+},
+{
+"engine": "silma",
+"who": "you",
+"line": 3,
+"kind": "marks",
+"sec": 6.59,
+"took": 159,
+"cer": 0.0,
+"heard": "نعم أسمعك وأنا أغضب أيضا فأعطني ثانية واحدة"
+},
+{
+"engine": "silma",
+"who": "you",
+"line": 3,
+"kind": "plain",
+"sec": 6.53,
+"took": 134,
+"cer": 0.028,
+"heard": "نعمي أسمعك وأنا أغضب أيضا فأعطني ثانية واحدة"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 4,
+"kind": "marks",
+"sec": 2.78,
+"took": 90,
+"cer": 0.0,
+"heard": "حسنا، ثانية واحدة"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 4,
+"kind": "plain",
+"sec": 2.87,
+"took": 90,
+"cer": 0.286,
+"heard": "ثانية واحدة"
+},
+{
+"engine": "silma",
+"who": "you",
+"line": 5,
+"kind": "marks",
+"sec": 7.24,
+"took": 139,
+"cer": 0.143,
+"heard": "انتظر أنا غاضب الآن ولا أقول كلاما أندم عليه"
+},
+{
+"engine": "silma",
+"who": "you",
+"line": 5,
+"kind": "plain",
+"sec": 7.54,
+"took": 142,
+"cer": 0.119,
+"heard": "انتظر أنا غاضب الآن ولا أريد لكلاما أندم عليه"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 6,
+"kind": "marks",
+"sec": 7.52,
+"took": 132,
+"cer": 0.0,
+"heard": "نعم أنا غاضب أنا قلق عليها هذا كل ما في الأمر"
+},
+{
+"engine": "silma",
+"who": "hamza",
+"line": 6,
+"kind": "plain",
+"sec": 7.95,
+"took": 138,
+"cer": 0.086,
+"heard": "أنا غاضب أنا قلق عليها هذا كل ما في الأمر"
+},
+{
+"engine": "silma",
+"who": "mum",
+"line": 7,
+"kind": "marks",
+"sec": 3.78,
+"took": 130,
+"cer": 0.0,
+"heard": "هل أكلت يا بني؟ صوتك متعب"
+},
+{
+"engine": "silma",
+"who": "mum",
+"line": 7,
+"kind": "plain",
+"sec": 3.66,
+"took": 100,
+"cer": 0.0,
+"heard": "هل أكلت يا بني صوتك متعب؟"
+},
+{
+"engine": "silma",
+"who": "mum",
+"line": 8,
+"kind": "marks",
+"sec": 4.96,
+"took": 111,
+"cer": 0.0,
+"heard": "تعال يوم الجمعة  سأطبخ لك ما تحب"
+},
+{
+"engine": "silma",
+"who": "mum",
+"line": 8,
+"kind": "plain",
+"sec": 5.19,
+"took": 114,
+"cer": 0.0,
+"heard": "تعال يوم الجمعة سأطبخ لك ما تحب"
+},
+{
+"engine": "silma",
+"who": "nadia",
+"line": 9,
+"kind": "marks",
+"sec": 7.4,
+"took": 160,
+"cer": 0.091,
+"heard": "شكرا لك كنت أحتاج فضعا أسمع أن كل شيء بخير"
+},
+{
+"engine": "silma",
+"who": "nadia",
+"line": 9,
+"kind": "plain",
+"sec": 7.64,
+"took": 136,
+"cer": 0.0,
+"heard": "شكرا لك كنت أحتاج فقط أن أسمع أن كل شيء بخير"
+},
+{
+"engine": "silma",
+"who": "nadia",
+"line": 10,
+"kind": "marks",
+"sec": 3.01,
+"took": 99,
+"cer": 0.0,
+"heard": "هل سمعت ما يقولونه عن كريم؟"
+},
+{
+"engine": "silma",
+"who": "nadia",
+"line": 10,
+"kind": "plain",
+"sec": 2.99,
+"took": 100,
+"cer": 0.0,
+"heard": "هل سمعت ما يقولونه عن كريم؟"
+},
+{
+"engine": "silma",
+"who": "christian",
+"line": 11,
+"kind": "marks",
+"sec": 9.44,
+"took": 182,
+"cer": 0.022,
+"heard": "ست ساعات بلا رسائي في الجمعة البيضاء  ألم ينتبه أحد إلى ذلك؟"
+},
+{
+"engine": "silma",
+"who": "christian",
+"line": 11,
+"kind": "plain",
+"sec": 9.76,
+"took": 157,
+"cer": 0.022,
+"heard": "ست ساعات بلا رسائلة في الجمعة البيضاء  ألم ينتبه أحد إلى ذلك؟"
+},
+{
+"engine": "silma",
+"who": "christian",
+"line": 12,
+"kind": "marks",
+"sec": 4.7,
+"took": 111,
+"cer": 0.0,
+"heard": "هذا ما أسميه عملا متقنا  أحسنتم"
+},
+{
+"engine": "silma",
+"who": "christian",
+"line": 12,
+"kind": "plain",
+"sec": 4.68,
+"took": 111,
+"cer": 0.0,
+"heard": "هذا ما أسميه عملا متقنا  أحسنتم"
+},
+{
+"engine": "silma",
+"who": "yassine",
+"line": 13,
+"kind": "marks",
+"sec": 13.55,
+"took": 292,
+"cer": 0.0,
+"heard": "يا أخي عليك أن تخرج ما في صدرك  تعال الليلة إلى الملاكمة وتخيل وجهه على الكيس"
+},
+{
+"engine": "silma",
+"who": "yassine",
+"line": 13,
+"kind": "plain",
+"sec": 13.41,
+"took": 271,
+"cer": 0.0,
+"heard": "يا أخي، عليك أن تخرج ما في صدرك، تعال الليلة إلى الملاكمة، وتخيل وجهه على الكيس."
+},
+{
+"engine": "silma",
+"who": "yassine",
+"line": 14,
+"kind": "marks",
+"sec": 6.28,
+"took": 128,
+"cer": 0.0,
+"heard": "أنت تستيقظ في السادسة  هذا خبر عاجل"
+},
+{
+"engine": "silma",
+"who": "yassine",
+"line": 14,
+"kind": "plain",
+"sec": 6.51,
+"took": 130,
+"cer": 0.0,
+"heard": "أنت تستيقظ في السادسة  هذا خبر عاجل"
+},
+{
+"engine": "silma",
+"who": "salma",
+"line": 15,
+"kind": "marks",
+"sec": 3.05,
+"took": 118,
+"cer": 0.0,
+"heard": "هل أبدو خائفة كما أشعر؟"
+},
+{
+"engine": "silma",
+"who": "salma",
+"line": 15,
+"kind": "plain",
+"sec": 3.15,
+"took": 92,
+"cer": 0.0,
+"heard": "هل أبدو خائفة كما أشعر؟"
+},
+{
+"engine": "silma",
+"who": "salma",
+"line": 16,
+"kind": "marks",
+"sec": 3.36,
+"took": 93,
+"cer": 0.0,
+"heard": "كنت أعرف أنك ستقول ذلك"
+},
+{
+"engine": "silma",
+"who": "salma",
+"line": 16,
+"kind": "plain",
+"sec": 3.46,
+"took": 93,
+"cer": 0.0,
+"heard": "كنت أعرف أنك ستقول ذلك"
+}
+]

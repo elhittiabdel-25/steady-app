@@ -1,0 +1,342 @@
+[
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 0,
+"kind": "marks",
+"sec": 2.36,
+"took": 53,
+"cer": 0.0,
+"heard": "أمي أخبرتني بكل شيء"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 0,
+"kind": "plain",
+"sec": 2.28,
+"took": 29,
+"cer": 0.0,
+"heard": "أمي أخبرتني بكل شيء"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 1,
+"kind": "marks",
+"sec": 4.48,
+"took": 41,
+"cer": 0.0,
+"heard": "أنت تقرر عنها  ولست هنا أبدا  من تظن نفسك"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 1,
+"kind": "plain",
+"sec": 4.32,
+"took": 40,
+"cer": 0.0,
+"heard": "أنت تقرر عنها ولست هنا أبداً من تظن نفسك؟"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 2,
+"kind": "marks",
+"sec": 1.72,
+"took": 26,
+"cer": 0.0,
+"heard": "هل تسمعني أصلاً؟"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 2,
+"kind": "plain",
+"sec": 1.64,
+"took": 25,
+"cer": 0.083,
+"heard": "هل تسمعوني أصلا؟"
+},
+{
+"engine": "chatterbox",
+"who": "you",
+"line": 3,
+"kind": "marks",
+"sec": 5.04,
+"took": 43,
+"cer": 0.0,
+"heard": "نعم أسمعك وأنا أغضب أيضا فأعطني ثانية واحدة"
+},
+{
+"engine": "chatterbox",
+"who": "you",
+"line": 3,
+"kind": "plain",
+"sec": 4.92,
+"took": 41,
+"cer": 0.028,
+"heard": "نعم أسمعك وأنا أضضب أيضا فأعطني ثانية واحدة"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 4,
+"kind": "marks",
+"sec": 2.16,
+"took": 28,
+"cer": 0.0,
+"heard": "حسنا ثانية واحدة"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 4,
+"kind": "plain",
+"sec": 2.32,
+"took": 29,
+"cer": 0.0,
+"heard": "حسناً ثانيةً واحدة"
+},
+{
+"engine": "chatterbox",
+"who": "you",
+"line": 5,
+"kind": "marks",
+"sec": 5.2,
+"took": 44,
+"cer": 0.048,
+"heard": "انتبر أنا ظاضب الآن ولا أريد أن أقول كلاما أندم عليه"
+},
+{
+"engine": "chatterbox",
+"who": "you",
+"line": 5,
+"kind": "plain",
+"sec": 4.96,
+"took": 43,
+"cer": 0.0,
+"heard": "انتظر أنا غاضب الآن ولا أريد أن أقول كلاما أندم عليه"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 6,
+"kind": "marks",
+"sec": 5.2,
+"took": 44,
+"cer": 0.0,
+"heard": "نعم أنا غاضب أنا قلق عليها هذا كل ما في الأمر"
+},
+{
+"engine": "chatterbox",
+"who": "hamza",
+"line": 6,
+"kind": "plain",
+"sec": 4.48,
+"took": 41,
+"cer": 0.0,
+"heard": "نعم أنا غاضب أنا قلق عليها هذا كل ما في الأمر"
+},
+{
+"engine": "chatterbox",
+"who": "mum",
+"line": 7,
+"kind": "marks",
+"sec": 3.08,
+"took": 34,
+"cer": 0.0,
+"heard": "هل أكلت يا بني صوتك متعب"
+},
+{
+"engine": "chatterbox",
+"who": "mum",
+"line": 7,
+"kind": "plain",
+"sec": 3.88,
+"took": 38,
+"cer": 0.053,
+"heard": "الأكلت يا بني صوتك متعب"
+},
+{
+"engine": "chatterbox",
+"who": "mum",
+"line": 8,
+"kind": "marks",
+"sec": 4.36,
+"took": 41,
+"cer": 0.04,
+"heard": "تعال يوم الجمعة  سأبخ لك ما تحب"
+},
+{
+"engine": "chatterbox",
+"who": "mum",
+"line": 8,
+"kind": "plain",
+"sec": 4.12,
+"took": 41,
+"cer": 0.0,
+"heard": "تعال يوم الجمعة سأطبخ لك ما تحب"
+},
+{
+"engine": "chatterbox",
+"who": "nadia",
+"line": 9,
+"kind": "marks",
+"sec": 4.84,
+"took": 45,
+"cer": 0.0,
+"heard": "شكرا لك، كنت أحتاج فقط أن أسمع أن كل شيء بخير"
+},
+{
+"engine": "chatterbox",
+"who": "nadia",
+"line": 9,
+"kind": "plain",
+"sec": 5.16,
+"took": 46,
+"cer": 0.03,
+"heard": "شكرا لك  كنت أحتاج فقط أن أسمع أن كل شيء بحير"
+},
+{
+"engine": "chatterbox",
+"who": "nadia",
+"line": 10,
+"kind": "marks",
+"sec": 2.28,
+"took": 30,
+"cer": 0.048,
+"heard": "هل سمعت ما يقولون له عن كريم؟"
+},
+{
+"engine": "chatterbox",
+"who": "nadia",
+"line": 10,
+"kind": "plain",
+"sec": 2.88,
+"took": 33,
+"cer": 0.0,
+"heard": "هل سمعت ما يقولونه عن كريم؟"
+},
+{
+"engine": "chatterbox",
+"who": "christian",
+"line": 11,
+"kind": "marks",
+"sec": 5.8,
+"took": 49,
+"cer": 0.0,
+"heard": "ست ساعات بلا رسائل  في الجمعة البيضاء  ألم ينتبه أحد إلى ذلك؟"
+},
+{
+"engine": "chatterbox",
+"who": "christian",
+"line": 11,
+"kind": "plain",
+"sec": 5.48,
+"took": 46,
+"cer": 0.022,
+"heard": "ست ساعات بلا رسائل في الجمعة البيباء  ألم ينتبه أحد إلى ذلك"
+},
+{
+"engine": "chatterbox",
+"who": "christian",
+"line": 12,
+"kind": "marks",
+"sec": 3.48,
+"took": 34,
+"cer": 0.0,
+"heard": "هذا ما أسميه عملا متقنا  أحسنتم"
+},
+{
+"engine": "chatterbox",
+"who": "christian",
+"line": 12,
+"kind": "plain",
+"sec": 3.76,
+"took": 37,
+"cer": 0.0,
+"heard": "هذا ما أسميه عملا متقنا  أحسنتم"
+},
+{
+"engine": "chatterbox",
+"who": "yassine",
+"line": 13,
+"kind": "marks",
+"sec": 8.36,
+"took": 63,
+"cer": 0.0,
+"heard": "يا أخي عليك أن تخرج ما في صدرك تعال الليلة إلى الملاكمة وتخيل وجهه على الكيس"
+},
+{
+"engine": "chatterbox",
+"who": "yassine",
+"line": 13,
+"kind": "plain",
+"sec": 7.24,
+"took": 56,
+"cer": 0.016,
+"heard": "يا أحي عليك أن تخرج ما في صدرك  تعال الليلة إلى الملاكمة وتخيل وجهه على الكيس"
+},
+{
+"engine": "chatterbox",
+"who": "yassine",
+"line": 14,
+"kind": "marks",
+"sec": 4.56,
+"took": 42,
+"cer": 0.071,
+"heard": "أنت تستيقظ في السادسة هذا حبر آجل"
+},
+{
+"engine": "chatterbox",
+"who": "yassine",
+"line": 14,
+"kind": "plain",
+"sec": 4.6,
+"took": 42,
+"cer": 0.036,
+"heard": "أنت تستيقظ في السادسة هذا حبر عاجل"
+},
+{
+"engine": "chatterbox",
+"who": "salma",
+"line": 15,
+"kind": "marks",
+"sec": 2.24,
+"took": 30,
+"cer": 0.0,
+"heard": "هل أبدو خائفة كما أشعر؟"
+},
+{
+"engine": "chatterbox",
+"who": "salma",
+"line": 15,
+"kind": "plain",
+"sec": 2.44,
+"took": 30,
+"cer": 0.0,
+"heard": "هل أبدو خائفة كما أشعر؟"
+},
+{
+"engine": "chatterbox",
+"who": "salma",
+"line": 16,
+"kind": "marks",
+"sec": 2.72,
+"took": 31,
+"cer": 0.0,
+"heard": "كنت أعرف أنك ستقول ذلك"
+},
+{
+"engine": "chatterbox",
+"who": "salma",
+"line": 16,
+"kind": "plain",
+"sec": 3.04,
+"took": 33,
+"cer": 0.0,
+"heard": "كنت أعرف أنك ستقول ذلك"
+}
+]
