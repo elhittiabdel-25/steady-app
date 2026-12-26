@@ -17,7 +17,7 @@ import kotlin.math.min
 class FilmView(ctx: Context) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
     private val stage = FilmStage({ ctx.assets.open("live/$it") }, { ctx.assets.open("art/hqbg/$it") }, ::Photo)
     /** when each sound of every recorded line happens */
-    val book: Speech.Companion.Book? by lazy { runCatching { Speech.Companion.Book(ctx.assets.open("live/lips.bin").use { it.readBytes() }) }.onFailure { Log.e(TAG, "lips", it) }.getOrNull() }
+    val book: Speech.Companion.Book? by lazy { runCatching { Speech.Companion.Book(ctx.assets.open(app.steady.data.Lang.file(ctx, "live/lips.bin")).use { it.readBytes() }) }.onFailure { Log.e(TAG, "lips", it) }.getOrNull() }
     private val prefs = ctx.getSharedPreferences("film", Context.MODE_PRIVATE)
 
     /** a new shot is on the screen: called on the main thread with its number */

@@ -31,10 +31,24 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private fun toast(s: String) = android.widget.Toast.makeText(this, s, android.widget.Toast.LENGTH_SHORT).show()
+    private fun toast(s: String) = android.widget.Toast.makeText(this, app.steady.data.t(s), android.widget.Toast.LENGTH_SHORT).show()
+
+    /** The nudges of the daily practice; who only plays the story is never asked about notifications. */
+    private fun nudge() {
+        Reminders.schedule(this)
+        val prefs = getSharedPreferences("steady", MODE_PRIVATE)
+        if (Build.VERSION.SDK_INT >= 33 && !prefs.getBoolean("askedNotify", false) &&
+            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) {
+            prefs.edit().putBoolean("askedNotify", true).apply()
+            askNotify.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        intent.getStringExtra("lang")?.let { if (applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0) app.steady.data.Lang.choose(this, it == "ar") }
+        app.steady.data.Lang.start(this)
         app.steady.mind.Painted.init(this)
         // the app is always dark, so the clock and battery icons must be light
         val bar = androidx.activity.SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
@@ -43,14 +57,7 @@ class MainActivity : ComponentActivity() {
         val store = Store(this, lib)
         speaker = Speaker(this)
         val mind = MindStore(this, Episodes.loadAll(this))
-        if (store.remindersOn) Reminders.schedule(this)
-        val prefs = getSharedPreferences("steady", MODE_PRIVATE)
-        if (Build.VERSION.SDK_INT >= 33 && !prefs.getBoolean("askedNotify", false) &&
-            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
-        ) {
-            prefs.edit().putBoolean("askedNotify", true).apply()
-            askNotify.launch(Manifest.permission.POST_NOTIFICATIONS)
-        }
+        if (store.remindersOn && store.onboarded && !app.steady.data.Lang.ar) nudge()
         // test runs only (debug builds): open an episode at a given moment, or let it play itself
         val debug = applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0
         val open = if (debug) intent.getStringExtra("ep") else null
@@ -65,12 +72,12 @@ class MainActivity : ComponentActivity() {
         setContent {
             SteadyApp(lib, store, speaker, mind, onReminders = { on ->
                 store.setReminders(on)
-                if (on) Reminders.schedule(this) else Reminders.cancel(this)
+                if (on) nudge() else Reminders.cancel(this)
             }, onBackup = {
                 saveBackup.launch("steady-backup-" + java.time.LocalDate.now() + ".json")
             }, onRestore = {
                 loadBackup.launch(arrayOf("application/json", "application/octet-stream", "*/*"))
-            }, open = open)
+            }, onLanguage = { arabic -> speaker.stop(); app.steady.data.Lang.choose(this, arabic); recreate() }, open = open)
         }
     }
 

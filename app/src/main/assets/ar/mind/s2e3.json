@@ -1,0 +1,4118 @@
+{
+ "id": "s2e3",
+ "season": 2,
+ "number": 3,
+ "topic": "مشاعرك",
+ "title": "الزفاف",
+ "intro": "سلمى تتزوّج في طنجة. ثلاثمئة ضيف، وأمّ في حالة ذعر كامل، ومتعهّد طعام يعيش أسوأ يوم في حياته، وأختك مرعوبة من كلمتها. هذه الحلقة عن مشاعر الآخرين: أن تلتقطها، أو تسيء قراءتها، أو تساعد فيها.",
+ "stats": [
+  {
+   "key": "family",
+   "name": "Family harmony",
+   "start": 6
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "panic",
+   "panels": [
+    {
+     "bg": "riad",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الجمعة، قبلها بيوم · بيت العائلة",
+     "say": {
+      "who": "mum",
+      "text": "توزيع المقاعد كارثة! الخالة خديجة لا يمكن أن تجلس قرب عائلة بناني، وبائع الزهور لا يردّ!"
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "تدور أمي في حلقات ومعها ثلاثة هواتف وورقة مقاعد مليئة بالأسهم. وصوتها يعلو ويتسارع. تشعر بكتفيك يرتفعان وبأنفاسك تقصر. خلال عشر دقائق، ستكون مضطربًا مثلها."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تفعل؟",
+    "options": [
+     {
+      "text": "تأخذ هاتفًا وتبدأ بالاتصال بالجميع. تحتاج أمي إلى أن تراك تتحرّك.",
+      "tag": "fell",
+      "set": {
+       "panic": "caught"
+      },
+      "stats": {
+       "calm": -2,
+       "family": -1
+      },
+      "note": "بعد ساعة، أنتما اثنان في حالة ذعر.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "ليس بائع الزهور هذا! الآخر!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "خلال دقائق، تتكلّمان معًا في وقت واحد وتتّصلان بالأشخاص أنفسهم مرتين. لم يخفّ ذعر أمي. لقد تضاعف."
+       }
+      ]
+     },
+     {
+      "text": "تجلس، وتخفض صوتك، وتعطيها مهمة واحدة فقط.",
+      "tag": "resisted",
+      "set": {
+       "panic": "anchor"
+      },
+      "stats": {
+       "calm": 1,
+       "family": 2
+      },
+      "note": "نزل صوت أمي حتى لاقى صوتك.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "حسنًا. حسنًا. خديجة قرب النافذة. وأنت اتّصل ببائع الزهور."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تتكلّم ببطء وتجلس. وبعد بضع دقائق تجلس أمي أيضًا. وينخفض صوتها إلى مستوى صوتك. مشكلة بعد مشكلة، يُحلّ توزيع المقاعد."
+       }
+      ],
+      "trust": {
+       "mum": 2
+      }
+     },
+     {
+      "text": "\"اهدئي يا أمي، كل شيء بخير.\" ثم تخرج لتمشي قبل أن ينتقل إليك ذعرها.",
+      "tag": "mixed",
+      "set": {
+       "panic": "left"
+      },
+      "stats": {
+       "family": -1
+      },
+      "note": "كلمة \"اهدئي\" لم تهدّئ أحدًا.",
+      "panel": {
+       "bg": "riad",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "mum",
+        "text": "أهدأ؟ القول سهل عليك!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تحمي هدوءك أنت، وهذا شيء. لكن كلمة \"اهدئي\" تُشعر أمي بأنك تستخفّ بها، فتتدبّر الأمر وحدها، أكثر توترًا من قبل."
+       }
+      ],
+      "trust": {
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "contagion",
+    "title": "المشاعر معدية، في الاتجاهين",
+    "body": "نقلّد تلقائيًّا وجوه من حولنا وأصواتهم ووضعياتهم، فتتبعها مشاعرنا. الذعر والانزعاج والهدوء، كلها تنتشر هكذا. وهذا يعني أنك قد تلتقط ذعر شخص ما، أو يلتقط هو هدوءك.",
+    "research": "راجع هاتفيلد وكاسيوبو ورابسون (1993) أدلة على أن الناس يعكسون دون وعي تعابير الآخرين ثم يبدؤون بالشعور بمشاعر مشابهة. وفي دراسة كبيرة على مستخدمي فيسبوك، وجد كرامر وزملاؤه (2014) أن من رأوا منشورات إيجابية أقل كتبوا هم أيضًا منشورات إيجابية أقل قليلًا. كان التأثير صغيرًا جدًّا، لكنه أظهر أن المشاعر تنتشر حتى عبر النصوص.",
+    "better": "حين يكون شخص قربك في حالة ذعر، كن أبطأ شخص في الغرفة: صوت أخفض، وكلام أبطأ، واجلس. أعطه شيئًا محدّدًا واحدًا يفعله. لا تقل له أن يهدأ، بل أرِه كيف."
+   },
+   "next": "x_seat",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "هل تسمعني أصلًا؟ عندنا ثلاثمئة ضيف!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"أعرف! حسنًا! ماذا نفعل؟\"",
+       "answer": "لا أعرف، وهذه هي المشكلة!",
+       "face": "angry"
+      },
+      {
+       "text": "\"أسمعك. اجلسي معي دقيقة واحدة وقولي لي أكبر مشكلة أولًا.\"",
+       "answer": "...المقاعد. المقاعد هي الأكبر.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "\"أمي، إنه مجرّد زفاف.\"",
+       "answer": "مجرّد زفاف؟!",
+       "face": "angry",
+       "stats": {
+        "family": -0.5
+       },
+       "trust": {
+        "mum": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "riad",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [],
+      "card": "الجمعة\nقبلها بيوم",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.49,
+       0.71
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_riad",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "توزيع المقاعد كارثة! الخالة خديجة لا يمكن أن تجلس قرب عائلة بناني، وبائع الزهور لا يردّ!"
+       }
+      ],
+      "who": "mum"
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تدور أمي في حلقات ومعها ثلاثة هواتف وورقة مقاعد مليئة بالأسهم."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       },
+       {
+        "who": "hamza",
+        "face": "neutral"
+       },
+       {
+        "who": "farid",
+        "face": "angry"
+       },
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "وصوتها يعلو ويتسارع."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "medium",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تشعر بكتفيك يرتفعان وبأنفاسك تقصر."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "wide",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "خلال عشر دقائق، ستكون مضطربًا مثلها."
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.69,
+       0.62
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "riad",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ليس بائع الزهور هذا! الآخر!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "خلال دقائق، تتكلّمان معًا في وقت واحد وتتّصلان بالأشخاص أنفسهم مرتين."
+        }
+       ],
+       "pan": [
+        0.54,
+        0.47
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لم يخفّ ذعر أمي. لقد تضاعف."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حسنًا. حسنًا. خديجة قرب النافذة. وأنت اتّصل ببائع الزهور."
+        }
+       ],
+       "who": "mum",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تتكلّم ببطء وتجلس. وبعد بضع دقائق تجلس أمي أيضًا.",
+         "fx": [
+          [
+           "sit",
+           16
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.14,
+        0.21
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وينخفض صوتها إلى مستوى صوتك."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "مشكلة بعد مشكلة، يُحلّ توزيع المقاعد."
+        }
+       ],
+       "pan": [
+        0.26,
+        0.33
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "أهدأ؟ القول سهل عليك!"
+        }
+       ],
+       "who": "mum",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تحمي هدوءك أنت، وهذا شيء."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "riad",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن كلمة \"اهدئي\" تُشعر أمي بأنك تستخفّ بها، فتتدبّر الأمر وحدها، أكثر توترًا من قبل."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_seat",
+   "echo": true,
+   "needs": {
+    "s2e1/callback": "0|2"
+   },
+   "because": "لم تتصالح أنت وحمزة حقًّا في تلك المكالمة.",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "you",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "hamza",
+       "x": 0.72,
+       "face": "angry",
+       "look": -1
+      }
+     ],
+     "caption": "الزفاف، 19:10",
+     "say": {
+      "who": "hamza",
+      "text": "غيّرت مقعدي. هذا أفضل للجميع."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "بحسب توزيع المقاعد، أنت وحمزة جنبًا إلى جنب على طاولة العائلة. لكنه نقل بطاقته إلى الطرف البعيد، بجانب عمّ لا يحبه أحد. رأت أمي ذلك. وهي تتظاهر بترتيب زهرة."
+    }
+   ],
+   "choice": {
+    "prompt": "الضيوف يدخلون. ماذا تفعل؟",
+    "options": [
+     {
+      "text": "تنقل بطاقتك أنت إلى جانب بطاقته.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتنهّد، لكنه لا يقوم. تأكلان ستة أطباق جنبًا إلى جنب، وتقولان نحو ثلاثين كلمة. وحين تبدأ الموسيقى، يدفع طبق حلواه نحوك. إنه يعرف أنك تحبها."
+       }
+      ],
+      "note": "ثلاثون كلمة، وطبق حلوى.",
+      "trust": {
+       "hamza": 2,
+       "mum": 1
+      }
+     },
+     {
+      "text": "تترك الأمر. هذه الليلة ليلة سلمى.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تمرّ السهرة بسلاسة. وفي كل صورة عائلية، يقف أربعة أشخاص بينك وبين أخيك."
+       }
+      ],
+      "note": "انظر إلى الصور.",
+      "trust": {
+       "hamza": -1
+      }
+     },
+     {
+      "text": "تقول لأمي إن الذنب ليس ذنبك.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تقول وهي ما زالت تنظر إلى الزهرة: \"لم أسأل ذنب من هو\"."
+       }
+      ],
+      "note": "لم يكن هذا سؤالها.",
+      "trust": {
+       "mum": -1
+      }
+     }
+    ]
+   },
+   "next": "x_ring",
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "الزفاف، 19:10",
+      "secs": 5.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "لم تتصالح أنت وحمزة حقًّا في تلك المكالمة.",
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "غيّرت مقعدي. هذا أفضل للجميع."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.21,
+       0.28
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بحسب توزيع المقاعد، أنت وحمزة جنبًا إلى جنب على طاولة العائلة."
+       }
+      ],
+      "pan": [
+       0.26,
+       0.33
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكنه نقل بطاقته إلى الطرف البعيد، بجانب عمّ لا يحبه أحد."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "hamza",
+        "face": "angry",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "رأت أمي ذلك. وهي تتظاهر بترتيب زهرة."
+       }
+      ],
+      "pan": [
+       0.39,
+       0.46
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتنهّد، لكنه لا يقوم.",
+         "fx": [
+          [
+           "sigh",
+           2
+          ]
+         ],
+         "en": "He sighs, but he doesn't get up."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "تأكلان ستة أطباق جنبًا إلى جنب، وتقولان نحو ثلاثين كلمة.",
+         "fx": [
+          [
+           "eat",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.41,
+        0.63
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وحين تبدأ الموسيقى، يدفع طبق حلواه نحوك.",
+         "fx": [
+          [
+           "drums",
+           4
+          ],
+          [
+           "plate",
+           18
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "إنه يعرف أنك تحبها."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تمرّ السهرة بسلاسة."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وفي كل صورة عائلية، يقف أربعة أشخاص بينك وبين أخيك."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.7
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تقول وهي ما زالت تنظر إلى الزهرة: \"لم أسأل ذنب من هو\"."
+        }
+       ],
+       "score": "score_think"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_ring",
+   "echo": true,
+   "needs": {
+    "s2e1/callback": "1"
+   },
+   "because": "استمعت إلى حمزة في تلك المكالمة.",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "الزفاف، 19:10",
+     "say": {
+      "who": "hamza",
+      "text": "لا تخبر أحدًا. نسيت الخاتمين في سيارة الأجرة."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "سحبك حمزة خلف ستارة. هو المسؤول عن الخاتمين، وقد جاء إليك أنت، لا إلى أمي. تبدأ المراسم بعد أربعين دقيقة. وشركة سيارات الأجرة لا تردّ."
+    }
+   ],
+   "choice": {
+    "prompt": "ينتظر أن تقول شيئًا.",
+    "options": [
+     {
+      "text": "تغطّي عليه، وتذهبان معًا للبحث عن سيارة الأجرة.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تجدانها في محطة الوقود الثالثة. تدخلان، والعرق يتصبّب منكما، قبل الموسيقى بدقيقة. تسأل أمي لماذا حذاؤك متّسخ. تقولان معًا: \"الموقف\"."
+       }
+      ],
+      "note": "أنتما الاثنان فقط تعرفان.",
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "تخبر سلمى بالحقيقة الآن، بهدوء.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تضحك سلمى حتى تضطر إلى إصلاح زينتها، وتستعير خاتمين من خالاتها. ويضحك حمزة أيضًا، لكنه كان قد طلب منك ألّا تخبر أحدًا."
+       }
+      ],
+      "note": "كان قد طلب منك ألّا تخبر أحدًا.",
+      "trust": {
+       "salma": 2,
+       "hamza": -1
+      }
+     },
+     {
+      "text": "تبقى مع أمي، وترسله ليبحث وحده.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "يجد سيارة الأجرة. يتأخّر عشرين دقيقة، وتراه القاعة كلها وهو يدخل راكضًا. وقد غطّيت عليه بقدر ما استطعت."
+       }
+      ],
+      "note": "دخل راكضًا وحده.",
+      "trust": {
+       "mum": 1,
+       "hamza": -1
+      }
+     }
+    ]
+   },
+   "next": "caterer",
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "الزفاف، 19:10",
+      "secs": 4.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "استمعت إلى حمزة في تلك المكالمة.",
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لا تخبر أحدًا. نسيت الخاتمين في سيارة الأجرة."
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.21,
+       0.28
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "سحبك حمزة خلف ستارة."
+       }
+      ],
+      "pan": [
+       0.26,
+       0.33
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "هو المسؤول عن الخاتمين، وقد جاء إليك أنت، لا إلى أمي."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تبدأ المراسم بعد أربعين دقيقة. وشركة سيارات الأجرة لا تردّ.",
+        "fx": [
+         [
+          "convoy",
+          0
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.39,
+       0.46
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تجدانها في محطة الوقود الثالثة."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "تدخلان، والعرق يتصبّب منكما، قبل الموسيقى بدقيقة.",
+         "fx": [
+          [
+           "steps_in",
+           4
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تسأل أمي لماذا حذاؤك متّسخ. تقولان معًا: \"الموقف\".",
+         "en": "Mum asks why your shoes are dirty. You both say \"parking\"."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تضحك سلمى حتى تضطر إلى إصلاح زينتها، وتستعير خاتمين من خالاتها.",
+         "fx": [
+          [
+           "laugh_f1",
+           0
+          ]
+         ],
+         "en": "Salma laughs until she has to redo her make-up, and borrows two rings from her aunts."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ويضحك حمزة أيضًا، لكنه كان قد طلب منك ألّا تخبر أحدًا.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ],
+         "en": "Hamza laughs too, but he'd asked you not to tell."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يجد سيارة الأجرة.",
+         "fx": [
+          [
+           "car_door",
+           3
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يتأخّر عشرين دقيقة، وتراه القاعة كلها وهو يدخل راكضًا."
+        }
+       ],
+       "pan": [
+        0.8,
+        0.58
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وقد غطّيت عليه بقدر ما استطعت."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "caterer",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "farid",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 18:00 · قاعة الزفاف",
+     "say": {
+      "who": "farid",
+      "text": "ليس الآن! ألا ترى أني مشغول؟ ستصل المقبّلات حين تصل!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "لم تسأل فريد، متعهّد الطعام، إلا هل ستكون المقبّلات جاهزة في الثامنة. صرخ في وجهك أمام أبناء عمومتك. دفعت العائلة كثيرًا مقابل هذا. تشعر بوجهك يحمرّ."
+    }
+   ],
+   "choice": {
+    "prompt": "كيف تتصرّف؟",
+    "options": [
+     {
+      "text": "تبحث عن المدير. دفعت العائلة ثمن هذا، وهو كان وقحًا أمام الناس.",
+      "tag": "fell",
+      "set": {
+       "caterer": "complained"
+      },
+      "stats": {
+       "family": -1,
+       "calm": -1
+      },
+      "note": "تأخّر العشاء 40 دقيقة.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "farid",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "farid",
+        "text": "لم يأتِ اثنان من موظّفيّ. وغرق المطبخ بالماء. لكن نعم، آسف يا سيدي."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يجرّ المدير فريدًا من المطبخ ليعتذر. وبينما يفعل، لا أحد يطبخ. ثم تعرف لماذا كان جافًّا معك: موظفان غائبان وأرضية مطبخ غارقة بالماء."
+       }
+      ]
+     },
+     {
+      "text": "تنتظر لحظة. \"هل هناك مشكلة في الداخل؟ هل أستطيع المساعدة؟\"",
+      "tag": "resisted",
+      "set": {
+       "caterer": "asked"
+      },
+      "stats": {
+       "family": 1,
+       "calm": 1
+      },
+      "note": "حمل أبناء عمومتك الصواني. وتأخّر العشاء 10 دقائق.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "farid",
+         "x": 0.3,
+         "face": "worried",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "farid",
+        "text": "لم يأتِ موظفان وغرق المطبخ بالماء. بصراحة؟ نعم، من فضلك."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يرتخي فريد. موظفان غائبان، وأرضية غارقة، وثلاثمئة ضيف. ترسل ثلاثة من أبناء عمومتك ليساعدوا في حمل الصواني. يتأخّر العشاء عشر دقائق فقط، ويصافحك فريد مرتين."
+       }
+      ]
+     },
+     {
+      "text": "تترك الأمر الليلة. سيقرأ عنه في تقييمك غدًا.",
+      "tag": "mixed",
+      "set": {
+       "caterer": "review"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "بقي الغضب يغلي طوال العشاء.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "لا مشهد أمام الناس، وهذا تقدّره أمي. لكنك تقضي العشاء وأنت تكتب التقييم في رأسك، ولا تعرف أبدًا ما الذي كان يحدث في ذلك المطبخ."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "attribution",
+    "title": "لحظة سيّئة أم شخص سيّئ؟",
+    "body": "حين يتصرّف شخص بشكل سيّئ، نميل إلى لوم طبعه (\"إنه وقح\") ونغفل عن الموقف الذي هو فيه (\"إنه غارق في العمل\"). وحين نتصرّف نحن بشكل سيّئ، نرى الموقف بوضوح. يُسمّى هذا الكيل بمكيالين خطأ العزو الأساسي.",
+    "research": "في دراسة شهيرة، جعل جونز وهاريس (1967) الناس يقرؤون مقالات تمدح فيدل كاسترو أو تنتقده. وحتى حين قيل لهم إن موقف الكاتب حُدّد برمي قطعة نقدية، ظلّ القرّاء يعتقدون أن المقالات تعكس رأي كتّابها الحقيقي. وسمّى روس (1977) هذا النمط: نستهين بمدى تأثير المواقف في السلوك.",
+    "better": "قبل أن تحكم على طبع شخص، اسأل: \"أيّ موقف قد يجعل شخصًا طيبًا يتصرّف هكذا؟\" ثم اسأله، إن استطعت، عمّا يحدث معه."
+   },
+   "next": "speech",
+   "talk": [
+    {
+     "who": "farid",
+     "line": [
+      {
+       "if": {},
+       "text": "(من فوق كتفه) ولا تلمس الصواني!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"لم ألمس شيئًا!\"",
+       "answer": "جيد!",
+       "face": "angry"
+      },
+      {
+       "text": "\"حسنًا. تبدو غارقًا في العمل. ماذا يحدث هناك في الداخل؟\"",
+       "answer": "غارقًا؟ ها. ليس لديك أدنى فكرة.",
+       "face": "worried"
+      },
+      {
+       "text": "لا تقول شيئًا وتحدّق فيه بغضب.",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "hall",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [],
+      "card": "السبت، 18:00\nقاعة الزفاف",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.14,
+       0.36
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_hall",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "farid",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ليس الآن! ألا ترى أني مشغول؟ ستصل المقبّلات حين تصل!"
+       }
+      ],
+      "who": "farid",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لم تسأل فريد، متعهّد الطعام، إلا هل ستكون المقبّلات جاهزة في الثامنة."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "صرخ في وجهك أمام أبناء عمومتك."
+       }
+      ],
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "دفعت العائلة كثيرًا مقابل هذا. تشعر بوجهك يحمرّ."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "farid",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لم يأتِ اثنان من موظّفيّ. وغرق المطبخ بالماء. لكن نعم، آسف يا سيدي."
+        }
+       ],
+       "who": "farid",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يجرّ المدير فريدًا من المطبخ ليعتذر."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبينما يفعل، لا أحد يطبخ."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "sad",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم تعرف لماذا كان جافًّا معك: موظفان غائبان وأرضية مطبخ غارقة بالماء."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لم يأتِ موظفان وغرق المطبخ بالماء. بصراحة؟ نعم، من فضلك."
+        }
+       ],
+       "who": "farid",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "worried",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يرتخي فريد. موظفان غائبان، وأرضية غارقة، وثلاثمئة ضيف."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ترسل ثلاثة من أبناء عمومتك ليساعدوا في حمل الصواني.",
+         "fx": [
+          [
+           "plates",
+           37
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "farid",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتأخّر العشاء عشر دقائق فقط، ويصافحك فريد مرتين."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لا مشهد أمام الناس، وهذا تقدّره أمي."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكنك تقضي العشاء وأنت تكتب التقييم في رأسك، ولا تعرف أبدًا ما الذي كان يحدث في ذلك المطبخ."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "speech",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "salma",
+       "x": 0.3,
+       "face": "worried",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 21:30 · خلف المنصّة",
+     "say": {
+      "who": "salma",
+      "text": "يداي ترتجفان. سيرى الجميع ذلك. سينكسر صوتي، وسيتذكّره ثلاثمئة شخص إلى الأبد."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "على سلمى أن تصعد إلى المنصّة بعد خمس دقائق لتشكر الجميع. تمسك أوراقها بقوة حتى تجعّدت. أنت تعرف هذا الشعور جيدًا. شعرت به في اجتماعات بالإنجليزية أكثر مما تستطيع أن تعدّ."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول لها؟",
+    "options": [
+     {
+      "text": "\"لا تتوتري! استرخي فقط وتنفّسي، وستكونين بخير.\"",
+      "tag": "fell",
+      "set": {
+       "speech": "relax"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "صارت الآن متوترة لأنها متوترة.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "salma",
+        "text": "لا أستطيع أن أسترخي هكذا!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "كلمات لطيفة، لكنها تعطيها شيئًا إضافيًّا تفشل فيه: هي الآن متوترة وتفشل في الاسترخاء. تنهي كلمتها مستعجلة، وعيناها في أوراقها."
+       }
+      ]
+     },
+     {
+      "text": "\"لا أحد يرى يديك كما ترينهما أنتِ. انظري إلى أمي وأنتِ تتكلّمين.\"",
+      "tag": "resisted",
+      "set": {
+       "speech": "spotlight"
+      },
+      "stats": {
+       "family": 2,
+       "calm": 1
+      },
+      "note": "ارتجف صوتها مرة واحدة. لم يذكر ذلك أحد. وذكر الجميع الكلمة.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "21:40 · على المنصّة",
+       "say": {
+        "who": "salma",
+        "text": "وأمي، كل ما أنا عليه، أدين به لكِ."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتهدّج صوتها في السطر الأول. ثم تجد وجه أمي وتواصل. بعدها، يقول لها عشرة أشخاص إنها كانت جميلة. ولا أحد يذكر يديها."
+       }
+      ],
+      "trust": {
+       "salma": 2
+      }
+     },
+     {
+      "text": "\"لستِ مضطرة إلى ذلك. أعطيني الأوراق، سأقرؤها بدلًا منك.\"",
+      "tag": "mixed",
+      "set": {
+       "speech": "replaced"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "راحة الآن. وندم لاحقًا.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "21:40 · على المنصّة"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "ترتاح سلمى للحظة. وتلقي أنت كلمة لا بأس بها. ولاحقًا تقول بصوت خافت إنها تتمنّى لو فعلتها بنفسها. تجنّب الخوف جعله أكبر قليلًا."
+       }
+      ],
+      "trust": {
+       "salma": -1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "spotlight",
+    "title": "لا أحد يراقبك عن قرب كما تظن",
+    "body": "نشعر كأن بقعة ضوء تتبعنا: الجميع يرى أيدينا المرتجفة واحمرار وجوهنا وأخطاءنا. وفي الواقع، الآخرون مشغولون بأنفسهم في الغالب، ويلاحظون أقل بكثير مما نتخيّل. كما نبالغ في تقدير مدى ظهور توترنا من الخارج.",
+    "research": "جعل غيلوفيتش وميدفيك وسافيتسكي (2000) طلابًا يدخلون غرفة وهم يرتدون قميصًا محرجًا عليه صورة المغنّي باري مانيلو. خمّنوا أن نحو نصف الحاضرين لاحظوه، والواقع أن الربع فقط تقريبًا لاحظ. ووجد سافيتسكي وغيلوفيتش (2003) أن مجرّد إخبار المتحدّثين المتوترين بأن قلقهم أقل ظهورًا مما يظنون جعلهم أهدأ، وقيّم المشاهدون كلماتهم على أنها أفضل.",
+    "better": "لغيرك أو لنفسك: \"الناس يلاحظون أقل بكثير مما أظن، ومعظمهم في صفّي.\" ثم أعطِ الانتباه مهمة: وجهًا ودودًا، أو الجملة الأولى، أو الرسالة. تجنّب اللحظة يجعل الخوف يكبر."
+   },
+   "next": "budget",
+   "talk": [
+    {
+     "who": "salma",
+     "line": [
+      {
+       "if": {},
+       "text": "هل أبدو خائفة كما أشعر؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"قليلًا، نعم.\"",
+       "answer": "لا. لا لا لا.",
+       "face": "worried"
+      },
+      {
+       "text": "\"من الخارج؟ تبدين عروسًا متوترة قليلًا. وهذا طبيعي.\"",
+       "answer": "حقًّا؟ حسنًا. حسنًا.",
+       "face": "thinking",
+       "stats": {
+        "family": 0.5
+       },
+       "trust": {
+        "salma": 1
+       }
+      },
+      {
+       "text": "\"تبدين رائعة!\"",
+       "answer": "أنت تقول هذا فقط لترضيني.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "مع سلمى",
+    "intro": "يداها ترتجفان. تنفّس ببطء، حيث تستطيع أن تراك. وستتبعك.",
+    "rounds": 4,
+    "win": "تنزل كتفاها. وتكفّ الأوراق عن الارتجاف.",
+    "lose": "صرتما الآن اثنين يتنفّسان بسرعة زائدة.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "21:30\nخلف المنصّة",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.56,
+       0.34
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يداي ترتجفان. سيرى الجميع ذلك. سينكسر صوتي، وسيتذكّره ثلاثمئة شخص إلى الأبد."
+       }
+      ],
+      "who": "salma"
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "على سلمى أن تصعد إلى المنصّة بعد خمس دقائق لتشكر الجميع."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تمسك أوراقها بقوة حتى تجعّدت.",
+        "en": "She's holding her notes so tightly they're crumpled."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أنت تعرف هذا الشعور جيدًا."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "شعرت به في اجتماعات بالإنجليزية أكثر مما تستطيع أن تعدّ."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لا أستطيع أن أسترخي هكذا!"
+        }
+       ],
+       "who": "salma",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كلمات لطيفة، لكنها تعطيها شيئًا إضافيًّا تفشل فيه: هي الآن متوترة وتفشل في الاسترخاء."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تنهي كلمتها مستعجلة، وعيناها في أوراقها.",
+         "en": "She gets through the speech, rushed and staring at her notes."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.73,
+        0.66
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:40\nعلى المنصّة",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "secs": 1.6,
+       "pan": [
+        0.18,
+        0.25
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتهدّج صوتها في السطر الأول."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "happy"
+        }
+       ],
+       "secs": 1.6
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم تجد وجه أمي وتواصل."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وأمي، كل ما أنا عليه، أدين به لكِ."
+        }
+       ],
+       "who": "salma"
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.3,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.72,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "بعدها، يقول لها عشرة أشخاص إنها كانت جميلة."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ولا أحد يذكر يديها.",
+         "en": "Not one mentions her hands."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "21:40\nعلى المنصّة",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ترتاح سلمى للحظة. وتلقي أنت كلمة لا بأس بها."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ولاحقًا تقول بصوت خافت إنها تتمنّى لو فعلتها بنفسها."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تجنّب الخوف جعله أكبر قليلًا."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "budget",
+   "panels": [
+    {
+     "bg": "hall",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 22:15 · عند باب المطبخ",
+     "say": {
+      "who": "hamza",
+      "text": "بقي معنا ستة آلاف درهم في الميزانية. هل نحسّن الطبق الرئيسي، أم نفعل شيئًا لنهاية الليلة؟"
+     },
+     "props": [
+      "budget_note"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "callback": "reframed"
+     },
+     "text": "منذ حديثكما، تدير أنت وحمزة مال الزفاف معًا. والأمر ناجح على نحو مفاجئ. يدوم العشاء ثلاث ساعات. وتدوم نهاية الليلة عشرين دقيقة."
+    },
+    {
+     "if": {},
+     "text": "كُلّفت أنت وحمزة معًا بما بقي من الميزانية، والموقف محرج. يدوم العشاء ثلاث ساعات. وتدوم نهاية الليلة عشرين دقيقة."
+    }
+   ],
+   "choice": {
+    "prompt": "أين تنفق الـ6,000 درهم؟",
+    "options": [
+     {
+      "text": "طبق رئيسي أفضل. يدوم ثلاث ساعات، إذن هو الأهم.",
+      "tag": "fell",
+      "set": {
+       "budget2": "meal"
+      },
+      "stats": {
+       "family": 0
+      },
+      "note": "عشاء جيد. وانتهت الليلة بإضاءة الأنوار.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "mum",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "01:00 · تُضاء الأنوار"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "لحم الخروف ممتاز، والناس يقولون ذلك. ثم تنتهي الليلة فجأة: تُضاء الأنوار، ويبحث الناس عن معاطفهم. وبعد أسبوع، يتذكّر الضيوف الزفاف على أنه \"لطيف\"."
+       }
+      ]
+     },
+     {
+      "text": "النهاية: موسيقيون يزفّون العروسين إلى الخارج، وهدية عند الباب.",
+      "tag": "resisted",
+      "set": {
+       "budget2": "ending"
+      },
+      "stats": {
+       "family": 2
+      },
+      "note": "بكت أمي. وما زال الضيوف يتحدّثون عنها.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "salma",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "01:00 · الزفّة"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "في الواحدة ليلًا، تزفّ الطبول والأبواق العروسين عبر ممرّ من الضيوف. ويخرج كل واحد ومعه علبة حلوى صغيرة. وبعد أسبوع، يصفه الناس بأنه \"أجمل زفاف منذ سنوات\"."
+       }
+      ],
+      "trust": {
+       "salma": 1,
+       "hamza": 1
+      }
+     },
+     {
+      "text": "القليل من كل شيء: الطعام، والزينة، والنهاية. فلا يشعر أحد بأنه منسيّ.",
+      "tag": "mixed",
+      "set": {
+       "budget2": "split"
+      },
+      "stats": {
+       "family": 1
+      },
+      "note": "تحسينات صغيرة في كل مكان. ولم يلاحظ أحد أيًّا منها.",
+      "panel": {
+       "bg": "hall",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "عادل ومعقول، ولا يلاحظ أحد شيئًا منه. زهور أكثر قليلًا، وحلوى أكثر قليلًا، وموسيقى أفضل قليلًا في النهاية."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "peakend",
+    "title": "يتذكّر الناس الذروة والنهاية",
+    "body": "لا نتذكّر التجارب كمتوسط لكل لحظاتها. تحتفظ الذاكرة ببضع لقطات: أشدّ لحظة وآخر لحظة. ومدة الشيء بالكاد تُحسب. والنهاية الجيدة قد تجعل التجربة كلها تبدو أجمل حين نتذكّرها.",
+    "research": "جعل كانمان وزملاؤه (1993) الناس يضعون يدهم في ماء بارد مؤلم 60 ثانية، وفي محاولة أخرى 60 ثانية ثم 30 ثانية إضافية بحرارة أقل برودة قليلًا. اختار معظمهم إعادة المحاولة الأطول، لأنها انتهت بشكل أقل سوءًا. ووجد ريدلماير وكانمان (1996) الأمر نفسه في إجراءات طبية حقيقية: اعتمدت ذكريات المرضى على أسوأ لحظة وعلى الدقائق الأخيرة.",
+    "better": "حين تخطّط لشيء من أجل الآخرين (اجتماع، رحلة، عشاء)، استثمر في لحظة ذروة واحدة ونهاية قوية. وفي حديث صعب، اختم بشيء دافئ."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "إذن. أنا وأنت مسؤولان عن المال. هل هذه مزحة أمي؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"على الأرجح. دعنا لا نتشاجر.\"",
+       "answer": "ومن يتشاجر؟",
+       "face": "neutral"
+      },
+      {
+       "text": "\"أو فكرتها عن معاهدة سلام. لنثبت أنها على حق.\"",
+       "answer": "هه. حسنًا. معاهدة سلام.",
+       "face": "happy",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"سأقرّر أنا، ارتح أنت.\"",
+       "answer": "طبعًا ستفعل.",
+       "face": "angry",
+       "stats": {
+        "hamza": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "hall",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [],
+      "card": "السبت، 22:15\nعند باب المطبخ",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بقي معنا ستة آلاف درهم في الميزانية. هل نحسّن الطبق الرئيسي، أم نفعل شيئًا لنهاية الليلة؟"
+       }
+      ],
+      "who": "hamza",
+      "pan": [
+       0.78,
+       0.71
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "منذ حديثكما، تدير أنت وحمزة مال الزفاف معًا."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.72,
+       0.65
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "والأمر ناجح على نحو مفاجئ. يدوم العشاء ثلاث ساعات."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "وتدوم نهاية الليلة عشرين دقيقة."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كُلّفت أنت وحمزة معًا بما بقي من الميزانية، والموقف محرج."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.53,
+       0.46
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يدوم العشاء ثلاث ساعات. وتدوم نهاية الليلة عشرين دقيقة."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "callback": "reframed"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "01:00\nتُضاء الأنوار",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لحم الخروف ممتاز، والناس يقولون ذلك."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم تنتهي الليلة فجأة: تُضاء الأنوار، ويبحث الناس عن معاطفهم."
+        }
+       ],
+       "pan": [
+        0.31,
+        0.53
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبعد أسبوع، يتذكّر الضيوف الزفاف على أنه \"لطيف\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [],
+       "card": "01:00\nالزفّة",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.43,
+        0.65
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "في الواحدة ليلًا، تزفّ الطبول والأبواق العروسين عبر ممرّ من الضيوف.",
+         "fx": [
+          [
+           "drums",
+           17
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ويخرج كل واحد ومعه علبة حلوى صغيرة.",
+         "fx": [
+          [
+           "box",
+           18
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "salma",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبعد أسبوع، يصفه الناس بأنه \"أجمل زفاف منذ سنوات\"."
+        }
+       ],
+       "pan": [
+        0.37,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "عادل ومعقول، ولا يلاحظ أحد شيئًا منه."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "hall",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "زهور أكثر قليلًا، وحلوى أكثر قليلًا، وموسيقى أفضل قليلًا في النهاية."
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "أمي",
+   "text": [
+    {
+     "if": {
+      "panic": "caught"
+     },
+     "text": "ما زالت أمي تقول إن اليوم السابق كان \"أسوأ يوم في حياتي\". وكنت معها في قلبه."
+    },
+    {
+     "if": {
+      "panic": "anchor"
+     },
+     "text": "تقول أمي للجميع إن ابنها \"مثل كأس شاي بالنعناع\": يهدّئ الجميع."
+    },
+    {
+     "if": {},
+     "text": "سامحتك أمي على كلمة \"اهدئي\". إلى حد كبير."
+    }
+   ]
+  },
+  {
+   "title": "فريد",
+   "text": [
+    {
+     "if": {
+      "caterer": "complained"
+     },
+     "text": "اعتذر فريد عن شيء لم يكن ذنبه، وتأخّر العشاء. وما زال أبناء عمومتك يسمّونك \"المفتّش\"."
+    },
+    {
+     "if": {
+      "caterer": "asked"
+     },
+     "text": "أرسل فريد علبة حلويات إلى بيت العائلة ومعها ورقة: \"إلى الأخ الذي حمل الصواني.\""
+    },
+    {
+     "if": {},
+     "text": "لم تنشر التقييم قط. وما زلت لا تعرف ما الذي حدث في ذلك المطبخ."
+    }
+   ]
+  },
+  {
+   "title": "كلمة سلمى",
+   "text": [
+    {
+     "if": {
+      "speech": "spotlight"
+     },
+     "text": "تشاهد سلمى فيديو كلمتها كل بضعة أسابيع. وهي فخورة به، بما فيه السطر الأول المرتجف."
+    },
+    {
+     "if": {
+      "speech": "replaced"
+     },
+     "text": "تتمنّى سلمى لو فعلتها بنفسها. وتقول إنها ستفعلها في المرة القادمة."
+    },
+    {
+     "if": {},
+     "text": "نجحت سلمى في إكمالها. ولا تريد أن تشاهد الفيديو."
+    }
+   ]
+  },
+  {
+   "title": "الدقائق العشرون الأخيرة",
+   "text": [
+    {
+     "if": {
+      "budget2": "ending"
+     },
+     "text": "طبول وأبواق وعلب حلوى. يسمّيه الضيوف \"أجمل زفاف منذ سنوات\"."
+    },
+    {
+     "if": {},
+     "text": "لحم رائع، ثم أُضيئت الأنوار. زفاف لطيف."
+    }
+   ]
+  }
+ ],
+ "teaser": "في الحلقة القادمة: عرض بالإنجليزية أمام رئيسة كمال. سيتسارع قلبك. والسؤال هو ماذا تقول لنفسك عن ذلك.",
+ "cards": [
+  {
+   "id": 1030,
+   "title": "كن أهدأ شخص في الغرفة",
+   "ev": "Moderate",
+   "idea": "تنتشر المشاعر عبر الوجوه والأصوات والوضعيات. قد تلتقط ذعر شخص ما، أو يلتقط هو هدوءك.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "نقلّد تلقائيًّا تعابير الآخرين وإيقاعهم، وتتبع مشاعرنا أجسامنا."
+    ],
+    [
+     "الدليل العلمي",
+     "راجع هاتفيلد وكاسيوبو ورابسون (1993) أدلة العدوى العاطفية عبر التقليد. ووجد كرامر وزملاؤه (2014) تأثيرًا صغيرًا جدًّا لمنشورات الآخرين على فيسبوك في منشورات المستخدمين العاطفية. وتختلف أحجام التأثيرات، لذلك قوة الدليل في هذه البطاقة متوسطة."
+    ],
+    [
+     "كيف تستعمله",
+     "مع شخص متوتر، أبطئ صوتك وحركاتك، واجلس، وأعطه مهمة محدّدة واحدة. تجنّب كلمة \"اهدأ\"، وكن أنت مثالها."
+    ]
+   ],
+   "keep": "تمهّل عن قصد، وسيتبعك الآخرون.",
+   "src": "Hatfield, Cacioppo and Rapson, 1993; Kramer et al., 2014",
+   "url": "https://doi.org/10.1073/pnas.1320040111"
+  },
+  {
+   "id": 1031,
+   "title": "لحظة سيّئة، لا شخص سيّئ",
+   "ev": "Strong",
+   "idea": "نلوم طبع الآخرين على سلوكهم ونغفل عن موقفهم. اسأل ما الذي قد يجعل شخصًا طيبًا يتصرّف هكذا.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "نرى الشخص، لا الضغوط من حوله. أما مع أنفسنا فنرى الضغوط بوضوح. هذا هو خطأ العزو الأساسي."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد جونز وهاريس (1967) أن الناس نسبوا آراء المقالات إلى كتّابها حتى حين عرفوا أن الموقف فُرض عليهم. وسمّى روس (1977) هذا التأثير، وقد وُجد منذ ذلك الحين في سياقات كثيرة، وإن كان أضعف قليلًا في بعض الثقافات."
+    ],
+    [
+     "كيف تستعمله",
+     "حين يكون شخص وقحًا أو صعبًا (زميل أو مدير أو غريب)، اكتب تفسيرين من الموقف قبل أن تحكم. ثم اسأل، إن استطعت."
+    ]
+   ],
+   "keep": "أيّ موقف قد يجعل شخصًا طيبًا يتصرّف هكذا؟",
+   "src": "Jones and Harris, 1967; Ross, 1977",
+   "url": "https://doi.org/10.1016/0022-1031(67)90034-0"
+  },
+  {
+   "id": 1032,
+   "title": "لا أحد يراقبك عن قرب كما تظن",
+   "ev": "Strong",
+   "idea": "نبالغ في تقدير ما يلاحظه الآخرون من توترنا وأخطائنا. ومعرفة ذلك تجعل الناس أهدأ وأحسن كلامًا.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "نحن مركز تجربتنا، فنفترض أننا مركز تجربة الآخرين أيضًا. يبدو توترنا الداخلي واضحًا، لكن معظمه لا يظهر."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد غيلوفيتش وميدفيك وسافيتسكي (2000) أن من ارتدوا قميصًا محرجًا خمّنوا أن نحو 50% من الآخرين لاحظوه، ولم يلاحظه سوى نحو 25%. ووجد سافيتسكي وغيلوفيتش (2003) أن إخبار المتحدّثين بأن توترهم أقل ظهورًا حسّن كلماتهم."
+    ],
+    [
+     "كيف تستعمله",
+     "قبل أن تتكلّم، ذكّر نفسك: \"يلاحظون أقل بكثير مما أشعر، ومعظمهم يريد لي النجاح.\" ركّز على وجه ودود واحد. ولا تتجنّب اللحظة: التجنّب يغذّي الخوف."
+    ]
+   ],
+   "keep": "يلاحظون أقل بكثير مما تشعر.",
+   "src": "Gilovich, Medvec and Savitsky, 2000; Savitsky and Gilovich, 2003",
+   "url": "https://doi.org/10.1037/0022-3514.78.2.211"
+  },
+  {
+   "id": 1033,
+   "title": "استثمر في الذروة والنهاية",
+   "ev": "Strong",
+   "idea": "تحتفظ الذاكرة بأشدّ لحظة وبالنهاية، لا بالمتوسط. والنهاية القوية تحسّن الطريقة التي نتذكّر بها التجربة كلها.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "يخزّن الدماغ التجارب في بضع لحظات تمثّلها. والمدة تُهمل إلى حد كبير (إهمال المدة)."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد كانمان وزملاؤه (1993) أن الناس فضّلوا إعادة محاولة أطول في الماء البارد لأنها انتهت بألم أقل. ووجد ريدلماير وكانمان (1996) النمط نفسه في ذكريات المرضى عن الإجراءات الطبية."
+    ],
+    [
+     "كيف تستعمله",
+     "في الاجتماعات والرحلات والعروض والأحاديث الصعبة، خطّط للحظة ذروة واختم جيدًا. وأنهِ الحديث الصعب بشيء دافئ ومحدّد."
+    ]
+   ],
+   "keep": "اجعل النهاية تُحسب.",
+   "src": "Kahneman et al., 1993; Redelmeier and Kahneman, 1996",
+   "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00589.x"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "شخص قربك في حالة ذعر. ما الذي يساعد أكثر؟",
+   "options": [
+    "أن تقول له أن يهدأ",
+    "أن تبطئ صوتك وحركاتك وتعطيه مهمة واحدة",
+    "أن تجاريه في انفعاله لتُظهر اهتمامك"
+   ],
+   "answer": 1,
+   "why": "المشاعر معدية. وهدوؤك قد ينتشر بسهولة انتشار ذعره."
+  },
+  {
+   "q": "نادل يردّ عليك بجفاء. ما خطأ العزو الأساسي هنا؟",
+   "options": [
+    "أن تفترض أنه شخص وقح وتتجاهل موقفه",
+    "أن تظن أنك فعلت شيئًا خاطئًا",
+    "أن تترك له إكرامية أقل"
+   ],
+   "answer": 0,
+   "why": "نبالغ في وزن الطبع ونستهين بالموقف حين نحكم على الآخرين."
+  },
+  {
+   "q": "في دراسة القميص، كم شخصًا لاحظ فعلًا القميص المحرج؟",
+   "options": [
+    "نحو النصف، كما خمّن من ارتدوه",
+    "نحو الربع",
+    "الجميع تقريبًا"
+   ],
+   "answer": 1,
+   "why": "تأثير بقعة الضوء: يلاحظ الآخرون أقل بكثير مما نظن."
+  },
+  {
+   "q": "ما الذي ساعد المتحدّثين المتوترين أكثر في دراسة سافيتسكي وغيلوفيتش؟",
+   "options": [
+    "أن يُقال لهم أن يسترخوا",
+    "أن يُقال لهم إن توترهم أقل ظهورًا مما يظنون",
+    "أن يتخلّوا عن الكلمة"
+   ],
+   "answer": 1,
+   "why": "معرفتهم بوهم الشفافية هدّأتهم وحسّنت كلماتهم."
+  },
+  {
+   "q": "بميزانية ثابتة لمناسبة ما، أين يكون لها أكبر أثر في الذكريات؟",
+   "options": [
+    "موزّعة بالتساوي على المناسبة",
+    "في الجزء الأطول",
+    "في لحظة ذروة وفي النهاية"
+   ],
+   "answer": 2,
+   "why": "قاعدة الذروة والنهاية: تحتفظ الذاكرة بأفضل لحظة وبآخر لحظة."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "card": "بعد الزفاف",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.79,
+     0.57
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ما زالت أمي تقول إن اليوم السابق كان \"أسوأ يوم في حياتي\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وكنت معها في قلبه."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "تقول أمي للجميع إن ابنها \"مثل كأس شاي بالنعناع\": يهدّئ الجميع."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "سامحتك أمي على كلمة \"اهدئي\". إلى حد كبير."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "panic": "caught"
+      },
+      {
+       "panic": "anchor"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "farid",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "اعتذر فريد عن شيء لم يكن ذنبه، وتأخّر العشاء."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وما زال أبناء عمومتك يسمّونك \"المفتّش\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.75,
+     0.53
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "farid",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "أرسل فريد علبة حلويات إلى بيت العائلة ومعها ورقة: \"إلى الأخ الذي حمل الصواني.\"",
+      "fx": [
+       [
+        "box",
+        10
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لم تنشر التقييم قط."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وما زلت لا تعرف ما الذي حدث في ذلك المطبخ."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "caterer": "complained"
+      },
+      {
+       "caterer": "asked"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "تشاهد سلمى فيديو كلمتها كل بضعة أسابيع."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وهي فخورة به، بما فيه السطر الأول المرتجف."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.38,
+     0.6
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "تتمنّى سلمى لو فعلتها بنفسها. وتقول إنها ستفعلها في المرة القادمة."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "نجحت سلمى في إكمالها. ولا تريد أن تشاهد الفيديو."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech": "spotlight"
+      },
+      {
+       "speech": "replaced"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "salma",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "طبول وأبواق وعلب حلوى.",
+      "fx": [
+       [
+        "drums",
+        0
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "budget2": "ending"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "يسمّيه الضيوف \"أجمل زفاف منذ سنوات\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "budget2": "ending"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "hall",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لحم رائع، ثم أُضيئت الأنوار. زفاف لطيف."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "budget2": "ending"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "hall",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.78,
+     0.56
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

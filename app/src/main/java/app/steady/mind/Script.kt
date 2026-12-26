@@ -5,8 +5,8 @@ import org.json.JSONObject
 
 // ---------------------------------------------------------------- texts that depend on what you did before
 
-/** A text shown only when all the conditions match the saved flags; no conditions = default. */
-data class Variant(val cond: Map<String, String>, val text: String, val fx: List<Cue> = emptyList())
+/** A text shown only when all the conditions match the saved flags; no conditions = default. [acted]: the English of a translated text that says what somebody does: the actors follow it. */
+data class Variant(val cond: Map<String, String>, val text: String, val fx: List<Cue> = emptyList(), val acted: String? = null)
 /** A noise of the story (assets/sound/fx) and when it is heard: seconds into the shot, or, on a text, the letter it starts at. */
 data class Cue(val name: String, val at: Float)
 
@@ -62,7 +62,7 @@ object FilmParser {
         val zoom = pair("zoom", 1f, if (kind == "close") 1.05f else 1.06f)
         return Shot(
             kind, o.getString("bg"), arr(o.optJSONArray("chars")).map { FChar(it.getString("who"), it.getString("face"), if (it.has("x")) it.getDouble("x").toFloat() else null, it.optInt("look", 0)) },
-            o.s("over"), arr(o.optJSONArray("text")).map { Variant(map(it.optJSONObject("if")), it.getString("text"), cues(it.optJSONArray("fx"))) }, o.s("who"), o.optBoolean("thought"),
+            o.s("over"), arr(o.optJSONArray("text")).map { Variant(map(it.optJSONObject("if")), it.getString("text"), cues(it.optJSONArray("fx")), it.s("en")) }, o.s("who"), o.optBoolean("thought"),
             o.optString("grade", "day"), o.optString("tr", "cut"), pan.first, pan.second, zoom.first, zoom.second,
             o.s("score"), o.s("sfx"), if (o.has("secs")) o.getDouble("secs").toFloat() else null, o.s("card"),
             o.optJSONObject("insert")?.let { i -> Insert(i.getString("kind"), i.s("title"), i.getJSONArray("lines").let { l -> (0 until l.length()).map { l.getString(it) } }, i.s("sub"), i.optDouble("max", 0.0).toFloat()) },

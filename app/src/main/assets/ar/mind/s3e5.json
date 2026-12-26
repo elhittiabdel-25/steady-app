@@ -1,0 +1,3814 @@
+{
+ "id": "s3e5",
+ "season": 3,
+ "number": 5,
+ "topic": "الآخرون",
+ "title": "آخر نهاية أسبوع",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "ختام الموسم. آخر نهاية أسبوع لياسين في دبي. قرار جماعي، وكلمة لم تخطّط لإلقائها، وغريب ودود جدًّا في المطار، ووداع. لا تحليل حتى النهاية، واختيار واحد محدّد بوقت. وكل ما في هذا الموسم والمواسم السابقة قد يعود.",
+ "stats": [
+  {
+   "key": "yassine",
+   "name": "You and Yassine",
+   "start": 7
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "gift",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "thinking",
+       "look": -1
+      }
+     ],
+     "caption": "الجمعة، 18:00 · اختيار هدية ياسين",
+     "say": {
+      "who": "nabil",
+      "text": "أقترح ساعة. ساعة جميلة. صح، يا جماعة؟ ساعة؟"
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "ثمانية أصدقاء، وجُمعت 1,600 درهم، وهدية واحدة تُختار. نبيل، صاحب أعلى صوت، قال \"ساعة\" مرتين بالفعل، والرؤوس بدأت تهتزّ موافقة. تعرف ياسين منذ خمسة عشر عامًا. ولم يلبس ساعة منذ المدرسة."
+    }
+   ],
+   "choice": {
+    "prompt": "كيف ينبغي أن تقرّر المجموعة؟",
+    "options": [
+     {
+      "text": "تختار الساعة. معظمهم هزّوا رؤوسهم، والوقت ينفد.",
+      "tag": "fell",
+      "set": {
+       "gift": "watch"
+      },
+      "stats": {
+       "yassine": 0,
+       "voice": -1
+      },
+      "note": "ساعة جميلة، ما زالت في علبتها.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "surprised",
+         "look": 0
+        }
+       ],
+       "caption": "السبت",
+       "say": {
+        "who": "yassine",
+        "text": "ساعة! واو. شكرًا يا جماعة. حقًّا."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "ساعة جميلة. ياسين مهذّب ومتأثّر. ثم تراها في حقيبة سفره، ما زالت في علبتها."
+       }
+      ]
+     },
+     {
+      "text": "\"ليكتب كل منا فكرة واحدة دون أن يُريها لأحد، ثم نقارن.\"",
+      "tag": "resisted",
+      "set": {
+       "gift": "ideas"
+      },
+      "stats": {
+       "yassine": 2,
+       "voice": 2
+      },
+      "note": "خمسة من ثمانية كتبوا شيئًا عن المغرب. فاخترتم خريطة لطنجة في إطار، عليها كل ذكرياتكم.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "السبت",
+       "say": {
+        "who": "yassine",
+        "text": "شارعنا... الملعب... الشاطئ. يا جماعة. كفى. سأبكي."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "حين كُتبت كل فكرة على حدة، خرجت ثماني أفكار، خمس منها عن الوطن: طنجة، ومدرستكما، والشاطئ. لم يقلها أحد بصوت عالٍ لأن نبيلًا تكلّم أولًا. تختارون خريطة لطنجة في إطار، عليها كل أماكنكم المشتركة."
+       }
+      ]
+     },
+     {
+      "text": "\"لنسأل ياسين ماذا يريد. هكذا لا يمكن أن نخطئ.\"",
+      "tag": "mixed",
+      "set": {
+       "gift": "asked"
+      },
+      "stats": {
+       "yassine": 1
+      },
+      "note": "بطاقة هدايا. مفيدة، ولا تحرّك المشاعر كثيرًا.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "yassine",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "السبت",
+       "say": {
+        "who": "yassine",
+        "text": "بطاقة هدايا لمتجر معدّات الشتاء؟ مفيدة لشتاء كندا، شكرًا!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يطلب شيئًا عمليًّا: بطاقة هدايا لملابس الشتاء. مفيدة، ولا بأس بها. لم يتفاجأ أحد، ولن يتذكّرها أحد."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "crowd",
+    "title": "الحشود حكيمة فقط حين يكون كل فرد مستقلًّا",
+    "body": "قد يكون الحكم المتوسط للمجموعة أفضل من حكم أيّ فرد تقريبًا، لكن فقط إن فكّر الناس باستقلال قبل أن يشاركوا. ما إن يُسمع أول رأي عالٍ حتى يرسو عليه الآخرون، وينهار تنوّع أفكار المجموعة إلى فكرة واحدة.",
+    "research": "وجد غالتون (1907) أن متوسط نحو 800 تخمين لوزن ثور في معرض كان ضمن 1% من الوزن الحقيقي. وطرح لورنتس وزملاؤه (2011) على الناس أسئلة تقدير ضمن مجموعات، وحين استطاعوا رؤية أجوبة بعضهم صارت تخميناتهم أكثر تشابهًا لا أكثر دقة، وارتفعت ثقتهم: لقد ضعفت حكمة الحشد.",
+    "better": "في القرارات الجماعية، اجمع الأفكار أو التقديرات على انفراد أولًا (مكتوبة، ومجهولة، وفي وقت واحد)، ثم ناقشوها. ودع الأعلى منصبًا أو صوتًا يتكلّم أخيرًا."
+   },
+   "next": "speech",
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "هيا، أنت موافق. الساعة أنيقة."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"طبعًا، ساعة.\"",
+       "answer": "أرأيت، بالإجماع!",
+       "face": "happy",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"ربما. هل نسمع فكرة كل واحد أولًا؟\"",
+       "answer": "كل واحد؟ سيأخذ هذا الأبد. ...حسنًا، كما تريد.",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"لم يلبس ساعة منذ المدرسة.\"",
+       "answer": "إذن هو يحتاج إلى واحدة!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "cafe",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [],
+      "card": "الجمعة، 18:00\nاختيار هدية ياسين",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.74,
+       0.52
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أقترح ساعة. ساعة جميلة. صح، يا جماعة؟ ساعة؟"
+       }
+      ],
+      "who": "nabil",
+      "pan": [
+       0.8,
+       0.73
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "thinking",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ثمانية أصدقاء، وجُمعت 1,600 درهم، وهدية واحدة تُختار."
+       }
+      ],
+      "pan": [
+       0.7,
+       0.63
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       },
+       {
+        "who": "nabil",
+        "face": "happy"
+       },
+       {
+        "who": "karl",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "نبيل، صاحب أعلى صوت، قال \"ساعة\" مرتين بالفعل، والرؤوس بدأت تهتزّ موافقة.",
+        "en": "Nabil, the loudest, has already said \"a watch\" twice, and heads are starting to nod."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light"
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تعرف ياسين منذ خمسة عشر عامًا. ولم يلبس ساعة منذ المدرسة."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "السبت",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ساعة! واو. شكرًا يا جماعة. حقًّا."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ساعة جميلة. ياسين مهذّب ومتأثّر."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم تراها في حقيبة سفره، ما زالت في علبتها."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "السبت",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "شارعنا... الملعب... الشاطئ. يا جماعة. كفى. سأبكي."
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حين كُتبت كل فكرة على حدة، خرجت ثماني أفكار، خمس منها عن الوطن: طنجة، ومدرستكما، والشاطئ."
+        }
+       ],
+       "pan": [
+        0.32,
+        0.39
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لم يقلها أحد بصوت عالٍ لأن نبيلًا تكلّم أولًا."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تختارون خريطة لطنجة في إطار، عليها كل أماكنكم المشتركة."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [],
+       "card": "السبت",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_cafe2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "بطاقة هدايا لمتجر معدّات الشتاء؟ مفيدة لشتاء كندا، شكرًا!"
+        }
+       ],
+       "who": "yassine"
+      },
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يطلب شيئًا عمليًّا: بطاقة هدايا لملابس الشتاء."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "مفيدة، ولا بأس بها. لم يتفاجأ أحد، ولن يتذكّرها أحد."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.29
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "speech",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 22:00 · شرفة ماما فاطمة، ثلاثون ضيفًا",
+     "say": {
+      "who": "yassine",
+      "text": "والآن، أخي الذي لم تلده أمي سيقول بضع كلمات! هيا، هيا!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "speech": "spotlight"
+     },
+     "text": "يلتفت ثلاثون شخصًا إليك. ولم تحضّر شيئًا. يقفز قلبك. لكنك تتذكّر سلمى، على تلك المنصّة في طنجة، وهي تجد وجه أمي وتواصل."
+    },
+    {
+     "if": {},
+     "text": "يلتفت ثلاثون شخصًا إليك. ولم تحضّر شيئًا. يقفز قلبك، وتبرد يداك، وكل ما فيك يريد أن يختفي."
+    }
+   ],
+   "choice": {
+    "prompt": "الجميع ينتظر. ماذا تفعل؟",
+    "timer": {
+     "seconds": 8,
+     "default": 0,
+     "note": "تردّدت أكثر من اللازم. واختار جسمك المخرج."
+    },
+    "options": [
+     {
+      "text": "تضحك وتترك اللحظة لنبيل. إنه بارع في هذا.",
+      "tag": "fell",
+      "set": {
+       "speech2": "avoided"
+      },
+      "stats": {
+       "voice": -2,
+       "yassine": -1
+      },
+      "note": "راحة. ثم ندم، طوال الطريق إلى البيت.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "nabil",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "nabil",
+        "text": "حسنًا، سأفعلها أنا! إذن، ياسين، أول مرة التقينا فيها..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تغمرك الراحة. ويلقي نبيل كلمة مضحكة. في طريق العودة، تعيدها في رأسك: كنت أنت من لديه أكثر ما يقال، ولم تقل شيئًا. حصل الخوف على ما أراد، وفي المرة القادمة سيطلب المزيد."
+       }
+      ],
+      "trust": {
+       "yassine": -1
+      }
+     },
+     {
+      "text": "تقف، وتنظر إلى ياسين وحده، وتقول ثلاثة أشياء صادقة.",
+      "tag": "resisted",
+      "set": {
+       "speech2": "spoke"
+      },
+      "stats": {
+       "voice": 3,
+       "yassine": 3
+      },
+      "note": "ارتجف صوتك في الجملة الأولى. وعانقك ياسين في الثالثة.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "yassine",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "22:02",
+       "say": {
+        "who": "you",
+        "text": "...وثالثًا: علّمتني أن الخوف ليس سببًا للصمت. لذلك أنا هنا. خائف. رحلة سعيدة يا أخي."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يرتجف صوتك في الجملة الأولى، ويثبت في الثانية. تنظر إلى ياسين وتكلّمه هو، لا ثلاثين شخصًا. وعند النقطة الثالثة، يكون قد نهض وعانقك. ويصفّق الحاضرون طويلًا."
+       }
+      ],
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "تقف، وتقرأ شيئًا لطيفًا من هاتفك، وعيناك على الشاشة.",
+      "tag": "mixed",
+      "set": {
+       "speech2": "phone"
+      },
+      "stats": {
+       "voice": 1,
+       "yassine": 1
+      },
+      "note": "فعلتها. ولم تشعر أنك فعلتها.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "phone"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تنهي نصًّا سريعًا عن \"التوفيق في كندا\" وجدته على الإنترنت، وعيناك على الشاشة. يصفّق الناس بلطف. لقد تكلّمت فعلًا، لكن الاختباء خلف الهاتف قال لدماغك إن المكان خطير."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "safety",
+    "title": "تجنّب الخوف يغذّيه",
+    "body": "حين نهرب من موقف نخافه، أو نمرّ به ونحن نختبئ (بالقراءة من هاتف، أو تجنّب العيون، أو الاستعجال)، ينخفض القلق في لحظتها. لكن الدماغ يتعلّم: \"كان ذلك خطيرًا، ونجوت فقط لأني اختبأت\". فيكبر الخوف. أما مواجهته كاملًا، دون سلوكيات الأمان، فهي الطريقة التي يتعلّم بها الدماغ أنه يستطيع التعامل معه.",
+    "research": "وصف كلارك وويلز (1995) كيف تُبقي سلوكيات الأمان القلق الاجتماعي. ووجد ويلز وزملاؤه (1995) أن جلسة مواجهة واحدة تخلّى فيها الناس عن سلوكيات الأمان خفّفت القلق أكثر بكثير من المواجهة وحدها. والعلاج المعرفي المبنيّ على هذا النموذج من أكثر العلاجات فعالية للقلق الاجتماعي (مايو ويلسون وزملاؤه، 2014، تحليل جامع شبكي).",
+    "better": "حين يقول الخوف \"اهرب\" أو \"اختبئ\"، اخطُ خطوة صغيرة واحدة نحوه بدلًا من ذلك: قف، وقل جملة صادقة واحدة، وانظر إلى وجه ودود واحد. اترك العكّازات، حتى لو ارتجف صوتك. سيثبت."
+   },
+   "next": "x_nabil",
+   "talk": [
+    {
+     "who": "nabil",
+     "line": [
+      {
+       "if": {},
+       "text": "(صارخًا) كلمة! كلمة! كلمة!"
+      }
+     ],
+     "replies": [
+      {
+       "text": "تشير بيدك رافضًا وأنت تضحك.",
+       "answer": "لااا!",
+       "face": "smug"
+      },
+      {
+       "text": "تأخذ نفسًا وتقف.",
+       "answer": "نعععم!",
+       "face": "happy",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "تنظر إلى ياسين طالبًا النجدة.",
+       "answer": "(يبتسم ياسين. لا نجدة في الطريق.)",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "ثلاثون وجهًا",
+    "intro": "التفتوا إليك. أمامك ثوانٍ قليلة قبل أن تقف.",
+    "rounds": 4,
+    "win": "ركبتاك ثابتتان. انظر إليه، لا إليهم.",
+    "lose": "ركبتاك ترتجفان. ولا أحد يستطيع أن يرى ركبتيك.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "night",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [],
+      "card": "السبت، 22:00\nشرفة ماما فاطمة",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "والآن، أخي الذي لم تلده أمي سيقول بضع كلمات! هيا، هيا!"
+       }
+      ],
+      "who": "yassine"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يلتفت ثلاثون شخصًا إليك. ولم تحضّر شيئًا."
+       }
+      ],
+      "score": "",
+      "sfx": "hit"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يقفز قلبك."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "hall",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "salma",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكنك تتذكّر سلمى، على تلك المنصّة في طنجة، وهي تجد وجه أمي وتواصل."
+       }
+      ],
+      "tr": "dissolve",
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.6,
+      "tr": "fade",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يقفز قلبك، وتبرد يداك، وكل ما فيك يريد أن يختفي.",
+        "en": "Your heart jumps, your hands go cold, and every part of you wants to disappear."
+       }
+      ],
+      "score": "heartbeat",
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "happy"
+       }
+      ],
+      "secs": 1.4,
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.6,
+      "case": {
+       "of": [
+        {
+         "speech": "spotlight"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حسنًا، سأفعلها أنا! إذن، ياسين، أول مرة التقينا فيها..."
+        }
+       ],
+       "who": "nabil",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تغمرك الراحة. ويلقي نبيل كلمة مضحكة."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "في طريق العودة، تعيدها في رأسك: كنت أنت من لديه أكثر ما يقال، ولم تقل شيئًا."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حصل الخوف على ما أراد، وفي المرة القادمة سيطلب المزيد."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.72,
+        0.65
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.8,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يرتجف صوتك في الجملة الأولى، ويثبت في الثانية."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "happy"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تنظر إلى ياسين وتكلّمه هو، لا ثلاثين شخصًا."
+        }
+       ],
+       "score": "score_light"
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...وثالثًا: علّمتني أن الخوف ليس سببًا للصمت. لذلك أنا هنا. خائف. رحلة سعيدة يا أخي."
+        }
+       ],
+       "who": "you"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "yassine",
+         "face": "sad"
+        }
+       ],
+       "secs": 2.0,
+       "score": ""
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "yassine",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وعند النقطة الثالثة، يكون قد نهض وعانقك. ويصفّق الحاضرون طويلًا.",
+         "fx": [
+          [
+           "clap",
+           40
+          ]
+         ]
+        }
+       ],
+       "score": "score_light",
+       "pan": [
+        0.29,
+        0.36
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تنهي نصًّا سريعًا عن \"التوفيق في كندا\" وجدته على الإنترنت، وعيناك على الشاشة."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يصفّق الناس بلطف.",
+         "fx": [
+          [
+           "claps",
+           0
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.44,
+        0.66
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لقد تكلّمت فعلًا، لكن الاختباء خلف الهاتف قال لدماغك إن المكان خطير.",
+         "en": "You did speak, but hiding behind the phone told your brain the room was dangerous."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_nabil",
+   "echo": true,
+   "needs": {
+    "s3e1/favour": "0"
+   },
+   "because": "قلت لهم إن نبيلًا ممتاز. ولم تكن قد عملت معه قط.",
+   "panels": [
+    {
+     "bg": "street",
+     "chars": [
+      {
+       "who": "nabil",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 16:00",
+     "say": {
+      "who": "nabil",
+      "text": "ثالث أسبوع في الوظيفة! يقولون إنك وصفتني بأني \"ممتاز\". اسمع... ما معنى \"ربط الجداول\"؟"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "إنه لا يمزح. هو مسؤول عن قاعدة بيانات العملاء حتى نهاية فترة التجربة، و\"ربط الجداول\" هو ما يفعله المرء هناك طوال اليوم. ومديرته صديقة لكريم."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تفعل بشأن ذلك؟",
+    "options": [
+     {
+      "text": "تعلّمه. مساء كل ثلاثاء، لمدة شهر.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "إنه يتعلّم بسرعة، في الحقيقة. تخسر أربع أمسيات ثلاثاء، وفي الأخيرة يحضر كعكة مكتوبًا عليها SELECT."
+       }
+      ],
+      "note": "SELECT * FROM cake"
+     },
+     {
+      "text": "تتّصل بمديرته، وتصحّح ما قلته.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "مكالمة فظيعة. وهي مهذّبة. يحتفظ نبيل بالوظيفة، ومعه من يراجع عمله، ويتوقّف عن دعوتك."
+       }
+      ],
+      "note": "صحّحته. وقد سمع بذلك."
+     },
+     {
+      "text": "تتمنّى له التوفيق، وتغيّر الموضوع.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "في فبراير، يذهب نصف إرسال كامل إلى البلد الخطأ. يذكر كريم الاسم. \"ألست أنت من أوصى به؟\""
+       }
+      ],
+      "note": "\"ألست أنت من أوصى به؟\""
+     }
+    ]
+   },
+   "next": "airport",
+   "film": {
+    "bg": "street",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "street",
+      "grade": "day",
+      "chars": [],
+      "card": "السبت، 16:00",
+      "secs": 6.5375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "قلت لهم إن نبيلًا ممتاز. ولم تكن قد عملت معه قط.",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ثالث أسبوع في الوظيفة! يقولون إنك وصفتني بأني \"ممتاز\". اسمع... ما معنى \"ربط الجداول\"؟"
+       }
+      ],
+      "who": "nabil",
+      "pan": [
+       0.23,
+       0.3
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إنه لا يمزح."
+       }
+      ],
+      "pan": [
+       0.13,
+       0.2
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "هو مسؤول عن قاعدة بيانات العملاء حتى نهاية فترة التجربة، و\"ربط الجداول\" هو ما يفعله المرء هناك طوال اليوم."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ومديرته صديقة لكريم."
+       }
+      ],
+      "pan": [
+       0.35,
+       0.42
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "nabil",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "street",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "إنه يتعلّم بسرعة، في الحقيقة."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "تخسر أربع أمسيات ثلاثاء، وفي الأخيرة يحضر كعكة مكتوبًا عليها SELECT."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.4
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "مكالمة فظيعة. وهي مهذّبة.",
+         "en": "It's an awful phone call. She's polite."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "nabil",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يحتفظ نبيل بالوظيفة، ومعه من يراجع عمله، ويتوقّف عن دعوتك."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "في فبراير، يذهب نصف إرسال كامل إلى البلد الخطأ."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "day",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يذكر كريم الاسم."
+        }
+       ],
+       "pan": [
+        0.65,
+        0.43
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"ألست أنت من أوصى به؟\""
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "airport",
+   "panels": [
+    {
+     "bg": "airport",
+     "chars": [
+      {
+       "who": "karl",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الأحد، 11:00 · مطار دبي",
+     "say": {
+      "who": "karl",
+      "text": "طنجة؟ غير معقول، أمي من هناك أيضًا! اسمع يا أخي، دعني أريك شيئًا..."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "بينما ينهي ياسين إجراءات السفر، يبدأ رجل أنيق بالحديث معك. وخلال خمس دقائق، يكتشف أنكما تشتركان في المدينة ونادي كرة القدم وشهر الميلاد. إنه ودود ومرح. والآن يعرض عليك \"بطاقة أعضاء\" لصالات المطارات والفنادق: 1,160 درهمًا في السنة، \"لكن لأخ من طنجة، 760 درهمًا، اليوم فقط\"."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول؟",
+    "options": [
+     {
+      "text": "\"لأخ من طنجة، لِمَ لا.\" 760 درهمًا في السنة ليست كثيرة.",
+      "tag": "fell",
+      "set": {
+       "airport": "paid"
+      },
+      "stats": {
+       "savings": -0.19,
+       "voice": -1
+      },
+      "note": "تعمل البطاقة في صالتين. ولا واحدة منهما في مطارك.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "الاثنين",
+       "props": [
+        "msg_card"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "إنه لطيف جدًّا في الأمر كله. يوم الاثنين تبحث عن البطاقة: تعمل في صالتين، ولا واحدة منهما في الإمارات، وتصف تقييمات على الإنترنت الرجل الودود نفسه في ثلاثة مطارات."
+       }
+      ]
+     },
+     {
+      "text": "\"أنت لطيف جدًّا. لكني سأقول لا لأيّ شخص يبيع هذا. لا، شكرًا.\"",
+      "tag": "resisted",
+      "set": {
+       "airport": "declined"
+      },
+      "stats": {
+       "voice": 2
+      },
+      "note": "هزّ كتفيه، وابتسم، وانتقل إلى المسافر التالي.",
+      "panel": {
+       "bg": "airport",
+       "chars": [
+        {
+         "who": "karl",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "karl",
+        "text": "لا مشكلة يا أخي! رحلة سعيدة."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتقبّلها بابتسامة وهزّة كتف، وبعد ثلاث دقائق تراه يتحدّث مع عائلة من الرياض، عن الرياض."
+       }
+      ]
+     },
+     {
+      "text": "\"سأفكّر في الأمر.\" تأخذ بطاقته الشخصية، حتى لا يشعر بالرفض.",
+      "tag": "mixed",
+      "set": {
+       "airport": "card"
+      },
+      "stats": {
+       "voice": 0
+      },
+      "note": "اتّصل مرتين ذلك الأسبوع.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "الأربعاء",
+       "props": [
+        "msg_karl"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "لم تنفق مالًا. لكنك أعطيته رقمك \"ليرسل التفاصيل\"، فيتّصل مرتين ذلك الأسبوع، وكل مرة أكثر ودًّا."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "liking",
+    "title": "نقول نعم لمن نحبهم، ونحب من يشبهوننا",
+    "body": "يسهل أن يقنعنا من نحبهم، ونحن نحب من يبدون شبيهين بنا: المدينة نفسها، والاسم نفسه، ويوم الميلاد نفسه. قد تكون أوجه الشبه حقيقية أو مخترعة، وبضع دقائق منها تكفي لنخفّف حذرنا.",
+    "research": "وجد برغر وزملاؤه (2004) أنه حين بدا أن صاحبة الطلب تشارك المشارك يوم ميلاده، وافق 62% على طلبها (قراءة مقال ونقده)، مقابل 34% حين لم تكن تشاركه إياه. ويذكر سيالديني المودّة ضمن المبادئ الستة الأساسية للتأثير، ويتدرّب الباعة على إيجاد أرضية مشتركة بسرعة.",
+    "bar": {
+     "a": "وافقوا حين تشاركوا يوم الميلاد (%)",
+     "av": 62,
+     "b": "وافقوا دون يوم ميلاد مشترك (%)",
+     "bv": 34,
+     "max": 100
+    },
+    "better": "حين تشعر فجأة بمودّة نحو شخص يبيع شيئًا، افصل الشخص عن العرض: \"هل كنت سأشتري هذا من شخص لا يجمعني به شيء؟\""
+   },
+   "next": "goodbye",
+   "talk": [
+    {
+     "who": "karl",
+     "line": [
+      {
+       "if": {},
+       "text": "نحن أهل طنجة يجب أن نقف معًا، صح؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"طبعًا!\"",
+       "answer": "هذا ما أحب أن أسمعه!",
+       "face": "happy"
+      },
+      {
+       "text": "\"هه، طبعًا. من أيّ حيّ في طنجة والدتك؟\"",
+       "answer": "آه... من وسط المدينة. قرب... المسجد الكبير.",
+       "face": "worried",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"أظن ذلك.\"",
+       "answer": "تظن! هيا يا أخي!",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "catch",
+    "title": "أخ من طنجة",
+    "intro": "إنه لطيف جدًّا. لكن شيئًا واحدًا مما يقوله لا يستقيم.",
+    "who": "karl",
+    "face": "happy",
+    "fact": "قال لك قبل خمس دقائق إنه وصل إلى هنا لأول مرة هذا الصباح.",
+    "lines": [
+     "أمي من هناك أيضًا. من أيّ حيّ أنت؟",
+     "مارس؟ أنا أيضًا من مواليد مارس! كنت أعرف.",
+     "أبيعها هنا كل يوم جمعة، اسأل من تشاء.",
+     "إنها بـ760 درهمًا. لأخ."
+    ],
+    "wrong": 2,
+    "win": "كل يوم جمعة، في مطار رآه لأول مرة اليوم.",
+    "lose": "يبيع هنا \"كل يوم جمعة\"، وقد وصل لأول مرة هذا الصباح.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "airport",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [],
+      "card": "الأحد، 11:00\nمطار دبي",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.73,
+       0.51
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_airport",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "طنجة؟ غير معقول، أمي من هناك أيضًا! اسمع يا أخي، دعني أريك شيئًا..."
+       }
+      ],
+      "who": "karl"
+     },
+     {
+      "shot": "wide",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بينما ينهي ياسين إجراءات السفر، يبدأ رجل أنيق بالحديث معك."
+       }
+      ],
+      "pan": [
+       0.77,
+       0.7
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "وخلال خمس دقائق، يكتشف أنكما تشتركان في المدينة ونادي كرة القدم وشهر الميلاد."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إنه ودود ومرح."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "760 درهمًا"
+       ],
+       "sub": "لأخ من طنجة"
+      },
+      "score": "",
+      "secs": 3.275
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "والآن يعرض عليك \"بطاقة أعضاء\" لصالات المطارات والفنادق: 1,160 درهمًا في السنة، \"لكن لأخ من طنجة، 760 درهمًا، اليوم فقط\"."
+       }
+      ],
+      "score": "score_tense"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "karl",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "الاثنين",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "نتائج البحث",
+        "lines": [
+         "تقييم «بطاقة أعضاء النخبة»: 1.4★",
+         "صالحة في صالتين فقط (مسقط، عمّان)",
+         "«الرجل اللطيف نفسه في الدوحة والرياض»"
+        ]
+       },
+       "secs": 7.8375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "phonetap",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "إنه لطيف جدًّا في الأمر كله."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يوم الاثنين تبحث عن البطاقة: تعمل في صالتين، ولا واحدة منهما في الإمارات،"
+        }
+       ],
+       "score": "",
+       "pan": [
+        0.34,
+        0.56
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وتصف تقييمات على الإنترنت الرجل الودود نفسه في ثلاثة مطارات."
+        }
+       ],
+       "tr": "hold",
+       "sfx": "sting",
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "airport",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لا مشكلة يا أخي! رحلة سعيدة."
+        }
+       ],
+       "who": "karl",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "airport",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karl",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتقبّلها بابتسامة وهزّة كتف، وبعد ثلاث دقائق تراه يتحدّث مع عائلة من الرياض، عن الرياض.",
+         "en": "He takes it with a smile and a shrug, and three minutes later you see him chatting with a family from Lyon, about Lyon."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "الأربعاء",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "خليل (المطار)",
+        "lines": [
+         "أخي! أما زلت تفكّر في البطاقة؟",
+         "آخر يوم لسعر طنجة 😉"
+        ]
+       },
+       "secs": 6.025,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg8",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لم تنفق مالًا."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "لكنك أعطيته رقمك \"ليرسل التفاصيل\"، فيتّصل مرتين ذلك الأسبوع، وكل مرة أكثر ودًّا.",
+         "fx": [
+          [
+           "ring",
+           48
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "goodbye",
+   "panels": [
+    {
+     "bg": "airport",
+     "chars": [
+      {
+       "who": "yassine",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "sad",
+       "look": -1
+      }
+     ],
+     "caption": "الأحد، 12:30 · بوابات التفتيش",
+     "say": {
+      "who": "yassine",
+      "text": "إذن... نبقى على تواصل، صح؟ سنتّصل. كثيرًا."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "speech2": "spoke"
+     },
+     "text": "خمسة عشر عامًا من الصداقة، والآن محيط وتسع ساعات من فارق التوقيت. الجميع يقول \"سنبقى على تواصل\". قلتها من قبل لأصدقاء آخرين، وأنت تعرف كيف انتهى ذلك."
+    },
+    {
+     "if": {},
+     "text": "خمسة عشر عامًا من الصداقة، والآن محيط وتسع ساعات من فارق التوقيت. الجميع يقول \"سنبقى على تواصل\". قلتها من قبل لأصدقاء آخرين."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول؟",
+    "options": [
+     {
+      "text": "\"سنتّصل طوال الوقت.\" بعد خمسة عشر عامًا، لا تحتاجان إلى خطة.",
+      "tag": "fell",
+      "set": {
+       "goodbye": "vague"
+      },
+      "stats": {
+       "yassine": -1
+      },
+      "note": "مكالمة واحدة في أكتوبر. ثم رسائل. ثم إعجابات.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "بعد أربعة أشهر",
+       "props": [
+        "msg_rare"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "كنت تعنيها تمامًا. مكالمة طويلة واحدة في أكتوبر. ثم رسائل صوتية. ثم إعجابات على الصور. لم يقرّر أحد أن يبتعد، ولم يقرّر أحد ألّا يبتعد."
+       }
+      ]
+     },
+     {
+      "text": "\"كل ثاني أحد، 17:00 عندي، و08:00 عندك. نؤجّلها أحيانًا، ولا نلغيها أبدًا.\"",
+      "tag": "resisted",
+      "set": {
+       "goodbye": "ritual"
+      },
+      "stats": {
+       "yassine": 3
+      },
+      "note": "كل ثاني أحد، 17:00. وبعد أربعة أشهر، لم تفوّتا واحدة.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "بعد أربعة أشهر · الأحد 17:00",
+       "props": [
+        "phone",
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يضحك، ثم يضعها في تقويمه عند البوابة. كل ثاني أحد في 17:00، ثلجه هو، وغروبك أنت. وبعد أربعة أشهر، لم تفوّتا واحدة، مع أنكما أجّلتما بعضها."
+       }
+      ],
+      "trust": {
+       "yassine": 2
+      }
+     },
+     {
+      "text": "\"في العام القادم سنقوم برحلة كبيرة معًا، إلى مكان مذهل.\"",
+      "tag": "mixed",
+      "set": {
+       "goodbye": "trip"
+      },
+      "stats": {
+       "yassine": 1
+      },
+      "note": "وما زالت الرحلة \"في العام القادم\".",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "بعد أربعة أشهر",
+       "props": [
+        "msg_trip"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "خطة رائعة، وتحصل محادثتها على اسم ورمز تعبيري. لكن من دون تواصل صغير منتظم بينها، تبقى \"في العام القادم\"."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "ifthen",
+    "title": "النوايا الحسنة تحتاج إلى متى وأين",
+    "body": "\"سنبقى على تواصل\" هدف، وليست خطة. والأهداف التي بلا وقت محدّد ولا إشارة بدء تخسر أمام الأسابيع المزدحمة. وتحديد متى وأين وكيف بالضبط مسبقًا (خطة \"إذا... فسوف...\") يزيد كثيرًا احتمال أن ننفّذ. والصداقات خصوصًا تعيش بالتواصل الصغير المنتظم.",
+    "research": "راجع غولفيتسر وشيران (2006) 94 دراسة: كان لوضع \"نوايا تنفيذ\" محدّدة (حين يحدث كذا، سأفعل كذا) تأثير بين المتوسط والكبير في بلوغ الأهداف. وقدّر هول (2019) أن تحويل معرفة عابرة إلى صديق مقرّب يحتاج إلى نحو 200 ساعة معًا، ووجد روبرتس ودنبار (2011) أن الصداقات تضعف بسرعة حين يقلّ التواصل، ما لم يستمر الجهد.",
+    "better": "حوّل \"لنبقَ على تواصل\" إلى طقس له وقت: \"كل ثاني أحد في 17:00\". والأمر نفسه لأيّ هدف: \"حين يحدث كذا، سأفعل كذا.\""
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "yassine",
+     "line": [
+      {
+       "if": {},
+       "text": "لا تبكِ، ستجعلني أبكي."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"أنا لا أبكي. إنه هواء المطار.\"",
+       "answer": "طبعًا. الهواء.",
+       "face": "happy"
+      },
+      {
+       "text": "\"سأشتاق إليك يا رجل. حقًّا.\"",
+       "answer": "وأنا أيضًا. خمسة عشر عامًا.",
+       "face": "sad",
+       "stats": {
+        "yassine": 0.5
+       },
+       "trust": {
+        "yassine": 1
+       }
+      },
+      {
+       "text": "\"إنها كندا فقط.\"",
+       "answer": "كندا فقط. تسع ساعات ومحيط.",
+       "face": "sad",
+       "trust": {
+        "yassine": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "airport",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [],
+      "card": "12:30\nبوابات التفتيش",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.58,
+       0.36
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_airport",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إذن... نبقى على تواصل، صح؟ سنتّصل. كثيرًا."
+       }
+      ],
+      "who": "yassine"
+     },
+     {
+      "shot": "wide",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "sad",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "خمسة عشر عامًا من الصداقة، والآن محيط وتسع ساعات من فارق التوقيت."
+       }
+      ],
+      "pan": [
+       0.55,
+       0.48
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "الجميع يقول \"سنبقى على تواصل\"."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قلتها من قبل لأصدقاء آخرين، وأنت تعرف كيف انتهى ذلك."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "speech2": "spoke"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قلتها من قبل لأصدقاء آخرين."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "speech2": "spoke"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "yassine",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "airport",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "بعد أربعة أشهر",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "ياسين",
+        "lines": [
+         "3 أكتوبر · 🎤 رسالة صوتية (4:12)",
+         "20 نوفمبر · ❤️ أعجبته صورتك",
+         "8 يناير · هه"
+        ]
+       },
+       "secs": 6.74375,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg5",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كنت تعنيها تمامًا. مكالمة طويلة واحدة في أكتوبر. ثم رسائل صوتية."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم إعجابات على الصور. لم يقرّر أحد أن يبتعد، ولم يقرّر أحد ألّا يبتعد."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "card": "بعد أربعة أشهر\nالأحد 17:00",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يضحك، ثم يضعها في تقويمه عند البوابة.",
+         "fx": [
+          [
+           "laugh_m1",
+           0
+          ]
+         ],
+         "en": "He laughs, then puts it in his calendar at the gate."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "كل ثاني أحد في 17:00، ثلجه هو، وغروبك أنت."
+        }
+       ],
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبعد أربعة أشهر، لم تفوّتا واحدة، مع أنكما أجّلتما بعضها."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "card": "بعد أربعة أشهر",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "رحلة 2027 🌍",
+        "lines": [
+         "اليابان؟ آيسلندا؟ 🤔",
+         "لنقرّر في يناير",
+         "(لا رسائل جديدة)"
+        ]
+       },
+       "secs": 6.30625,
+       "tr": "whip",
+       "sfx": "whoosh",
+       "fx": [
+        [
+         "msg6",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ],
+        [
+         "pop",
+         1.4
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "خطة رائعة، وتحصل محادثتها على اسم ورمز تعبيري."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن من دون تواصل صغير منتظم بينها، تبقى \"في العام القادم\"."
+        }
+       ],
+       "pan": [
+        0.22,
+        0.44
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "الهدية",
+   "text": [
+    {
+     "if": {
+      "gift": "ideas"
+     },
+     "text": "خريطة لطنجة في إطار، عليها أماكنكم. إنها معلّقة في شقة ياسين في مونتريال. يرسل صورة لها في ضوء الثلج."
+    },
+    {
+     "if": {
+      "gift": "watch"
+     },
+     "text": "ساعة جميلة في علبة في درج في مونتريال."
+    },
+    {
+     "if": {},
+     "text": "بطاقة هدايا. اشترى بها حذاء دافئًا جدًّا."
+    }
+   ]
+  },
+  {
+   "title": "الكلمة",
+   "text": [
+    {
+     "if": {
+      "speech2": "spoke"
+     },
+     "text": "\"الخوف ليس سببًا للصمت.\" صوّرها أحدهم. ويشاهدها ياسين حين يشتاق إلى الوطن."
+    },
+    {
+     "if": {
+      "speech2": "avoided"
+     },
+     "text": "ألقى نبيل الكلمة. وكان لديك أنت أكثر ما يقال."
+    },
+    {
+     "if": {},
+     "text": "تكلّمت، وعيناك على هاتفك. هذا يُحسب. في المرة القادمة، ارفع عينيك."
+    }
+   ]
+  },
+  {
+   "title": "المطار",
+   "text": [
+    {
+     "if": {
+      "airport": "paid"
+     },
+     "text": "760 درهمًا لبطاقة تعمل في صالتين في الخارج."
+    },
+    {
+     "if": {
+      "airport": "declined"
+     },
+     "text": "رجل ودود من \"طنجة\"، و\"لا\" مهذّبة."
+    },
+    {
+     "if": {},
+     "text": "توقّف عن الاتصال في النهاية."
+    }
+   ]
+  },
+  {
+   "title": "ياسين",
+   "text": [
+    {
+     "if": {
+      "goodbye": "ritual"
+     },
+     "text": "كل ثاني أحد في 17:00. أربعة أشهر، بلا مكالمة فائتة، وبضع مكالمات مؤجّلة. ثلجه هو، وغروبك أنت."
+    },
+    {
+     "if": {
+      "goodbye": "vague"
+     },
+     "text": "رسائل صوتية، ثم إعجابات. تشتاق إليه أكثر مما تُظهر رسائلك."
+    },
+    {
+     "if": {},
+     "text": "ما زالت الرحلة \"في العام القادم\". وتتحدّثان أحيانًا."
+    }
+   ]
+  }
+ ],
+ "teaser": "الموسم الرابع، \"عاداتك\": يناير، وبداية جديدة، والفجوة بين من تنوي أن تكون ومن تكون في 23:00 وهاتفك في يدك.",
+ "cards": [
+  {
+   "id": 1058,
+   "title": "فكّروا فرادى، ثم معًا",
+   "ev": "Strong",
+   "idea": "حكم المجموعة المشترك حكيم فقط إن فكّر الناس باستقلال أولًا. اجمع الأفكار على انفراد قبل النقاش.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "أول رأي يُسمع يصبح مرساة للبقية. الأخطاء المستقلة تلغي بعضها، والأخطاء المشتركة تتراكم."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد غالتون (1907) أن متوسط تخمين وزن ثور كان ضمن 1% من الحقيقة. ووجد لورنتس وزملاؤه (2011) أن رؤية تقديرات الآخرين جعلت المجموعات أكثر ثقة لا أكثر دقة."
+    ],
+    [
+     "كيف تستعمله",
+     "في الاجتماعات، اطلب من الجميع أن يكتبوا تقديرهم أو فكرتهم أولًا. ودع الأعلى منصبًا أو صوتًا يتكلّم أخيرًا."
+    ]
+   ],
+   "keep": "اكتبوا أولًا، وتكلّموا ثانيًا.",
+   "src": "Galton, 1907; Lorenz et al., 2011",
+   "url": "https://doi.org/10.1073/pnas.1008636108"
+  },
+  {
+   "id": 1059,
+   "title": "اترك العكّازات",
+   "ev": "Strong",
+   "idea": "الهروب أو الاختباء أثناء موقف تخافه يُبقي الخوف حيًّا. ومواجهته دون سلوكيات الأمان تعلّم الدماغ أنك تستطيع التعامل معه.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "التجنّب وسلوكيات الأمان تجلب راحة قصيرة، فيستنتج الدماغ أن الخطر كان حقيقيًّا وأن العكّاز أنقذك."
+    ],
+    [
+     "الدليل العلمي",
+     "وصف كلارك وويلز (1995) كيف تُبقي سلوكيات الأمان القلق الاجتماعي. ووجد ويلز وزملاؤه (1995) أن المواجهة دون سلوكيات أمان خفّفت القلق أكثر. ووجد مايو ويلسون وزملاؤه (2014) أن العلاج المعرفي المبنيّ على هذا النموذج من أكثر العلاجات فعالية للقلق الاجتماعي."
+    ],
+    [
+     "كيف تستعمله",
+     "لاحظ عكّازاتك: القراءة من الأوراق، وتجنّب العيون، والتدرّب الزائد، والاستعجال. اترك واحدًا في كل مرة. انظر إلى وجه ودود واحد وقل جملة صادقة واحدة."
+    ]
+   ],
+   "keep": "مرتجف وحاضر أفضل من مختبئ وآمن.",
+   "src": "Clark and Wells, 1995; Wells et al., 1995; Mayo-Wilson et al., 2014",
+   "url": "https://doi.org/10.1016/S2215-0366(14)70329-3"
+  },
+  {
+   "id": 1060,
+   "title": "افصل الشخص عن العرض",
+   "ev": "Moderate",
+   "idea": "نقول نعم أكثر لمن نحبهم، ونحب من يبدون شبيهين بنا. اسأل هل كنت ستوافق مع غريب.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "التشابه يوحي بأنه \"واحد منا\"، ونحن نثق بجماعتنا. ومن يريدون إقناعنا يبحثون بسرعة عن أرضية مشتركة، حقيقية أو لا."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد برغر وزملاؤه (2004) أن الاستجابة ارتفعت من 34% إلى 62% حين شاركت صاحبة الطلب المشارك يوم ميلاده. وتأثيرات التشابه العارض حقيقية لكنها تختلف بين الدراسات، لذلك قوة الدليل في هذه البطاقة متوسطة."
+    ],
+    [
+     "كيف تستعمله",
+     "حين يصبح بائع \"أخاك\" في خمس دقائق، اسأل: \"هل كنت سأشتري هذا من شخص لا يجمعني به شيء؟\""
+    ]
+   ],
+   "keep": "أحبِب الشخص، واحكم على العرض.",
+   "src": "Burger et al., 2004; Cialdini, 1984",
+   "url": "https://doi.org/10.1177/0146167203258838"
+  },
+  {
+   "id": 1061,
+   "title": "متى، وأين، وكيف",
+   "ev": "Strong",
+   "idea": "الأهداف التي بلا وقت محدّد ولا إشارة بدء تخسر أمام الأسابيع المزدحمة. خطّط بصيغة \"حين يحدث كذا، سأفعل كذا\"، للعادات وللصداقات.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "الخطة المحدّدة تربط الفعل بإشارة، فيحدث تلقائيًّا بدل أن يعتمد على التذكّر والحماس."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد التحليل الجامع لغولفيتسر وشيران (2006) لـ94 دراسة تأثيرًا بين المتوسط والكبير لنوايا التنفيذ. ووجد روبرتس ودنبار (2011) أن الصداقات تضعف بسرعة حين يقلّ التواصل."
+    ],
+    [
+     "كيف تستعمله",
+     "حوّل كل \"ينبغي أن\" إلى تاريخ ووقت ومكان. وللأصدقاء البعيدين، مكالمة متكرّرة أفضل من نوايا حسنة."
+    ]
+   ],
+   "keep": "الهدف يحتاج إلى متى وأين.",
+   "src": "Gollwitzer and Sheeran, 2006; Roberts and Dunbar, 2011",
+   "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "كيف ينبغي أن تختار مجموعة هدية بحيث تستفيد من معرفة الجميع؟",
+   "options": [
+    "أن يقترح صاحب أعلى صوت أولًا",
+    "أن يكتب كل واحد فكرة على انفراد، ثم يقارنوا",
+    "أن يصوّتوا فورًا"
+   ],
+   "answer": 1,
+   "why": "الحشود حكيمة فقط حين يفكّر الناس باستقلال أولًا."
+  },
+  {
+   "q": "تنهي كلمة بالقراءة من هاتفك وتجنّب العيون. ماذا يتعلّم الدماغ؟",
+   "options": [
+    "أن الكلام آمن",
+    "أنك نجوت فقط لأنك اختبأت",
+    "لا شيء أبدًا"
+   ],
+   "answer": 1,
+   "why": "سلوكيات الأمان تُبقي القلق. وتركها يتيح للدماغ أن يتعلّم أنك تستطيع التعامل معه."
+  },
+  {
+   "q": "في دراسة برغر، ما الذي رفع الاستجابة من 34% إلى 62%؟",
+   "options": [
+    "هدية صغيرة",
+    "مشاركة يوم الميلاد مع صاحبة الطلب",
+    "موعد نهائي"
+   ],
+   "answer": 1,
+   "why": "التشابه يزيد المودّة، والمودّة تزيد الاستجابة."
+  },
+  {
+   "q": "أيّ وعد هو الأقرب إلى أن يُبقي صداقة بعيدة المسافة حيّة؟",
+   "options": [
+    "\"سنتّصل كثيرًا\"",
+    "\"كل ثاني أحد في 17:00\"",
+    "\"لنقم برحلة كبيرة العام القادم\""
+   ],
+   "answer": 1,
+   "why": "نوايا التنفيذ: متى وأين بالتحديد."
+  },
+  {
+   "q": "ما الخيط المشترك في الموسم الثالث؟",
+   "options": [
+    "الآخرون خطيرون",
+    "المجموعات والأفراد يشكّلوننا، وملاحظة ذلك تتيح لنا أن نختار",
+    "اسلك طريقك الخاص دائمًا"
+   ],
+   "answer": 1,
+   "why": "التأثير أمر طبيعي. ورؤيته هي ما يعطيك اختيارًا."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "card": "بعد أربعة أشهر",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.61,
+     0.39
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "خريطة لطنجة في إطار، عليها أماكنكم."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "إنها معلّقة في شقة ياسين في مونتريال."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "yassine",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "يرسل صورة لها في ضوء الثلج.",
+      "fx": [
+       [
+        "msg5",
+        2
+       ]
+      ]
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.6,
+     0.53
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ساعة جميلة في علبة في درج في مونتريال."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "بطاقة هدايا. اشترى بها حذاء دافئًا جدًّا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "gift": "ideas"
+      },
+      {
+       "gift": "watch"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"الخوف ليس سببًا للصمت.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "صوّرها أحدهم. ويشاهدها ياسين حين يشتاق إلى الوطن."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.62,
+     0.4
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "nabil",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ألقى نبيل الكلمة. وكان لديك أنت أكثر ما يقال."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "تكلّمت، وعيناك على هاتفك. هذا يُحسب. في المرة القادمة، ارفع عينيك.",
+      "en": "You spoke, eyes on your phone. It counts. Next time, eyes up."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "speech2": "spoke"
+      },
+      {
+       "speech2": "avoided"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "760 درهمًا لبطاقة تعمل في صالتين في الخارج."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "airport": "paid"
+      },
+      {
+       "airport": "declined"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "رجل ودود من \"طنجة\"، و\"لا\" مهذّبة."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "airport": "paid"
+      },
+      {
+       "airport": "declined"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "airport",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karl",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "توقّف عن الاتصال في النهاية."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "airport": "paid"
+      },
+      {
+       "airport": "declined"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "كل ثاني أحد في 17:00."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "أربعة أشهر، بلا مكالمة فائتة، وبضع مكالمات مؤجّلة. ثلجه هو، وغروبك أنت."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.7,
+     0.48
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "رسائل صوتية، ثم إعجابات. تشتاق إليه أكثر مما تُظهر رسائلك."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "cold",
+    "chars": [
+     {
+      "who": "yassine",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ما زالت الرحلة \"في العام القادم\". وتتحدّثان أحيانًا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "goodbye": "ritual"
+      },
+      {
+       "goodbye": "vague"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

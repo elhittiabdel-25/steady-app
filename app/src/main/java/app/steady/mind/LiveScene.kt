@@ -27,7 +27,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Text
+import app.steady.ui.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -59,6 +59,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
+import app.steady.data.Lang
 import app.steady.live.LiveView
 import app.steady.ui.Body
 import app.steady.ui.Heading
@@ -232,8 +233,9 @@ fun LiveScene(m: MindStore, back: () -> Unit) {
 
 /** What is being said, arriving with the voice of the one who says it. */
 @Composable
-private fun Words(who: String, text: String, k: Float) {
-    val n = (text.length * k * 1.15f).toInt().coerceIn(0, text.length)
+private fun Words(who: String, said: String, k: Float) {
+    val text = app.steady.ui.local(said)
+    val n = Lang.written(text, (text.length * k * 1.15f).toInt())
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(5.dp)) {
         Text((if (who == "you") "You" else People.name(who)).uppercase(), color = if (who == "you") Pal.amber else Pal.teal, fontSize = 11.sp, letterSpacing = 2.5.sp, fontWeight = FontWeight.Bold, style = shade)
         Text(buildAnnotatedString { append(text.take(n)); pushStyle(SpanStyle(color = Color.Transparent, shadow = Shadow(Color.Transparent, Offset.Zero, .1f))); append(text.drop(n)); pop() }, Modifier.fillMaxWidth(), style = shade.copy(color = Color.White, fontSize = 21.sp, lineHeight = 28.sp, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center))

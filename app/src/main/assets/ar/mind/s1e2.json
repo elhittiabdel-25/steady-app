@@ -1,0 +1,3758 @@
+{
+ "id": "s1e2",
+ "season": 1,
+ "number": 2,
+ "topic": "كيف تقرّر",
+ "title": "مراجعة الربع",
+ "intro": "كمال يريد أن تقدّم نتائج الربع أمام الإدارة. بالإنجليزية. يوم الاثنين. هذه المرة، الفخاخ أصعب في الرؤية: كل خيار يبدو معقولًا، وبعض الفخاخ يقع فيها غيرك.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "team",
+   "name": "Your standing with the team",
+   "start": 5
+  },
+  {
+   "key": "budget",
+   "name": "Budget saved (€k)",
+   "start": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "slides",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الجمعة، 17:40 · مكتبك",
+     "say": {
+      "who": "christian",
+      "text": "ابدأ بعائلة الدباغ. أربع طلبات بعد رسائلنا. هذه هي القصة."
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "screen",
+     "chars": [],
+     "caption": "ربعك بالأرقام",
+     "props": [
+      "slides_numbers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "عائلة الدباغ حقيقية، وقصتها جميلة. لكن بين 180,000 عميل، معدّل تكرار الطلب هذا الربع هو 11.2%، مثل العام الماضي تمامًا. لم تحرّكه الحملة."
+    }
+   ],
+   "choice": {
+    "prompt": "كيف تبدأ العرض؟",
+    "options": [
+     {
+      "text": "بعائلة الدباغ، كما طلب كمال. الإدارة ستتذكّر عائلة.",
+      "tag": "fell",
+      "set": {
+       "slides": "anecdote"
+      },
+      "stats": {
+       "trust": 1
+      },
+      "note": "ستتذكّر الإدارة عائلة الدباغ.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "الاثنين، 10:00 · بالإنجليزية",
+       "say": {
+        "who": "you",
+        "text": "دعوني أحدّثكم عن عائلة الدباغ..."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "القصة تعجب الحاضرين. يسأل أحد المديرين: \"هل نضاعف الميزانية إذن؟\" تتردّد. لا شيء في أرقامك يدعم ذلك."
+       }
+      ]
+     },
+     {
+      "text": "بالمعدّل العام، ثم بعائلة الدباغ كمثال على النجاح.",
+      "tag": "resisted",
+      "set": {
+       "slides": "base"
+      },
+      "stats": {
+       "trust": -1,
+       "team": 1
+      },
+      "note": "لم يكن كمال راضيًا. وقال ذلك.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "قلت لك أن تبدأ بالقصة."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "كمال منزعج لأنك غيّرت الترتيب الذي أراده. لكن يوم الاثنين، حين يسأل أحد المديرين هل نضاعف الميزانية، تجيبه شريحتك الأولى: المعدّل لم يتحرّك بعد."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "بالأرقام وحدها. لا مكان لعائلة واحدة في مراجعة الربع.",
+      "tag": "mixed",
+      "set": {
+       "slides": "numbers"
+      },
+      "stats": {
+       "trust": -1
+      },
+      "note": "دقيق، لكن الحاضرين شردوا.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "الاثنين، 10:05",
+       "props": [
+        "slides_numbers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "دقيق، لكنه جاف. في الشريحة الثالثة، ينظر مديران إلى هاتفيهما. المشكلة ليست في المثال الجيد، بل في أن يحلّ محلّ الأرقام."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "baserate",
+    "title": "القصص تغلب الأرقام (ولا ينبغي لها ذلك)",
+    "body": "حالة واحدة حيّة تبدو أكثر إقناعًا من رقم يصف آلاف الناس. لذلك نحكم من خلال القصة ونتجاهل المعدّل الأساسي: كم مرة يحدث الشيء في المجموع. القصة ليست خاطئة، لكنها نقطة بيانات واحدة فقط.",
+    "research": "في دراسة لبورغيدا ونيسبيت (1977)، تأثّر الطلاب عند اختيار موادّهم ببضعة تعليقات سمعوها وجهًا لوجه من طلاب آخرين أكثر مما تأثّروا بمتوسط تقييمات عشرات الطلاب. ووجد الباحثون الجاذبية نفسها للحالات الحيّة في الطب والتوظيف والاستثمار.",
+    "better": "ابدأ بالمعدّل الأساسي، ثم استعمل القصة لتجعله ملموسًا. واسأل: \"إلى أيّ حد يمثّل هذا المثال غيره؟\""
+   },
+   "next": "forecast",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "قصة عائلة الدباغ رائعة. ضعها في الشريحة الأولى. الناس يحبون القصص."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"موافق، إنها قصة رائعة.\"",
+       "answer": "جيد. وصورة كبيرة لهم.",
+       "face": "happy"
+      },
+      {
+       "text": "\"قصة جميلة. لكن المعدّل العام لم يتحرّك. هل أعرض الاثنين؟\"",
+       "answer": "...اعرض الاثنين. لكن القصة أولًا.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"القصص ليست بيانات يا كمال.\"",
+       "answer": "لا تعطني دروسًا.",
+       "face": "angry",
+       "stats": {
+        "trust": -1
+       },
+       "trust": {
+        "christian": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "الجمعة، 17:40",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.68,
+       0.46
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ابدأ بعائلة الدباغ. أربع طلبات بعد رسائلنا. هذه هي القصة."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.7,
+       0.63
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "عائلة الدباغ حقيقية، وقصتها جميلة."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "nadia",
+        "face": "thinking"
+       },
+       {
+        "who": "marc",
+        "face": "smug"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "الطلبات المتكرّرة",
+       "lines": [
+        "العام الماضي|11.2",
+        "هذا الربع|11.2"
+       ],
+       "max": 15
+      },
+      "score": "",
+      "sfx": "sting",
+      "secs": 4.86875,
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكن بين 180,000 عميل، معدّل تكرار الطلب هذا الربع هو 11.2%، مثل العام الماضي تمامًا."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.5
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لم تحرّكه الحملة."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "الاثنين، 10:00\nبالإنجليزية",
+       "score": "score_light",
+       "secs": 3.0,
+       "pan": [
+        0.29,
+        0.51
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "دعوني أحدّثكم عن عائلة الدباغ..."
+        }
+       ],
+       "who": "you",
+       "pan": [
+        0.22,
+        0.29
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "القصة تعجب الحاضرين."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يسأل أحد المديرين: \"هل نضاعف الميزانية إذن؟\""
+        }
+       ],
+       "score": "",
+       "pan": [
+        0.18,
+        0.4
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تتردّد. لا شيء في أرقامك يدعم ذلك."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "قلت لك أن تبدأ بالقصة."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كمال منزعج لأنك غيّرت الترتيب الذي أراده."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "الاثنين",
+       "tr": "fade",
+       "score": "score_light",
+       "secs": 3.0,
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.25,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.72,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن يوم الاثنين، حين يسأل أحد المديرين هل نضاعف الميزانية، تجيبه شريحتك الأولى: المعدّل لم يتحرّك بعد."
+        }
+       ],
+       "pan": [
+        0.39,
+        0.46
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "الاثنين، 10:05",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "دقيق، لكنه جاف. في الشريحة الثالثة، ينظر مديران إلى هاتفيهما."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "المشكلة ليست في المثال الجيد، بل في أن يحلّ محلّ الأرقام."
+        }
+       ],
+       "pan": [
+        0.75,
+        0.68
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "forecast",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.22,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "marc",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.8,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الاثنين، 10:20 · قاعة المديرين",
+     "say": {
+      "who": "christian",
+      "text": "معدّل الفتح في الربع القادم. أعطهم رقمًا."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "estimate": "optimistic"
+     },
+     "text": "كل العيون عليك. خلال الأرباع الثمانية الماضية، تحرّك معدّل الفتح بين 18.5% و24%. حدسك يقول 22%. كمال يحدّق فيك. إنه يكره التردّد، ولم ينسَ تقديرك لقالب الجمعة البيضاء."
+    },
+    {
+     "if": {},
+     "text": "كل العيون عليك. خلال الأرباع الثمانية الماضية، تحرّك معدّل الفتح بين 18.5% و24%. حدسك يقول 22%. كمال يحدّق فيك. إنه يكره التردّد."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول؟",
+    "options": [
+     {
+      "text": "\"22%.\" رقم واحد واضح. كمال يحترم من يلتزم برقم.",
+      "tag": "fell",
+      "set": {
+       "forecast": "point"
+      },
+      "stats": {
+       "trust": 1
+      },
+      "note": "كتب المديرون 22%.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "smug",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "22. جيد. سأحاسبك عليها."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يعجب هذا كمال. وبعد ثلاثة أشهر، يأتي المعدّل 19.6%. فيُخرج الشريحة من جديد: \"قلتَ 22.\""
+       }
+      ]
+     },
+     {
+      "text": "\"بين 21 و23%، وأنا متأكّد من هذا النطاق بنسبة 90%.\"",
+      "tag": "fell",
+      "set": {
+       "forecast": "narrow"
+      },
+      "stats": {},
+      "note": "النطاق الضيّق يبدو دقيقًا.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "you",
+        "text": "بين 21 و23. أنا متأكّد بنسبة 90%."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يبدو كلامًا حذرًا. لكن ثمانية أرباع من السجلّ تتأرجح على أكثر من خمس نقاط، ونطاقك \"المؤكّد بنسبة 90%\" يغطّي نقطتين. الرقم الحقيقي، 19.6%، يقع خارجه."
+       }
+      ]
+     },
+     {
+      "text": "\"نحو 21%، لكن أيّ رقم بين 19 و24% سيكون عاديًّا بالنسبة إلينا.\"",
+      "tag": "resisted",
+      "set": {
+       "forecast": "range"
+      },
+      "stats": {
+       "trust": 1,
+       "team": 1
+      },
+      "note": "أومأ أحد المديرين برأسه وكتب النطاق.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "marc",
+        "text": "هذا أول توقّع اليوم بنطاق صادق."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يعبس كمال من اتساع النطاق. وبعد ثلاثة أشهر، يأتي المعدّل 19.6%: داخل النطاق. لا أحد مضطر إلى شرح أيّ شيء."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "overconfidence",
+    "title": "الثقة الزائدة",
+    "body": "نثق بتقديراتنا أكثر مما يبرّره سجلّنا. الرقم الواحد أو النطاق الضيّق يبدو كفاءة. لكن المستقبل متقلّب عادةً أكثر مما يسمح به حدسنا.",
+    "research": "منذ السبعينيات (ألبرت وريفا)، طلبت دراسات من الناس نطاقات هم \"متأكّدون بنسبة 90%\" من أن الجواب الصحيح داخلها. لكن الجواب الصحيح يقع داخلها عادةً أقل بكثير من 90% من المرات، وغالبًا نحو النصف. والخبراء ليسوا محصّنين: نطاقاتهم ضيّقة أكثر من اللازم في الغالب أيضًا.",
+    "better": "ابنِ نطاقك على مقدار تحرّك الرقم فعلًا في الماضي، ثم أعطِ القيمة الأرجح داخله. النطاق الواسع الصادق أكثر كفاءة من رقم دقيق خاطئ."
+   },
+   "next": "pitch",
+   "talk": [
+    {
+     "who": "marc",
+     "line": [
+      {
+       "if": {},
+       "text": "(قبل الاجتماع) ستكون جريئًا، أليس كذلك؟ المديرون يحبون الأرقام الواثقة."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"طبعًا. سأعطيهم رقمًا دقيقًا.\"",
+       "answer": "هذه هي الروح المطلوبة.",
+       "face": "smug"
+      },
+      {
+       "text": "\"سأعطيهم نطاقًا. هذا ما تدعمه البيانات.\"",
+       "answer": "النطاقات... أقل إثارة. لكنها صادقة، على ما أظن.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"ولماذا يهمّك الأمر؟\"",
+       "answer": "مجرّد نصيحة ودّية.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "gauge",
+    "title": "اقرأ الماضي",
+    "intro": "الأرباع الثمانية الماضية: 18.5، 21، 19.8، 24، 20.2، 22.6، 19، 21.5.",
+    "q": "كم ربعًا من هذه الثمانية كان على بُعد نقطة واحدة أو أقل من حدسك، 22%؟",
+    "min": 0,
+    "max": 8,
+    "answer": 3,
+    "tol": 0,
+    "unit": "من 8",
+    "win": "ثلاثة فقط. رقم واحد كان سيخطئ في معظم المرات.",
+    "lose": "ثلاثة: 21 و22.6 و21.5. رقم واحد كان سيخطئ في معظم المرات.",
+    "stat": "trust"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "الاثنين، 10:20\nقاعة المديرين",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.3,
+       0.52
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.2,
+        "look": 1
+       },
+       {
+        "who": "marc",
+        "face": "neutral",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "معدّل الفتح في الربع القادم. أعطهم رقمًا."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.37,
+       0.44
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كل العيون عليك."
+       }
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "معدّل الفتح، ثمانية أرباع",
+       "lines": [
+        "الأدنى|18.5",
+        "الأعلى|24"
+       ],
+       "max": 26
+      },
+      "secs": 4.55625
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "خلال الأرباع الثمانية الماضية، تحرّك معدّل الفتح بين 18.5% و24%."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "حدسك يقول 22%."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "estimate": "optimistic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كمال يحدّق فيك. إنه يكره التردّد، ولم ينسَ تقديرك لقالب الجمعة البيضاء.",
+        "en": "Christian is staring at you; he hates hesitation, and he hasn't forgotten your Black Friday estimate."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "estimate": "optimistic"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "حدسك يقول 22%. كمال يحدّق فيك. إنه يكره التردّد.",
+        "en": "Your gut says 22%. Christian is staring at you; he hates hesitation."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "estimate": "optimistic"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "22. جيد. سأحاسبك عليها."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يعجب هذا كمال."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "بعد ثلاثة أشهر",
+       "tr": "fade",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "insert": {
+        "kind": "number",
+        "lines": [
+         "19.6%"
+        ],
+        "sub": "معدّل الفتح الحقيقي"
+       },
+       "sfx": "hit",
+       "secs": 3.30625
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "قلتَ 22."
+        }
+       ],
+       "who": "christian",
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "بين 21 و23. أنا متأكّد بنسبة 90%."
+        }
+       ],
+       "who": "you",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يبدو كلامًا حذرًا."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن ثمانية أرباع من السجلّ تتأرجح على أكثر من خمس نقاط، ونطاقك \"المؤكّد بنسبة 90%\" يغطّي نقطتين."
+        }
+       ],
+       "pan": [
+        0.45,
+        0.67
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "الرقم الحقيقي، 19.6%، يقع خارجه."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "marc",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "هذا أول توقّع اليوم بنطاق صادق."
+        }
+       ],
+       "who": "marc",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يعبس كمال من اتساع النطاق.",
+         "en": "Christian frowns at the width of the range."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "بعد ثلاثة أشهر",
+       "tr": "fade",
+       "secs": 3.0,
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "insert": {
+        "kind": "number",
+        "lines": [
+         "19.6%"
+        ],
+        "sub": "داخل نطاقك"
+       },
+       "secs": 3.30625
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لا أحد مضطر إلى شرح أيّ شيء."
+        }
+       ],
+       "score": "score_light"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pitch",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "marc",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "christian",
+       "x": 0.72,
+       "face": "happy",
+       "look": -1
+      }
+     ],
+     "caption": "الاثنين، 14:00 · أداة التنبّؤ",
+     "say": {
+      "who": "marc",
+      "text": "ذكاؤنا الاصطناعي يتنبّأ بالعملاء الذين سيشترون. أنيق وبسيط، وقد أعجب العرض مديريكم كثيرًا."
+     },
+     "props": [
+      "papers"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "vendor": "own"
+     },
+     "text": "عاد مروان من داتا نوفا، وهذه المرة يبيع أداة تنبّؤ بسعر 240,000 درهم في السنة. إنه بارع على المنصّة: ودود، ظريف، وإنجليزيته ممتازة. كما أنه لم ينسك. قال حين وصل: \"آه، مفاوض الـ72,000 درهم\". يلتفت كمال إليك: \"إذن؟ هل هي جيدة؟\""
+    },
+    {
+     "if": {},
+     "text": "عاد مروان من داتا نوفا، وهذه المرة يبيع أداة تنبّؤ بسعر 240,000 درهم في السنة. إنه بارع على المنصّة: ودود، ظريف، وإنجليزيته ممتازة. يلتفت كمال إليك: \"إذن؟ هل هي جيدة؟\""
+    }
+   ],
+   "choice": {
+    "prompt": "بماذا تجيب؟",
+    "options": [
+     {
+      "text": "\"يعرف الموضوع وأجاب عن كل شيء. أقول إنها جيدة.\"",
+      "tag": "fell",
+      "set": {
+       "pitch": "halo"
+      },
+      "stats": {
+       "budget": -60
+      },
+      "note": "وُقّع على 240,000 درهم.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "marc",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "caption": "بعد ثلاثة أشهر",
+       "props": [
+        "chart_flat"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يوقّع كمال. بعد ثلاثة أشهر، توقّعات الأداة بالكاد أفضل من قاعدة \"من اشترى العام الماضي سيشتري من جديد\"."
+       }
+      ]
+     },
+     {
+      "text": "\"رأيته يبيع من قبل، ولا أثق به. دعنا نرفض.\"",
+      "tag": "fell",
+      "set": {
+       "pitch": "horns"
+      },
+      "stats": {},
+      "note": "قلتها بانفعال، لا بدليل.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "هذه ليست حجّة. التالي."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يرفضها كمال: \"هذه ليست حجّة.\" ربما كنت محقًّا بشأن الأداة، لكن سببك كان الرجل لا المنتج."
+       }
+      ]
+     },
+     {
+      "text": "\"لنجرّبها على بيانات العام الماضي دون أن نخبره بالنتائج، ونرَ بمن تنبّأت.\"",
+      "tag": "resisted",
+      "set": {
+       "pitch": "test"
+      },
+      "stats": {
+       "trust": 1,
+       "budget": 0
+      },
+      "note": "كريم سيجري الاختبار.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "karim",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "بعد أسبوع",
+       "say": {
+        "who": "karim",
+        "text": "بالكاد أفضل من قاعدة \"اشترى العام الماضي\". لا تستحق 240 ألف درهم."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يجري كريم الاختبار. الأداة بالكاد أفضل من قاعدة بسيطة لديكم أصلًا. يرفض كمال، ويسأل لماذا لم يختبر أحد الأداة السابقة بهذه الطريقة."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "halo",
+    "title": "تأثير الهالة",
+    "body": "انطباع إيجابي قوي واحد، كالجاذبية أو المظهر أو الفصاحة أو الثقة، ينتشر إلى كل حكم آخر على الشخص وعلى ما يعرضه. والانطباع السلبي ينتشر بالطريقة نفسها. وفي الحالتين، نتوقّف عن الحكم على المنتج بمزاياه هو.",
+    "research": "في دراسة لنيسبيت وويلسون (1977)، شاهد طلاب المحاضر نفسه وهو يتصرّف إما بدفء وإما ببرود. حين كان ودودًا، قيّموا مظهره وحركاته وحتى لكنته على أنها أكثر جاذبية. وحين سُئلوا، أنكروا أن ودّه أثّر في تلك التقييمات.",
+    "better": "افصل الرسول عن الرسالة. اتّفقوا على طريقة الحكم على المنتج (اختبار على بياناتكم أنتم) قبل أن يسحركم بائعه أو يزعجكم."
+   },
+   "next": "pressure",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "(هامسًا) إنه مبهر، أليس كذلك؟ له حضور."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"جدًّا. أنا أثق به.\"",
+       "answer": "وأنا أيضًا.",
+       "face": "happy"
+      },
+      {
+       "text": "\"جدًّا. ولهذا أريد أن أرى الأرقام دون الاستعراض.\"",
+       "answer": "امم. معك حق.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"حضوره أكثر من اللازم. أنا لا أثق بالجذّابين.\"",
+       "answer": "هذا انحياز أيضًا، كما تعلم.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "catch",
+    "title": "استمع إلى مروان",
+    "intro": "إنه بارع. لكن جملة واحدة لا توافق ما تعرفه.",
+    "who": "marc",
+    "face": "happy",
+    "fact": "ملاحظاتك القديمة: أطلقت داتا نوفا هذه الأداة قبل ثمانية أشهر.",
+    "lines": [
+     "إنها تقرأ سجلّ طلباتكم، ليلة بعد ليلة.",
+     "عملاؤنا يستعملونها منذ خمس سنوات، ولا يتركونها أبدًا.",
+     "سترون النتائج الأولى خلال شهر.",
+     "يسعدني أن أدرّب فريقكم بنفسي."
+    ],
+    "wrong": 1,
+    "win": "خمس سنوات من العملاء، لأداة عمرها ثمانية أشهر.",
+    "lose": "عمر الأداة ثمانية أشهر. لم يستعملها أحد خمس سنوات.",
+    "stat": "trust"
+   },
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "الاثنين، 14:00\nأداة التنبّؤ",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.26,
+       0.48
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ذكاؤنا الاصطناعي يتنبّأ بالعملاء الذين سيشترون. أنيق وبسيط، وقد أعجب العرض مديريكم كثيرًا."
+       }
+      ],
+      "who": "marc"
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "happy",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "christian",
+        "face": "happy",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إنه بارع على المنصّة: ودود، ظريف، وإنجليزيته ممتازة."
+       }
+      ],
+      "pan": [
+       0.14,
+       0.21
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كما أنه لم ينسك."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "marc",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "text": [
+       {
+        "if": {},
+        "text": "آه. مفاوض الـ72,000 درهم."
+       }
+      ],
+      "who": "marc",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "240,000 درهم"
+       ],
+       "sub": "في السنة"
+      },
+      "sfx": "hit",
+      "secs": 3.36875,
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إذن؟ هل هي جيدة؟"
+       }
+      ],
+      "who": "christian",
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "240,000 درهم"
+       ],
+       "sub": "في السنة"
+      },
+      "sfx": "hit",
+      "secs": 3.36875,
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إذن؟ هل هي جيدة؟"
+       }
+      ],
+      "who": "christian",
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "vendor": "own"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "happy"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [],
+       "card": "بعد ثلاثة أشهر",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.7,
+        0.48
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يوقّع كمال.",
+         "fx": [
+          [
+           "pen",
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "بعد ثلاثة أشهر، توقّعات الأداة بالكاد أفضل من قاعدة \"من اشترى العام الماضي سيشتري من جديد\"."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "هذه ليست حجّة. التالي."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يرفضها كمال: \"هذه ليست حجّة.\""
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ربما كنت محقًّا بشأن الأداة، لكن سببك كان الرجل لا المنتج."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "بعد أسبوع",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "بالكاد أفضل من قاعدة \"اشترى العام الماضي\". لا تستحق 240 ألف درهم."
+        }
+       ],
+       "who": "karim"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "karim",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يجري كريم الاختبار."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "الأداة بالكاد أفضل من قاعدة بسيطة لديكم أصلًا."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يرفض كمال، ويسأل لماذا لم يختبر أحد الأداة السابقة بهذه الطريقة."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pressure",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "ines",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "الثلاثاء، 9:00",
+     "say": {
+      "who": "christian",
+      "text": "الشهر الماضي: أسوأ معدّل فتح منذ سنتين. صرخت في الفريق. وهذا الشهر: عاد إلى الارتفاع. الضغط ينفع."
+     },
+     "props": [
+      "chart_up"
+     ]
+    },
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.5,
+       "face": "neutral",
+       "look": 0
+      }
+     ],
+     "say": {
+      "who": "christian",
+      "text": "إذن: اجتماع ضغط كل يوم اثنين. ابتداءً من الأسبوع القادم."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "تنظر إيناس إلى الأرض. تنظر إلى الرسم البياني: كان الشهر الماضي سيّئًا على غير العادة، وهذا الشهر عاد ببساطة إلى الطبيعي. رأيت هذا النمط من قبل، كلما كان شهر ما سيّئًا أو جيدًا على غير العادة."
+    }
+   ],
+   "choice": {
+    "prompt": "ينظر كمال إليك. \"موافق؟\"",
+    "options": [
+     {
+      "text": "\"موافق. ارتفعت الأرقام بعدها مباشرة، إذن شيء ما نفع.\"",
+      "tag": "fell",
+      "set": {
+       "pressure": "agreed"
+      },
+      "stats": {
+       "trust": 1,
+       "team": -2
+      },
+      "note": "سمعتك إيناس.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "كل يوم اثنين، من الآن فصاعدًا"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تبدأ اجتماعات الضغط يوم الاثنين. ومعدّل الفتح يصعد ويهبط كما كان دائمًا. صار الفريق يخشى يوم الاثنين، وتوقّفت إيناس عن مشاركة أفكارها فيه."
+       }
+      ]
+     },
+     {
+      "text": "تسكت. تصحيحه أمام الجميع لا يفيد أحدًا.",
+      "tag": "mixed",
+      "set": {
+       "pressure": "silent"
+      },
+      "stats": {
+       "team": -1
+      },
+      "note": "الصمت يُحسب أيضًا.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تبدأ الاجتماعات. لاحقًا، تسألك إيناس بهدوء: \"أنت رأيت ذلك أيضًا، أليس كذلك؟\""
+       }
+      ]
+     },
+     {
+      "text": "\"هل ننظر إلى الأشهر السيّئة السابقة؟ ربما تعود وحدها إلى طبيعتها.\"",
+      "tag": "resisted",
+      "set": {
+       "pressure": "checked"
+      },
+      "stats": {
+       "team": 2,
+       "trust": 0
+      },
+      "note": "سيتحقّق كمال. إنه يتحقّق من كل شيء.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "caption": "بعد ظهر ذلك اليوم",
+       "say": {
+        "who": "christian",
+        "text": "...ستة أشهر سيّئة. خمسة منها عادت وحدها إلى طبيعتها. حسنًا. لا اجتماعات يوم الاثنين."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يراجع كمال السجلّ بنفسه، طبعًا. خمسة من آخر ستة أشهر سيّئة عادت إلى طبيعتها دون أيّ صراخ. يتخلّى عن الفكرة دون أن يشكرك. أما إيناس فتشكرك."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "regression",
+    "title": "الارتداد نحو المتوسط",
+    "body": "النتيجة السيّئة (أو الجيدة) على غير العادة سببها جزئيًّا سوء الحظ (أو حسنه). والنتيجة التالية تكون عادةً أقرب إلى المتوسط مهما فعلت. فإن تصرّفت بعد نتيجة متطرّفة، ستنسب خطأً إلى تصرّفك تغيّرًا كان سيحدث في كل الأحوال. هذه المرة كان الفخ فخ كمال: أن تتعلّم اكتشافه عند غيرك هو الخطوة التالية.",
+    "research": "روى دانيال كانمان عن مدرّبي طيران في سلاح الجو الإسرائيلي ظنّوا أن المدح يجعل المتدرّبين أسوأ وأن النقد يجعلهم أفضل. والحقيقة أن المتدرّبين كانوا يُمدحون بعد هبوط جيد على غير العادة ويُنتقدون بعد هبوط سيّئ على غير العادة، والهبوط التالي كان ببساطة أقرب إلى المتوسط في الحالتين.",
+    "better": "قبل أن تنسب الفضل إلى تصرّف ما، اسأل: \"ماذا يحدث عادةً بعد شهر متطرّف كهذا، دون أيّ تصرّف؟\" قارن بالماضي، أو بمجموعة لم يُطبَّق عليها ذلك التصرّف."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "(بصوت خافت، بعد الاجتماع) أعرف أن الشهر الماضي كان سيّئًا. أنا أحاول حقًّا."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"كمال محق، عليك أن تبذلي جهدًا أكبر.\"",
+       "answer": "...حسنًا.",
+       "face": "sad",
+       "stats": {
+        "trust": 0
+       }
+      },
+      {
+       "text": "\"كان الشهر الماضي سيّئًا على غير العادة. وهذا الشهر يبدو طبيعيًّا. ليس الذنب ذنبك.\"",
+       "answer": "شكرًا لك. حقًّا.",
+       "face": "happy"
+      },
+      {
+       "text": "\"لا تقلقي بشأن ذلك.\"",
+       "answer": "القول سهل.",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "الثلاثاء، 9:00",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.38,
+       0.6
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "smug",
+        "x": 0.3,
+        "look": 1
+       },
+       {
+        "who": "ines",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "الشهر الماضي: أسوأ معدّل فتح منذ سنتين. صرخت في الفريق. وهذا الشهر: عاد إلى الارتفاع. الضغط ينفع."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.31,
+       0.38
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تنظر إيناس إلى الأرض."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إذن: اجتماع ضغط كل يوم اثنين. ابتداءً من الأسبوع القادم."
+       }
+      ],
+      "who": "christian",
+      "score": ""
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "معدّل الفتح",
+       "lines": [
+        "المعتاد|21",
+        "الشهر الماضي|17",
+        "هذا الشهر|21"
+       ],
+       "max": 26
+      },
+      "secs": 5.7125
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تنظر إلى الرسم البياني: كان الشهر الماضي سيّئًا على غير العادة، وهذا الشهر عاد ببساطة إلى الطبيعي."
+       }
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "رأيت هذا النمط من قبل، كلما كان شهر ما سيّئًا أو جيدًا على غير العادة."
+       }
+      ],
+      "score": "score_think"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "worried"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "كل يوم اثنين، من الآن فصاعدًا",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.66,
+        0.44
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تبدأ اجتماعات الضغط يوم الاثنين."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "ومعدّل الفتح يصعد ويهبط كما كان دائمًا."
+        }
+       ],
+       "pan": [
+        0.79,
+        0.57
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "صار الفريق يخشى يوم الاثنين، وتوقّفت إيناس عن مشاركة أفكارها فيه."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تبدأ الاجتماعات."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لاحقًا، تسألك إيناس بهدوء: \"أنت رأيت ذلك أيضًا، أليس كذلك؟\""
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "بعد ظهر ذلك اليوم",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.61,
+        0.39
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...ستة أشهر سيّئة. خمسة منها عادت وحدها إلى طبيعتها. حسنًا. لا اجتماعات يوم الاثنين."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يراجع كمال السجلّ بنفسه، طبعًا."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "خمسة من آخر ستة أشهر سيّئة عادت إلى طبيعتها دون أيّ صراخ."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتخلّى عن الفكرة دون أن يشكرك. أما إيناس فتشكرك."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "العرض",
+   "text": [
+    {
+     "if": {
+      "slides": "anecdote"
+     },
+     "text": "يتذكّر المديرون \"عائلة الدباغ\". تُضاعف الميزانية، لحملة لم تتحرّك أرقامها بعد. سيكون عليك أن تشرح ذلك في الربع القادم."
+    },
+    {
+     "if": {
+      "slides": "numbers"
+     },
+     "text": "يتذكّر المديرون الأرقام، ولا شيء كثير غيرها. يقول كمال: \"متين، لكنه يُنسى\"."
+    },
+    {
+     "if": {},
+     "text": "يتذكّر المديرون الرقم وعائلة الدباغ معًا. يُبقون الميزانية كما هي ويطلبون اختبارًا قبل زيادتها. وينسب كمال الفضل في ترتيب العرض إلى نفسه. طبعًا."
+    }
+   ]
+  },
+  {
+   "title": "توقّعك",
+   "text": [
+    {
+     "if": {
+      "forecast": "point"
+     },
+     "text": "19.6%. وكمال يحتفظ على مكتبه بنسخة مطبوعة من شريحتك \"22%\". ويذكرها في تقييمك."
+    },
+    {
+     "if": {
+      "forecast": "narrow"
+     },
+     "text": "19.6%، خارج نطاقك \"المؤكّد بنسبة 90%\". يسأل أحد المديرين بأدب: كم تعني \"متأكّد بنسبة 90%\" حقًّا؟"
+    },
+    {
+     "if": {},
+     "text": "19.6%، داخل نطاقك. يطلب منك المديرون أن تُعدّ توقّعات فرق أخرى في الربع القادم."
+    }
+   ]
+  },
+  {
+   "title": "أداة التنبّؤ",
+   "text": [
+    {
+     "if": {
+      "pitch": "halo"
+     },
+     "text": "240,000 درهم في السنة مقابل توقّعات تستطيع تقريبًا أن تقوم بها بنفسك. ويرسل إليك مروان بطاقة تهنئة في نهاية العام."
+    },
+    {
+     "if": {
+      "pitch": "horns"
+     },
+     "text": "لا أداة. تجنّبت منتجًا ضعيفًا، لكن لسبب خاطئ، ولاحظ كمال ذلك."
+    },
+    {
+     "if": {},
+     "text": "لا أداة، وعادة جديدة: كل مورّد يمرّ الآن باختبار أعمى على بياناتكم. كريم يسمّيه \"اختبار سمير\"."
+    }
+   ]
+  },
+  {
+   "title": "أيام الاثنين",
+   "text": [
+    {
+     "if": {
+      "pressure": "agreed"
+     },
+     "text": "اجتماعات الضغط كل يوم اثنين. ومعدّل الفتح يتحرّك كما كان تمامًا."
+    },
+    {
+     "if": {
+      "pressure": "silent"
+     },
+     "text": "اجتماعات الضغط كل يوم اثنين. لا تذكر إيناس الأمر من جديد، لكنها لاحظت أنك لم تقل شيئًا."
+    },
+    {
+     "if": {},
+     "text": "لا اجتماعات يوم الاثنين. تحضر لك إيناس قهوة يوم الثلاثاء. أما كمال فلا، لكنه يستشهد \"بالسجلّ\" في الاجتماع التالي."
+    }
+   ]
+  }
+ ],
+ "teaser": "في الحلقة القادمة: سيارتك القديمة تلفظ أنفاسها أخيرًا. وياسين يعرف تاجر سيارات. \"ثق بي، إنها صفقة رائعة.\"",
+ "cards": [
+  {
+   "id": 1006,
+   "title": "قصة واحدة ليست الصورة كاملة",
+   "ev": "Moderate",
+   "idea": "المثال الحيّ يحرّكنا أكثر من إحصائية عن آلاف الناس. ابدأ من المعدّل الأساسي: كم يحدث هذا في المجموع؟ ثم استعمل القصة لتوضيحه.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "القصص ملموسة وعاطفية وسهلة التخيّل، أما المعدّلات الأساسية فمجرّدة. والعقل يعطي وزنًا أكبر لما يسهل عليه تخيّله."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد بورغيدا ونيسبيت (1977) أن بضعة تعليقات شخصية أثّرت في اختيار الطلاب لموادّهم أكثر من متوسط تقييمات طلاب كثيرين. وتُظهر أبحاث مرتبطة عن \"إهمال المعدّل الأساسي\" (كانمان وتفرسكي) أن الناس يتجاهلون غالبًا مدى شيوع الشيء حين يُعطون وصفًا حيًّا. ويختلف حجم التأثير بحسب السياق، لذلك قوة الدليل في هذه البطاقة متوسطة."
+    ],
+    [
+     "كيف تستعمله",
+     "حين يحكي لك أحدهم مثالًا مدهشًا، اسأل: \"إلى أيّ حد يمثّل هذا غيره؟\" وحين تقدّم عرضًا، أعطِ الرقم أولًا ثم مثالًا واحدًا. وفي حياتك، تجربة صديق سيّئة مع علامة تجارية حالة واحدة، لا المعدّل الأساسي."
+    ]
+   ],
+   "keep": "اسأل إلى أيّ حد تمثّل القصة غيرها.",
+   "src": "Borgida and Nisbett, 1977; Kahneman and Tversky, 1973",
+   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+  },
+  {
+   "id": 1007,
+   "title": "نطاقاتك أضيق من اللازم",
+   "ev": "Strong",
+   "idea": "حين نقول إننا \"متأكّدون بنسبة 90%\"، نكون على صواب أقل من ذلك بكثير. التوقّعات الصادقة تستعمل نطاقات أوسع، مبنيّة على مقدار التقلّب في الماضي.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "نتخيّل مستقبلًا واحدًا مرجّحًا بالتفصيل، ونستهين بكل الطرق التي قد يختلف بها. كما أن الدقة تبدو كفاءة، والآخرون يكافئون غالبًا الأرقام الواثقة."
+    ],
+    [
+     "الدليل العلمي",
+     "في دراسات المعايرة منذ ألبرت وريفا، تحتوي نطاقات \"الثقة بنسبة 90%\" على الجواب الصحيح أقل بكثير من 90% من المرات عادةً. ووجد سول وكلايمان (2004) أن المشكلة قوية خصوصًا حين يعطي الناس نطاقات مباشرة."
+    ],
+    [
+     "كيف تستعمله",
+     "انظر كم تحرّك الرقم خلال الفترات القليلة الماضية، واجعل نطاقك بهذا الاتساع على الأقل. ثم سمِّ القيمة الأرجح. واسأل نفسك: \"ماذا يجب أن يحدث ليقع الجواب خارج نطاقي؟\" إن كان ذلك سهل التخيّل، فوسّعه."
+    ]
+   ],
+   "keep": "نطاق واسع صادق أفضل من رقم دقيق خاطئ.",
+   "src": "Alpert and Raiffa, 1982; Soll and Klayman, 2004",
+   "url": "https://doi.org/10.1037/0278-7393.30.2.299"
+  },
+  {
+   "id": 1008,
+   "title": "الجاذبية تنتقل بالعدوى",
+   "ev": "Strong",
+   "idea": "انطباع قوي واحد عن شخص يلوّن كل حكم آخر عليه، وعلى ما يبيعه. احكم على المنتج، لا على من يقدّمه.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "العقل يحب الانسجام: إن كان الشخص ودودًا وفصيحًا، يبدو طبيعيًّا أن يكون منتجه جيدًا أيضًا. أما الحكم على كل صفة على حدة فيحتاج جهدًا أكبر."
+    ],
+    [
+     "الدليل العلمي",
+     "أظهر نيسبيت وويلسون (1977) أن الطلاب قيّموا مظهر المحاضر نفسه ولكنته على أنهما أكثر جاذبية حين تصرّف بودّ، وأنكر الطلاب أيّ تأثير. وقد وُثّق تأثير الهالة في مقابلات العمل وتصحيح الدرجات وتقييم الأداء."
+    ],
+    [
+     "كيف تستعمله",
+     "قرّر كيف ستحكم على الشيء (اختبار، معايير، أرقام) قبل أن تلتقي بالشخص. وفي المقابلات، قيّم الأجوبة منفصلة، سؤالًا بسؤال. وانتبه إلى العكس أيضًا: أن لا يعجبك شخص ليس دليلًا على أن فكرته سيّئة."
+    ]
+   ],
+   "keep": "افصل الرسول عن الرسالة.",
+   "src": "Thorndike, 1920; Nisbett and Wilson, 1977",
+   "url": "https://doi.org/10.1037/0022-3514.35.4.250"
+  },
+  {
+   "id": 1009,
+   "title": "النتائج المتطرّفة تعود إلى طبيعتها",
+   "ev": "Strong",
+   "idea": "بعد نتيجة سيّئة أو جيدة على غير العادة، تكون التالية عادةً أقرب إلى المتوسط مهما فعلت. لا تنسب إلى تصرّفك تغيّرًا كان سيحدث في كل الأحوال.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "كل نتيجة مزيج من المهارة والحظ. والنتائج المتطرّفة فيها عادةً حظ إضافي لا يتكرّر. ونحن نبحث عن سبب، وأوضح سبب أمامنا هو ما فعلناه للتو."
+    ],
+    [
+     "الدليل العلمي",
+     "الارتداد نحو المتوسط حقيقة إحصائية، وصفها فرانسيس غالتون في ثمانينيات القرن التاسع عشر. وتُظهر قصة كانمان عن مدرّبي الطيران كيف يخدع الناس فيظنون أن النقد أنفع من المدح."
+    ],
+    [
+     "كيف تستعمله",
+     "بعد نتيجة متطرّفة، انتظر مزيدًا من البيانات قبل أن تتصرّف، أو قارن بما حدث بعد نتائج متطرّفة مشابهة في الماضي. وحين يزعم أحدهم أن تصرّفه أصلح شهرًا سيّئًا، اسأل عمّا حدث بعد أشهر سيّئة أخرى."
+    ]
+   ],
+   "keep": "بعد نتيجة متطرّفة، توقّع العودة إلى الطبيعي.",
+   "src": "Galton, 1886; Kahneman, 2011",
+   "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "تعطّل هاتف صديقك الجديد بعد أسبوع. وآلاف التقييمات تقول إن هذا الطراز موثوق. ما الذي ينبغي أن يكون أثقل وزنًا؟",
+   "options": [
+    "تجربة صديقك",
+    "آلاف التقييمات",
+    "لهما الوزن نفسه"
+   ],
+   "answer": 1,
+   "why": "حالة حيّة واحدة هي نقطة بيانات واحدة. أما المعدّل الأساسي فيأتي من الكثيرين."
+  },
+  {
+   "q": "تحرّكت أرقامك بين 18% و24% خلال سنتين. أيّ توقّع هو الأصدق؟",
+   "options": [
+    "22% بالضبط",
+    "من 21 إلى 23%، متأكّد بنسبة 90%",
+    "نحو 21%، وواقعيًّا من 19 إلى 24%"
+   ],
+   "answer": 2,
+   "why": "نطاق مبنيّ على تقلّب الماضي، مع قيمة أرجح."
+  },
+  {
+   "q": "بائع جذّاب وفصيح يعرض أداة. ما أفضل طريقة للحكم عليها؟",
+   "options": [
+    "أن تثق بانطباعك عن الشخص",
+    "أن تختبرها على بياناتك بمعايير محدّدة مسبقًا",
+    "أن ترفضها إن لم يعجبك"
+   ],
+   "answer": 1,
+   "why": "فصل الرسول عن الرسالة يجنّبك تأثير الهالة، الإيجابي والسلبي."
+  },
+  {
+   "q": "بعد أسوأ شهر منذ سنتين، طُبّقت قاعدة جديدة، ثم تحسّن الشهر التالي. ما التفسير الأرجح؟",
+   "options": [
+    "القاعدة نفعت",
+    "شهر متطرّف تلاه شهر أقرب إلى الطبيعي",
+    "الاحتمالان متساويان"
+   ],
+   "answer": 1,
+   "why": "الارتداد نحو المتوسط. تحقّق مما حدث بعد أشهر متطرّفة أخرى."
+  },
+  {
+   "q": "أيّ سؤال يساعد أكثر ضد الثقة الزائدة؟",
+   "options": [
+    "كم أشعر بأني متأكّد؟",
+    "ماذا يجب أن يحدث لتقع النتيجة خارج نطاقي؟",
+    "ماذا يتوقّع مديري؟"
+   ],
+   "answer": 1,
+   "why": "تخيّل كيف قد تكون مخطئًا يوسّع النطاقات إلى أحجام أصدق."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "card": "بعد ثلاثة أشهر",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.56,
+     0.34
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "يتذكّر المديرون \"عائلة الدباغ\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "تُضاعف الميزانية، لحملة لم تتحرّك أرقامها بعد."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.57,
+     0.35
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.5,
+      "look": 1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "سيكون عليك أن تشرح ذلك في الربع القادم."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.57,
+     0.5
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "يتذكّر المديرون الأرقام، ولا شيء كثير غيرها."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "متين، لكنه يُنسى."
+     }
+    ],
+    "who": "christian",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "يتذكّر المديرون الرقم وعائلة الدباغ معًا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "يُبقون الميزانية كما هي ويطلبون اختبارًا قبل زيادتها."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.57,
+     0.35
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "وينسب كمال الفضل في ترتيب العرض إلى نفسه. طبعًا."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "slides": "anecdote"
+      },
+      {
+       "slides": "numbers"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "19.6%. وكمال يحتفظ على مكتبه بنسخة مطبوعة من شريحتك \"22%\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "ويذكرها في تقييمك."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "19.6%، خارج نطاقك \"المؤكّد بنسبة 90%\"."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "يسأل أحد المديرين بأدب: كم تعني \"متأكّد بنسبة 90%\" حقًّا؟"
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.25,
+     0.47
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "19.6%، داخل نطاقك."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "يطلب منك المديرون أن تُعدّ توقّعات فرق أخرى في الربع القادم."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "forecast": "point"
+      },
+      {
+       "forecast": "narrow"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "240,000 درهم في السنة مقابل توقّعات تستطيع تقريبًا أن تقوم بها بنفسك."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "marc",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ويرسل إليك مروان بطاقة تهنئة في نهاية العام."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لا أداة."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "تجنّبت منتجًا ضعيفًا، لكن لسبب خاطئ، ولاحظ كمال ذلك."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "karim",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لا أداة، وعادة جديدة: كل مورّد يمرّ الآن باختبار أعمى على بياناتكم."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "كريم يسمّيه \"اختبار سمير\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pitch": "halo"
+      },
+      {
+       "pitch": "horns"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "اجتماعات الضغط كل يوم اثنين."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "ومعدّل الفتح يتحرّك كما كان تمامًا."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.29,
+     0.51
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "اجتماعات الضغط كل يوم اثنين."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "لا تذكر إيناس الأمر من جديد، لكنها لاحظت أنك لم تقل شيئًا."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.28,
+     0.5
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لا اجتماعات يوم الاثنين. تحضر لك إيناس قهوة يوم الثلاثاء.",
+      "fx": [
+       [
+        "cup2",
+        25
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "أما كمال فلا، لكنه يستشهد \"بالسجلّ\" في الاجتماع التالي."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "pressure": "agreed"
+      },
+      {
+       "pressure": "silent"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.28,
+     0.5
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

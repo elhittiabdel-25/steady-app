@@ -28,8 +28,8 @@ internal class Photo(b: ByteArray) : Dots {
  * @param still a take and a moment ("call/7.2") to show without playing, for screenshots
  */
 class LiveView(ctx: Context, private val names: List<String>, still: String? = null) : GLSurfaceView(ctx), GLSurfaceView.Renderer {
-    val stage = Stage3D({ ctx.assets.open("live/$it") }, ::Photo)
-    val sound = LiveSound { ctx.assets.openFd("live/$it") }
+    val stage = Stage3D({ ctx.assets.open(app.steady.data.Lang.file(ctx, "live/$it")) }, ::Photo)
+    val sound = LiveSound { ctx.assets.openFd(app.steady.data.Lang.file(ctx, "live/$it")) }
     private val hold = still?.split("/")?.let { it[0] to it[1].toFloat() }
 
     /** 0..1 while loading; [ready] once it can play; [problem] if this phone can't show it */

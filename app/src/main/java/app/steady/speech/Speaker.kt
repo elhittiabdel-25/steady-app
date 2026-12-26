@@ -11,9 +11,11 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import app.steady.data.Lang
+import app.steady.data.t
 import java.util.Locale
 
-/** One English voice installed on the phone, with a readable label. */
+/** One voice installed on the phone, in the language of the app, with a readable label. */
 data class VoiceOption(val name: String, val label: String, val detail: String, val online: Boolean)
 
 val SPEEDS = listOf(0.85f, 0.95f, 1.1f, 1.25f)
@@ -59,6 +61,7 @@ class Speaker(ctx: Context) {
     var wordEnd by mutableIntStateOf(-1)
         private set
 
+    private val tongue = if (Lang.ar) Locale("ar") else Locale.US
     private var ready = false
     private var raw: Map<String, Voice> = emptyMap()
     /** French voices installed on the phone, for characters who speak French. */
@@ -81,8 +84,8 @@ class Speaker(ctx: Context) {
 
     // ---------------------------------------------------------------- the cast: one voice per character
 
-    private val female = setOf("female", "iob", "iog", "sfg", "tpc", "tpf", "gba", "gbc", "gbg", "aua", "auc", "ena", "enc", "ufa", "fis")
-    private val male = setOf("male", "iol", "iom", "tpd", "gbb", "gbd", "rjs", "aub", "aud", "end", "ene", "ufc", "sfm")
+    private val female = setOf("female", "iob", "iog", "sfg", "tpc", "tpf", "gba", "gbc", "gbg", "aua", "auc", "ena", "enc", "ufa", "fis", "arc", "arz")
+    private val male = setOf("male", "iol", "iom", "tpd", "gbb", "gbd", "rjs", "aub", "aud", "end", "ene", "ufc", "sfm", "ard", "are")
     /** A story character: id, name shown in settings, gender, a small pitch shift, and a sample line. */
     data class Role(val who: String, val name: String, val gender: String, val pitch: Float, val line: String, val lang: String = "en")
 
@@ -173,7 +176,7 @@ class Speaker(ctx: Context) {
         use(v)
         tts.setPitch(r.pitch)
         speaking = true
-        tts.speak(r.line, TextToSpeech.QUEUE_FLUSH, null, "sample|$gen|0|0")
+        tts.speak(t(r.line), TextToSpeech.QUEUE_FLUSH, null, "sample|$gen|0|0")
         pendingVoiceRestore = selected?.let { raw[it] } ?: defaultVoice
     }
 
@@ -200,12 +203,13 @@ class Speaker(ctx: Context) {
 
     // ---------------------------------------------------------------- the recorded voices of the characters (tools/voice/record.py)
     /** Every recorded line, by key, with when its mouth is open: fifteen times a second, four at a time as one hexadecimal digit. */
+    private val folder = if (Lang.ar) "ar/voice" else "voice"
     private val lipsJob = java.util.concurrent.FutureTask<Map<String, String>> {
-        runCatching { val o = org.json.JSONObject(app.assets.open("voice/voices.json").use { it.reader().readText() }); val m = HashMap<String, String>(); for (k in o.keys()) m[k] = o.getString(k); m }.getOrDefault(emptyMap())
+        runCatching { val o = org.json.JSONObject(app.assets.open("$folder/voices.json").use { it.reader().readText() }); val m = HashMap<String, String>(); for (k in o.keys()) m[k] = o.getString(k); m }.getOrDefault(emptyMap())
     }.also { Thread(it, "Voices").start() }
     private val lips: Map<String, String> get() = lipsJob.get()
     /** Lines that also exist with an ElevenLabs voice: those win. */
-    private val better: Set<String> = runCatching { app.assets.list("voice").orEmpty().filter { it.endsWith(".mp3") }.map { it.removeSuffix(".mp3") }.toSet() }.getOrDefault(emptySet())
+    private val better: Set<String> = runCatching { app.assets.list(folder).orEmpty().filter { it.endsWith(".mp3") }.map { it.removeSuffix(".mp3") }.toSet() }.getOrDefault(emptySet())
     /** Play recorded voices when a line has one. On by default. */
     var recorded by mutableStateOf(prefs.getBoolean("recorded", true))
         private set
@@ -229,7 +233,7 @@ class Speaker(ctx: Context) {
     private fun clipFor(who: String?, text: String): String? {
         if (!recorded || who == null) return null
         val k = keyOf(who, text)
-        return if (k in better) "voice/$k.mp3" else if (k in lips) "voice/$k.ogg" else null
+        return if (k in better) "$folder/$k.mp3" else if (k in lips) "$folder/$k.ogg" else null
     }
     /** Has this character really said this line? */
     fun has(who: String?, text: String) = clipFor(who, text) != null
@@ -283,7 +287,7 @@ class Speaker(ctx: Context) {
             mp.setOnCompletionListener { main.post { if (g == gen) { seqIndex++; speakSeq() } } }
             mp.setOnErrorListener { _, _, _ -> main.post { if (g == gen) { seqIndex++; speakSeq() } }; true }
             mp.setAudioAttributes(android.media.AudioAttributes.Builder().setUsage(android.media.AudioAttributes.USAGE_GAME).setContentType(android.media.AudioAttributes.CONTENT_TYPE_SPEECH).build())
-            saying = lips[clip.removePrefix("voice/").substringBefore('.')].takeIf { clip.endsWith(".ogg") }
+            saying = lips[clip.substringAfterLast('/').substringBefore('.')].takeIf { clip.endsWith(".ogg") }
             // it gets ready beside the film, so a new line never costs a picture
             mp.setOnPreparedListener {
                 if (g == gen && player === mp) try {
@@ -302,7 +306,7 @@ class Speaker(ctx: Context) {
             tts.speak(seqTexts[i], TextToSpeech.QUEUE_FLUSH, null, "s|$gen|$seqCard|$i")
         }
     }
-    /** the phone has an English voice of its own, and it's ready */
+    /** the phone has a voice of its own in the language of the app, and it's ready */
     private val canRead get() = ready && available
 
     init {
@@ -379,7 +383,7 @@ class Speaker(ctx: Context) {
         if (status != TextToSpeech.SUCCESS) { available = false; main.post { val p = pendingStart; pendingStart = null; p?.invoke() }; return }
         // the phone hands over hundreds of voices: they are unpacked beside the interface
         Thread({
-            val r = try { tts.setLanguage(Locale.US) } catch (_: Exception) { TextToSpeech.LANG_NOT_SUPPORTED }
+            val r = try { tts.setLanguage(tongue) } catch (_: Exception) { TextToSpeech.LANG_NOT_SUPPORTED }
             val first = try { tts.voice } catch (_: Exception) { null }
             val all: Set<Voice> = try { tts.voices.orEmpty() } catch (_: Exception) { emptySet() }
             main.post {
@@ -397,7 +401,7 @@ class Speaker(ctx: Context) {
 
     private fun loadVoices(all: Set<Voice>) {
         val english = all
-            .filter { it.locale.language == "en" }
+            .filter { it.locale.language == tongue.language }
             .filter { TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features }
         raw = english.associateBy { it.name }
         french = all.filter { it.locale.language == "fr" && TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features }
@@ -406,7 +410,7 @@ class Speaker(ctx: Context) {
             .sortedWith(compareBy<Voice>({ it.isNetworkConnectionRequired }, { it.locale.country != "ES" }, { it.name }))
         foreign = mapOf("fr" to french, "es" to spanish)
         // group by accent, number the voices within each accent
-        voices = english.groupBy { it.locale.displayCountry.ifBlank { "English" } }
+        voices = english.groupBy { if (Lang.ar) "Arabic" else it.locale.displayCountry.ifBlank { "English" } }
             .toSortedMap()
             .flatMap { (country, list) ->
                 list.sortedWith(compareBy<Voice>({ it.isNetworkConnectionRequired }, { it.name })).mapIndexed { i, v ->
@@ -455,7 +459,7 @@ class Speaker(ctx: Context) {
         val whos = mutableListOf<String?>()
         partsOf(id).forEach { part ->
             var off = 0
-            splitLong(part.text, max).forEach { piece ->
+            splitLong(t(part.text), max).forEach { piece ->
                 list += part.key to off
                 texts += piece
                 whos += part.who
@@ -517,7 +521,7 @@ class Speaker(ctx: Context) {
         use(v)
         tts.setPitch(1f)
         speaking = true
-        tts.speak("This is how your cards will sound. People notice your nerves far less than you think.", TextToSpeech.QUEUE_FLUSH, null, "sample|$gen|0|0")
+        tts.speak(t("This is how your cards will sound. People notice your nerves far less than you think."), TextToSpeech.QUEUE_FLUSH, null, "sample|$gen|0|0")
         // the chosen voice comes back for the next card
         pendingVoiceRestore = selected?.let { raw[it] } ?: defaultVoice
     }

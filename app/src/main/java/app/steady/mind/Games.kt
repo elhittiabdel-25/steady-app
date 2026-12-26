@@ -35,7 +35,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
-import androidx.compose.material3.Text
+import app.steady.data.Lang
+import app.steady.ui.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -318,7 +319,7 @@ private fun ChatPlay(m: MindStore, g: ChatGame, live: Boolean, buzz: (Int) -> Un
     val options = remember(g) { g.steps.map { it.replies.shuffled() } }
     val seconds = 16
 
-    suspend fun they(t: String) { typing = true; delay(500L + t.length * 16L); typing = false; log.add(Line(false, t)); m.sound("tap", 0.45f); delay(250) }
+    suspend fun they(t: String) { typing = true; delay(500L + Lang.long(t).toInt() * 16L); typing = false; log.add(Line(false, t)); m.sound("tap", 0.45f); delay(250) }
 
     LaunchedEffect(started, step) {
         if (!started || step >= g.steps.size) return@LaunchedEffect
@@ -369,7 +370,7 @@ private fun ChatPlay(m: MindStore, g: ChatGame, live: Boolean, buzz: (Int) -> Un
         sending?.let { r ->
             var n by remember(r) { mutableIntStateOf(0) }
             LaunchedEffect(r) { while (n < r.text.length) { delay(22); n++ } }
-            Text(r.text.take(n) + "|", color = Pal.text2, fontSize = 15.sp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Pal.panel).padding(horizontal = 14.dp, vertical = 9.dp))
+            Text(r.text.take(Lang.written(r.text, n)) + "|", color = Pal.text2, fontSize = 15.sp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Pal.panel).padding(horizontal = 14.dp, vertical = 9.dp))
         }
     }
     if (!started) PrimaryButton(if (g.phone) "Open the chat" else "Start talking", Modifier.fillMaxWidth()) { m.sound("whoosh", 0.4f); started = true }

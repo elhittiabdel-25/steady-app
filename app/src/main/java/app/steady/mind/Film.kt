@@ -29,7 +29,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import app.steady.ui.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -62,6 +62,7 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.compose.ui.viewinterop.AndroidView
+import app.steady.data.Lang
 import app.steady.live.FilmView
 import app.steady.live.Speech
 import app.steady.speech.Speaker
@@ -143,6 +144,8 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
 
     // ---- words
     val words: String = shot.part?.let { e.ending.getOrNull(it)?.text?.pick(flags) } ?: if (shot.text.isEmpty() || seg == "note" || seg == "debrief" || seg == "game") "" else shot.text.pick(flags)
+    /** what the actors follow: the same words in English when they were translated */
+    val acted = if (shot.part != null || words.isEmpty()) words else shot.text.getOrNull(shot.text.pickIndex(flags))?.acted ?: words
     val pid = 800_000 + (at and 0xFFFF)
     /** whose words they are; a thought is only heard when it has been recorded */
     val voiceOf: String? = if (seg == "talk") (if (mine >= 0) "you" else beat?.who) else shot.who?.takeIf { !shot.thought || speaker.has(it, words) }
@@ -165,8 +168,8 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
     val before = remember { arrayOfNulls<Shot>(1) }; val again = remember { intArrayOf(0) }
     LaunchedEffect(stageKey) {
         again[0] = if (before[0]?.let { it.shot == shot.shot && it.bg == shot.bg && it.chars.firstOrNull()?.who == shot.chars.firstOrNull()?.who } == true) again[0] + 1 else 0; before[0] = shot
-        val say = shot.who?.takeIf { !shot.thought && words.isNotEmpty() }?.let { w -> film.book?.get(speaker.keyOf(w, words)) ?: Speech.ofText(words, .3f + words.length / 15f) }
-        film.show(stageKey, Director.setup(shot, f, "${e.id}/${s.id}/" + (if (seg in setOf("out", "note", "debrief")) "out$picked$i" else if (seg == "choice") "pre$i" else "$seg$i"), words, say, maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + words.length / 14.5f), stageKey, screen, again[0]), shot.tr, (narrate || actors) && recorded)
+        val say = shot.who?.takeIf { !shot.thought && words.isNotEmpty() }?.let { w -> film.book?.get(speaker.keyOf(w, words)) ?: Speech.ofText(words, .3f + Lang.long(words) / 15f) }
+        film.show(stageKey, Director.setup(shot, f, "${e.id}/${s.id}/" + (if (seg in setOf("out", "note", "debrief")) "out$picked$i" else if (seg == "choice") "pre$i" else "$seg$i"), acted, say, maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + Lang.long(words) / 14.5f), stageKey, screen, again[0]), shot.tr, (narrate || actors) && recorded)
         // who comes next: read while this shot plays
         val soon = Director.needs(list.drop(i) + (when (seg) { "prev" -> f.open; "open", "talk", "game" -> f.pre.ifEmpty { f.open }.take(4); "pre", "choice" -> f.outcomes.flatMap { it.take(3) }; else -> emptyList() }) + (m.nextScene(e, sceneIdx)?.takeIf { seg !in setOf("prev", "open") }?.let { e.scenes[it].film?.open?.take(5) } ?: emptyList()) + (if (seg == "open") s.talk.map { plain("ots", it.who, "neutral") } else emptyList()), 6)
         film.keep(soon.toSet()); film.want(soon)
@@ -234,7 +237,7 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
             if (speaker.speaking && speaker.cardId == pid) { heard = true; return@LaunchedEffect }
             // a voice that never comes doesn't stop the film
             delay(if (heard) 450 else 12_000L + words.length * 70)
-        } else delay((maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + words.length / 14.5f) * 1000).toLong())
+        } else delay((maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + Lang.long(words) / 14.5f) * 1000).toLong())
         next()
     }
 
@@ -438,10 +441,11 @@ internal fun Pill(label: String, onClick: () -> Unit) {
 
 /** Film subtitles: the name in its own colour, the words arriving at the speed of speech; thoughts are slanted. */
 @Composable
-private fun Subtitle(shot: Shot, words: String, voiced: Boolean, lasts: Float?) {
+private fun Subtitle(shot: Shot, said: String, voiced: Boolean, lasts: Float?) {
+    val words = app.steady.ui.local(said)
     val n = remember { Animatable(0f) }
-    LaunchedEffect(Unit) { n.animateTo(words.length.toFloat(), tween(lasts?.let { (it * 880).toInt() } ?: (words.length * (if (voiced) 45 else 26)).coerceAtLeast(200), easing = LinearEasing)) }
-    val shown = n.value.toInt().coerceIn(0, words.length)
+    LaunchedEffect(Unit) { n.animateTo(words.length.toFloat(), tween(lasts?.let { (it * 880).toInt() } ?: (Lang.long(words) * (if (voiced) 45 else 26)).toInt().coerceAtLeast(200), easing = LinearEasing)) }
+    val shown = Lang.written(words, n.value.toInt())
     val speaks = shot.who != null && !shot.thought
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(5.dp)) {
         if (speaks) Text((if (shot.who == "you") "You" else People.name(shot.who!!)).uppercase(), color = if (shot.who == "you") Pal.amber else Pal.teal, fontSize = 11.sp, letterSpacing = 2.5.sp, fontWeight = FontWeight.Bold, style = shade)

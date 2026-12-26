@@ -1,0 +1,4260 @@
+{
+ "id": "s2e5",
+ "season": 2,
+ "number": 5,
+ "topic": "مشاعرك",
+ "title": "نهاية الأسبوع",
+ "finale": true,
+ "debriefAtEnd": true,
+ "intro": "ختام الموسم. يأتي حمزة وأمي في زيارة قصيرة إلى دبي. حمزة يحتاج إلى مال، وحاله ليست جيدة، وعلى العشاء سيقول شيئًا لا يمكن التراجع عنه. اختياران محدّدان بوقت، ولا تحليل حتى النهاية تمامًا: كل ما في هذا الموسم قد يُختبر.",
+ "stats": [
+  {
+   "key": "hamza",
+   "name": "You and Hamza",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  },
+  {
+   "key": "savings",
+   "name": "Your savings (€k)",
+   "start": 12
+  }
+ ],
+ "scenes": [
+  {
+   "id": "loan",
+   "panels": [
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "thinking",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الجمعة، 19:00",
+     "say": {
+      "who": "hamza",
+      "text": "أحتاج إلى عشرين ألف درهم من أجل عربة الطعام. لستة أشهر فقط. أنت أخي."
+     },
+     "props": [
+      "coffee"
+     ]
+    },
+    {
+     "bg": "terrace",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "بعد دقيقة",
+     "say": {
+      "who": "hamza",
+      "text": "حسنًا، حسنًا، فهمت. ما رأيك في ستة آلاف؟ فقط من أجل التصاريح. هذا لا شيء بالنسبة إليك."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "draft": "waited"
+     },
+     "text": "رفضت الـ20,000 فورًا: إنها نصف مدّخراتك تقريبًا. بدا حمزة محطّمًا. يطلب الآن 6,000، وبعد أن رفضت الطلب الأول، يبدو الرفض من جديد قاسيًا. صدرك منقبض من الشعور بالذنب."
+    },
+    {
+     "if": {},
+     "text": "رفضت الـ20,000 فورًا: إنها نصف مدّخراتك تقريبًا. بدا حمزة محطّمًا، والأمور بينكما هشّة أصلًا. يطلب الآن 6,000، وبعد أن رفضت مرة، يبدو الرفض من جديد قاسيًا. صدرك منقبض من الشعور بالذنب."
+    }
+   ],
+   "choice": {
+    "prompt": "بماذا تجيب؟",
+    "options": [
+     {
+      "text": "\"حسنًا. ستة آلاف.\" أقل بكثير من عشرين ألفًا، وهو أخوك.",
+      "tag": "fell",
+      "set": {
+       "loan": "gave"
+      },
+      "stats": {
+       "savings": -1.5,
+       "hamza": 1,
+       "calm": -1
+      },
+      "note": "اختفى الشعور بالذنب نحو ساعة.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "كنت أعرف أني أستطيع الاعتماد عليك!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يعانقك حمزة. ويختفي الشعور بالذنب. لاحقًا، في السرير، تدرك أنك لم ترَ خطة ولا ميزانية ولا تصريحًا، وأنه لو طلب 6,000 من البداية، لطرحت أسئلة كثيرة."
+       }
+      ]
+     },
+     {
+      "text": "\"أرني الخطة غدًا، كأن الستة آلاف كانت أول شيء طلبته.\"",
+      "tag": "resisted",
+      "set": {
+       "loan": "plan"
+      },
+      "stats": {
+       "hamza": 1,
+       "calm": 1
+      },
+      "note": "سكت حمزة، ثم قال: \"عادل.\"",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "عادل. سأريك غدًا. بصراحة، ليست عندي خطة حقيقية بعد."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتفاجأ حمزة، ثم يرتاح: أنت لا ترفض، بل تأخذه على محمل الجدّ. ويعترف بأنه لا يملك خطة حقيقية بعد. وهذا أمر تفيد معرفته، لكما معًا."
+       }
+      ],
+      "trust": {
+       "hamza": 1
+      }
+     },
+     {
+      "text": "\"لا. لا عشرين ألفًا ولا ستة. توقّف عن طلب المال مني من فضلك.\"",
+      "tag": "mixed",
+      "set": {
+       "loan": "refused"
+      },
+      "stats": {
+       "hamza": -2
+      },
+      "note": "مالك في أمان. وخرج حمزة يمشي طويلًا.",
+      "panel": {
+       "bg": "terrace",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "يا سلام. حسنًا. انسَ الأمر."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "مدّخراتك في أمان، وربما هذا صواب. لكن الغضب في صوتك كان شعورًا بالذنب انقلب إلى الخارج، وسمع حمزة \"أنت عبء\". يخرج يمشي طويلًا وحده."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "doorface",
+    "title": "الباب في الوجه",
+    "body": "بعد رفض طلب كبير، يبدو الطلب الأصغر كأن الآخر يتنازل، فنشعر أن علينا أن نتنازل نحن أيضًا. والشعور بالذنب من \"لا\" الأولى يدفعنا إلى قول نعم للثاني، حتى لو كنا سنرفضه لو جاء أولًا. ويحدث هذا سواء خطّط له الآخر أم لا.",
+    "research": "طلب سيالديني وزملاؤه (1975) من طلاب أن يتطوّعوا ساعتين في الأسبوع لمدة سنتين مع شبّان جانحين. رفض الجميع تقريبًا. وحين طُلب منهم بعدها أن يرافقوا الشبّان في رحلة واحدة مدّتها ساعتان إلى حديقة الحيوان، وافق نحو النصف، مقابل نحو 17% حين طُلبت منهم رحلة الحديقة وحدها.",
+    "bar": {
+     "a": "وافقوا على رحلة الحديقة بعد رفض طلب كبير (%)",
+     "av": 50,
+     "b": "وافقوا حين طُلبت مباشرة (%)",
+     "bv": 17,
+     "max": 100
+    },
+    "better": "بعد أن تقول لا، احكم على الطلب التالي وحده: \"هل كنت سأوافق لو كان هذا أول شيء طلبوه؟\" ويمكن للطف أن ينتظر حتى يصفو ذهنك."
+   },
+   "next": "dinner",
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "أنت لا تثق بي، أليس كذلك؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"طبعًا أثق بك!\"",
+       "answer": "إذن ساعدني.",
+       "face": "sad"
+      },
+      {
+       "text": "\"أثق بك. لكني لا أعرف الخطة بعد. وهذا شيء آخر.\"",
+       "answer": "...حسنًا. هذا عادل.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"في المال؟ بصراحة، لا.\"",
+       "answer": "يا سلام.",
+       "face": "angry",
+       "stats": {
+        "hamza": -1
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "ملف حمزة",
+    "intro": "ترك خطته على الطاولة. أمامك ثلاث نظرات قبل أن يعود بالشاي.",
+    "bg": "home",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.18,
+      "y": 0.6,
+      "name": "الصفحة 1",
+      "clue": "رسم للعربة، ملوّن. وقد أعطاها اسمًا.",
+      "good": false
+     },
+     {
+      "x": 0.36,
+      "y": 0.48,
+      "name": "الصفحة 4",
+      "clue": "إيجار المكان: غير موجود. هناك علامة استفهام فقط.",
+      "good": true
+     },
+     {
+      "x": 0.56,
+      "y": 0.66,
+      "name": "وصل",
+      "clue": "دفع بالفعل 1,600 درهم مقابل رخصة طبخ.",
+      "good": true
+     },
+     {
+      "x": 0.74,
+      "y": 0.5,
+      "name": "الصفحة 6",
+      "clue": "الدخل: \"نحو 24,000 درهم في الشهر، إن شاء الله\".",
+      "good": true
+     },
+     {
+      "x": 0.88,
+      "y": 0.7,
+      "name": "منديل",
+      "clue": "\"شاي بالنعناع (مجانًا) للحزانى.\"",
+      "good": false
+     }
+    ],
+    "win": "إنه جادّ في الأمر، وفي أرقامه ثغرة. يمكنكما أن تنظرا إليها معًا.",
+    "lose": "فاتك جزء منها: إنه جادّ، والإيجار ما زال علامة استفهام.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "terrace",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [],
+      "card": "الجمعة، 19:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.51,
+       0.29
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_terrace",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أحتاج إلى عشرين ألف درهم من أجل عربة الطعام. لستة أشهر فقط. أنت أخي."
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "رفضت الـ20,000 فورًا: إنها نصف مدّخراتك تقريبًا."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       },
+       {
+        "who": "mum",
+        "face": "sad"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "salma",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بدا حمزة محطّمًا."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "tr": "fade"
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "حسنًا، حسنًا، فهمت. ما رأيك في ستة آلاف؟ فقط من أجل التصاريح. هذا لا شيء بالنسبة إليك."
+       }
+      ],
+      "who": "hamza",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يطلب الآن 6,000، وبعد أن رفضت الطلب الأول، يبدو الرفض من جديد قاسيًا."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "صدرك منقبض من الشعور بالذنب."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بدا حمزة محطّمًا، والأمور بينكما هشّة أصلًا."
+       }
+      ],
+      "score": "",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "medium",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "حسنًا، حسنًا، فهمت. ما رأيك في ستة آلاف؟ فقط من أجل التصاريح. هذا لا شيء بالنسبة إليك."
+       }
+      ],
+      "who": "hamza",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يطلب الآن 6,000، وبعد أن رفضت مرة، يبدو الرفض من جديد قاسيًا."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "صدرك منقبض من الشعور بالذنب."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "draft": "waited"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "terrace",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كنت أعرف أني أستطيع الاعتماد عليك!"
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يعانقك حمزة. ويختفي الشعور بالذنب.",
+         "fx": [
+          [
+           "hug",
+           6
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لاحقًا، في السرير، تدرك أنك لم ترَ خطة ولا ميزانية ولا تصريحًا،"
+        }
+       ],
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وأنه لو طلب 6,000 من البداية، لطرحت أسئلة كثيرة."
+        }
+       ],
+       "tr": "hold",
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "عادل. سأريك غدًا. بصراحة، ليست عندي خطة حقيقية بعد."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتفاجأ حمزة، ثم يرتاح: أنت لا ترفض، بل تأخذه على محمل الجدّ."
+        }
+       ],
+       "pan": [
+        0.44,
+        0.51
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ويعترف بأنه لا يملك خطة حقيقية بعد."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وهذا أمر تفيد معرفته، لكما معًا."
+        }
+       ],
+       "pan": [
+        0.3,
+        0.37
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يا سلام. حسنًا. انسَ الأمر."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "مدّخراتك في أمان، وربما هذا صواب."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن الغضب في صوتك كان شعورًا بالذنب انقلب إلى الخارج، وسمع حمزة \"أنت عبء\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "terrace",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يخرج يمشي طويلًا وحده.",
+         "fx": [
+          [
+           "steps_out",
+           9
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dinner",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "mum",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 21:00 · العشاء",
+     "say": {
+      "who": "hamza",
+      "text": "السيد الكامل هنا لا يستطيع أن يطلب دواء للصداع من الصيدلية دون أن يتدرّب على الجملة. قل لها، هيا!"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "يضحك الجميع نصف ثانية، ثم تتوقّف أمي. قصدها حمزة مزحة، ربما. قلبك يتسارع، ووجهك يحترق، ويداك ترتجفان. إنه الشيء الذي عملت عليه أكثر من أيّ شيء، يُقال بصوت عالٍ، على طاولتك أنت."
+    }
+   ],
+   "choice": {
+    "prompt": "قلبك يخفق بقوة. ماذا تفعل؟",
+    "timer": {
+     "seconds": 8,
+     "default": 0,
+     "note": "لم تختر أنت. خرجت الكلمات وحدها."
+    },
+    "options": [
+     {
+      "text": "\"على الأقل لست في الثلاثين وأطلب المال من أخي الأصغر.\"",
+      "tag": "fell",
+      "set": {
+       "dinner": "hitback"
+      },
+      "stats": {
+       "hamza": -2,
+       "calm": -2
+      },
+      "note": "وضعت أمي شوكتها. ولم يتكلّم أحد.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "sad",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "sad",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "صمت. يحدّق حمزة في طبقه. وتضع أمي شوكتها. أصاب كل منكما الآخر في أكثر مكان يؤلمه، أمام الشخص الذي تريدان حمايته أكثر من أيّ أحد."
+       }
+      ],
+      "trust": {
+       "hamza": -2,
+       "mum": -1
+      }
+     },
+     {
+      "text": "\"آلمني هذا. أنا أغضب من أن أتكلّم الآن. سأعود بعد عشرين دقيقة.\"",
+      "tag": "resisted",
+      "set": {
+       "dinner": "break"
+      },
+      "stats": {
+       "hamza": 1,
+       "calm": 2
+      },
+      "note": "حين عدت، كان حمزة قد أعدّ الشاي.",
+      "panel": {
+       "bg": "street",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "thinking",
+         "look": 0
+        }
+       ],
+       "caption": "21:05 · حول البناية"
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تدور حول البناية مرتين. ويتباطأ قلبك. حين تعود، يكون حمزة قد أعدّ الشاي ولا ينظر إليك، وهذه طريقته في الاعتذار. وتضغط أمي على ذراعك."
+       }
+      ],
+      "trust": {
+       "mum": 1
+      }
+     },
+     {
+      "text": "تضحك مع الجميع. كانت مزحة، وأمي طبخت طوال اليوم.",
+      "tag": "mixed",
+      "set": {
+       "dinner": "laughed"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "ضحكت. ولم يكن ذلك يشبه الضحك.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تمرّ اللحظة. لكنك ابتلعتها، وبقيت هناك طوال السهرة. ولا فكرة لدى حمزة كم آلمتك."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "flooding",
+    "title": "حين يغمرك الانفعال، خذ استراحة",
+    "body": "في لحظة ساخنة، قد يدخل الجسم في إنذار كامل: قلب متسارع، ورؤية ضيّقة، وهجوم أو هروب. وفي تلك الحالة يكاد الاستماع والتفكير يكونان مستحيلين، ونقول أقسى شيء صحيح نجده. والمهارة الأنفع ليست الردّ المثالي، بل أن تلاحظ أن الانفعال غمرك وأن تتوقّف.",
+    "research": "درس جون غوتمان وروبرت ليفنسون أزواجًا يتجادلون في المختبر مع قياس نبضهم. وكانت الاستثارة الجسدية القوية أثناء الخلاف تتنبّأ بتبادل عدائي، ومع السنين بعلاقات أقل سعادة. وفي أبحاث غوتمان اللاحقة، عاد الأزواج الذين أخذوا استراحة حقيقية من عشرين دقيقة على الأقل، يفعلون فيها شيئًا مهدّئًا بدل التدرّب على الجدال، أكثر هدوءًا. معظم هذه الأبحاث عن الأزواج، لكن إنذار الجسم نفسه يحدث في العائلات.",
+    "better": "حين يخفق قلبك بقوة في جدال، قل ما يحدث وخذ استراحة: \"آلمني هذا. أحتاج عشرين دقيقة.\" استعمل الوقت لتهدئة جسمك، لا لتجهيز هجومك المضادّ، ثم عُد."
+   },
+   "next": "x_saved",
+   "talk": [
+    {
+     "who": "mum",
+     "line": [
+      {
+       "if": {},
+       "text": "(بهدوء) حمزة. هذا يكفي."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"لا يا أمي، دعيه يتكلّم.\"",
+       "answer": "(يبتسم حمزة بسخرية.)",
+       "face": "worried"
+      },
+      {
+       "text": "\"شكرًا يا أمي. أعطيني ثانية.\"",
+       "answer": "(تضع أمي يدها على ذراعك.)",
+       "face": "sad",
+       "stats": {
+        "calm": 0.5
+       },
+       "trust": {
+        "mum": 1
+       }
+      },
+      {
+       "text": "لا تقول شيئًا.",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "على الطاولة",
+    "intro": "الجميع ينظر إليك. أذناك تحترقان. تماسك.",
+    "rounds": 4,
+    "win": "تشعر بالجملة التي كنت ستندم عليها، ولا تقولها.",
+    "lose": "إنها هناك على طرف لسانك، وهي جملة قاسية.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "السبت، 21:00",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.17,
+       0.39
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "happy",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.15,
+       0.22
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "السيد الكامل هنا لا يستطيع أن يطلب دواء للصداع من الصيدلية دون أن يتدرّب على الجملة. قل لها، هيا!"
+       }
+      ],
+      "who": "hamza"
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "happy",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "mum",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يضحك الجميع نصف ثانية، ثم تتوقّف أمي.",
+        "fx": [
+         [
+          "laughs1",
+          7
+         ]
+        ],
+        "en": "Everyone laughs for half a second, then Mum stops."
+       }
+      ],
+      "score": "",
+      "pan": [
+       0.27,
+       0.34
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "surprised"
+       }
+      ],
+      "secs": 1.6
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قصدها حمزة مزحة، ربما."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قلبك يتسارع، ووجهك يحترق، ويداك ترتجفان.",
+        "en": "Your heart is racing, your face is burning, your hands are shaking."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إنه الشيء الذي عملت عليه أكثر من أيّ شيء، يُقال بصوت عالٍ، على طاولتك أنت."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "surprised"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.4,
+       "score": "",
+       "sfx": "hit"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad",
+         "x": 0.19,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "sad",
+         "x": 0.5,
+         "look": -1
+        },
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.82,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "صمت. يحدّق حمزة في طبقه. وتضع أمي شوكتها.",
+         "fx": [
+          [
+           "fork",
+           34
+          ]
+         ],
+         "en": "Silence. Hamza stares at his plate. Mum puts her fork down."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "sad"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "أصاب كل منكما الآخر في أكثر مكان يؤلمه، أمام الشخص الذي تريدان حمايته أكثر من أيّ أحد."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "street",
+       "grade": "night",
+       "chars": [],
+       "card": "21:05\nحول البناية",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.49,
+        0.71
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_street2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تدور حول البناية مرتين. ويتباطأ قلبك.",
+         "fx": [
+          [
+           "steps_street",
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حين تعود، يكون حمزة قد أعدّ الشاي ولا ينظر إليك، وهذه طريقته في الاعتذار.",
+         "fx": [
+          [
+           "pour",
+           23
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "street",
+       "grade": "night",
+       "chars": [
+        {
+         "who": "mum",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتضغط أمي على ذراعك."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تمرّ اللحظة."
+        }
+       ],
+       "score": "score_think",
+       "pan": [
+        0.48,
+        0.55
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكنك ابتلعتها، وبقيت هناك طوال السهرة."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ولا فكرة لدى حمزة كم آلمتك."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_saved",
+   "echo": true,
+   "needs": {
+    "s2e2/draft": "0"
+   },
+   "because": "أرسلت إلى حمزة تلك الرسالة الطويلة عند منتصف الليل.",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "mum",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 22:10 · المطبخ",
+     "say": {
+      "who": "mum",
+      "text": "أراني ما كتبته له. إنه يحفظه عن ظهر قلب."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "تجفّف أمي الطبق نفسه مرة بعد مرة. إنها ليست غاضبة. تردّد جملة منه ببطء، كلمة كلمة، وتتذكّر أنك كنت راضيًا جدًّا عن تلك الجملة."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول لها؟",
+    "options": [
+     {
+      "text": "\"كان كله صحيحًا يا أمي.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تقول: \"أعرف. ولهذا حفظه.\" وتضع الطبق في مكانه."
+       }
+      ],
+      "note": "\"ولهذا حفظه.\"",
+      "trust": {
+       "mum": -1
+      }
+     },
+     {
+      "text": "\"هل تعطينه شيئًا مني؟\" تكتب سطرًا واحدًا.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تكتبه على ظهر وصل. فتطويه في مئزرها. ولا تعرف أبدًا هل أعطته إياه الليلة، أم احتفظت به ليوم أفضل."
+       }
+      ],
+      "note": "طوته في مئزرها.",
+      "trust": {
+       "mum": 1,
+       "hamza": 1
+      }
+     },
+     {
+      "text": "تجفّف معها بقية الأطباق، ولا تقول شيئًا.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تجفّف أحد عشر طبقًا. وقرب النهاية، تسند رأسها إلى ذراعك لثانية."
+       }
+      ],
+      "note": "أحد عشر طبقًا.",
+      "trust": {
+       "mum": 1
+      }
+     }
+    ]
+   },
+   "next": "balcony",
+   "film": {
+    "bg": "home",
+    "grade": "lamp",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [],
+      "card": "السبت، 22:10\nالمطبخ",
+      "secs": 5.4125,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "أرسلت إلى حمزة تلك الرسالة الطويلة عند منتصف الليل.",
+      "pan": [
+       0.19,
+       0.41
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أراني ما كتبته له. إنه يحفظه عن ظهر قلب."
+       }
+      ],
+      "who": "mum",
+      "pan": [
+       0.13,
+       0.2
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "surprised",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تجفّف أمي الطبق نفسه مرة بعد مرة. إنها ليست غاضبة.",
+        "fx": [
+         [
+          "plates",
+          11
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.23,
+       0.3
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تردّد جملة منه ببطء، كلمة كلمة، وتتذكّر أنك كنت راضيًا جدًّا عن تلك الجملة."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "mum",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "lamp",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تقول: \"أعرف\"."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "\"ولهذا حفظه.\""
+        }
+       ],
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتضع الطبق في مكانه.",
+         "fx": [
+          [
+           "plate",
+           8
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تكتبه على ظهر وصل. فتطويه في مئزرها.",
+         "fx": [
+          [
+           "pen",
+           2
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "ولا تعرف أبدًا هل أعطته إياه الليلة، أم احتفظت به ليوم أفضل."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تجفّف أحد عشر طبقًا.",
+         "fx": [
+          [
+           "plates",
+           7
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "lamp",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وقرب النهاية، تسند رأسها إلى ذراعك لثانية."
+        }
+       ],
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "balcony",
+   "panels": [
+    {
+     "bg": "night",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "sad",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "السبت، 00:30 · على الشرفة",
+     "say": {
+      "who": "hamza",
+      "text": "أشعر أني فاشل. مشروعان، وكلاهما مات. أشعر بذلك، إذن لا بد أنه صحيح. أنت من نجح، لا أنا."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "dinner": "hitback"
+     },
+     "text": "خرج حمزة ومعه كأسا شاي. بعد ذلك العشاء، هذا أصدق ما كان عليه منذ سنوات. يبدو أصغر مما تتذكّره."
+    },
+    {
+     "if": {},
+     "text": "خرج حمزة ومعه كأسا شاي. هذا أصدق ما كان عليه منذ سنوات. يبدو أصغر مما تتذكّره."
+    }
+   ],
+   "choice": {
+    "prompt": "كيف تردّ؟",
+    "options": [
+     {
+      "text": "\"صحيح أنك أغلقت مشروعين. والوظيفة الثابتة ليست عيبًا.\"",
+      "tag": "fell",
+      "set": {
+       "balcony": "agreed"
+      },
+      "stats": {
+       "hamza": -2
+      },
+      "note": "ذهب حمزة إلى النوم دون كلمة.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "نعم. شكرًا."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "قصدتها نصيحة عملية. وسمعها هو تأكيدًا: حتى أخوه يظن أنه فاشل. يذهب إلى النوم دون كلمة."
+       }
+      ],
+      "trust": {
+       "hamza": -2
+      }
+     },
+     {
+      "text": "\"لو حكى لك صديق هذه القصة، هل كنت ستسمّيه فاشلًا؟\"",
+      "tag": "resisted",
+      "set": {
+       "balcony": "questions"
+      },
+      "stats": {
+       "hamza": 2,
+       "calm": 1
+      },
+      "note": "تحدّثتما حتى الثانية ليلًا. وكتب قائمة.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "الأول، لم يأتِ زبائن. والثاني، غادر الشريك. لم يكن السبب في أيّ منهما أني... بلا فائدة."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يصمت طويلًا. ثم يبدأ بذكر ما ساء في كل مرة، ومعظمه سوء حظ وشريك سيّئ واحد، لا هو. وبحلول الثانية ليلًا، يرسم ما كان سيفعله بشكل مختلف."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "\"أنت لست فاشلًا أبدًا! أنت أكثرنا موهبة.\"",
+      "tag": "mixed",
+      "set": {
+       "balcony": "reassured"
+      },
+      "stats": {
+       "hamza": 0
+      },
+      "note": "\"أنت مضطر إلى قول هذا، أنت أخي.\"",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "أنت مضطر إلى قول هذا. أنت أخي."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يبتسم قليلًا، لكن ابتسامته لا تصل إلى عينيه. الطمأنة من الخارج ترتدّ عن شعور بهذه القوة. يشكرك، وما زال يصدّق ذلك."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "emoreasoning",
+    "title": "المشاعر ليست حقائق",
+    "body": "\"أشعر أني فاشل، إذن لا بد أني كذلك\": يُسمّى هذا الاستدلال العاطفي، أي معاملة الشعور كأنه دليل. ومجادلة الشعور أو مجرّد الطمأنة نادرًا ما تساعد، لأن الشخص لم يغيّر نظرته إلى الأدلة. أما الأسئلة التي تجعله يفحصها بنفسه فأنفع.",
+    "research": "وصف آرون بيك الاستدلال العاطفي بأنه أحد أنماط التفكير التي تُبقي الاكتئاب والقلق. والعلاج المعرفي السلوكي، الذي يعلّم الناس اختبار أفكار كهذه بالأدلة، من أكثر العلاجات النفسية المدعومة بالأدلة (راجع هوفمان وزملاؤه، 2012، أكثر من 100 تحليل جامع). وفي الجلسات العلاجية، وجد براون وزملاؤه (2015) أن استعمال الأسئلة الموجّهة أكثر، بدل الإخبار، تنبّأ بتحسّن أكبر في الأسبوع التالي.",
+    "better": "حين يقول شخص (أو تقول أنت) \"أشعر بكذا، إذن كذا صحيح\"، لا تجادل ولا تطمئن. اسأل: \"ماذا كنت ستقول لصديق عنده هذه القصة؟\" و\"ما الأدلة المؤيّدة والمعارضة؟\" ودعه يصل إلى النظرة الجديدة بنفسه."
+   },
+   "next": "sunday",
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "هل أقول لك شيئًا؟ دون أن تعطيني نصيحة؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"طبعًا، لكن قد تكون عندي نصيحة.\"",
+       "answer": "طبعًا ستفعل.",
+       "face": "smug"
+      },
+      {
+       "text": "\"نعم. سأستمع فقط.\"",
+       "answer": "حسنًا. شكرًا.",
+       "face": "sad",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"إن كان الأمر عن المال من جديد...\"",
+       "answer": "ليس عن المال. انسَ الأمر.",
+       "face": "angry",
+       "stats": {
+        "hamza": -0.5
+       },
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "night",
+    "grade": "moon",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [],
+      "card": "السبت، 00:30\nعلى الشرفة",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_night2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "خرج حمزة ومعه كأسا شاي.",
+        "fx": [
+         [
+          "cup1",
+          15
+         ]
+        ]
+       }
+      ],
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أشعر أني فاشل. مشروعان، وكلاهما مات. أشعر بذلك، إذن لا بد أنه صحيح. أنت من نجح، لا أنا."
+       }
+      ],
+      "who": "hamza",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بعد ذلك العشاء، هذا أصدق ما كان عليه منذ سنوات."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يبدو أصغر مما تتذكّره."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "هذا أصدق ما كان عليه منذ سنوات."
+       }
+      ],
+      "score": "score_think",
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يبدو أصغر مما تتذكّره."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "dinner": "hitback"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "sad"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "night",
+      "grade": "moon",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "نعم. شكرًا."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "قصدتها نصيحة عملية."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وسمعها هو تأكيدًا: حتى أخوه يظن أنه فاشل."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يذهب إلى النوم دون كلمة."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "الأول، لم يأتِ زبائن. والثاني، غادر الشريك. لم يكن السبب في أيّ منهما أني... بلا فائدة."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يصمت طويلًا."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم يبدأ بذكر ما ساء في كل مرة، ومعظمه سوء حظ وشريك سيّئ واحد، لا هو."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبحلول الثانية ليلًا، يرسم ما كان سيفعله بشكل مختلف."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.27
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "أنت مضطر إلى قول هذا. أنت أخي."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يبتسم قليلًا، لكن ابتسامته لا تصل إلى عينيه.",
+         "en": "He smiles a little, but it doesn't reach his eyes."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "الطمأنة من الخارج ترتدّ عن شعور بهذه القوة."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.35
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يشكرك، وما زال يصدّق ذلك."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sunday",
+   "panels": [
+    {
+     "bg": "home",
+     "chars": [
+      {
+       "who": "hamza",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الأحد، 10:30 · قبل أن يذهبا إلى المطار",
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "balcony": "questions"
+     },
+     "text": "نفعت ليلة أمس على الشرفة. لكن العشاء ما زال بينكما. كلاكما قال أشياء. وعلى أحدكما أن يبدأ."
+    },
+    {
+     "if": {},
+     "text": "العشاء ما زال بينكما، وكذلك الشرفة. كلاكما قال أشياء. وعلى أحدكما أن يبدأ."
+    }
+   ],
+   "choice": {
+    "prompt": "تقرّر أن تبدأ أنت. ماذا تقول؟",
+    "options": [
+     {
+      "text": "\"آسف إن كنت قد انزعجت من أيّ شيء قلته على العشاء.\"",
+      "tag": "fell",
+      "set": {
+       "sorry": "nonapology"
+      },
+      "stats": {
+       "hamza": -1
+      },
+      "note": "\"إن كنت قد انزعجت؟\" رفع حمزة حاجبه.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "\"إن\" كنت قد انزعجت؟ حسنًا."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يبدو اعتذارًا، لكنه يضع المشكلة في ردّ فعله هو بدل كلماتك أنت. وهذا بالضبط ما يسمعه حمزة. يغادران في الموعد، والجو ما زال ثقيلًا."
+       }
+      ],
+      "trust": {
+       "hamza": -1
+      }
+     },
+     {
+      "text": "\"ما قلته كان قاسيًا، وقلته لأؤلمك. الخطأ خطئي.\"",
+      "tag": "resisted",
+      "set": {
+       "sorry": "real"
+      },
+      "stats": {
+       "hamza": 3,
+       "calm": 1
+      },
+      "note": "حمزة: \"وأنا آسف على كلام الصيدلية. كان ذلك دنيئًا.\"",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "وأنا آسف على كلام الصيدلية. كان ذلك دنيئًا. أنا فخور بك، في الحقيقة."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تسمّي ما فعلته، وتتحمّل المسؤولية، وتعرض شيئًا ملموسًا. ترتخي كتفا حمزة. ثم يعتذر هو أيضًا، ويضيف شيئًا لم تتوقّعه: إنه فخور بالطريقة التي تعمل بها على قلقك."
+       }
+      ],
+      "trust": {
+       "hamza": 2
+      }
+     },
+     {
+      "text": "تعدّ له فطوره المفضّل. بعض الأشياء لا تحتاج إلى كلمات.",
+      "tag": "mixed",
+      "set": {
+       "sorry": "breakfast"
+      },
+      "stats": {
+       "hamza": 1
+      },
+      "note": "مسمّن وعسل. ولم يذكر أحد يوم السبت.",
+      "panel": {
+       "bg": "home",
+       "chars": [
+        {
+         "who": "hamza",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "hamza",
+        "text": "مسمّن؟ لقد تذكّرت!"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "لفتة لطيفة، ويستمتع بها حمزة. لكن لم يُقل شيء، فلم يُحسم شيء. وفي الشجار التالي، سيكون يوم السبت ما زال هناك."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "apology",
+    "title": "الاعتذار الحقيقي يسمّي ما فعلته",
+    "body": "الاعتذارات الناجحة لها أجزاء محدّدة: أن تقول بوضوح ما فعلته، وأن تتحمّل المسؤولية دون أعذار، وأن تعرض إصلاحه. عبارة \"آسف إن كنت قد انزعجت\" تفشل لأنها تعتذر عن مشاعر الآخر لا عن أفعالك. وفعل شيء لطيف دون كلمات قد يساعد، لكنه لا يحسم ما حدث.",
+    "research": "اختبر ليفيكي وبولين ولونت (2016) ستة أجزاء للاعتذار: التعبير عن الأسف، وشرح ما ساء، والاعتراف بالمسؤولية، وإعلان الندم، وعرض الإصلاح، وطلب الصفح. وكان الاعتراف بالمسؤولية هو الأهم، يليه عرض الإصلاح. أما طلب الصفح فكان الأقل أهمية.",
+    "better": "قل ما فعلته بكلمات بسيطة. وتحمّله دون \"لكن\" أو \"إن\". واعرض شيئًا ملموسًا لإصلاحه أو لتتصرّف بشكل مختلف. ثم دع الآخر يردّ حين يكون مستعدًّا."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "hamza",
+     "line": [
+      {
+       "if": {},
+       "text": "سنخرج إلى المطار في الواحدة. إذن..."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"إذن. الفطور؟\"",
+       "answer": "نعم. الفطور.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"قبل أن تذهب، أريد أن أقول شيئًا عن يوم السبت.\"",
+       "answer": "...حسنًا. وأنا أيضًا، في الحقيقة.",
+       "face": "thinking",
+       "stats": {
+        "hamza": 0.5
+       },
+       "trust": {
+        "hamza": 1
+       }
+      },
+      {
+       "text": "\"رحلة سعيدة.\"",
+       "answer": "حسنًا.",
+       "face": "sad",
+       "trust": {
+        "hamza": -1
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "home",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [],
+      "card": "الأحد، 10:30\nقبل أن يذهبا إلى المطار",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.79,
+       0.57
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_home3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "secs": 1.8,
+      "pan": [
+       0.77,
+       0.7
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "نفعت ليلة أمس على الشرفة. لكن العشاء ما زال بينكما."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 0
+      },
+      "pan": [
+       0.66,
+       0.59
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كلاكما قال أشياء. وعلى أحدكما أن يبدأ."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "wide",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "العشاء ما زال بينكما، وكذلك الشرفة."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 1
+      },
+      "pan": [
+       0.51,
+       0.44
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كلاكما قال أشياء. وعلى أحدكما أن يبدأ."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "balcony": "questions"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "hamza",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "home",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"إن\" كنت قد انزعجت؟ حسنًا."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_tense"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يبدو اعتذارًا، لكنه يضع المشكلة في ردّ فعله هو بدل كلماتك أنت."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وهذا بالضبط ما يسمعه حمزة."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يغادران في الموعد، والجو ما زال ثقيلًا.",
+         "fx": [
+          [
+           "train_go",
+           3
+          ]
+         ]
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وأنا آسف على كلام الصيدلية. كان ذلك دنيئًا. أنا فخور بك، في الحقيقة."
+        }
+       ],
+       "who": "hamza",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تسمّي ما فعلته، وتتحمّل المسؤولية، وتعرض شيئًا ملموسًا."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ترتخي كتفا حمزة."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم يعتذر هو أيضًا، ويضيف شيئًا لم تتوقّعه: إنه فخور بالطريقة التي تعمل بها على قلقك."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "مسمّن؟ لقد تذكّرت!"
+        }
+       ],
+       "who": "hamza",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لفتة لطيفة، ويستمتع بها حمزة."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن لم يُقل شيء، فلم يُحسم شيء."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "hamza",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "mum",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وفي الشجار التالي، سيكون يوم السبت ما زال هناك."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.32
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "المال",
+   "text": [
+    {
+     "if": {
+      "loan": "gave"
+     },
+     "text": "أقرضته 6,000. وبعد ثلاثة أشهر، ما زالت العربة بلا تصريح، وما زلت لم ترَ خطة."
+    },
+    {
+     "if": {
+      "loan": "plan"
+     },
+     "text": "كتب حمزة خطة حقيقية. أظهرت أنه يحتاج إلى 12,000 لا إلى 20,000، وغطّى قرض بنكي صغير معظمها. وساعدته أنت في جدول الحسابات."
+    },
+    {
+     "if": {},
+     "text": "مدّخراتك لم تُمسّ. لم يطلب حمزة من جديد قط، ولم يذكر العربة أيضًا."
+    }
+   ]
+  },
+  {
+   "title": "العشاء",
+   "text": [
+    {
+     "if": {
+      "dinner": "hitback"
+     },
+     "text": "جملتان قاسيتان، واحدة من كل منكما. وما زالت أمي تذكر الأمر حين تقلق عليكما."
+    },
+    {
+     "if": {
+      "dinner": "break"
+     },
+     "text": "عشرون دقيقة حول البناية، وإبريق شاي حين عدت. أمي تسمّيها \"المشية\"."
+    },
+    {
+     "if": {},
+     "text": "ضحكت. وما زال حمزة لا يعرف كم آلمتك."
+    }
+   ]
+  },
+  {
+   "title": "الشرفة",
+   "text": [
+    {
+     "if": {
+      "balcony": "questions"
+     },
+     "text": "لدى حمزة الآن قائمة في هاتفه: \"ما الذي ساء، وما الذي تعلّمته.\" يقول إنها بدأت على شرفتك."
+    },
+    {
+     "if": {
+      "balcony": "agreed"
+     },
+     "text": "ذهب إلى النوم وهو يصدّق ما كان يصدّقه حين جاء."
+    },
+    {
+     "if": {},
+     "text": "شكرك. وما زال يشعر أنه فاشل."
+    }
+   ]
+  },
+  {
+   "title": "أنت وحمزة",
+   "text": [
+    {
+     "if": {
+      "sorry": "real"
+     },
+     "text": "اعتذر عن جملة الصيدلية، وقال إنه فخور بك. أعدت تلك الجملة في رأسك أكثر من أيّ شجار."
+    },
+    {
+     "if": {
+      "sorry": "breakfast"
+     },
+     "text": "مسمّن وعسل، وصمت عن يوم السبت. أنتما بخير. إلى حد كبير."
+    },
+    {
+     "if": {},
+     "text": "\"إن كنت قد انزعجت.\" لاحظ كلمة \"إن\"."
+    }
+   ]
+  }
+ ],
+ "teaser": "الموسم الثالث، \"الآخرون\": حفل وداع ياسين، وفريق جديد في العمل، ومجموعة توافق بسهولة زائدة قليلًا. كيف يشكّل من حولك ما تفكّر فيه وما تفعله.",
+ "cards": [
+  {
+   "id": 1038,
+   "title": "احكم على الطلب الثاني وحده",
+   "ev": "Strong",
+   "idea": "بعد رفض طلب كبير، يبدو الطلب الأصغر تنازلًا عليك أن تردّه. اسأل هل كنت ستوافق لو جاء أولًا.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "المعاملة بالمثل: حين يبدو أن الآخر تراجع، نشعر بضغط لنلاقيه في منتصف الطريق. ويزيده الشعور بالذنب من الرفض الأول."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد سيالديني وزملاؤه (1975) أن نحو نصف الطلاب وافقوا على رحلة إلى حديقة الحيوان بعد رفض طلب كبير، مقابل نحو 17% حين طُلبت مباشرة. ووجد تحليل جامع لفيلي وزملائه (2012) أن التأثير ثابت عبر عقود من الدراسات، وإن كان حجمه متواضعًا."
+    ],
+    [
+     "كيف تستعمله",
+     "بعد أن تقول لا، توقّف قبل الطلب التالي واسأل: \"هل كنت سأوافق لو كان هذا أول شيء طلبوه؟\" لا بأس أن تقول نعم، لكن قلها للسبب الصحيح."
+    ]
+   ],
+   "keep": "هل كنت سأوافق لو جاء هذا أولًا؟",
+   "src": "Cialdini et al., 1975; Feeley et al., 2012",
+   "url": "https://doi.org/10.1037/h0076284"
+  },
+  {
+   "id": 1039,
+   "title": "غمرك الانفعال؟ خذ عشرين دقيقة",
+   "ev": "Moderate",
+   "idea": "حين يكون جسمك في إنذار كامل أثناء جدال، لا تستطيع أن تستمع أو تفكّر. سمِّ ذلك، وخذ استراحة حقيقية، ثم عُد.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "الاستثارة الجسدية العالية تضيّق الانتباه وتدفع نحو الهجوم أو الهروب. والكلمات التي تُقال في تلك الحالة هي في الغالب أقسى الأشياء الصحيحة التي نجدها."
+    ],
+    [
+     "الدليل العلمي",
+     "ربطت أبحاث غوتمان وليفنسون عن الأزواج الاستثارة العالية أثناء الخلاف بالعدائية وبمشاكل لاحقة في العلاقة، ويوصي غوتمان باستراحات من عشرين دقيقة على الأقل. ومعظم هذه الأبحاث عن الأزواج، لذلك قوة الدليل في هذه البطاقة متوسطة."
+    ],
+    [
+     "كيف تستعمله",
+     "قل: \"أنا منفعل ولا أستطيع أن أتحدّث جيدًا. سأعود بعد عشرين دقيقة.\" امشِ، وتنفّس، ولا تتدرّب على الجدال. ثم عُد وأكمل الحديث."
+    ]
+   ],
+   "keep": "توقّف، هدّئ الجسم، عُد.",
+   "src": "Gottman and Levenson, 1992; Gottman, 1999",
+   "url": "https://doi.org/10.1037/0022-3514.63.2.221"
+  },
+  {
+   "id": 1040,
+   "title": "المشاعر ليست حقائق",
+   "ev": "Strong",
+   "idea": "\"أشعر أني فاشل، إذن أنا كذلك\" تعامل الشعور كأنه دليل. والأسئلة الموجّهة تساعد الناس على إعادة فحصه أكثر من المجادلة أو الطمأنة.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "المشاعر القوية تبدو حقيقة. وسمّى بيك هذا الاستدلال العاطفي، وهو أحد أنماط التفكير خلف الاكتئاب والقلق."
+    ],
+    [
+     "الدليل العلمي",
+     "العلاج المعرفي السلوكي، الذي يعلّم الناس اختبار أفكار كهذه، من أكثر العلاجات النفسية المدعومة بالأدلة (هوفمان وزملاؤه، 2012). ووجد براون وزملاؤه (2015) أن الأسئلة الموجّهة في الجلسات تنبّأت بتحسّن أكبر."
+    ],
+    [
+     "كيف تستعمله",
+     "لنفسك أو لغيرك، اسأل: \"ماذا كنت سأقول لصديق عنده هذه القصة؟\" و\"ما الأدلة المؤيّدة والمعارضة؟\" واستعملها مع أفكارك القلقة أيضًا: \"أشعر أنهم يحكمون عليّ\" لا تعني \"إنهم يحكمون عليّ\"."
+    ]
+   ],
+   "keep": "الشعور ليس دليلًا.",
+   "src": "Beck, 1979; Hofmann et al., 2012; Braun et al., 2015",
+   "url": "https://doi.org/10.1007/s10608-012-9476-1"
+  },
+  {
+   "id": 1041,
+   "title": "تحمّل خطأك، ثم اعرض إصلاحه",
+   "ev": "Moderate",
+   "idea": "الاعتذارات الناجحة تسمّي ما فعلته، وتتحمّل المسؤولية دون أعذار، وتعرض إصلاح الأمر.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "يصلح الاعتذار الثقة لأنه يُظهر أنك فهمت ما فعلته ولن تكرّره. وعبارة \"آسف إن كنت قد انزعجت\" تنقل المشكلة إلى ردّ فعل الآخر."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد ليفيكي وبولين ولونت (2016) أن الاعتراف بالمسؤولية كان أهم جزء في الاعتذار، يليه عرض الإصلاح، أما طلب الصفح فكان الأقل أهمية."
+    ],
+    [
+     "كيف تستعمله",
+     "قل: \"ما فعلته كان كذا. الخطأ خطئي. في المرة القادمة سأفعل كذا.\" دون \"لكن\" ودون \"إن\". ثم أعطه وقتًا."
+    ]
+   ],
+   "keep": "سمِّه، وتحمّله، واعرض إصلاحه.",
+   "src": "Lewicki, Polin and Lount, 2016",
+   "url": "https://doi.org/10.1111/ncmr.12073"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "رفضت إقراض 20,000 درهم، والآن يُطلب منك 6,000 درهم. ما أفضل سؤال تطرحه على نفسك؟",
+   "options": [
+    "هل الثاني أصغر من الأول؟",
+    "هل كنت سأوافق لو كان هذا هو الطلب الأول؟",
+    "هل سينزعج إن رفضت من جديد؟"
+   ],
+   "answer": 1,
+   "why": "الباب في الوجه: المقارنة والشعور بالذنب يدفعانك إلى القبول. احكم عليه وحده."
+  },
+  {
+   "q": "قلبك يخفق بقوة في جدال. بماذا توحي أبحاث غوتمان؟",
+   "options": [
+    "أن تجيب بسرعة ما دام الأمر ساخنًا",
+    "أن تقول إن الانفعال غمرك وتأخذ استراحة من نحو عشرين دقيقة",
+    "أن تصمت وتبقى في الغرفة"
+   ],
+   "answer": 1,
+   "why": "الانفعال الغامر يمنع الاستماع والتفكير. والاستراحة الحقيقية تهدّئ الجسم."
+  },
+  {
+   "q": "يقول أحدهم: \"أشعر أني فاشل، إذن لا بد أني كذلك.\" ما الذي يساعد أكثر؟",
+   "options": [
+    "طمأنة قوية",
+    "أن توافقه ليواجه الواقع",
+    "أسئلة تجعله يفحص الأدلة"
+   ],
+   "answer": 2,
+   "why": "الاستدلال العاطفي. الأسئلة الموجّهة أنفع من المجادلة أو الطمأنة."
+  },
+  {
+   "q": "أيّ جزء من الاعتذار كان الأهم في دراسة ليفيكي وزميليه؟",
+   "options": [
+    "طلب الصفح",
+    "الاعتراف بالمسؤولية",
+    "شرح ما ساء"
+   ],
+   "answer": 1,
+   "why": "تحمّل مسؤولية ما فعلته جاء أولًا، ثم عرض الإصلاح."
+  },
+  {
+   "q": "حين تنظر إلى الموسم كله، ما المهارة المشتركة؟",
+   "options": [
+    "التخلّص من المشاعر",
+    "ملاحظة الشعور، واختيار ما تفعله به",
+    "الثقة بحدسك دائمًا"
+   ],
+   "answer": 1,
+   "why": "المشاعر ليست العدو. ملاحظتها هي ما يعطيك اختيارًا."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "card": "بعد ثلاثة أشهر",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.38,
+     0.6
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "أقرضته 6,000."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وبعد ثلاثة أشهر، ما زالت العربة بلا تصريح، وما زلت لم ترَ خطة."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.37,
+     0.59
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "كتب حمزة خطة حقيقية."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "أظهرت أنه يحتاج إلى 12,000 لا إلى 20,000، وغطّى قرض بنكي صغير معظمها."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.75,
+     0.53
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "hamza",
+      "face": "happy",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "وساعدته أنت في جدول الحسابات."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.75,
+     0.68
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "مدّخراتك لم تُمسّ."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "terrace",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "لم يطلب حمزة من جديد قط، ولم يذكر العربة أيضًا."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loan": "gave"
+      },
+      {
+       "loan": "plan"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.71,
+     0.49
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "جملتان قاسيتان، واحدة من كل منكما."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "riad",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وما زالت أمي تذكر الأمر حين تقلق عليكما."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.49,
+     0.71
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "mum",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "عشرون دقيقة حول البناية، وإبريق شاي حين عدت.",
+      "fx": [
+       [
+        "pour",
+        25
+       ]
+      ]
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "أمي تسمّيها \"المشية\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.6,
+     0.38
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ضحكت. وما زال حمزة لا يعرف كم آلمتك."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "dinner": "hitback"
+      },
+      {
+       "dinner": "break"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لدى حمزة الآن قائمة في هاتفه: \"ما الذي ساء، وما الذي تعلّمته.\"",
+      "en": "Hamza now has a list on his phone: \"What went wrong, what I learned.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "يقول إنها بدأت على شرفتك."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.55,
+     0.33
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ذهب إلى النوم وهو يصدّق ما كان يصدّقه حين جاء."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "night",
+    "grade": "moon",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "شكرك. وما زال يشعر أنه فاشل."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "balcony": "questions"
+      },
+      {
+       "balcony": "agreed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "اعتذر عن جملة الصيدلية، وقال إنه فخور بك."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "أعدت تلك الجملة في رأسك أكثر من أيّ شجار."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.24,
+     0.46
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "home",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "مسمّن وعسل، وصمت عن يوم السبت. أنتما بخير. إلى حد كبير.",
+      "en": "Msemen and honey, and silence about Saturday. You're fine. Mostly."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "hamza",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"إن كنت قد انزعجت.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "لاحظ كلمة \"إن\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "sorry": "real"
+      },
+      {
+       "sorry": "breakfast"
+      },
+      {}
+     ],
+     "is": 2
+    },
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "empty",
+    "bg": "street",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   }
+  ]
+ }
+}

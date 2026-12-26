@@ -21,7 +21,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.runtime.Composable
@@ -119,7 +118,8 @@ fun readParts(l: Lesson, level: Int): List<Speaker.Part> = buildList {
 /** A text that lights up while it's being read, with the current word highlighted, and scrolls into view. */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
-internal fun Spoken(text: String, key: String, cardId: Int, speaker: Speaker, style: TextStyle, modifier: Modifier = Modifier) {
+internal fun Spoken(words: String, key: String, cardId: Int, speaker: Speaker, style: TextStyle, modifier: Modifier = Modifier) {
+    val text = local(words)
     val active = speaker.speaking && speaker.cardId == cardId && speaker.partKey == key
     val requester = remember { BringIntoViewRequester() }
     LaunchedEffect(active) { if (active) runCatching { requester.bringIntoView() } }

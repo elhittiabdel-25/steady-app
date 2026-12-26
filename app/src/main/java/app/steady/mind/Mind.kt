@@ -63,7 +63,7 @@ object Episodes {
         val names = ctx.assets.list("mind").orEmpty().filter { it.endsWith(".json") }.sorted()
         // read by all the cores of the phone at once: the app opens sooner
         return names.parallelStream().map<Episode?> { n ->
-            runCatching { parse(JSONObject(ctx.assets.open("mind/$n").bufferedReader().use { it.readText() })) }.getOrNull()
+            runCatching { parse(JSONObject(ctx.assets.open(app.steady.data.Lang.file(ctx, "mind/$n")).bufferedReader().use { it.readText() })) }.getOrNull()
         }.collect(Collectors.toList()).filterNotNull().sortedWith(compareBy({ it.season }, { it.number }))
     }
 
@@ -164,7 +164,7 @@ class MindStore(ctx: Context, val episodes: List<Episode>) {
     var version by mutableIntStateOf(0)
         private set
     /** Which space is open: "steady" or "mind". */
-    var mode by mutableStateOf(p.getString("mode", "steady") ?: "steady")
+    var mode by mutableStateOf(p.getString("mode", null) ?: if (ctx.getSharedPreferences("steady", Context.MODE_PRIVATE).getBoolean("onboarded", false)) "steady" else "mind")
         private set
 
     fun switchTo(m: String) { mode = m; p.edit().putString("mode", m).apply() }
@@ -379,7 +379,7 @@ class MindStore(ctx: Context, val episodes: List<Episode>) {
         val all = obj("picks")
         return all.keys().asSequence().flatMap { ep ->
             val o = all.getJSONObject(ep)
-            o.keys().asSequence().map { sc -> val x = o.getJSONObject(sc); Pick(ep, sc, x.optInt("o"), x.optString("tag"), x.optString("bias"), x.optString("title")) }
+            o.keys().asSequence().map { sc -> val x = o.getJSONObject(sc); Pick(ep, sc, x.optInt("o"), x.optString("tag"), x.optString("bias"), episode(ep)?.scenes?.firstOrNull { it.id == sc }?.debrief?.title?.ifEmpty { null } ?: x.optString("title")) }
         }.toList()
     }
 

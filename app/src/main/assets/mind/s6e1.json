@@ -1770,11 +1770,11 @@
      "if": {
       "bonus": "planned"
      },
-     "text": "Salma moves into her first flat on her own next week. She's stressed, and short of money after the deposit. You still have your €500 treat money. You'd been eyeing new headphones."
+     "text": "Salma and Rayan move into their first flat next week. She's stressed, and short of money after the deposit. You still have your €500 treat money. You'd been eyeing new headphones."
     },
     {
      "if": {},
-     "text": "Salma moves into her first flat on her own next week. She's stressed, and short of money after the deposit. You have a bit left from the bonus, maybe €300. You'd been eyeing new headphones."
+     "text": "Salma and Rayan move into their first flat next week. She's stressed, and short of money after the deposit. You have a bit left from the bonus, maybe €300. You'd been eyeing new headphones."
     }
    ],
    "talk": [
@@ -2003,7 +2003,7 @@
       "text": [
        {
         "if": {},
-        "text": "Salma moves into her first flat on her own next week."
+        "text": "Salma and Rayan move into their first flat next week."
        }
       ]
      },

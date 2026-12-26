@@ -17,7 +17,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
-import androidx.compose.material3.Text
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -64,7 +63,7 @@ fun SteadyTheme(content: @Composable () -> Unit) {
 
 @Composable
 fun Eyebrow(text: String, color: Color = Pal.quiet, modifier: Modifier = Modifier) {
-    Text(text.uppercase(), color = color, fontSize = 12.sp, letterSpacing = 1.sp, fontWeight = FontWeight.Medium, modifier = modifier)
+    Text(app.steady.data.t(text).uppercase(), color = color, fontSize = 12.sp, letterSpacing = 1.sp, fontWeight = FontWeight.Medium, modifier = modifier)
 }
 
 @Composable

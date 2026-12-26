@@ -3,7 +3,7 @@ name: Playtest
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "all, shots, auto, film, tour, voices, call, from-s2e1", default: "film" }
+      mode: { description: "all, shots, auto, film, tour, voices, call, screens, from-s2e1; in Arabic: ar-tour ...", default: "film" }
 permissions:
   contents: write
 jobs:

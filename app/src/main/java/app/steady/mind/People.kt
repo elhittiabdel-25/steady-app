@@ -13,12 +13,14 @@ object People {
         Person("nadia", "Nadia", "Your colleague and friend"),
     )
 
+    /** for the languages where the verb follows whether it is a man or a woman */
+    val women = setOf("salma", "mum", "nadia", "ines", "lina", "lea", "sophie", "khadija", "roux", "durand", "bennani", "examiner")
     fun name(who: String) = all.firstOrNull { it.who == who }?.name ?: mapOf("theo" to "Théo", "ines" to "Inès", "lea" to "Léa", "vendor" to "The vendor")[who] ?: who.replaceFirstChar { it.uppercase() }
 
     /** A word for how things stand. */
     fun level(t: Float) = when {
         t >= 10 -> "Very close"
-        t >= 5 -> "Close"
+        t >= 5 -> "Close " // not the button "Close": the space tells them apart in the dictionary
         t >= 2 -> "Warm"
         t > -2 -> "Neutral"
         t > -5 -> "Strained"

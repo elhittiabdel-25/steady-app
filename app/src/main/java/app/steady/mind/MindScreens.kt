@@ -27,7 +27,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import app.steady.data.Lang
+import app.steady.ui.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -83,7 +84,7 @@ internal fun tagColor(tag: String) = when (tag) {
 // ---------------------------------------------------------------- home
 
 @Composable
-fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}) {
+fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}, onRestore: () -> Unit = {}) {
     @Suppress("UNUSED_VARIABLE") val v = m.version
     val seasons = m.episodes.groupBy { it.season }
     // the season you're in is open; the others fold away until you tap them
@@ -94,7 +95,7 @@ fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}) {
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        Text("Mind", style = Heading, fontSize = 28.sp)
+        if (!Lang.ar) Text("Mind", style = Heading, fontSize = 28.sp)
         Text("Play through real situations, see where your choices lead, and learn the psychology behind them. Your choices are remembered across the whole story.", style = Body)
 
         Panel(border = Pal.amber, onClick = { go(Screen.MindLive) }) {
@@ -177,6 +178,8 @@ fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}) {
         if (m.picks().isNotEmpty()) SecondaryButton("Your patterns", Modifier.fillMaxWidth()) { go(Screen.MindPatterns) }
         SecondaryButton("Voices and reading", Modifier.fillMaxWidth()) { go(Screen.Voices) }
         SecondaryButton("Save a backup of your progress", Modifier.fillMaxWidth()) { onBackup() }
+        SecondaryButton("Bring back a saved progress", Modifier.fillMaxWidth()) { onRestore() }
+        SecondaryButton("Credits and licences", Modifier.fillMaxWidth()) { go(Screen.Credits) }
         Box(Modifier.height(16.dp))
     }
 }
@@ -211,7 +214,7 @@ private fun EpisodeRow(m: MindStore, e: Episode, go: (Screen) -> Unit) {
             )
             if (done && !m.quizReady(e.id)) {
                 Text(
-                    "Quiz back ${m.quizDue(e.id)?.format(DateTimeFormatter.ofPattern("EEE d MMM", Locale.ENGLISH)) ?: "soon"}" + (m.quizScore(e.id)?.let { " · last $it/${e.quiz.size}" } ?: ""),
+                    "Quiz back ${m.quizDue(e.id)?.format(DateTimeFormatter.ofPattern(if (Lang.ar) "EEEE d MMMM" else "EEE d MMM", Lang.locale)) ?: "soon"}" + (m.quizScore(e.id)?.let { " · last $it/${e.quiz.size}" } ?: ""),
                     color = Pal.quiet, fontSize = 12.sp,
                     modifier = Modifier.clickable { m.quizNow(e.id); go(Screen.MindQuiz(e.id)) },
                 )
@@ -686,7 +689,7 @@ internal fun StatChanges(m: MindStore, o: Option) {
                     Text(if (d > 0) "▲" else "▼", color = col, fontSize = 11.sp)
                     Text(defs.firstOrNull { it.key == key }?.name ?: key, color = Pal.text2, fontSize = 13.sp)
                     Text(
-                        if (money) "€" + String.format(Locale.ENGLISH, "%.1f", v) + "k" else String.format(Locale.ENGLISH, "%.1f", v).removeSuffix(".0") + " / 10",
+                        if (money) (if (Lang.ar) Lang.money(v) + " " + Lang.moneyUnit(v) else "€" + String.format(Locale.ENGLISH, "%.1f", v) + "k") else String.format(Locale.ENGLISH, "%.1f", v).removeSuffix(".0") + " / 10",
                         color = col, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
                     )
                 }
@@ -697,7 +700,8 @@ internal fun StatChanges(m: MindStore, o: Option) {
 
 /** "Salma will remember that." for the people a choice affected; null if nobody. */
 fun trustLine(t: Map<String, Float>): String? {
-    val names = t.filter { it.value != 0f }.keys.map { People.name(it) }
+    val who = t.filter { it.value != 0f }.keys.toList(); val names = who.map { app.steady.data.t(People.name(it)) }
+    if (Lang.ar) return if (who.isEmpty()) null else (if (who[0] in People.women) "ستتذكّر " else "سيتذكّر ") + names.joinToString(" و") + " هذا."
     return when (names.size) {
         0 -> null
         1 -> "${names[0]} will remember that."
@@ -878,8 +882,8 @@ internal fun Ending(m: MindStore, e: Episode, speaker: Speaker, pid: Int) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                 Text(st.name, color = Pal.text2, fontSize = 14.sp, modifier = Modifier.weight(1f))
                 Text(
-                    (if (money) "€${fmt(value)}k" else "${fmt(value)} / 10") +
-                        if (delta != 0f) "  (${if (delta > 0) "+" else ""}${fmt(delta)} this episode)" else "",
+                    if (Lang.ar) (if (money) "${Lang.money(value)} ${Lang.moneyUnit(value)}" else "${fmt(value)} / 10") + (if (delta != 0f) "  (${if (money) Lang.money(delta, true) else (if (delta > 0) "+" else "") + fmt(delta)} في هذه الحلقة)" else "")
+                    else (if (money) "€${fmt(value)}k" else "${fmt(value)} / 10") + (if (delta != 0f) "  (${if (delta > 0) "+" else ""}${fmt(delta)} this episode)" else ""),
                     color = if (delta >= 0f) Pal.teal else Color(0xFFE88A7A), fontSize = 14.sp, fontWeight = FontWeight.SemiBold,
                 )
             }
@@ -946,7 +950,7 @@ private fun SeasonRecap(m: MindStore, e: Episode) {
         Eyebrow("Season ${e.season} complete · ${e.topic}", Pal.amberSoft)
         Text("You saw through $saw of ${picks.size} traps", color = Pal.text, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
         val caught = picks.filter { it.tag == "fell" }.map { it.biasTitle }.distinct()
-        if (caught.isNotEmpty()) Text("The ones that caught you: " + caught.joinToString(", ") + ". Their idea cards are worth rereading.", color = Pal.text2, fontSize = 14.sp, lineHeight = 21.sp)
+        if (caught.isNotEmpty()) Text("The ones that caught you: " + caught.joinToString(Lang.comma) + ". Their idea cards are worth rereading.", color = Pal.text2, fontSize = 14.sp, lineHeight = 21.sp)
         else Text("None of the traps caught you this season.", color = Pal.text2, fontSize = 14.sp)
     }
 }

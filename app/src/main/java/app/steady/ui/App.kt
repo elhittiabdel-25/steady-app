@@ -16,6 +16,9 @@ import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.ime
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import app.steady.data.Lang
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.widthIn
@@ -28,8 +31,8 @@ import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
@@ -69,6 +72,7 @@ sealed interface Screen {
     data object Reset : Screen
     data object Path : Screen
     data object Voices : Screen
+    data object Credits : Screen
     data object MindHome : Screen
     data class MindPlay(val epId: String) : Screen
     data class MindCard(val id: Int) : Screen
@@ -83,15 +87,24 @@ sealed interface Screen {
 
 private val tabs = listOf(Screen.Today, Screen.Cards, Screen.Progress, Screen.MindHome)
 
+/** In Arabic the app is only the game: the daily practice ("Steady") is written in English. */
+private val MindStore.space get() = if (Lang.ar) "mind" else mode
+
 @Composable
-fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onReminders: (Boolean) -> Unit, onBackup: () -> Unit = {}, onRestore: () -> Unit = {}, open: String? = null) {
-    SteadyTheme {
+fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onReminders: (Boolean) -> Unit, onBackup: () -> Unit = {}, onRestore: () -> Unit = {}, onLanguage: (Boolean) -> Unit = {}, open: String? = null) {
+    val direction = if (Lang.ar) LayoutDirection.Rtl else LayoutDirection.Ltr
+    SteadyTheme { CompositionLocalProvider(LocalLayoutDirection provides direction) {
         Box(Modifier.fillMaxSize().background(Pal.ink)) {
-            if (!store.onboarded && open == null) {
-                Onboarding(store)
+            if (!store.welcomed && open == null) {
+                Welcome(onLanguage) { store.finishWelcome() }
                 return@Box
             }
-            val stack = remember { mutableStateListOf<Screen>(if (open == "live") Screen.MindLive else if (open == "mind") Screen.MindHome else if (open != null) Screen.MindPlay(open) else if (mind.mode == "mind") Screen.MindHome else Screen.Today) }
+            // the four numbers are only asked for when you first open the daily practice
+            if (!store.onboarded && open == null && mind.space == "steady") {
+                Onboarding(store) { onReminders(store.remindersOn) }
+                return@Box
+            }
+            val stack = remember { mutableStateListOf(if (open != null) opened(open) else if (mind.space == "mind") Screen.MindHome else Screen.Today) }
             val current = stack.last()
             fun go(s: Screen) { speaker.stop(); if (s in tabs) { stack.clear(); stack.add(s) } else stack.add(s) }
             fun back() { speaker.stop(); if (stack.size > 1) stack.removeAt(stack.size - 1) }
@@ -104,7 +117,7 @@ fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onR
 
             Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
                 if (current in tabs) {
-                    ModeSwitch(mind.mode) { m ->
+                    ModeSwitch(mind.space, { onLanguage(!Lang.ar) }) { m ->
                         mind.switchTo(m)
                         go(if (m == "mind") Screen.MindHome else Screen.Today)
                     }
@@ -120,7 +133,8 @@ fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onR
                         Screen.Reset -> ResetScreen(::back, ::go)
                         Screen.Path -> PathScreen(store, ::back)
                         Screen.Voices -> VoiceScreen(speaker, mind, ::back)
-                        Screen.MindHome -> MindHome(mind, ::go, onBackup)
+                        Screen.Credits -> CreditsScreen(::back)
+                        Screen.MindHome -> MindHome(mind, ::go, onBackup, onRestore)
                         is Screen.MindPlay -> androidx.compose.runtime.key(current.epId) { MindPlayer(mind, speaker, current.epId, ::back, ::go) }
                         is Screen.MindCard -> MindCardScreen(mind, speaker, current.id, ::back)
                         is Screen.MindQuiz -> MindQuiz(mind, current.epId, ::back)
@@ -140,14 +154,30 @@ fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onR
                 }
             }
         }
-    }
+    } }
+}
+
+/** Test runs only: the screen a name stands for, like "quiz:s1e1"; anything else is an episode. */
+private fun opened(name: String): Screen = when (name.substringBefore(':')) {
+    "live" -> Screen.MindLive
+    "mind" -> Screen.MindHome
+    "card" -> Screen.MindCard(name.substringAfter(':').toInt())
+    "quiz" -> Screen.MindQuiz(name.substringAfter(':'))
+    "replay" -> Screen.MindReplay(name.substringAfter(':'))
+    "case" -> Screen.MindCase(true)
+    "patterns" -> Screen.MindPatterns
+    "achievements" -> Screen.MindAchievements
+    "people" -> Screen.MindPeople
+    "voices" -> Screen.Voices
+    "credits" -> Screen.Credits
+    else -> Screen.MindPlay(name)
 }
 
 /** Switch between the two spaces: Steady (daily practice) and Mind (episodes). */
 @Composable
-private fun ModeSwitch(mode: String, onChange: (String) -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp).clip(RoundedCornerShape(50)).background(Pal.panel).padding(4.dp),
+private fun ModeSwitch(mode: String, onLanguage: () -> Unit, onChange: (String) -> Unit) = Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 12.dp, top = 8.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+    if (Lang.ar) Text("Steady ", style = Heading, fontSize = 28.sp, modifier = Modifier.weight(1f)) else Row(
+        Modifier.weight(1f).clip(RoundedCornerShape(50)).background(Pal.panel).padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         listOf("steady" to "Steady", "mind" to "Mind").forEach { (key, label) ->
@@ -160,6 +190,10 @@ private fun ModeSwitch(mode: String, onChange: (String) -> Unit) {
                 Text(label, color = if (on) Pal.onAmber else Pal.text2, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
             }
         }
+    }
+    // the other language, written in itself
+    Box(Modifier.padding(start = 8.dp).clip(RoundedCornerShape(50)).clickable(onClick = onLanguage).padding(horizontal = 10.dp, vertical = 11.dp)) {
+        Text(if (Lang.ar) "EN" else "ع", color = Pal.text2, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
     }
 }
 
@@ -188,7 +222,7 @@ private fun NavItem(label: String, icon: ImageVector, selected: Boolean, onClick
 
 /** First launch: the starting numbers you'll compare against in 3 months. */
 @Composable
-private fun Onboarding(store: Store) {
+private fun Onboarding(store: Store, onDone: () -> Unit) {
     var dread by remember { mutableStateOf(6) }
     val fears = remember { mutableStateListOf(6, 6, 6, 6) }
     Column(
@@ -213,7 +247,7 @@ private fun Onboarding(store: Store) {
             color = Pal.quiet, fontSize = 13.sp,
         )
         Spacer(Modifier.height(4.dp))
-        PrimaryButton("Start", Modifier.fillMaxWidth()) { store.finishOnboarding(dread, fears.toList()) }
+        PrimaryButton("Start", Modifier.fillMaxWidth()) { store.finishOnboarding(dread, fears.toList()); onDone() }
     }
 }
 

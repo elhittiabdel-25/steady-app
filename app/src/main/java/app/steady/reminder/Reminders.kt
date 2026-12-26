@@ -57,7 +57,8 @@ object Reminders {
 
     fun schedule(ctx: Context) {
         val p = prefs(ctx)
-        if (!p.getBoolean("remindersOn", true)) { cancel(ctx); return }
+        app.steady.data.Lang.start(ctx)
+        if (!p.getBoolean("remindersOn", true) || !p.getBoolean("onboarded", false) || app.steady.data.Lang.ar) { cancel(ctx); return }
         val target = next().toInstant().toEpochMilli()
         p.edit().putLong("remindAt", target).apply()
         val am = ctx.getSystemService(AlarmManager::class.java) ?: return
@@ -85,7 +86,8 @@ object Reminders {
         val p = prefs(ctx)
         val target = p.getLong("remindAt", 0L)
         val now = System.currentTimeMillis()
-        if (p.getBoolean("remindersOn", true) && target != 0L && now >= target - 60_000L && now - target < LATE_LIMIT_MS) show(ctx)
+        app.steady.data.Lang.start(ctx)
+        if (p.getBoolean("remindersOn", true) && p.getBoolean("onboarded", false) && !app.steady.data.Lang.ar && target != 0L && now >= target - 60_000L && now - target < LATE_LIMIT_MS) show(ctx)
         schedule(ctx)
     }
 

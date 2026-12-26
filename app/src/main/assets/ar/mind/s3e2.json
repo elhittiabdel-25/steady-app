@@ -1,0 +1,3911 @@
+{
+ "id": "s3e2",
+ "season": 3,
+ "number": 2,
+ "topic": "الآخرون",
+ "title": "فريق المهمة",
+ "intro": "يضعك كمال في فريق مهمة مشترك: لينا من البيانات، وجواد من مكتب أبوظبي، وأنت. قد تكون المجموعة أذكى من أيّ فرد فيها، أو أغبى بكثير. تُظهر هذه الحلقة الطرق الأربع المعروفة التي تخطئ بها المجموعات، وما يستطيع شخص واحد أن يفعله في كل منها.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "team",
+   "name": "Team spirit",
+   "start": 5
+  },
+  {
+   "key": "voice",
+   "name": "Your own voice",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "vendor2",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "happy",
+       "look": 1
+      },
+      {
+       "who": "julien",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الثلاثاء، 10:00 · اختيار مزوّد للرسائل النصية",
+     "say": {
+      "who": "julien",
+      "text": "إذن كلنا متّفقون: تكست فلو أرخص وأسرع. لنأخذ تكست فلو."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "كرّر الجميع المعلومات الثلاث نفسها عن تكست فلو: أرخص، وأسرع، ولوحة جميلة. لكنك رأيت الشهر الماضي شيئًا لا يعرفه أحد غيرك هنا: تعطّل تكست فلو يومين أثناء الجمعة البيضاء عند أحد العملاء، ولم يردّ فريق الدعم عندهم قط. لم يُذكر الأمر لأن أحدًا غيرك لا يعرفه، والاجتماع على وشك أن ينتهي."
+    }
+   ],
+   "choice": {
+    "prompt": "القرار على وشك أن يُتّخذ.",
+    "options": [
+     {
+      "text": "تحتفظ بها لنفسك. الفريق متّفق، وانقطاع واحد قد يحدث لأيّ أحد.",
+      "tag": "fell",
+      "set": {
+       "vendor2": "quiet"
+      },
+      "stats": {
+       "voice": -2,
+       "trust": -1
+      },
+      "note": "في نوفمبر، تعطّل تكست فلو ست ساعات.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "worried",
+         "look": -1
+        }
+       ],
+       "caption": "نوفمبر · الجمعة البيضاء",
+       "say": {
+        "who": "christian",
+        "text": "ست ساعات بلا رسائل نصية. في الجمعة البيضاء. ألم يتحقّق أحد من هذا المزوّد؟"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يقع الاختيار على تكست فلو. وفي نوفمبر، يتعطّل ست ساعات في أكثر أيام السنة ازدحامًا. وكنت تعرف."
+       }
+      ]
+     },
+     {
+      "text": "\"شيء قد أكون الوحيد الذي يعرفه: تعطّلوا مرة يومين كاملين.\"",
+      "tag": "resisted",
+      "set": {
+       "vendor2": "shared"
+      },
+      "stats": {
+       "voice": 2,
+       "trust": 2,
+       "team": 1
+      },
+      "note": "وجدت لينا انقطاعين آخرين. واخترتم المزوّد الآخر.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.3,
+         "face": "surprised",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "lina",
+        "text": "لحظة، أتحقّق... انقطاعان آخران هذا العام. أحسنت الملاحظة."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تصمت القاعة، ثم تبحث لينا فتجد انقطاعين آخرين. وتغيّر المجموعة رأيها في خمس دقائق. ويقول جواد: \"حسنًا، ماذا يعرف كل منا أيضًا ولم نقله؟\""
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "تكتب إلى كمال بعد الاجتماع، حتى لا يُحرج أحد في القاعة.",
+      "tag": "mixed",
+      "set": {
+       "vendor2": "email"
+      },
+      "stats": {
+       "voice": 0,
+       "trust": 1,
+       "team": -1
+      },
+      "note": "ألغى كمال القرار. وشعر الفريق بأنه تُجووز.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "الأربعاء",
+       "say": {
+        "who": "julien",
+        "text": "إذن القرار الذي اتخذناه معًا أُلغي برسالة؟"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يلغي كمال القرار، وهذه هي النتيجة الصحيحة. لكن الفريق يعرف أن قراره أُلغي من وراء ظهره، ويستاء جواد من ذلك."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "hiddenprofile",
+    "title": "المجموعات تناقش ما يعرفه الجميع أصلًا",
+    "body": "تميل الاجتماعات إلى الدوران حول المعلومات التي يشترك فيها الجميع، لأن الآخرين يؤكّدونها ويبدو ذكرها آمنًا. أما المعلومات التي يعرفها شخص واحد فقط، وهي الأنفع في الغالب، فنادرًا ما تُطرح. لذلك قد تتخذ المجموعات قرارات أسوأ من قرارات أكثر أفرادها اطّلاعًا.",
+    "research": "أعطى ستاسر وتيتوس (1985) أفراد المجموعات معلومات مختلفة جزئيًّا عن مرشّحين. ولم يكن ممكنًا تحديد أفضل مرشّح إلا بجمع المعلومات الفريدة. لكن المجموعات ناقشت المعلومات المشتركة في معظم الوقت، واختارت عادةً المرشّح الخاطئ. وأكّدت دراسات كثيرة منذ ذلك الحين مشكلة \"الملف المخفي\" هذه.",
+    "better": "قبل قرار جماعي، اسأل بوضوح: \"ماذا يعرف كل واحد منكم وقد لا يعرفه الآخرون؟\" وإن كانت لديك معلومة فريدة، فقلها على أنها معلومة، لا انتقاد."
+   },
+   "next": "order",
+   "talk": [
+    {
+     "who": "julien",
+     "line": [
+      {
+       "if": {},
+       "text": "هل من اعتراض قبل أن نوقّع؟ واحد..."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"لا، يبدو جيدًا.\"",
+       "answer": "اثنان...",
+       "face": "happy",
+       "stats": {
+        "voice": -0.5
+       }
+      },
+      {
+       "text": "\"شيء واحد، في الحقيقة.\"",
+       "answer": "تفضّل.",
+       "face": "thinking",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "تنظر في ملاحظاتك وتتردّد.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "الثلاثاء، 10:00\nاختيار مزوّد للرسائل النصية",
+      "score": "score_light",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.6,
+       0.38
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.19,
+        "look": 1
+       },
+       {
+        "who": "lina",
+        "face": "happy",
+        "x": 0.5,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.82,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إذن كلنا متّفقون: تكست فلو أرخص وأسرع. لنأخذ تكست فلو.",
+        "en": "So we all agree: TextFlow is cheaper and faster. Let's go with TextFlow."
+       }
+      ],
+      "who": "julien",
+      "pan": [
+       0.62,
+       0.55
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كرّر الجميع المعلومات الثلاث نفسها عن تكست فلو: أرخص، وأسرع، ولوحة جميلة."
+       }
+      ]
+     },
+     {
+      "shot": "title",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "happy"
+       },
+       {
+        "who": "lina",
+        "face": "thinking"
+       },
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "ines",
+        "face": "smug"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكنك رأيت الشهر الماضي شيئًا لا يعرفه أحد غيرك هنا:"
+       }
+      ],
+      "score": "",
+      "tr": "fade"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تعطّل تكست فلو يومين أثناء الجمعة البيضاء عند أحد العملاء، ولم يردّ فريق الدعم عندهم قط."
+       }
+      ],
+      "tr": "hold"
+     },
+     {
+      "shot": "insert",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "insert": {
+       "kind": "note",
+       "title": "تكست فلو",
+       "lines": [
+        "أرخص",
+        "أسرع",
+        "لوحة جميلة",
+        "تعطّل يومين. الجمعة البيضاء."
+       ]
+      },
+      "sfx": "sting",
+      "secs": 7.15,
+      "fx": [
+       [
+        "paper2",
+        0.05
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لم يُذكر الأمر لأن أحدًا غيرك لا يعرفه، والاجتماع على وشك أن ينتهي."
+       }
+      ],
+      "score": "score_tense"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "julien",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "نوفمبر\nالجمعة البيضاء",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.76,
+        0.54
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ست ساعات بلا رسائل نصية. في الجمعة البيضاء. ألم يتحقّق أحد من هذا المزوّد؟"
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يقع الاختيار على تكست فلو."
+        }
+       ],
+       "pan": [
+        0.72,
+        0.65
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وفي نوفمبر، يتعطّل ست ساعات في أكثر أيام السنة ازدحامًا."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وكنت تعرف."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.51,
+        0.44
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لحظة، أتحقّق... انقطاعان آخران هذا العام. أحسنت الملاحظة."
+        }
+       ],
+       "who": "lina",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "surprised",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تصمت القاعة، ثم تبحث لينا فتجد انقطاعين آخرين."
+        }
+       ],
+       "pan": [
+        0.64,
+        0.57
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتغيّر المجموعة رأيها في خمس دقائق."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حسنًا، ماذا يعرف كل منا أيضًا ولم نقله؟"
+        }
+       ],
+       "who": "julien"
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "day",
+       "chars": [],
+       "card": "الأربعاء",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.55,
+        0.33
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "إذن القرار الذي اتخذناه معًا أُلغي برسالة؟"
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يلغي كمال القرار، وهذه هي النتيجة الصحيحة."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن الفريق يعرف أن قراره أُلغي من وراء ظهره، ويستاء جواد من ذلك."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "الخميس، 17:50",
+     "say": {
+      "who": "christian",
+      "text": "أضف العملاء الذين ألغوا الاشتراك إلى إرسال الغد. ثمانون ألفًا منهم. أنا أتحمّل المسؤولية. نفّذ فقط."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "إرسال رسائل تسويقية إلى من ألغوا الاشتراك مخالف للقانون ولقواعد شركتك. لكن كمال مديرك، ويقول إنه يتحمّل المسؤولية، والوقت متأخّر، وهو يبتعد بالفعل."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تفعل؟",
+    "options": [
+     {
+      "text": "ترسلها. إنه مديرك، وقد تحمّل المسؤولية عنها.",
+      "tag": "fell",
+      "set": {
+       "order": "obeyed"
+      },
+      "stats": {
+       "trust": 0,
+       "voice": -3
+      },
+      "note": "ثلاث شكاوى إلى هيئة حماية البيانات. واسمك على الإرسال.",
+      "panel": {
+       "bg": "phone",
+       "chars": [],
+       "caption": "الاثنين",
+       "props": [
+        "msg_legal"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "ينطلق الإرسال. وبحلول الاثنين، مئات الردود الغاضبة وثلاث شكاوى إلى هيئة حماية البيانات. ويُظهر سجلّ الإرسال من أطلقه: أنت."
+       }
+      ]
+     },
+     {
+      "text": "\"لا أستطيع أن أرسل هذا، إنه غير قانوني. لكني أستطيع أن أبني شيئًا الليلة.\"",
+      "tag": "resisted",
+      "set": {
+       "order": "refused"
+      },
+      "stats": {
+       "trust": 1,
+       "voice": 3
+      },
+      "note": "تذمّر كمال، ثم قال: \"افعل الأخرى إذن.\"",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "angry",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "...حسنًا. نفّذ حملتك الأخرى. وأرسل لي القاعدة، أريد أن أقرأها."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتوقّف. إنه منزعج، من الموقف في معظم الأمر. ترسل إليه القاعدة، فيقرؤها ولا يقول عنها شيئًا بعد ذلك. وتنجح الحملة البديلة إلى حد لا بأس به."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "ترسلها، وتحوّل طلبه إلى بريدك، حتى تحمي نفسك.",
+      "tag": "mixed",
+      "set": {
+       "order": "covered"
+      },
+      "stats": {
+       "voice": -1
+      },
+      "note": "أنت محميّ. أما العملاء الـ80,000 فلا.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تحمي نفسك، قليلًا. لكن العملاء يتلقّون رسائل رفضوها، وعبارة \"طُلب مني ذلك\" لا تجعلك تشعر بأيّ تحسّن."
+       }
+      ]
+     },
+     {
+      "text": "\"أنت تعرف أني لن أفعل. كما حدث مع الـ3.1%.\"",
+      "tag": "resisted",
+      "needs": {
+       "s2e4/numbers": "1"
+      },
+      "lock": "كان عليك أن تتمسّك بالـ3.1%",
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتوقّف عند الباب. إنه يتذكّر. كان غاضبًا جدًّا ليوم كامل، ثم جاء التدقيق، وكان رقمك هو الوحيد الذي صمد. يقول: \"حسنًا. ما الذي نستطيع أن نفعله ويكون قانونيًّا؟\" تبنيان معًا حملة لطلب الموافقة من جديد، ويطلب هو البيتزا."
+       }
+      ],
+      "note": "تذكّر الـ3.1%.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "حسنًا. ما الذي نستطيع أن نفعله ويكون قانونيًّا؟"
+       }
+      },
+      "trust": {
+       "christian": 2
+      },
+      "stats": {
+       "voice": 2
+      },
+      "set": {
+       "order": "refused"
+      }
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "obedience",
+    "title": "\"أنا أتحمّل المسؤولية\" جملة قوية",
+    "body": "يذهب الناس العاديون أبعد بكثير مما يتوقّعون حين يطلب منهم ذلك صاحب سلطة ويتحمّل المسؤولية. ننتقل من \"هل هذا صحيح؟\" إلى \"هل أفعل ما طُلب مني؟\". وضغط الوقت وابتعاد صاحب السلطة يجعلان الأمر أسهل.",
+    "research": "في تجارب ميلغرام (1963)، واصل نحو 65% من المشاركين إعطاء شخص آخر ما ظنّوه صدمات كهربائية خطيرة، لأن باحثًا بمعطف رمادي طلب منهم ذلك وقال إنه المسؤول. وأطاع عدد أقل حين كان صاحب السلطة غائبًا أو حين رفض مشارك آخر. ووجدت إعادة جزئية أجراها برغر (2009) نسبًا مشابهة حتى النقطة التي يُسمح أخلاقيًّا باختبارها.",
+    "better": "حين يبدو لك أمر ما خاطئًا، اسأل: \"هل كنت سأفعل هذا لو لم يطلبه مني أحد؟\" ارفض الفعل لا الشخص، واعرض طريقًا مشروعًا إلى هدفه."
+   },
+   "next": "x_outage",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "هل من مشكلة؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"لا، لا مشكلة.\"",
+       "answer": "جيد. غدًا في الثامنة صباحًا.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"نعم، في الحقيقة. مشكلة قانونية.\"",
+       "answer": "...أيّ مشكلة قانونية؟",
+       "face": "surprised",
+       "stats": {
+        "voice": 0.5
+       }
+      },
+      {
+       "text": "\"هل أتحقّق من شيء أولًا؟\"",
+       "answer": "بسرعة.",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "evening",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "card": "الخميس، 17:50",
+      "score": "",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أضف العملاء الذين ألغوا الاشتراك إلى إرسال الغد. ثمانون ألفًا منهم. أنا أتحمّل المسؤولية. نفّذ فقط."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [],
+      "insert": {
+       "kind": "number",
+       "lines": [
+        "80,000"
+       ],
+       "sub": "أشخاص قالوا كفى"
+      },
+      "sfx": "hit",
+      "secs": 3.3375
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إرسال رسائل تسويقية إلى من ألغوا الاشتراك مخالف للقانون ولقواعد شركتك."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral",
+        "x": 0.8,
+        "look": -1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.25,
+        "look": 1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكن كمال مديرك، ويقول إنه يتحمّل المسؤولية، والوقت متأخّر، وهو يبتعد بالفعل."
+       }
+      ],
+      "score": "score_tense",
+      "pan": [
+       0.51,
+       0.44
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "evening",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "card": "الاثنين",
+       "score": "",
+       "secs": 3.0,
+       "pan": [
+        0.23,
+        0.45
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_home2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "insert": {
+        "kind": "phone",
+        "title": "الشؤون القانونية · عاجل",
+        "lines": [
+         "3 شكاوى إلى هيئة حماية البيانات بسبب إرسال الجمعة.",
+         "من أطلقه؟ اجتماع في التاسعة."
+        ]
+       },
+       "secs": 6.24375,
+       "fx": [
+        [
+         "msg1",
+         0.3
+        ],
+        [
+         "pop",
+         0.85
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ينطلق الإرسال.",
+         "fx": [
+          [
+           "sent",
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وبحلول الاثنين، مئات الردود الغاضبة وثلاث شكاوى إلى هيئة حماية البيانات.",
+         "fx": [
+          [
+           "msgs",
+           23
+          ]
+         ]
+        }
+       ],
+       "score": "score_tense",
+       "pan": [
+        0.16,
+        0.38
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "insert",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [],
+       "insert": {
+        "kind": "note",
+        "title": "سجلّ الإرسال",
+        "lines": [
+         "الجمعة، 09:02",
+         "80,000 مستلم",
+         "أطلقه: أنت"
+        ]
+       },
+       "score": "",
+       "sfx": "sting",
+       "secs": 6.0875,
+       "fx": [
+        [
+         "paper1",
+         0.05
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "home",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 2.0
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "...حسنًا. نفّذ حملتك الأخرى. وأرسل لي القاعدة، أريد أن أقرأها."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتوقّف. إنه منزعج، من الموقف في معظم الأمر."
+        }
+       ],
+       "pan": [
+        0.49,
+        0.56
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ترسل إليه القاعدة، فيقرؤها ولا يقول عنها شيئًا بعد ذلك.",
+         "fx": [
+          [
+           "sent",
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتنجح الحملة البديلة إلى حد لا بأس به."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تحمي نفسك، قليلًا."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن العملاء يتلقّون رسائل رفضوها، وعبارة \"طُلب مني ذلك\" لا تجعلك تشعر بأيّ تحسّن."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.49
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "حسنًا. ما الذي نستطيع أن نفعله ويكون قانونيًّا؟"
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتوقّف عند الباب. إنه يتذكّر."
+        }
+       ],
+       "pan": [
+        0.41,
+        0.48
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كان غاضبًا جدًّا ليوم كامل، ثم جاء التدقيق، وكان رقمك هو الوحيد الذي صمد."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يقول: \"حسنًا.\""
+        }
+       ],
+       "pan": [
+        0.37,
+        0.59
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "\"ما الذي نستطيع أن نفعله ويكون قانونيًّا؟\""
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "evening",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تبنيان معًا حملة لطلب الموافقة من جديد، ويطلب هو البيتزا."
+        }
+       ],
+       "pan": [
+        0.16,
+        0.23
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_outage",
+   "echo": true,
+   "needs": {
+    "s3e2/vendor2": "0"
+   },
+   "because": "سكتّ عن انقطاع تكست فلو.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "بعد عشرة أيام، 8:50",
+     "say": {
+      "who": "lina",
+      "text": "تكست فلو متعطّل. منذ السادسة. وخط الدعم عندهم يشغّل الموسيقى. هل تحقّق منهم أحد قبل أن نوقّع؟"
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "لم تخرج 120,000 رسالة تأكيد. الناس واقفون عند نقاط الاستلام بلا رمز. لينا تسأل القاعة. ولا أحد في القاعة يعرف أنك كنت تعرف."
+    }
+   ],
+   "choice": {
+    "prompt": "الجو صامت. ماذا تفعل؟",
+    "options": [
+     {
+      "text": "\"كنت أعرف. تعطّلوا يومين العام الماضي. ولم أقل ذلك.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "لا أحد يصرخ، وهذا أسوأ. تومئ لينا برأسها ببطء. ولاحقًا ترسل إليك قائمة فارغة، عنوانها \"أشياء نقولها بصوت عالٍ قبل أن نوقّع\". تريدك أن تكون الأول."
+       }
+      ],
+      "note": "أنت الأول في القائمة.",
+      "stats": {
+       "voice": 1
+      }
+     },
+     {
+      "text": "تسكت، وتكون أول من يجد حلًّا بديلًا.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "بحلول الحادية عشرة، تكون قد نقلت الرسائل إلى المزوّد القديم. يسمّونك بطلًا. وتتركهم يفعلون."
+       }
+      ],
+      "note": "سمّوك بطلًا.",
+      "stats": {
+       "voice": -1
+      }
+     },
+     {
+      "text": "تخبر لينا وحدها، على انفراد.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "تشكرك لأنك أخبرتها. ثم تسأل من يعرف غيرك، والآن تسكت هي أيضًا."
+       }
+      ],
+      "note": "صرتما الآن اثنين تسكتان."
+     }
+    ]
+   },
+   "next": "loafing",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "بعد عشرة أيام، 8:50",
+      "secs": 5.0375,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "سكتّ عن انقطاع تكست فلو.",
+      "pan": [
+       0.76,
+       0.54
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تكست فلو متعطّل. منذ السادسة. وخط الدعم عندهم يشغّل الموسيقى. هل تحقّق منهم أحد قبل أن نوقّع؟"
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.78,
+       0.71
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لم تخرج 120,000 رسالة تأكيد."
+       }
+      ],
+      "pan": [
+       0.72,
+       0.65
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "الناس واقفون عند نقاط الاستلام بلا رمز."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لينا تسأل القاعة. ولا أحد في القاعة يعرف أنك كنت تعرف."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لا أحد يصرخ، وهذا أسوأ. تومئ لينا برأسها ببطء.",
+         "en": "Nobody shouts, which is worse. Lina nods slowly."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ولاحقًا ترسل إليك قائمة فارغة، عنوانها \"أشياء نقولها بصوت عالٍ قبل أن نوقّع\".",
+         "fx": [
+          [
+           "msg1",
+           9
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "تريدك أن تكون الأول."
+        }
+       ],
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "بحلول الحادية عشرة، تكون قد نقلت الرسائل إلى المزوّد القديم."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يسمّونك بطلًا. وتتركهم يفعلون."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تشكرك لأنك أخبرتها."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم تسأل من يعرف غيرك، والآن تسكت هي أيضًا."
+        }
+       ],
+       "pan": [
+        0.42,
+        0.64
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "loafing",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "lina",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "julien",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "بعد أسبوعين",
+     "say": {
+      "who": "lina",
+      "text": "إذن... من كتب خطة الاختبار؟ قلنا إن \"الفريق\" سيفعل."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "قبل ثلاثة أسابيع، اتّفق الفريق: \"سنساهم جميعًا في خطة الاختبار\". واليوم موعدها. وكل واحد منكم افترض أن الآخرين يقومون بمعظمها. في الملف المشترك أحد عشر سطرًا."
+    }
+   ],
+   "choice": {
+    "prompt": "كيف تصلح الأمر من الآن فصاعدًا؟",
+    "options": [
+     {
+      "text": "\"في المرة القادمة، لنبذل جميعًا جهدًا أكبر. نحن أفضل من هذا.\"",
+      "tag": "fell",
+      "set": {
+       "loafing": "harder"
+      },
+      "stats": {
+       "team": -1
+      },
+      "note": "في المرة التالية، كان في الملف أربعة عشر سطرًا.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "neutral",
+         "look": 0
+        }
+       ],
+       "caption": "المرحلة التالية",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يوافق الجميع بصدق. وفي المرحلة التالية، يحدث الشيء نفسه. النوايا الحسنة لا تصلح نظامًا لا يملك فيه أحد شيئًا."
+       }
+      ]
+     },
+     {
+      "text": "تقسمها إلى ثلاثة أجزاء، مع اسم واحد وتاريخ واحد على كل منها.",
+      "tag": "resisted",
+      "set": {
+       "loafing": "owners"
+      },
+      "stats": {
+       "team": 2,
+       "trust": 1
+      },
+      "note": "اكتملت الخطة يوم الجمعة. وسأل كمال من نظّمها.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "lina",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "الجمعة",
+       "say": {
+        "who": "julien",
+        "text": "انتهيت. بصراحة، الأمر أسهل حين أعرف بالضبط ما هو لي."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تأخذ لينا البيانات، وجواد أبوظبي، وأنت جزء البريد. ومع الأسماء بجانب المهام، تكتمل الخطة يوم الجمعة."
+       }
+      ]
+     },
+     {
+      "text": "تكملها بنفسك الليلة. هذا أسرع من ملاحقة ثلاثة أشخاص.",
+      "tag": "mixed",
+      "set": {
+       "loafing": "alone"
+      },
+      "stats": {
+       "team": -1,
+       "trust": 1
+      },
+      "note": "انتهت عند منتصف الليل. ولم يتعلّم أحد غيرك شيئًا.",
+      "panel": {
+       "bg": "night",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "sad",
+         "look": 0
+        }
+       ],
+       "caption": "23:50",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "الخطة جاهزة، وأنت منهك. وصار الفريق يتوقّع منك بصمت أن تسدّ كل ثغرة."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "loafing",
+    "title": "عمل الجميع هو عمل لا أحد",
+    "body": "حين تكون المساهمات الفردية غير ظاهرة ومجمّعة، يميل الناس إلى بذل جهد أقل، دون أن يدركوا ذلك عادةً. ليس كسلًا، بل لأن جزء كل شخص يبدو غير مهم، ولأن كل واحد يفترض أن الآخرين يغطّونه.",
+    "research": "طلب لاتانيه وويليامز وهاركنز (1979) من الناس أن يصفّقوا ويصرخوا بأعلى ما يستطيعون. أنتجت مجموعات من ستة أشخاص ضجيجًا أقل بكثير لكل شخص مما أنتجه الأفراد، حتى حين ظنّوا فقط أن آخرين يصرخون معهم. ووجد تحليل جامع لـ78 دراسة أجراه كاراو وويليامز (1993) أن التأثير ثابت، وأنه يتقلّص حين يمكن تحديد المساهمات الفردية.",
+    "better": "أعطِ كل مهمة مشتركة صاحبًا واحدًا معروفًا وتاريخًا. واجعل المساهمات ظاهرة. \"الفريق سيفعل ذلك\" تعني أن لا أحد سيفعل."
+   },
+   "next": "paris",
+   "talk": [
+    {
+     "who": "lina",
+     "line": [
+      {
+       "if": {},
+       "text": "ظننت أن جواد يكتب الجزء الرئيسي. جواد؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"ظننت أنكِ أنتِ يا لينا.\"",
+       "answer": "رائع. إذن لا أحد.",
+       "face": "angry"
+      },
+      {
+       "text": "\"أظن أن كلًّا منا ظن أن غيره يفعل. الخطأ خطئي أيضًا.\"",
+       "answer": "حسنًا. على الأقل نحن صادقون.",
+       "face": "thinking",
+       "stats": {
+        "team": 0.5
+       }
+      },
+      {
+       "text": "\"ليس عملي، أنا قمت بجزئي.\"",
+       "answer": "أيّ جزء؟",
+       "face": "angry",
+       "stats": {
+        "team": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "day",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [],
+      "card": "بعد أسبوعين",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_tense",
+      "pan": [
+       0.69,
+       0.47
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_meeting1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "إذن... من كتب خطة الاختبار؟ قلنا إن \"الفريق\" سيفعل."
+       }
+      ],
+      "who": "lina",
+      "pan": [
+       0.67,
+       0.6
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قبل ثلاثة أسابيع، اتّفق الفريق: \"سنساهم جميعًا في خطة الاختبار\"."
+       }
+      ],
+      "pan": [
+       0.74,
+       0.67
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "واليوم موعدها. وكل واحد منكم افترض أن الآخرين يقومون بمعظمها."
+       }
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "julien",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "في الملف المشترك أحد عشر سطرًا."
+       }
+      ],
+      "pan": [
+       0.62,
+       0.55
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "lina",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "day",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "المرحلة التالية",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.28,
+        0.5
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يوافق الجميع بصدق. وفي المرحلة التالية، يحدث الشيء نفسه.",
+         "en": "Everyone agrees, sincerely. Next sprint, the same thing happens."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "neutral",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "النوايا الحسنة لا تصلح نظامًا لا يملك فيه أحد شيئًا."
+        }
+       ],
+       "sfx": "sting",
+       "score": "",
+       "pan": [
+        0.15,
+        0.22
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "الجمعة",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.58,
+        0.36
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "انتهيت. بصراحة، الأمر أسهل حين أعرف بالضبط ما هو لي."
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "lina",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تأخذ لينا البيانات، وجواد أبوظبي، وأنت جزء البريد."
+        }
+       ],
+       "pan": [
+        0.53,
+        0.46
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ومع الأسماء بجانب المهام، تكتمل الخطة يوم الجمعة."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [],
+       "card": "23:50",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.33,
+        0.55
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_night2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "الخطة جاهزة، وأنت منهك.",
+         "en": "The plan is ready, and you're exhausted."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "night",
+       "grade": "moon",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وصار الفريق يتوقّع منك بصمت أن تسدّ كل ثغرة."
+        }
+       ],
+       "pan": [
+        0.47,
+        0.54
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "paris",
+   "panels": [
+    {
+     "bg": "cafe",
+     "chars": [
+      {
+       "who": "ines",
+       "x": 0.3,
+       "face": "smug",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "neutral",
+       "look": -1
+      }
+     ],
+     "caption": "الأربعاء · استراحة القهوة في دبي",
+     "say": {
+      "who": "ines",
+      "text": "فشل الاختبار بسبب أبوظبي طبعًا. إنهم يفسدون الأمور دائمًا هناك."
+     },
+     "props": [
+      "coffee"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "فشل أول إرسال تجريبي. ولا أحد يعرف السبب بعد. لكن القصة واضحة بالفعل في مكتب دبي: الذنب ذنب أبوظبي. إنهم متكبّرون وبطيئون و\"لا يفهمون\". تدرك أنك تهزّ رأسك لهذه القصص منذ أشهر، وأنك بالكاد التقيت بأحد من أبوظبي سوى جواد، الذي كان رائعًا."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول؟",
+    "options": [
+     {
+      "text": "\"أبوظبي كالعادة.\" الجميع متعب، وهذا يقرّب الفريق.",
+      "tag": "fell",
+      "set": {
+       "paris": "joined"
+      },
+      "stats": {
+       "team": -2
+      },
+      "note": "كان الخطأ في قالب دبي. وسمع جواد عبارة \"أبوظبي كالعادة\".",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "الجمعة",
+       "say": {
+        "who": "julien",
+        "text": "كان الخطأ في قالبكم أنتم، بالمناسبة. وسمعت ما قيل عنا."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يوم الجمعة، يتبيّن أن الخطأ كان في قالب من دبي. وقد سمع جواد ما قيل في المطبخ. يبقى مهذّبًا، ويتوقّف عن مشاركة مسودّاته المبكّرة معك."
+       }
+      ]
+     },
+     {
+      "text": "\"لا نعرف بعد. لننظر في السجلّات قبل أن نلوم أحدًا.\"",
+      "tag": "resisted",
+      "set": {
+       "paris": "fair"
+      },
+      "stats": {
+       "team": 2,
+       "voice": 1
+      },
+      "note": "كان الخطأ في قالب من دبي. وساعد جواد في إصلاحه خلال ساعة.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "julien",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "happy",
+         "look": -1
+        }
+       ],
+       "caption": "الجمعة",
+       "say": {
+        "who": "julien",
+        "text": "وجدتها. سطر واحد في القالب. هل تريد أن أريك؟"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تهزّ إيناس كتفيها. وحين تصل السجلّات، يكون الخطأ في قالب من دبي. تتّصل بجواد، فيجد الحل خلال ساعة. وتهدأ قصص \"أبوظبي\" قليلًا."
+       }
+      ]
+     },
+     {
+      "text": "تغيّر الموضوع. لا يستحق جدالًا مع فريقك.",
+      "tag": "mixed",
+      "set": {
+       "paris": "silent"
+      },
+      "stats": {
+       "team": 0
+      },
+      "note": "واصلت القصة عن أبوظبي النمو.",
+      "panel": {
+       "bg": "cafe",
+       "chars": [
+        {
+         "who": "ines",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "props": [
+        "coffee"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "لا تضيف إليها، لكنك لا توقفها أيضًا. وحين يُعرف السبب الحقيقي، لا يتذكّر أحد أن يصحّح القصة."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "ingroup",
+    "title": "نحن وهم، من لا شيء تقريبًا",
+    "body": "نفضّل مجموعتنا ونرى المجموعات الأخرى أكثر تشابهًا وأقل كفاءة، حتى حين تكون المجموعات اعتباطية. يكفي مكتب آخر أو فريق آخر أو طابق آخر. وعندها يؤكّد كل فشل القصة عن \"هم\"، ويصبح كل نجاح لهم حظًّا.",
+    "research": "في دراسات \"المجموعات الدنيا\" لتاجفيل (1971)، قُسّم فتيان إلى مجموعات على أساس تافه، يُفترض أنه تفضيلهم لوحات كلي أو كاندينسكي. ومع ذلك أعطوا مكافآت أكثر لأفراد مجموعتهم، حتى إنهم ضحّوا بالمكسب الكلّي ليحتفظوا بتفوّق على المجموعة الأخرى. وأظهرت دراسات كثيرة منذ ذلك الحين كم يكفي القليل لخلق \"نحن\" و\"هم\".",
+    "better": "حين تسمع \"إنهم دائمًا...\"، اطلب الحالة المحدّدة والدليل. وتعرّف على شخص واحد من المجموعة الأخرى بالاسم. وانتظر الوقائع قبل أن تلوم أحدًا."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "ines",
+     "line": [
+      {
+       "if": {},
+       "text": "أنت توافقني، صح؟ رأيت كيف يعملون."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"نعم، كالعادة.\"",
+       "answer": "أرأيت!",
+       "face": "smug",
+       "stats": {
+        "team": -0.5
+       }
+      },
+      {
+       "text": "\"في الحقيقة، جواد كان رائعًا معي.\"",
+       "answer": "جواد هو الاستثناء.",
+       "face": "thinking",
+       "stats": {
+        "team": 0.5
+       }
+      },
+      {
+       "text": "\"أنا لا أعرفهم.\"",
+       "answer": "محظوظ أنت.",
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "search",
+    "title": "السجلّات",
+    "intro": "الجميع يقول: \"إنها أبوظبي\". يمكنك أن تفتح ثلاثة ملفات.",
+    "bg": "office",
+    "looks": 3,
+    "spots": [
+     {
+      "x": 0.14,
+      "y": 0.52,
+      "name": "سجلّ اختبار أبوظبي",
+      "clue": "كله أخضر. أرسله جواد في 14:02.",
+      "good": true
+     },
+     {
+      "x": 0.34,
+      "y": 0.68,
+      "name": "الرسائل",
+      "clue": "\"أبوظبي بطيئة من جديد\" (وافق أربعة أشخاص)",
+      "good": false
+     },
+     {
+      "x": 0.54,
+      "y": 0.5,
+      "name": "القالب، النسخة 7",
+      "clue": "آخر تعديل: 13:58، من... مكتبك أنت.",
+      "good": true
+     },
+     {
+      "x": 0.74,
+      "y": 0.66,
+      "name": "طلب الغداء",
+      "clue": "قطعتا بيتزا مارغريتا، واحدة بلا زيتون.",
+      "good": false
+     },
+     {
+      "x": 0.88,
+      "y": 0.52,
+      "name": "الخطأ 5512",
+      "clue": "\"حقل ناقص في القالب\"",
+      "good": true
+     }
+    ],
+    "win": "عُدّل القالب في 13:58. من مكتبك، لا من مكتبهم.",
+    "lose": "عُدّل القالب في 13:58، في مكتبك أنت. وكانت أبوظبي خضراء.",
+    "stat": "voice"
+   },
+   "film": {
+    "bg": "cafe",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "card": "الأربعاء\nاستراحة القهوة في دبي",
+      "secs": 3.2,
+      "tr": "fade",
+      "score": "score_think",
+      "pan": [
+       0.35,
+       0.57
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_cafe1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "فشل الاختبار بسبب أبوظبي طبعًا. إنهم يفسدون الأمور دائمًا هناك."
+       }
+      ],
+      "who": "ines",
+      "pan": [
+       0.32,
+       0.39
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "smug",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "neutral",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "فشل أول إرسال تجريبي. ولا أحد يعرف السبب بعد."
+       }
+      ],
+      "pan": [
+       0.39,
+       0.46
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكن القصة واضحة بالفعل في مكتب دبي: الذنب ذنب أبوظبي."
+       }
+      ]
+     },
+     {
+      "shot": "empty",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "إنهم متكبّرون وبطيئون و\"لا يفهمون\"."
+       }
+      ],
+      "pan": [
+       0.27,
+       0.49
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تدرك أنك تهزّ رأسك لهذه القصص منذ أشهر،",
+        "en": "You realise you've been nodding along to these stories for months,"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "وأنك بالكاد التقيت بأحد من أبوظبي سوى جواد، الذي كان رائعًا."
+       }
+      ],
+      "tr": "hold"
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "ines",
+        "face": "smug"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "cafe",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "الجمعة",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كان الخطأ في قالبكم أنتم، بالمناسبة. وسمعت ما قيل عنا."
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يوم الجمعة، يتبيّن أن الخطأ كان في قالب من دبي."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وقد سمع جواد ما قيل في المطبخ."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يبقى مهذّبًا، ويتوقّف عن مشاركة مسودّاته المبكّرة معك."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "الجمعة",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.69,
+        0.47
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وجدتها. سطر واحد في القالب. هل تريد أن أريك؟"
+        }
+       ],
+       "who": "julien"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "happy",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تهزّ إيناس كتفيها. وحين تصل السجلّات، يكون الخطأ في قالب من دبي.",
+         "en": "Inès shrugs. When the logs come in, the bug is in a Montpellier template."
+        }
+       ],
+       "pan": [
+        0.74,
+        0.67
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "julien",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تتّصل بجواد، فيجد الحل خلال ساعة."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتهدأ قصص \"أبوظبي\" قليلًا."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لا تضيف إليها، لكنك لا توقفها أيضًا."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "cafe",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "ines",
+         "face": "smug",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وحين يُعرف السبب الحقيقي، لا يتذكّر أحد أن يصحّح القصة."
+        }
+       ],
+       "pan": [
+        0.28,
+        0.35
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "المزوّد",
+   "text": [
+    {
+     "if": {
+      "vendor2": "shared"
+     },
+     "text": "غيّرتم المزوّد. وفي الجمعة البيضاء، عمل كل شيء. لم يلاحظ أحد، وهذا أجمل مديح."
+    },
+    {
+     "if": {
+      "vendor2": "quiet"
+     },
+     "text": "تعطّل ست ساعات في الجمعة البيضاء. كنت تعرف، ولم تقل شيئًا."
+    },
+    {
+     "if": {},
+     "text": "المزوّد الصحيح، لكن بقرار عبر رسالة. وما زال جواد يذكر ذلك."
+    }
+   ]
+  },
+  {
+   "title": "من ألغوا الاشتراك",
+   "text": [
+    {
+     "if": {
+      "order": "obeyed"
+     },
+     "text": "ثلاث شكاوى إلى هيئة حماية البيانات، واسمك في سجلّ الإرسال."
+    },
+    {
+     "if": {
+      "order": "refused"
+     },
+     "text": "قلت لا، وعرضت شيئًا أفضل. صار كمال يسأل \"هل هذا مسموح؟\" قبل أن يطلب منك شيئًا."
+    },
+    {
+     "if": {},
+     "text": "أنت محميّ على الورق. و80,000 شخص تلقّوا رسالة كانوا قد رفضوها."
+    }
+   ]
+  },
+  {
+   "title": "الفريق",
+   "text": [
+    {
+     "if": {
+      "loafing": "owners"
+     },
+     "text": "أسماء بجانب المهام، وعشر دقائق كل يوم اثنين. وصارت الفرق الأخرى تقلّد فريق المهمة."
+    },
+    {
+     "if": {
+      "loafing": "alone"
+     },
+     "text": "فعلتها وحدك، من جديد. صرت شبكة الأمان للفريق."
+    },
+    {
+     "if": {},
+     "text": "عبارة \"ابذلوا جهدًا أكبر\" لم تنفع مرتين."
+    }
+   ]
+  },
+  {
+   "title": "أبوظبي",
+   "text": [
+    {
+     "if": {
+      "paris": "fair"
+     },
+     "text": "صار جواد يتّصل بك أنت أولًا حين يتعطّل شيء. وتخطّط لزيارة أبوظبي."
+    },
+    {
+     "if": {
+      "paris": "joined"
+     },
+     "text": "جواد مهذّب. مهذّب فقط."
+    },
+    {
+     "if": {},
+     "text": "قصص المطبخ عن أبوظبي مستمرة."
+    }
+   ]
+  }
+ ],
+ "teaser": "في الحلقة القادمة: بنايتك. جارة تطلب خدمات صغيرة تكبر شيئًا فشيئًا، ومراهق معه مكبّر صوت، ولافتة عليك أن تكتبها لغرفة النفايات.",
+ "cards": [
+  {
+   "id": 1046,
+   "title": "قل ما لا يعرفه أحد غيرك",
+   "ev": "Strong",
+   "idea": "تناقش المجموعات في الغالب معلومات يعرفها الجميع، وتفوتها المعلومات التي يعرفها شخص واحد. اطلب المعلومات الفريدة بوضوح.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "المعلومات المشتركة يؤكّدها الآخرون، فتبدو آمنة ومهمة. أما المعلومات الفريدة فلا أحد يدعمها، فتُذكر أقل وتُنسى."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد ستاسر وتيتوس (1985) أن المجموعات اختارت عادةً الخيار الخاطئ حين كان الأفضل يعتمد على جمع المعلومات الفريدة. وتكرّر تأثير \"الملف المخفي\" مرات كثيرة."
+    ],
+    [
+     "كيف تستعمله",
+     "اسأل في الاجتماعات: \"ماذا يعرف كل منا وقد لا يعرفه الآخرون؟\" وشارك معلوماتك الفريدة على أنها معلومات: \"شيء واحد رأيته...\"."
+    ]
+   ],
+   "keep": "ما الذي تعرفه أنت ولا تعرفه القاعة؟",
+   "src": "Stasser and Titus, 1985",
+   "url": "https://doi.org/10.1037/0022-3514.48.6.1467"
+  },
+  {
+   "id": 1047,
+   "title": "هل كنت سأفعل هذا لو لم يطلبه مني أحد؟",
+   "ev": "Strong",
+   "idea": "السلطة وعبارة \"أنا أتحمّل المسؤولية\" تجعلان الناس العاديين يفعلون أشياء كانوا سيرفضونها. احكم على الفعل، لا على من أمر به.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "بوجود صاحب سلطة، نركّز على إتقان العمل بدل أن نسأل هل العمل صحيح. ونشعر كأن المسؤولية انتقلت."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد ميلغرام (1963) أن نحو 65% واصلوا حتى أعلى مستوى من الصدمات حين طُلب منهم ذلك. وانخفضت الطاعة حين غاب صاحب السلطة أو رفض زميل. ووجد برغر (2009) نسبًا مشابهة في إعادة جزئية أخلاقية."
+    ],
+    [
+     "كيف تستعمله",
+     "حين يبدو لك أمر ما خاطئًا، ارفض الفعل واعرض بديلًا مشروعًا يصل إلى الهدف نفسه. ورفض واحد يساعد الآخرين على الرفض أيضًا."
+    ]
+   ],
+   "keep": "ارفض الفعل، واعرض طريقًا آخر.",
+   "src": "Milgram, 1963; Burger, 2009",
+   "url": "https://doi.org/10.1037/h0040525"
+  },
+  {
+   "id": 1048,
+   "title": "مهمة واحدة، وصاحب واحد",
+   "ev": "Strong",
+   "idea": "حين تكون المساهمات مجمّعة وغير ظاهرة، يبذل كل واحد جهدًا أقل. أعطِ كل مهمة صاحبًا معروفًا وتاريخًا.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "يبدو الجهد الفردي غير مهم داخل المجموعة، ويفترض كل واحد أن الآخرين يغطّون. وهذا غير واعٍ عادةً."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد لاتانيه وويليامز وهاركنز (1979) أن الناس صرخوا بصوت أخفض ضمن المجموعات. وأكّد التحليل الجامع لكاراو وويليامز (1993) لـ78 دراسة هذا التكاسل الاجتماعي، وأظهر أنه يتقلّص حين يمكن تحديد المساهمات."
+    ],
+    [
+     "كيف تستعمله",
+     "في أيّ مشروع مشترك، اكتب اسمًا بجانب كل مهمة. واجعل التقدّم ظاهرًا بمتابعة قصيرة منتظمة."
+    ]
+   ],
+   "keep": "\"الفريق\" ليس صاحب مهمة.",
+   "src": "Latané, Williams and Harkins, 1979; Karau and Williams, 1993",
+   "url": "https://doi.org/10.1037/0022-3514.65.4.681"
+  },
+  {
+   "id": 1049,
+   "title": "تحقّق من قصة \"إنهم دائمًا\"",
+   "ev": "Strong",
+   "idea": "نفضّل مجموعتنا ونلوم الآخرين، حتى حين تكون المجموعات اعتباطية. اطلب الدليل المحدّد قبل أن تلوم \"هم\".",
+   "more": [
+    [
+     "لماذا يحدث",
+     "الانتماء إلى مجموعة شعور جميل، ورؤية الآخرين أسوأ تجعل مجموعتنا تبدو أفضل. كل فشل لهم يؤكّد القصة، وفشلنا نحن نجد له عذرًا."
+    ],
+    [
+     "الدليل العلمي",
+     "أظهرت دراسات المجموعات الدنيا لتاجفيل (1971) المحاباة بين مجموعات تكوّنت على أسس تافهة. وتؤكّد عقود من أبحاث التحيّز للجماعة كم يبدأ ذلك بسهولة."
+    ],
+    [
+     "كيف تستعمله",
+     "حين تسمع \"إنهم دائمًا\"، اطلب الحالة والوقائع. وابنِ علاقة حقيقية واحدة مع شخص من المجموعة الأخرى."
+    ]
+   ],
+   "keep": "الوقائع أولًا، ثم اللوم، إن وُجد.",
+   "src": "Tajfel et al., 1971",
+   "url": "https://doi.org/10.1002/ejsp.2420010202"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "لماذا تفوّت المجموعات الخيار الأفضل غالبًا؟",
+   "options": [
+    "لأن الناس كسالى",
+    "لأنها تناقش المعلومات المشتركة وتفوتها معلومات يعرفها شخص واحد",
+    "لأن الآراء كثيرة أكثر من اللازم"
+   ],
+   "answer": 1,
+   "why": "الملفات المخفية: نادرًا ما تُجمع المعلومات الفريدة إلا إذا طلبها أحد."
+  },
+  {
+   "q": "يقول مديرك \"أنا أتحمّل المسؤولية، نفّذ فقط\" في أمر غير قانوني. ما درس ميلغرام؟",
+   "options": [
+    "أن المسؤولية تنتقل إليه حقًّا",
+    "أن تحكم على الفعل نفسه وتعرض بديلًا مشروعًا",
+    "أن تفعله وتحتفظ بإثبات"
+   ],
+   "answer": 1,
+   "why": "السلطة تحوّل تركيزنا. ارفض الفعل لا الشخص."
+  },
+  {
+   "q": "كيف تقلّل التكاسل الاجتماعي؟",
+   "options": [
+    "أن تطلب من الجميع بذل جهد أكبر",
+    "أن تعطي كل مهمة صاحبًا معروفًا وتاريخًا",
+    "أن تكبّر الفريق"
+   ],
+   "answer": 1,
+   "why": "يتقلّص التكاسل حين تكون المساهمات الفردية ظاهرة."
+  },
+  {
+   "q": "في دراسات المجموعات الدنيا لتاجفيل، على أيّ أساس تكوّنت المجموعات؟",
+   "options": [
+    "منافسات قديمة",
+    "تفضيل تافه، مثل رسّام",
+    "الجنسية"
+   ],
+   "answer": 1,
+   "why": "حتى المجموعات الاعتباطية تولّد المحاباة."
+  },
+  {
+   "q": "يلوم زملاؤك \"المكتب الآخر\" قبل أن تصل الوقائع. ما أفضل ردّ؟",
+   "options": [
+    "أن تنضم إليهم لتنسجم معهم",
+    "أن تطلب انتظار الدليل، وتذكر حالة إيجابية محدّدة",
+    "أن تصمت"
+   ],
+   "answer": 1,
+   "why": "واجه القصة بالوقائع وبأشخاص محدّدين."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "card": "نهاية العام",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "غيّرتم المزوّد. وفي الجمعة البيضاء، عمل كل شيء."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "لم يلاحظ أحد، وهذا أجمل مديح."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.42,
+     0.64
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "تعطّل ست ساعات في الجمعة البيضاء. كنت تعرف، ولم تقل شيئًا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "المزوّد الصحيح، لكن بقرار عبر رسالة. وما زال جواد يذكر ذلك."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "vendor2": "shared"
+      },
+      {
+       "vendor2": "quiet"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ثلاث شكاوى إلى هيئة حماية البيانات، واسمك في سجلّ الإرسال."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "thinking"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "قلت لا، وعرضت شيئًا أفضل."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "صار كمال يسأل \"هل هذا مسموح؟\" قبل أن يطلب منك شيئًا."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.41,
+     0.63
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "أنت محميّ على الورق. و80,000 شخص تلقّوا رسالة كانوا قد رفضوها."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "order": "obeyed"
+      },
+      {
+       "order": "refused"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "أسماء بجانب المهام، وعشر دقائق كل يوم اثنين."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وصارت الفرق الأخرى تقلّد فريق المهمة."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.76,
+     0.54
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "فعلتها وحدك، من جديد. صرت شبكة الأمان للفريق."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "lina",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "عبارة \"ابذلوا جهدًا أكبر\" لم تنفع مرتين."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "loafing": "owners"
+      },
+      {
+       "loafing": "alone"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "صار جواد يتّصل بك أنت أولًا حين يتعطّل شيء."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "وتخطّط لزيارة أبوظبي."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.77,
+     0.55
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "julien",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "جواد مهذّب. مهذّب فقط."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "cafe",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "ines",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "قصص المطبخ عن أبوظبي مستمرة."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "paris": "fair"
+      },
+      {
+       "paris": "joined"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "cafe",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.7,
+     0.48
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

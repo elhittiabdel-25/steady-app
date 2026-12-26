@@ -4,8 +4,9 @@ import json, glob, os, re, subprocess, sys, time
 PKG = "app.steady.personal"; OUT = "playtest-out"; os.makedirs(OUT, exist_ok=True)
 def adb(*a, **k): return subprocess.run(["adb", *a], capture_output=True, **k)
 def sh(c): return adb("shell", c).stdout.decode(errors="replace")
-KEEP = re.compile(r"AndroidRuntime|Steady(Auto|Live|Voice|Film)|ANR in|WATCHDOG|lowmemorykiller|lmkd|Fatal signal|am_(anr|crash|kill|proc_died|proc_start|low_memory)|Process app\.steady|boot_progress_(start|system_run)|has died|app\.steady.*(exit|died|kill)", re.I)
+KEEP = re.compile(r"AndroidRuntime|Steady(Auto|Live|Voice|Film|Arabic)|ANR in|WATCHDOG|lowmemorykiller|lmkd|Fatal signal|am_(anr|crash|kill|proc_died|proc_start|low_memory)|Process app\.steady|boot_progress_(start|system_run)|has died|app\.steady.*(exit|died|kill)", re.I)
 KEPT = []; CRASHES = []
+mode = sys.argv[1] if len(sys.argv) > 1 else "all"; LANG = "ar" if mode.startswith("ar-") else "en"; mode = mode.removeprefix("ar-")  # ar-tour: the same tour, in Arabic
 def crashes():
     """every crash or freeze of our own app since the last look, with where it happened"""
     ev = [l for l in adb("logcat", "-d", "-b", "events").stdout.decode(errors="replace").splitlines() if re.search(r"am_(crash|anr)", l) and PKG in l]
@@ -16,7 +17,7 @@ def clear():
     KEPT.extend(l for l in adb("logcat", "-d", "-b", "main,system,events,crash").stdout.decode(errors="replace").splitlines() if KEEP.search(l)); adb("logcat", "-c")
 def start(ep, at=None, auto=False, slow=False, told=False):
     sh(f"am force-stop {PKG}")
-    sh(f"am start -W -n {PKG}/app.steady.MainActivity --es ep {ep}" + (f" --es at {at}" if at else "") + (" --ez auto true" if auto else "") + (" --ez slow true" if slow else "") + (" --ez told true" if told else ""))
+    sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG} --es ep {ep}" + (f" --es at {at}" if at else "") + (" --ez auto true" if auto else "") + (" --ez slow true" if slow else "") + (" --ez told true" if told else ""))
 def ready(limit=120):
     """waits until the first picture of the film is on the screen"""
     t0 = time.time()
@@ -32,7 +33,6 @@ sh("wm size 720x1600"); sh("wm density 280")  # the same layout as on a real pho
 sh("settings put global window_animation_scale 1"); sh(f"pm grant {PKG} android.permission.POST_NOTIFICATIONS")
 sh("settings put secure immersive_mode_confirmations confirmed"); sh("settings put global hide_error_dialogs 1"); sh("pm disable-user --user 0 com.google.android.apps.nexuslauncher"); time.sleep(60)
 adb("logcat", "-c")
-mode = sys.argv[1] if len(sys.argv) > 1 else "all"
 targets = []
 if mode == "talks":
     # straight into a conversation: does the picture come, and how long does it take?
@@ -104,6 +104,20 @@ if mode == "film":
     for n in range(40):
         time.sleep(1.5); shot(f"run_{n:02d}")
         if n > 8 and n % 2: sh(f"input tap {w // 2} {int(h * .93)}")
+def swipe(times=1):
+    for _ in range(times): sh("input swipe 360 1250 360 350 500"); time.sleep(1.2)
+if mode == "screens":
+    # the pages around the story: the first launch, then every page once a few episodes have been played
+    sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("00_welcome")
+    start("s1e1", auto=True); t0 = time.time()
+    while time.time() - t0 < 900:
+        time.sleep(10); l = adb("logcat", "-d", "-s", "SteadyAuto:I", "AndroidRuntime:E").stdout.decode(errors="replace")
+        if l.count("finished s") >= 7 or "FATAL" in l: break
+    clear(); start("mind"); time.sleep(12)
+    for n in range(9): shot(f"01_home_{n}"); swipe()
+    for k, (page, n) in enumerate([("card:1", 3), ("card:7", 2), ("quiz:s1e1", 1), ("case", 1), ("patterns", 3), ("achievements", 3), ("people", 3), ("replay:s1e1", 3), ("voices", 2), ("credits", 3)]):
+        clear(); start(page); time.sleep(7)
+        for i in range(n): shot(f"{k + 2:02d}_{page.replace(':', '_')}_{i}"); swipe()
 if mode in ("all", "live", "call"):  # "call": only played through
     # the live 3D scene: moments of each take, then played through by itself with all three answers
     def said(words, limit):
@@ -141,6 +155,7 @@ if mode in ("all", "auto", "film", "peek") or mode.startswith("from-"):  # from-
         if done and done % 9 == 0: shot(f"auto_{done:02d}")
     print("episodes finished by the test player:", done, "in", int(time.time() - t0), "s")
 clear(); open(f"{OUT}/crashes.txt", "w").write("\n".join(CRASHES) or "none"); open(f"{OUT}/log.txt", "w").write("\n".join(l for l in KEPT if "AndroidRuntime: " not in l or "FATAL" in l or "steady" in l.lower() or "at " in l)[-200000:]); open(f"{OUT}/mem.txt", "w").write(sh("cat /proc/meminfo | head -4"))
+miss = sorted({l.split("no Arabic for: ", 1)[1].strip() for l in KEPT if "no Arabic for: " in l}); open(f"{OUT}/missing.txt", "w").write("\n".join(miss)); print(len(miss), "texts without Arabic")
 from PIL import Image, ImageDraw
 files = sorted(glob.glob(f"{OUT}/*.png")); N = 10
 for n in range(0, len(files), N):

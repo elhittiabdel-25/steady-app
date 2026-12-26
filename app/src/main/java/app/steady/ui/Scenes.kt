@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
@@ -158,8 +157,8 @@ internal fun DrawScope.man(f: Float, base: Float, color: Color, k: Float = 1.4f,
 internal fun DrawScope.label(tm: TextMeasurer, text: String, center: Offset, color: Color, sizeSp: Float = 12f, maxW: Float = size.width * 0.42f, bold: Boolean = false, alpha: Float = 1f) {
     if (alpha <= 0.01f) return
     val r = tm.measure(
-        text,
-        TextStyle(color = color.copy(alpha = alpha), fontSize = sizeSp.sp, fontWeight = if (bold) FontWeight.Medium else FontWeight.Normal, textAlign = TextAlign.Center),
+        local(text),
+        TextStyle(color = color.copy(alpha = alpha), fontSize = sizeSp.sp, fontWeight = if (bold) FontWeight.Medium else FontWeight.Normal, textAlign = TextAlign.Center).local(),
         constraints = Constraints(maxWidth = maxW.toInt().coerceAtLeast(1)),
     )
     drawText(r, topLeft = Offset(center.x - r.size.width / 2f, center.y - r.size.height / 2f))

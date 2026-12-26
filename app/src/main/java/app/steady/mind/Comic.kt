@@ -1,5 +1,6 @@
 package app.steady.mind
 
+import app.steady.ui.local
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.LinearEasing
@@ -156,7 +157,7 @@ private fun DrawScope.rectF(x: Float, y: Float, w: Float, h: Float, color: Color
 private fun DrawScope.text(tm: TextMeasurer, s: String, x: Float, y: Float, k: Float, sizeU: Float, color: Color, bold: Boolean = false, maxW: Float = W) {
     // measured in screen pixels, drawn inside the scaled grid
     val r = tm.measure(
-        s, TextStyle(color = color, fontSize = (sizeU * k).toSp(), fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal),
+        local(s), TextStyle(color = color, fontSize = (sizeU * k).toSp(), fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal).local(),
         constraints = Constraints(maxWidth = (maxW * k).toInt().coerceAtLeast(1)),
     )
     withTransform({ scale(1f / k, 1f / k, pivot = Offset(x, y)) }) { drawText(r, topLeft = Offset(x, y)) }
@@ -319,7 +320,7 @@ private fun DrawScope.paintedCharacter(img: ImageBitmap, who: String, face: Stri
 private fun typingEnd(p: ComicFrame) = 0.9f + (p.say?.text?.length ?: 0) / CHARS_PER_SEC
 
 private fun DrawScope.caption(tm: TextMeasurer, s: String, k: Float) {
-    val r = tm.measure(s, TextStyle(fontSize = (9.5f * k).toSp(), fontWeight = FontWeight.Bold, color = Color(0xFF1A1206)))
+    val r = tm.measure(local(s), TextStyle(fontSize = (9.5f * k).toSp(), fontWeight = FontWeight.Bold, color = Color(0xFF1A1206)).local())
     val w = r.size.width / k + 14f
     rectF(6f, 6f, w, 18f, Color(0xFFF2A541), outline = true)
     withTransform({ scale(1f / k, 1f / k, pivot = Offset(13f, 15f - r.size.height / k / 2)) }) {
@@ -327,8 +328,8 @@ private fun DrawScope.caption(tm: TextMeasurer, s: String, k: Float) {
     }
 }
 
-private fun DrawScope.bubble(tm: TextMeasurer, s: String, head: Offset, top: Float, k: Float, scale: Float = 1f, shown: Int = s.length, below: Boolean = false, leftOnly: Boolean = false) {
-    val style = TextStyle(fontSize = (10.5f * k).toSp(), color = INK)
+private fun DrawScope.bubble(tm: TextMeasurer, said: String, head: Offset, top: Float, k: Float, scale: Float = 1f, shown: Int = said.length, below: Boolean = false, leftOnly: Boolean = false) {
+    val s = local(said); val style = TextStyle(fontSize = (10.5f * k).toSp(), color = INK).local()
     val cons = Constraints(maxWidth = ((if (leftOnly) 200f else 250f) * k).toInt())
     val r = tm.measure(s, style, constraints = cons)
     // the partly typed text keeps the full text's line breaks: the hidden part is drawn transparent
@@ -971,7 +972,7 @@ private fun DrawScope.phoneScreen(props: List<String>, tm: TextMeasurer, k: Floa
     text(tm, title, 118f, 18f, k, 8.5f, Color.White, bold = true, maxW = 126f)
     var y = 44f
     msgs.forEach { (mine, m) ->
-        val r = tm.measure(m, TextStyle(fontSize = (8.5f * k).toSp(), color = INK), constraints = Constraints(maxWidth = (100f * k).toInt()))
+        val r = tm.measure(local(m), TextStyle(fontSize = (8.5f * k).toSp(), color = INK).local(), constraints = Constraints(maxWidth = (100f * k).toInt()))
         val w = r.size.width / k + 12f
         val h = r.size.height / k + 8f
         val x = if (mine) 244f - w else 116f

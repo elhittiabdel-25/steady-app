@@ -19,7 +19,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
@@ -37,6 +36,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import app.steady.data.t
 import app.steady.data.CATEGORIES
 import app.steady.data.FEARS
 import app.steady.data.HELPED
@@ -130,11 +130,8 @@ fun ProgressScreen(lib: Library, store: Store, onReminders: (Boolean) -> Unit, g
                         }
                     }
                 }
-                val fr = logs.filter { it.lang == "French" }.map { it.dreadBefore }
-                val en = logs.filter { it.lang == "English" }.map { it.dreadBefore }
-                if (fr.isNotEmpty() && en.isNotEmpty()) {
-                    Text("Work meetings: French %.1f · English %.1f".format(fr.average(), en.average()), color = Pal.quiet, fontSize = 12.sp)
-                }
+                val tongues = logs.filter { it.lang.isNotEmpty() }.groupBy { it.lang }
+                if (tongues.size > 1) Text(t("Work meetings") + ": " + tongues.entries.joinToString(" · ") { (l, x) -> t(l) + " %.1f".format(x.map { it.dreadBefore }.average()) }, color = Pal.quiet, fontSize = 12.sp)
             }
         }
 

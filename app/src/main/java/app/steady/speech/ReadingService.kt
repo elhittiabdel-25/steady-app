@@ -10,6 +10,7 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
+import app.steady.data.t
 import app.steady.MainActivity
 import app.steady.R
 
@@ -59,7 +60,7 @@ class ReadingService : Service() {
 
         private fun build(ctx: Context, title: String): Notification {
             val nm = ctx.getSystemService(NotificationManager::class.java)
-            nm.createNotificationChannel(NotificationChannel(CHANNEL, "Reading aloud", NotificationManager.IMPORTANCE_LOW))
+            nm.createNotificationChannel(NotificationChannel(CHANNEL, t("Reading aloud"), NotificationManager.IMPORTANCE_LOW))
             val open = PendingIntent.getActivity(
                 ctx, 0, Intent(ctx, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
                 PendingIntent.FLAG_IMMUTABLE,
@@ -70,12 +71,12 @@ class ReadingService : Service() {
             )
             return Notification.Builder(ctx, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notify)
-                .setContentTitle("Reading aloud")
-                .setContentText(title)
+                .setContentTitle(t("Reading aloud"))
+                .setContentText(t(title))
                 .setContentIntent(open)
                 .setOngoing(true)
                 .setOnlyAlertOnce(true)
-                .addAction(Notification.Action.Builder(null, "Stop", stop).build())
+                .addAction(Notification.Action.Builder(null, t("Stop"), stop).build())
                 .build()
         }
 

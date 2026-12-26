@@ -1,0 +1,3739 @@
+{
+ "id": "s2e4",
+ "season": 2,
+ "number": 4,
+ "topic": "مشاعرك",
+ "title": "بالإنجليزية",
+ "intro": "كمال يريد أن تقدّم نتائج حملات الربع أمام رئيسته، صفاء الأمير. بالإنجليزية. سيتسارع قلبك، وهذا الجزء ليس اختياريًّا. أما ما تفعله به فاختيارك. وبعد ذلك سيظهر التوتر على كمال أيضًا، وسيطلب منك شيئًا لن يعجبك.",
+ "stats": [
+  {
+   "key": "trust",
+   "name": "Christian's trust",
+   "start": 5
+  },
+  {
+   "key": "calm",
+   "name": "Your calm",
+   "start": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "before",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "الخميس، 09:45 · قبلها بخمس عشرة دقيقة",
+     "say": {
+      "who": "christian",
+      "text": "صفاء تريد أرقامًا، لا قصصًا. عشر دقائق. ولا ترتجل."
+     },
+     "props": [
+      "laptop"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "قلبك يخفق بقوة، وفمك جاف، ويداك باردتان. بعد خمس عشرة دقيقة ستتكلّم بالإنجليزية أمام مديرة لم تلتقِ بها قط. ويقدّم عقلك نصيحته المعتادة: اهدأ، اهدأ، اهدأ."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تقول لنفسك؟",
+    "options": [
+     {
+      "text": "\"اهدأ.\" إن تباطأ قلبك، فستتبعه إنجليزيتك.",
+      "tag": "fell",
+      "set": {
+       "before": "calm"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "محاولة الهدوء جعلتك تلاحظ كل نبضة.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "09:55",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تحاول. لكن جسمك لا يستمع: الانتقال من قلب متسارع إلى الهدوء في عشر دقائق غير ممكن. أنت الآن قلق وتفشل في الهدوء، وهذا يبدو دليلًا على أن الأمور تسير نحو الأسوأ."
+       }
+      ]
+     },
+     {
+      "text": "تقولها بصوت خافت مسموع: \"أنا متحمّس. هذه الطاقة من أجلهم.\"",
+      "tag": "resisted",
+      "set": {
+       "before": "excited"
+      },
+      "stats": {
+       "calm": 2
+      },
+      "note": "النبض نفسه. وقصة مختلفة عنه.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "happy",
+         "look": 0
+        }
+       ],
+       "caption": "09:55",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يبدو الأمر سخيفًا قليلًا. لكن قلبك يتسارع في كل الأحوال، وكلمة \"متحمّس\" توجّه الطاقة إلى الأمام بدل أن توجّهها نحو الخطر. تدخل ومعك هذه الطاقة، لا ضدها."
+       }
+      ]
+     },
+     {
+      "text": "تراجع الشرائح مرة أخرى. كلما عرفتها أكثر، كنت أكثر أمانًا.",
+      "tag": "mixed",
+      "set": {
+       "before": "cram"
+      },
+      "stats": {
+       "calm": -1
+      },
+      "note": "كنت تعرف الشرائح. ولم تكن تعرف كيف تتنفّس.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "caption": "09:59",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تعرف شرائحك تمامًا، وهذه ليست المشكلة. تدخل متشنّجًا، بعد أن قضيت خمس عشرة دقيقة تغذّي القلق."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "excited",
+    "title": "سمِّه حماسًا",
+    "body": "القلق والحماس متطابقان تقريبًا في الجسم: قلب سريع، وطاقة، ويقظة. الانتقال من القلق إلى الهدوء قفزة ضخمة، أما من القلق إلى الحماس فخطوة صغيرة، لأنك تُبقي الاستثارة وتغيّر معناها فقط.",
+    "research": "طلبت بروكس (2014) من الناس أن يقولوا \"أنا قلق\" أو \"أنا هادئ\" أو \"أنا متحمّس\" قبل غناء الكاراوكي أو إلقاء خطاب أو حلّ اختبار رياضيات. وأدّت عبارة \"أنا متحمّس\" إلى أداء أفضل، وفي الخطابات قُيّم أصحابها على أنهم أكثر إقناعًا وثقة. ووجدت بعض الدراسات اللاحقة تأثيرات أصغر، فهي أداة مفيدة لا سحر.",
+    "better": "قبل لحظة متوترة، لا تقاوم القلب المتسارع. قل \"أنا متحمّس\" وأعطِ الطاقة مهمة: جملتك الأولى، ونقطتك الرئيسية."
+   },
+   "next": "question",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "وجهك شاحب. لن يُغمى عليك، أليس كذلك؟"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"أنا بخير.\" (لست بخير.)",
+       "answer": "جيد.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"متوتر. لكنها طاقة، وسأستعملها.\"",
+       "answer": "...امم. حسنًا. استعملها إذن.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"هل تقدّم أنت بدلًا مني؟\"",
+       "answer": "لا.",
+       "face": "angry",
+       "stats": {
+        "trust": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "steady",
+    "title": "خمس عشرة دقيقة",
+    "intro": "قلب متسارع وفم جاف. لا تقاومه. أعطه إيقاعًا فقط.",
+    "rounds": 4,
+    "win": "ما زال سريعًا، لكنه يبدو الآن وقودًا.",
+    "lose": "محاولة إجباره جعلته أعلى. لا بأس: ما زلت تستطيع استعماله.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "الخميس، 09:45\nقبلها بخمس عشرة دقيقة",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.65,
+       0.43
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ],
+      "fx": [
+       [
+        "at_office2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "صفاء تريد أرقامًا، لا قصصًا. عشر دقائق. ولا ترتجل."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قلبك يخفق بقوة، وفمك جاف، ويداك باردتان.",
+        "en": "Your heart is pounding, your mouth is dry, your hands are cold."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "title",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       },
+       {
+        "who": "christian",
+        "face": "angry"
+       },
+       {
+        "who": "you",
+        "face": "worried"
+       },
+       {
+        "who": "ines",
+        "face": "neutral"
+       }
+      ],
+      "secs": 5.2,
+      "sfx": "hit",
+      "score": ""
+     },
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "text": [
+       {
+        "if": {},
+        "text": "بعد خمس عشرة دقيقة ستتكلّم بالإنجليزية أمام مديرة لم تلتقِ بها قط."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_light",
+      "pan": [
+       0.63,
+       0.41
+      ],
+      "zoom": [
+       1.2,
+       1.06
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "ويقدّم عقلك نصيحته المعتادة: اهدأ، اهدأ، اهدأ."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "09:55",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office1",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تحاول."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن جسمك لا يستمع: الانتقال من قلب متسارع إلى الهدوء في عشر دقائق غير ممكن."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "أنت الآن قلق وتفشل في الهدوء، وهذا يبدو دليلًا على أن الأمور تسير نحو الأسوأ."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "09:55",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office3",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يبدو الأمر سخيفًا قليلًا."
+        }
+       ]
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن قلبك يتسارع في كل الأحوال، وكلمة \"متحمّس\" توجّه الطاقة إلى الأمام بدل أن توجّهها نحو الخطر."
+        }
+       ],
+       "pan": [
+        0.2,
+        0.42
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تدخل ومعك هذه الطاقة، لا ضدها.",
+         "fx": [
+          [
+           "steps_in",
+           3
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "09:59",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.6,
+        0.38
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تعرف شرائحك تمامًا، وهذه ليست المشكلة."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تدخل متشنّجًا، بعد أن قضيت خمس عشرة دقيقة تغذّي القلق.",
+         "fx": [
+          [
+           "steps_in",
+           3
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.48,
+        0.55
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "question",
+   "panels": [
+    {
+     "bg": "meeting",
+     "chars": [
+      {
+       "who": "sophie",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "الخميس، 10:06 · الشريحة 4",
+     "say": {
+      "who": "sophie",
+      "text": "Wait. This 3.1%. Compared to what, exactly? And over what period?"
+     },
+     "props": [
+      "slides_uplift"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "تقاطعك صفاء بإنجليزية سريعة: بماذا يُقارَن هذا الرقم، وخلال أيّ مدة؟ أنت تعرف الجواب: المجموعة الضابطة، خلال ستة أسابيع. لكن عقلك صار صفحة بيضاء. قلبك يدقّ في أذنيك، وكمال يحدّق فيك، والصمت يطول."
+    }
+   ],
+   "choice": {
+    "prompt": "الجميع ينتظر.",
+    "timer": {
+     "seconds": 10,
+     "default": 0,
+     "note": "الصمت اختار بدلًا منك: أسرعت إلى الشريحة التالية."
+    },
+    "options": [
+     {
+      "text": "\"Sorry, I'll come back to that.\" تنتقل قبل أن يسوء الأمر.",
+      "tag": "fell",
+      "set": {
+       "question": "skipped"
+      },
+      "stats": {
+       "trust": -1,
+       "calm": -1
+      },
+      "note": "كتبت صفاء شيئًا. وعبس كمال.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "x": 0.72,
+         "face": "angry",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "sophie",
+        "text": "Hm. All right."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تهرب من اللحظة، وتخسر القاعة. تكتب صفاء ملاحظة. ويبدو بقية العرض كأنه يحدث تحت الماء."
+       }
+      ]
+     },
+     {
+      "text": "تتذكّر أن الخفقان وقود. \"Good question. Give me ten seconds.\"",
+      "tag": "resisted",
+      "set": {
+       "question": "paused"
+      },
+      "stats": {
+       "trust": 2,
+       "calm": 2
+      },
+      "note": "أومأت صفاء برأسها. \"واضح. شكرًا.\"",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "sophie",
+        "text": "Control group, six weeks. Very clear. Thank you."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تبدو لك الثواني العشر دقيقة كاملة، وتبدو لصفاء لا شيء. ويعود الجواب: المجموعة الضابطة، ستة أسابيع، 40,000 عميل. تومئ برأسها وتكتب \"واضح\" في ملاحظاتها."
+       }
+      ]
+     },
+     {
+      "text": "\"عفوًا، هل أجيب بالعربية؟\" سيكون ذلك أوضح للجميع.",
+      "tag": "mixed",
+      "set": {
+       "question": "english"
+      },
+      "stats": {
+       "trust": 0,
+       "calm": 1
+      },
+      "note": "نجح الأمر. وتتمنّى لو لم يكن ضروريًّا.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "neutral",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "sophie",
+        "text": "طبعًا. تفضّل."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "تنتقل صفاء إلى العربية دون أن ترمش، وتجيب أنت جيدًا. تصرّف معقول. لكن العرض بالإنجليزية صار عرضًا بالعربية، وفي المرة القادمة ستبدو الإنجليزية أصعب قليلًا."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "stressfuel",
+    "title": "التوتر وقود، إن سمحت له",
+    "body": "القلب المتسارع والتنفّس السريع هما جسمك وهو يستعد للأداء: أكسجين أكثر، وطاقة أكثر، وتركيز أشدّ. إن رأيتها خطرًا تصاعدت، وإن رأيتها موارد ساعدتك. ووقفة قصيرة لإعادة تفسيرها وللتفكير تكلّف أقل بكثير مما تخشى.",
+    "research": "أخبر جيميسون وزملاؤه (2010) بعض الطلاب قبل امتحان تجريبي أن الاستثارة التي يشعرون بها قد تحسّن الأداء. فحصلوا على درجات أعلى في الرياضيات، وكان أداؤهم أفضل في الامتحان الحقيقي بعد أشهر. وفي دراسة لاحقة (جيميسون وزملاؤه، 2012)، كانت استجابات القلب والأوعية لدى من أعادوا تقييم توترهم قبل خطاب أمام الناس أكثر صحة، وأقرب إلى استجابة الجسم للتحدّي منها إلى استجابته للتهديد.",
+    "better": "حين يدقّ جسمك ناقوس الخطر أثناء مهمة، قل لنفسك: \"هذا جسمي وهو يستعد.\" ثم اكسب وقتًا بصوت مسموع: \"سؤال جيد، أعطني عشر ثوانٍ.\" الصمت طويل بالنسبة إليك وقصير بالنسبة إلى الجميع."
+   },
+   "next": "x_promise",
+   "talk": [
+    {
+     "who": "sophie",
+     "line": [
+      {
+       "if": {},
+       "text": "(تميل إلى الأمام) It's a simple question, no?"
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"Yes, yes, uh...\"",
+       "answer": "I'm listening.",
+       "face": "neutral"
+      },
+      {
+       "text": "\"Simple, yes. I want to be precise.\"",
+       "answer": "All right. Take your time.",
+       "face": "thinking",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "تتجمّد.",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "meeting",
+    "grade": "cold",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [],
+      "card": "10:06\nالشريحة 4",
+      "score": "score_think",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.28,
+       0.5
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_meeting2",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "Wait. This 3.1%. Compared to what, exactly? And over what period?"
+       }
+      ],
+      "who": "sophie",
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "تقاطعك صفاء بإنجليزية سريعة: بماذا يُقارَن هذا الرقم، وخلال أيّ مدة؟"
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "أنت تعرف الجواب: المجموعة الضابطة، خلال ستة أسابيع."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكن عقلك صار صفحة بيضاء."
+       }
+      ],
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       }
+      ],
+      "secs": 1.2
+     },
+     {
+      "shot": "medium",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قلبك يدقّ في أذنيك، وكمال يحدّق فيك، والصمت يطول.",
+        "fx": [
+         [
+          "clock",
+          36
+         ]
+        ],
+        "en": "Your heart is thumping in your ears, Christian is staring at you, and the silence is getting longer."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "sophie",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": "heartbeat"
+     },
+     {
+      "shot": "close",
+      "bg": "meeting",
+      "grade": "cold",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 1.6,
+       "score": ""
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Hm. All right."
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تهرب من اللحظة، وتخسر القاعة. تكتب صفاء ملاحظة.",
+         "fx": [
+          [
+           "pen",
+           31
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "secs": 1.4
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "sad"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ويبدو بقية العرض كأنه يحدث تحت الماء."
+        }
+       ],
+       "sfx": "sting"
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "secs": 2.4,
+       "score": ""
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "thinking"
+        }
+       ],
+       "secs": 1.8
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تبدو لك الثواني العشر دقيقة كاملة، وتبدو لصفاء لا شيء."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.3,
+         "look": 1
+        },
+        {
+         "who": "sophie",
+         "face": "thinking",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ويعود الجواب: المجموعة الضابطة، ستة أسابيع، 40,000 عميل."
+        }
+       ],
+       "score": "score_light",
+       "pan": [
+        0.79,
+        0.72
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "Control group, six weeks. Very clear. Thank you."
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تومئ برأسها وتكتب \"واضح\" في ملاحظاتها.",
+         "fx": [
+          [
+           "pen",
+           12
+          ]
+         ],
+         "en": "She nods and writes \"clear\" in her notes."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "طبعًا. تفضّل."
+        }
+       ],
+       "who": "sophie",
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "neutral",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "تنتقل صفاء إلى العربية دون أن ترمش، وتجيب أنت جيدًا. تصرّف معقول."
+        }
+       ],
+       "pan": [
+        0.62,
+        0.55
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "cold",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "لكن العرض بالإنجليزية صار عرضًا بالعربية، وفي المرة القادمة ستبدو الإنجليزية أصعب قليلًا."
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x_promise",
+   "echo": true,
+   "needs": {
+    "s1e2/forecast": "0|1"
+   },
+   "because": "أعطيت كمال رقمًا واحدًا، ولم تترك حوله أيّ هامش.",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "الجمعة، 9:15",
+     "say": {
+      "who": "christian",
+      "text": "قلتَ للإدارة 22. وأنهينا الربع عند 19.4. وقد احتفظوا بالشريحة."
+     }
+    }
+   ],
+   "text": [
+    {
+     "if": {},
+     "text": "جاء معدّل الفتح ضمن النطاق الذي يتحرّك فيه دائمًا. لكن أحدًا في تلك القاعة لم يسمع نطاقًا. سمعوا رقمك، وكذلك كمال، الذي كرّره مرتين في الطابق العلوي."
+    }
+   ],
+   "choice": {
+    "prompt": "يريد شيئًا يستطيع أن يرسله إليهم.",
+    "options": [
+     {
+      "text": "\"الخطأ خطئي: أعطيت رقمًا واحدًا. وهذا هو النطاق.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "يرسلها وعليها اسمك. وتردّ الإدارة: \"واضح، شكرًا.\" صار اسمك بجانب كلمة \"خطأ\" في رسالة لن تراها أبدًا."
+       }
+      ],
+      "note": "أرسلها وعليها اسمك.",
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "\"19.4 رقم عادي. إنه منسجم مع كل الأرباع.\"",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "هذا صحيح، ويبدو عذرًا. لا يجادلك. يطلب منك فقط نسختين من كل شيء من الآن فصاعدًا."
+       }
+      ],
+      "note": "صحيح، ومتأخّر ثلاثة أسابيع."
+     },
+     {
+      "text": "تبحث عن سبب: العطلة، أو الطقس، أو عنوان الرسالة.",
+      "tag": "open",
+      "outcome": [
+       {
+        "if": {},
+        "text": "يختار الطقس. وتوضع في شريحة، وفي الربع القادم سيطلب منك أحدهم توقّعات الطقس."
+       }
+      ],
+      "note": "صارت هناك شريحة عن الطقس.",
+      "trust": {
+       "christian": -1
+      }
+     }
+    ]
+   },
+   "next": "control",
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "الجمعة، 9:15",
+      "secs": 5.7875,
+      "tr": "fade",
+      "score": "score_think",
+      "because": "أعطيت كمال رقمًا واحدًا، ولم تترك حوله أيّ هامش.",
+      "pan": [
+       0.36,
+       0.58
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "قلتَ للإدارة 22. وأنهينا الربع عند 19.4. وقد احتفظوا بالشريحة."
+       }
+      ],
+      "who": "christian",
+      "pan": [
+       0.3,
+       0.37
+      ]
+     },
+     {
+      "shot": "wide",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry",
+        "x": 0.27,
+        "look": 1
+       },
+       {
+        "who": "you",
+        "face": "worried",
+        "x": 0.74,
+        "look": -1
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "جاء معدّل الفتح ضمن النطاق الذي يتحرّك فيه دائمًا."
+       }
+      ],
+      "pan": [
+       0.41,
+       0.48
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "لكن أحدًا في تلك القاعة لم يسمع نطاقًا."
+       }
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "سمعوا رقمك، وكذلك كمال، الذي كرّره مرتين في الطابق العلوي."
+       }
+      ]
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يرسلها وعليها اسمك.",
+         "fx": [
+          [
+           "sent",
+           2
+          ]
+         ]
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وتردّ الإدارة: \"واضح، شكرًا.\"",
+         "fx": [
+          [
+           "msg1",
+           7
+          ]
+         ]
+        }
+       ],
+       "pan": [
+        0.58,
+        0.36
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "صار اسمك بجانب كلمة \"خطأ\" في رسالة لن تراها أبدًا."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "هذا صحيح، ويبدو عذرًا. لا يجادلك."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "يطلب منك فقط نسختين من كل شيء من الآن فصاعدًا."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يختار الطقس."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "text": [
+        {
+         "if": {},
+         "text": "وتوضع في شريحة، وفي الربع القادم سيطلب منك أحدهم توقّعات الطقس."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "control",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "angry",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "worried",
+       "look": -1
+      }
+     ],
+     "caption": "الجمعة، 08:30",
+     "say": {
+      "who": "christian",
+      "text": "من اليوم، أنا في نسخة كل رسالة. وتقرير في السادسة، كل مساء. كل مساء."
+     },
+     "props": [
+      "laptop"
+     ]
+    },
+    {
+     "bg": "phone",
+     "chars": [],
+     "caption": "رسالة حوّلها كمال، الخميس 23:12",
+     "props": [
+      "msg_sophie"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "question": "paused"
+     },
+     "text": "بعد الاجتماع، أرسلت صفاء إلى كمال رسالة من سطر واحد في 23:12: \"أحتاج توقّعات الربع الأول قبل الاثنين. يجب أن تتحسّن النتائج.\" وهذا الصباح، كمال أشدّ من أيّ وقت: نسخة من كل رسالة، وتقرير كل مساء. كأنه لا يثق بك أبدًا."
+    },
+    {
+     "if": {},
+     "text": "بعد الاجتماع، أرسلت صفاء إلى كمال رسالة من سطر واحد في 23:12: \"أحتاج توقّعات الربع الأول قبل الاثنين. يجب أن تتحسّن النتائج.\" وهذا الصباح، كمال أشدّ من أيّ وقت: نسخة من كل رسالة، وتقرير كل مساء. كأنه عقاب على الشريحة 4."
+    }
+   ],
+   "choice": {
+    "prompt": "كيف تردّ؟",
+    "options": [
+     {
+      "text": "تقول له بصراحة: هذا تدخّل في كل تفصيل، وهو يبطئ الجميع.",
+      "tag": "fell",
+      "set": {
+       "control": "pushed"
+      },
+      "stats": {
+       "trust": -2
+      },
+      "note": "أضاف كمال اجتماعًا يوم الاثنين. معك أنت.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "هذا ليس موضوعًا للنقاش."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "كلامك صحيح جزئيًّا، ويجعل كل شيء أسوأ. يسمع كمال تهديدًا من الأسفل فوق التهديد الآتي من الأعلى. فيشدّد السيطرة أكثر: صار هناك أيضًا اجتماع متابعة يوم الاثنين."
+       }
+      ],
+      "trust": {
+       "christian": -2
+      }
+     },
+     {
+      "text": "إنه تحت الضغط هو أيضًا. تعرض عليه خمسة أسطر في 17:30، المخاطر أولًا.",
+      "tag": "resisted",
+      "set": {
+       "control": "eased"
+      },
+      "stats": {
+       "trust": 2,
+       "calm": 1
+      },
+      "note": "بعد أسبوع، تخلّى كمال عن نسخ الرسائل.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.3,
+         "face": "thinking",
+         "look": 1
+        },
+        {
+         "who": "you",
+         "x": 0.72,
+         "face": "neutral",
+         "look": -1
+        }
+       ],
+       "say": {
+        "who": "christian",
+        "text": "خمسة أسطر. المخاطر أولًا. حسنًا. لنجرّب ذلك."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يرمش، ثم يقبل. ملخّصك يعطيه بالضبط ما يخاف ألّا يعرفه. وبعد أسبوع بلا مفاجآت، يتوقّف بهدوء عن طلب نسخة من كل شيء."
+       }
+      ],
+      "trust": {
+       "christian": 2
+      }
+     },
+     {
+      "text": "تضعه في نسخة كل شيء دون كلمة. سيملّ من ذلك قبلك.",
+      "tag": "mixed",
+      "set": {
+       "control": "complied"
+      },
+      "stats": {
+       "trust": 0,
+       "calm": -2
+      },
+      "note": "خمسون رسالة في اليوم في بريده. ولا أحد سعيد.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "angry",
+         "look": 0
+        }
+       ],
+       "caption": "بعد أسبوعين",
+       "props": [
+        "laptop"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يتلقّى كمال خمسين رسالة في اليوم ولا يقرأ أيًّا منها. وتقضي أنت ساعة كل مساء على تقرير يمرّ عليه سريعًا. وتبقى السيطرة، لأن لا شيء خفّف خوفه."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "rigidity",
+    "title": "تحت التهديد، يشدّد الناس قبضتهم",
+    "body": "حين يشعر الناس بالتهديد، يميلون إلى تضييق انتباههم، والعودة إلى عاداتهم المألوفة، وتركيز السيطرة في أيديهم. فالمدير المتوتر يبدأ بفحص كل شيء، ليس دائمًا لأنه لا يثق بك، بل لأن السيطرة تخفّف قلقه هو. ورؤية ذلك تغيّر طريقة الردّ.",
+    "research": "راجع ستو وساندلاندز وداتون (1981) الأبحاث عن الأفراد والجماعات والمؤسسات تحت التهديد، ووجدوا النمط نفسه على كل مستوى: معلومات مقيّدة وسيطرة أشدّ، وسمّوه تصلّب التهديد. ووجدت دراسات لاحقة لمديرين تحت ضغط الأداء تحوّلات مشابهة نحو السيطرة وبعيدًا عن التفويض.",
+    "better": "حين يبدأ شخص بالتدخّل في كل تفصيل، اسأل أيّ تهديد يواجهه. ثم خفّف عدم يقينه بطريقتك أنت: تحديثات قصيرة ومنتظمة، المخاطر أولًا. مفاجآت أقل تعني عادةً سيطرة أقل."
+   },
+   "next": "numbers",
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "ولا تأخذ الأمر بشكل شخصي."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"كيف لا آخذه كذلك؟\"",
+       "answer": "لأن الأمر ليس عنك.",
+       "face": "angry"
+      },
+      {
+       "text": "\"حسنًا. ما أكثر ما يقلقك بشأن الاثنين؟\"",
+       "answer": "...التوقّعات. صفاء تريد رقمًا أفضل.",
+       "face": "worried",
+       "stats": {
+        "trust": 0.5
+       },
+       "trust": {
+        "christian": 1
+       }
+      },
+      {
+       "text": "\"طبعًا.\" (تأخذ الأمر بشكل شخصي جدًّا.)",
+       "answer": "جيد.",
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "الجمعة، 08:30",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.23,
+       0.45
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office1",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "من اليوم، أنا في نسخة كل رسالة. وتقرير في السادسة، كل مساء. كل مساء."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "night",
+      "chars": [],
+      "card": "الخميس، 23:12",
+      "tr": "whip",
+      "score": "",
+      "secs": 3.0,
+      "pan": [
+       0.18,
+       0.4
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ]
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "night",
+      "chars": [],
+      "insert": {
+       "kind": "phone",
+       "title": "تحويل: صفاء الأمير",
+       "lines": [
+        "أحتاج توقّعات الربع الأول قبل الاثنين.",
+        "يجب أن تتحسّن النتائج."
+       ]
+      },
+      "secs": 5.525,
+      "fx": [
+       [
+        "msg1",
+        0.3
+       ],
+       [
+        "pop",
+        0.85
+       ]
+      ]
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "night",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "worried"
+       }
+      ],
+      "secs": 1.8
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "هذا الصباح، كمال أشدّ من أيّ وقت: نسخة من كل رسالة، وتقرير كل مساء."
+       }
+      ],
+      "tr": "fade",
+      "score": "score_tense"
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كأنه لا يثق بك أبدًا."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "question": "paused"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "sad"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كأنه عقاب على الشريحة 4."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "question": "paused"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "angry"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "worried"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "هذا ليس موضوعًا للنقاش."
+        }
+       ],
+       "who": "christian",
+       "score": "score_tense"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "كلامك صحيح جزئيًّا، ويجعل كل شيء أسوأ."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يسمع كمال تهديدًا من الأسفل فوق التهديد الآتي من الأعلى."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "فيشدّد السيطرة أكثر: صار هناك أيضًا اجتماع متابعة يوم الاثنين."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "خمسة أسطر. المخاطر أولًا. حسنًا. لنجرّب ذلك."
+        }
+       ],
+       "who": "christian",
+       "score": "score_light"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يرمش، ثم يقبل."
+        }
+       ],
+       "pan": [
+        0.27,
+        0.34
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ملخّصك يعطيه بالضبط ما يخاف ألّا يعرفه."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "thinking",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "you",
+         "face": "neutral",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبعد أسبوع بلا مفاجآت، يتوقّف بهدوء عن طلب نسخة من كل شيء."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "بعد أسبوعين",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_think",
+       "pan": [
+        0.25,
+        0.47
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "neutral"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يتلقّى كمال خمسين رسالة في اليوم ولا يقرأ أيًّا منها."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتقضي أنت ساعة كل مساء على تقرير يمرّ عليه سريعًا."
+        }
+       ]
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "angry",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتبقى السيطرة، لأن لا شيء خفّف خوفه."
+        }
+       ],
+       "pan": [
+        0.13,
+        0.2
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "numbers",
+   "panels": [
+    {
+     "bg": "office",
+     "chars": [
+      {
+       "who": "christian",
+       "x": 0.3,
+       "face": "neutral",
+       "look": 1
+      },
+      {
+       "who": "you",
+       "x": 0.72,
+       "face": "surprised",
+       "look": -1
+      }
+     ],
+     "caption": "الاثنين، 08:10",
+     "say": {
+      "who": "christian",
+      "text": "في توقّعات صفاء، اكتب \"أثر يقارب 5%\" بدل 3.1%. الجميع يقرّب الأرقام. هذا من أجل الفريق."
+     },
+     "props": [
+      "chart_up"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "if": {
+      "control": "eased"
+     },
+     "text": "كمال أسهل معك منذ ملخّصاتك. لكن هذا أمر مختلف. 3.1% هي النتيجة المقيسة. \"نحو 5%\" ليست تقريبًا، إنها رقم آخر. يقول إنها هذه المرة فقط."
+    },
+    {
+     "if": {},
+     "text": "بالكاد تكلّمتما منذ الجمعة. والآن هذا. 3.1% هي النتيجة المقيسة. \"نحو 5%\" ليست تقريبًا، إنها رقم آخر. يقول إنها هذه المرة فقط."
+    }
+   ],
+   "choice": {
+    "prompt": "ماذا تفعل؟",
+    "options": [
+     {
+      "text": "تكتب \"نحو 5%\". إنه قريب، ومرة واحدة، والفريق يحتاج إليه.",
+      "tag": "fell",
+      "set": {
+       "numbers": "inflated"
+      },
+      "stats": {
+       "trust": 1,
+       "calm": -2
+      },
+      "note": "في الربع التالي، طلب كمال \"نحو 8%\".",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "christian",
+         "x": 0.5,
+         "face": "smug",
+         "look": 0
+        }
+       ],
+       "caption": "بعد ثلاثة أشهر",
+       "say": {
+        "who": "christian",
+        "text": "في المرة السابقة كانت 5. لنقل نحو 8 هذه المرة."
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يمرّ الأمر. وصفاء مسرورة. وبعد ثلاثة أشهر، يجب أن تتجاوز التوقّعات التالية 5%، ويطلب كمال \"نحو 8\". الخطوة الأولى جعلت الثانية تبدو عادية."
+       }
+      ]
+     },
+     {
+      "text": "\"لا أستطيع أن أكتب هذا. لكني أستطيع أن أعرض 3.1%، وأين وصلت إلى 5.4%.\"",
+      "tag": "resisted",
+      "set": {
+       "numbers": "honest"
+      },
+      "stats": {
+       "trust": 1,
+       "calm": 2
+      },
+      "note": "طلبت صفاء توسيع شريحة الـ5.4%.",
+      "panel": {
+       "bg": "meeting",
+       "chars": [
+        {
+         "who": "sophie",
+         "x": 0.3,
+         "face": "happy",
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "x": 0.72,
+         "face": "surprised",
+         "look": -1
+        }
+       ],
+       "caption": "الثلاثاء",
+       "say": {
+        "who": "sophie",
+        "text": "5.4% in this segment? Can we scale this up?"
+       }
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "يبقى كمال متوترًا طوال بعد الظهر. ثم ترى صفاء نتيجة الشريحة وتطلب توسيعها. ينسب كمال الفضل إلى نفسه، وتستطيع أن تتعايش مع ذلك. وتبقى أرقامك لك."
+       }
+      ],
+      "trust": {
+       "christian": 1
+      }
+     },
+     {
+      "text": "تكتب \"نحو 5%\" في الأعلى، والرقم الدقيق 3.1% في حاشية.",
+      "tag": "mixed",
+      "set": {
+       "numbers": "footnote"
+      },
+      "stats": {
+       "trust": 0,
+       "calm": -1
+      },
+      "note": "صحيح تقنيًّا في مكان ما. ومع ذلك شعرت بالغثيان.",
+      "panel": {
+       "bg": "office",
+       "chars": [
+        {
+         "who": "you",
+         "x": 0.5,
+         "face": "worried",
+         "look": 0
+        }
+       ],
+       "props": [
+        "papers"
+       ]
+      },
+      "outcome": [
+       {
+        "if": {},
+        "text": "الجميع يقرأ العنوان، ولا أحد يقرأ الحاشية. إنه موجود تقنيًّا، وهذا يساعدك على النوم قليلًا. ليس كثيرًا."
+       }
+      ]
+     }
+    ]
+   },
+   "debrief": {
+    "bias": "slope",
+    "title": "المنحدر الزلق حقيقي",
+    "body": "التنازلات الكبيرة نادرًا ما تحدث في قفزة واحدة. إنها تحدث بخطوات صغيرة، كل واحدة أسوأ قليلًا فقط من سابقتها، فتبدو كل خطوة عادية. والخطوة الصغيرة الأولى هي الأهم، لأنها تحرّك إحساسك بما هو مقبول. وتحت الضغط ومع سبب جيد (\"من أجل الفريق\")، تكون الخطوة الأولى هي الأسهل.",
+    "research": "وجد ويلش وزملاؤه (2015) أن احتمال أن يقوم الناس باختيار غير نزيه كبير كان أعلى حين جاء في نهاية سلسلة من اختيارات صغيرة متدرّجة منه حين جاء فجأة. ووجد جينو وبيزرمان (2009) أن المراقبين كانوا أقل ملاحظة لسلوك شخص آخر غير أخلاقي حين نما بالتدريج.",
+    "better": "قرّر حدودك قبل أن يأتي الضغط. وحين يُطلب منك أن تخطو خطوة صغيرة خارجها، ارفض الخطوة لا الشخص، واعرض بديلًا صادقًا يساعده مع ذلك."
+   },
+   "next": null,
+   "talk": [
+    {
+     "who": "christian",
+     "line": [
+      {
+       "if": {},
+       "text": "لا أحد يتحقّق من هذه الأشياء. ثق بي."
+      }
+     ],
+     "replies": [
+      {
+       "text": "\"إن كنت تقول ذلك.\"",
+       "answer": "نعم، أقوله.",
+       "face": "smug"
+      },
+      {
+       "text": "\"صفاء تحقّقت من الشريحة الرابعة في ثلاثين ثانية.\"",
+       "answer": "...هذا صحيح، أليس كذلك.",
+       "face": "worried",
+       "stats": {
+        "trust": 0.5
+       }
+      },
+      {
+       "text": "\"ولهذا بالضبط هو خطأ.\"",
+       "answer": "لا تبالغ.",
+       "face": "angry",
+       "trust": {
+        "christian": -1
+       }
+      }
+     ]
+    }
+   ],
+   "game": {
+    "type": "catch",
+    "title": "مسودّة الشريحة",
+    "intro": "كتب كمال الشريحة بالفعل. وسطر واحد فيها غير صحيح.",
+    "who": "christian",
+    "face": "smug",
+    "fact": "التقرير: +3.1% في المجموع، و+5.4% بين العملاء المتكرّرين. ستة أسابيع، مع مجموعة ضابطة.",
+    "lines": [
+     "دام الاختبار ستة أسابيع، مع مجموعة ضابطة.",
+     "ارتفعت الطلبات بنحو 5% في المجموع.",
+     "كان العملاء المتكرّرون أكثر من تفاعل.",
+     "نودّ أن نوسّعه في الربيع."
+    ],
+    "wrong": 1,
+    "win": "5% ليست تقريبًا. لكن 5.4% بين العملاء المتكرّرين رقم حقيقي، ويمكنك أن تقوله.",
+    "lose": "\"نحو 5% في المجموع\" كانت غير صحيحة: كانت 3.1%. أما 5.4% فللعملاء المتكرّرين وحدهم.",
+    "stat": "calm"
+   },
+   "film": {
+    "bg": "office",
+    "grade": "morning",
+    "open": [
+     {
+      "shot": "empty",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "card": "الاثنين، 08:10",
+      "score": "score_tense",
+      "secs": 3.0,
+      "tr": "fade",
+      "pan": [
+       0.34,
+       0.56
+      ],
+      "zoom": [
+       1.04,
+       1.16
+      ],
+      "fx": [
+       [
+        "at_office3",
+        0.15
+       ]
+      ]
+     },
+     {
+      "shot": "medium",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "في توقّعات صفاء، اكتب \"أثر يقارب 5%\" بدل 3.1%. الجميع يقرّب الأرقام. هذا من أجل الفريق."
+       }
+      ],
+      "who": "christian"
+     },
+     {
+      "shot": "insert",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [],
+      "insert": {
+       "kind": "bars",
+       "title": "الأثر",
+       "lines": [
+        "المقيس|3.1",
+        "ما يريده|5"
+       ],
+       "max": 6
+      },
+      "score": "",
+      "secs": 4.74375
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "كمال أسهل معك منذ ملخّصاتك. لكن هذا أمر مختلف. 3.1% هي النتيجة المقيسة."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"نحو 5%\" ليست تقريبًا، إنها رقم آخر."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يقول إنها هذه المرة فقط."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 0
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "بالكاد تكلّمتما منذ الجمعة. والآن هذا. 3.1% هي النتيجة المقيسة."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "thinking"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "\"نحو 5%\" ليست تقريبًا، إنها رقم آخر."
+       }
+      ],
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "smug"
+       }
+      ],
+      "text": [
+       {
+        "if": {},
+        "text": "يقول إنها هذه المرة فقط."
+       }
+      ],
+      "score": "score_tense",
+      "case": {
+       "of": [
+        {
+         "control": "eased"
+        },
+        {}
+       ],
+       "is": 1
+      }
+     }
+    ],
+    "pre": [
+     {
+      "shot": "ots",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "christian",
+        "face": "neutral"
+       }
+      ],
+      "over": "you",
+      "secs": 1.8,
+      "score": ""
+     },
+     {
+      "shot": "close",
+      "bg": "office",
+      "grade": "morning",
+      "chars": [
+       {
+        "who": "you",
+        "face": "surprised"
+       }
+      ],
+      "secs": 2.0,
+      "zoom": [
+       1,
+       1.15
+      ]
+     }
+    ],
+    "outcomes": [
+     [
+      {
+       "shot": "empty",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [],
+       "card": "بعد ثلاثة أشهر",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_tense",
+       "pan": [
+        0.36,
+        0.58
+       ],
+       "zoom": [
+        1.04,
+        1.16
+       ],
+       "fx": [
+        [
+         "at_office2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "في المرة السابقة كانت 5. لنقل نحو 8 هذه المرة."
+        }
+       ],
+       "who": "christian"
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يمرّ الأمر. وصفاء مسرورة."
+        }
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "smug"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وبعد ثلاثة أشهر، يجب أن تتجاوز التوقّعات التالية 5%، ويطلب كمال \"نحو 8\"."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "الخطوة الأولى جعلت الثانية تبدو عادية."
+        }
+       ],
+       "sfx": "sting",
+       "score": ""
+      }
+     ],
+     [
+      {
+       "shot": "empty",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [],
+       "card": "الثلاثاء",
+       "secs": 2.4,
+       "tr": "fade",
+       "score": "score_light",
+       "pan": [
+        0.73,
+        0.51
+       ],
+       "zoom": [
+        1.2,
+        1.06
+       ],
+       "fx": [
+        [
+         "at_meeting2",
+         0.15
+        ]
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "5.4% in this segment? Can we scale this up?"
+        }
+       ],
+       "who": "sophie"
+      },
+      {
+       "shot": "wide",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy",
+         "x": 0.27,
+         "look": 1
+        },
+        {
+         "who": "christian",
+         "face": "surprised",
+         "x": 0.74,
+         "look": -1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "يبقى كمال متوترًا طوال بعد الظهر."
+        }
+       ],
+       "pan": [
+        0.77,
+        0.7
+       ]
+      },
+      {
+       "shot": "medium",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "sophie",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ثم ترى صفاء نتيجة الشريحة وتطلب توسيعها."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "christian",
+         "face": "surprised"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "ينسب كمال الفضل إلى نفسه، وتستطيع أن تتعايش مع ذلك."
+        }
+       ]
+      },
+      {
+       "shot": "close",
+       "bg": "meeting",
+       "grade": "day",
+       "chars": [
+        {
+         "who": "you",
+         "face": "happy"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "وتبقى أرقامك لك."
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "shot": "close",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried"
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "الجميع يقرأ العنوان، ولا أحد يقرأ الحاشية."
+        }
+       ],
+       "score": "score_think"
+      },
+      {
+       "shot": "wide",
+       "bg": "office",
+       "grade": "morning",
+       "chars": [
+        {
+         "who": "you",
+         "face": "worried",
+         "x": 0.5,
+         "look": 1
+        }
+       ],
+       "text": [
+        {
+         "if": {},
+         "text": "إنه موجود تقنيًّا، وهذا يساعدك على النوم قليلًا. ليس كثيرًا.",
+         "en": "It's technically there, which helps you sleep a little. Not a lot."
+        }
+       ],
+       "pan": [
+        0.73,
+        0.66
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "ending": [
+  {
+   "title": "العرض",
+   "text": [
+    {
+     "if": {
+      "question": "paused"
+     },
+     "text": "\"Good question. Give me ten seconds.\" قالت صفاء لكمال لاحقًا إنك كنت \"متمكّنًا\"."
+    },
+    {
+     "if": {
+      "question": "english"
+     },
+     "text": "أجبت بالعربية، وأجبت جيدًا. الإنجليزية هي الخطوة التالية."
+    },
+    {
+     "if": {},
+     "text": "ما زالت الشريحة 4 تعود إلى رأسك أحيانًا. الأرجح أن صفاء نسيتها في يوم واحد. أما أنت فلن تنساها، إلا إذا تركتها ترحل."
+    }
+   ]
+  },
+  {
+   "title": "كمال",
+   "text": [
+    {
+     "if": {
+      "control": "eased"
+     },
+     "text": "خمسة أسطر في 17:30، المخاطر أولًا. تخلّى عن نسخ الرسائل بعد أسبوع. لن يقول شكرًا أبدًا، لكنه يثق بك أكثر."
+    },
+    {
+     "if": {
+      "control": "pushed"
+     },
+     "text": "اجتماع متابعة يوم الاثنين، وتقرير مسائي، وصمت بارد بينكما."
+    },
+    {
+     "if": {},
+     "text": "خمسون رسالة في اليوم، لا يقرؤها أحد. وبقيت السيطرة."
+    }
+   ]
+  },
+  {
+   "title": "الأرقام",
+   "text": [
+    {
+     "if": {
+      "numbers": "inflated"
+     },
+     "text": "5% هذا الربع. وفي الربع القادم يريد 8. أنت تعرف إلى أين يقود هذا."
+    },
+    {
+     "if": {
+      "numbers": "honest"
+     },
+     "text": "3.1% مع قصة صادقة، وشريحة تريد صفاء توسيعها. واسمك على أرقام تستطيع الدفاع عنها."
+    },
+    {
+     "if": {},
+     "text": "عنوان لا يستطيع أحد الدفاع عنه، وحاشية لم يقرأها أحد."
+    }
+   ]
+  }
+ ],
+ "teaser": "ختام الموسم: يأتي حمزة ليقضي نهاية الأسبوع عندك. يحتاج إلى مال، وحاله ليست جيدة، وهو على وشك أن يقول على العشاء شيئًا لا يستطيع استعادته. ولا تحليل حتى النهاية.",
+ "cards": [
+  {
+   "id": 1034,
+   "title": "سمِّه حماسًا",
+   "ev": "Moderate",
+   "idea": "القلق والحماس متشابهان في الجسم. قول \"أنا متحمّس\" يُبقي الطاقة ويوجّهها إلى الأمام.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "الحالتان كلتاهما استثارة عالية. الانتقال من القلق إلى الهدوء قفزة كبيرة، أما الانتقال إلى الحماس فيغيّر الاسم فقط، فهو أسهل ويُبقي الطاقة."
+    ],
+    [
+     "الدليل العلمي",
+     "وجدت بروكس (2014) أن قول \"أنا متحمّس\" قبل الغناء أو خطاب أو اختبار رياضيات حسّن الأداء مقارنة بعبارة \"أنا هادئ\". ووجدت بعض الدراسات اللاحقة تأثيرات أصغر، لذلك قوة الدليل في هذه البطاقة متوسطة."
+    ],
+    [
+     "كيف تستعمله",
+     "قبل اجتماع أو عرض، قل \"أنا متحمّس\" بصوت خافت، ثم أعطِ الطاقة مهمة: جملتك الأولى."
+    ]
+   ],
+   "keep": "النبض نفسه، وقصة مختلفة.",
+   "src": "Brooks, 2014",
+   "url": "https://doi.org/10.1037/a0035325"
+  },
+  {
+   "id": 1035,
+   "title": "التوتر وقود",
+   "ev": "Moderate",
+   "idea": "القلب المتسارع هو جسمك وهو يستعد للأداء. ورؤية التوتر موردًا تحسّن الأداء واستجابة الجسم للتوتر.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "طريقة تفسيرك لاستثارتك تغيّر استجابة جسمك: كما يستجيب للتحدّي (بكفاءة) أو كما يستجيب للتهديد (باستنزاف)."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد جيميسون وزملاؤه (2010) أن الطلاب الذين قيل لهم إن الاستثارة تساعد حصلوا على درجات أعلى في الرياضيات، حتى بعد أشهر. ووجد جيميسون وزملاؤه (2012) أن إعادة التقييم حسّنت استجابات القلب والأوعية أثناء خطاب متوتر."
+    ],
+    [
+     "كيف تستعمله",
+     "حين يدقّ جسمك ناقوس الخطر، قل \"هذا جسمي وهو يستعد.\" ثم توقّف بصوت مسموع: \"أعطني عشر ثوانٍ.\""
+    ]
+   ],
+   "keep": "هذا جسمي وهو يستعد.",
+   "src": "Jamieson et al., 2010; Jamieson et al., 2012",
+   "url": "https://doi.org/10.1016/j.jesp.2009.08.015"
+  },
+  {
+   "id": 1036,
+   "title": "تحت التهديد، يشدّد الناس قبضتهم",
+   "ev": "Moderate",
+   "idea": "المتوترون يضيّقون انتباههم ويركّزون السيطرة في أيديهم. والتدخّل في كل تفصيل يأتي غالبًا من الخوف، لا من انعدام الثقة.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "التهديد يجعل الناس يعودون إلى العادات والسيطرة، لأنها تقلّل عدم اليقين على المدى القصير."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد ستو وساندلاندز وداتون (1981) نمط تصلّب التهديد نفسه عند الأفراد والجماعات والمؤسسات. وتأتي الأدلة من أنواع كثيرة من الدراسات متفاوتة القوة، لذلك قوة الدليل في هذه البطاقة متوسطة."
+    ],
+    [
+     "كيف تستعمله",
+     "مع مدير مسيطر، اسأل أيّ ضغط يتعرّض له. واعرض تحديثات قصيرة ومنتظمة، المخاطر أولًا، تقلّل عدم يقينه."
+    ]
+   ],
+   "keep": "خفّف خوفهم، ترتخي السيطرة.",
+   "src": "Staw, Sandelands and Dutton, 1981",
+   "url": "https://doi.org/10.2307/2392337"
+  },
+  {
+   "id": 1037,
+   "title": "ارفض الخطوة الصغيرة الأولى",
+   "ev": "Moderate",
+   "idea": "التنازلات الكبيرة تنمو من خطوات صغيرة متدرّجة تبدو كل واحدة منها عادية. قرّر حدودك مسبقًا وارفض الخطوة الأولى.",
+   "more": [
+    [
+     "لماذا يحدث",
+     "كل خطوة صغيرة تحرّك ما يبدو مقبولًا، فتبدو التالية زيادة قليلة فقط. والأسباب الجيدة (\"من أجل الفريق\") تسهّل الخطوة الأولى."
+    ],
+    [
+     "الدليل العلمي",
+     "وجد ويلش وزملاؤه (2015) أن المخالفات الصغيرة المتدرّجة جعلت الكبيرة أكثر احتمالًا. ووجد جينو وبيزرمان (2009) أن الناس لاحظوا سلوك الآخرين غير الأخلاقي أقل حين نما بالتدريج."
+    ],
+    [
+     "كيف تستعمله",
+     "اكتب حدودك قبل أن يأتي الضغط. وحين يُطلب منك أن تتجاوز واحدًا منها، ارفض الخطوة لا الشخص، واعرض بديلًا صادقًا يساعد مع ذلك."
+    ]
+   ],
+   "keep": "الخطوة الأولى هي التي ينبغي أن ترفضها.",
+   "src": "Welsh et al., 2015; Gino and Bazerman, 2009",
+   "url": "https://doi.org/10.1037/a0036628"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "قلبك يتسارع قبل عرض. ما الذي وجدت بروكس (2014) أنه أنفع من \"أنا هادئ\"؟",
+   "options": [
+    "\"أنا متحمّس\"",
+    "\"أنا قلق\"",
+    "ألّا تقول شيئًا"
+   ],
+   "answer": 0,
+   "why": "الحماس يُبقي الاستثارة ويغيّر معناها، وهذه خطوة أصغر من الهدوء."
+  },
+  {
+   "q": "يطرح أحدهم سؤالًا صعبًا ويفرغ عقلك. ما أفضل تصرّف؟",
+   "options": [
+    "أن تعتذر وتتخطّاه",
+    "أن تقول \"سؤال جيد، أعطني عشر ثوانٍ\" وتعتبر الاستثارة وقودًا",
+    "أن تضحك وتتجاهله"
+   ],
+   "answer": 1,
+   "why": "الوقفة القصيرة تبدو طويلة لك وحدك، وإعادة تقييم التوتر تحسّن الأداء."
+  },
+  {
+   "q": "مدير تحت الضغط يريد فجأة أن يرى كل شيء. بماذا يوحي تصلّب التهديد؟",
+   "options": [
+    "بأنه قرّر أنك غير كفء",
+    "بأن الخوف يضيّق انتباهه ويشدّد سيطرته",
+    "بأنه يختبر ولاءك"
+   ],
+   "answer": 1,
+   "why": "التهديد يؤدّي إلى سيطرة أشدّ. خفّف عدم يقينه، وسترتخي في الغالب."
+  },
+  {
+   "q": "لماذا التنازل الصغير الأول هو الأهم؟",
+   "options": [
+    "لأنه الأكثر ظهورًا",
+    "لأنه يحرّك ما يبدو مقبولًا، فتبدو الخطوة التالية عادية",
+    "لأنه هو الذي يُكتشف"
+   ],
+   "answer": 1,
+   "why": "المنحدر الزلق: الخطوات المتدرّجة تقود إلى خطوات أكبر."
+  },
+  {
+   "q": "يطلب منك مديرك أن تذكر رقمًا لم تقسه. أيّ ردّ يوافق درس الحلقة؟",
+   "options": [
+    "أن تستجيب هذه المرة فقط",
+    "أن ترفض الخطوة وتعرض نسخة صادقة تساعد مع ذلك",
+    "أن تستجيب مع حاشية"
+   ],
+   "answer": 1,
+   "why": "ارفض الخطوة لا الشخص، وأعطه بديلًا صادقًا."
+  }
+ ],
+ "film": {
+  "ending": [
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "card": "بعد ربع واحد",
+    "secs": 3.2,
+    "score": "score_think",
+    "tr": "fade",
+    "pan": [
+     0.27,
+     0.49
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "\"Good question. Give me ten seconds.\""
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "قالت صفاء لكمال لاحقًا إنك كنت \"متمكّنًا\"."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "أجبت بالعربية، وأجبت جيدًا. الإنجليزية هي الخطوة التالية."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "sad"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "ما زالت الشريحة 4 تعود إلى رأسك أحيانًا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "الأرجح أن صفاء نسيتها في يوم واحد. أما أنت فلن تنساها، إلا إذا تركتها ترحل."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "question": "paused"
+      },
+      {
+       "question": "english"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "خمسة أسطر في 17:30، المخاطر أولًا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "تخلّى عن نسخ الرسائل بعد أسبوع."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.19,
+     0.41
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "wide",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "happy",
+      "x": 0.27,
+      "look": 1
+     },
+     {
+      "who": "christian",
+      "face": "neutral",
+      "x": 0.74,
+      "look": -1
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "لن يقول شكرًا أبدًا، لكنه يثق بك أكثر."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 0
+    },
+    "pan": [
+     0.17,
+     0.24
+    ]
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "angry"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "اجتماع متابعة يوم الاثنين، وتقرير مسائي، وصمت بارد بينكما.",
+      "en": "A Monday check-in, an evening report, and a cold silence between you."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "medium",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "neutral"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "خمسون رسالة في اليوم، لا يقرؤها أحد. وبقيت السيطرة."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "control": "eased"
+      },
+      {
+       "control": "pushed"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "christian",
+      "face": "smug"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "5% هذا الربع. وفي الربع القادم يريد 8. أنت تعرف إلى أين يقود هذا."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 0
+    }
+   },
+   {
+    "shot": "close",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "sophie",
+      "face": "happy"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "3.1% مع قصة صادقة، وشريحة تريد صفاء توسيعها."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 1
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "meeting",
+    "grade": "evening",
+    "chars": [],
+    "text": [
+     {
+      "if": {},
+      "text": "واسمك على أرقام تستطيع الدفاع عنها."
+     }
+    ],
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 1
+    },
+    "pan": [
+     0.46,
+     0.68
+    ],
+    "zoom": [
+     1.04,
+     1.16
+    ]
+   },
+   {
+    "shot": "close",
+    "bg": "office",
+    "grade": "evening",
+    "chars": [
+     {
+      "who": "you",
+      "face": "worried"
+     }
+    ],
+    "text": [
+     {
+      "if": {},
+      "text": "عنوان لا يستطيع أحد الدفاع عنه، وحاشية لم يقرأها أحد."
+     }
+    ],
+    "tr": "dissolve",
+    "case": {
+     "of": [
+      {
+       "numbers": "inflated"
+      },
+      {
+       "numbers": "honest"
+      },
+      {}
+     ],
+     "is": 2
+    }
+   },
+   {
+    "shot": "empty",
+    "bg": "office",
+    "grade": "night",
+    "chars": [],
+    "secs": 2.6,
+    "tr": "fade",
+    "score": "",
+    "sfx": "hit",
+    "pan": [
+     0.61,
+     0.39
+    ],
+    "zoom": [
+     1.2,
+     1.06
+    ]
+   }
+  ]
+ }
+}

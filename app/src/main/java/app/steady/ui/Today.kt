@@ -13,7 +13,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -21,6 +20,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import app.steady.data.Lang
 import app.steady.data.Library
 import app.steady.data.Store
 import app.steady.data.catName
@@ -49,10 +49,10 @@ fun TodayScreen(lib: Library, store: Store, go: (Screen) -> Unit) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(
-                    "${today.dayOfWeek.getDisplayName(TextStyle.FULL, Locale.US)} · Day ${store.dayNumber()}",
+                    "${today.dayOfWeek.getDisplayName(TextStyle.FULL, Lang.locale)} · Day ${store.dayNumber()}",
                     color = Pal.quiet, fontSize = 13.sp,
                 )
-                Text("$greeting, AEL", style = Heading, fontSize = 26.sp)
+                Text(greeting, style = Heading, fontSize = 26.sp)
             }
             Row(
                 Modifier.clip(RoundedCornerShape(50)).background(Pal.panel).clickable { go(Screen.Path) }.padding(horizontal = 12.dp, vertical = 8.dp),
@@ -110,7 +110,7 @@ fun TodayScreen(lib: Library, store: Store, go: (Screen) -> Unit) {
         story?.let { s ->
             SmallItem(
                 "Your story",
-                "At ${s.place.lowercase()} you expected ${s.expected}/10. It was ${s.actual}/10.",
+                "${s.place}: you expected ${s.expected}/10. It was ${s.actual}/10.",
                 "story" in viewed,
             ) { store.markViewed("story"); go(Screen.Story(s.id)) }
         }

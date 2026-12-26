@@ -16,7 +16,7 @@ const val OUT_PARTLY = "Partly"
 const val OUT_NO = "No"
 
 val PLACES = listOf("Work", "Shop or pharmacy", "Social", "Phone", "Other")
-val LANGS = listOf("French", "English")
+val LANGS = listOf("My own language", "Another language")
 val HELPED = listOf(
     "Spoke early", "Prepared one sentence", "Looked at faces", "Dropped a safety behavior",
     "Said \"I am excited\"", "Slow exhale", "Named the guess", "Asked a question",
@@ -95,6 +95,9 @@ class Store(ctx: Context, private val lib: Library) {
         private set
     var started by mutableStateOf(csv("started"))
         private set
+    /** The first page has been seen. Who used the app before it existed doesn't get it. */
+    var welcomed by mutableStateOf(p.getBoolean("welcomed", false) || p.getBoolean("onboarded", false)); private set
+    fun finishWelcome() { welcomed = true; p.edit().putBoolean("welcomed", true).apply() }
     var onboarded by mutableStateOf(p.getBoolean("onboarded", false))
         private set
     var remindersOn by mutableStateOf(p.getBoolean("remindersOn", true))
