@@ -194,7 +194,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         for (p in cast) { val o = people.getValue(p.who); o.used = frames; stand(p, o.actor, s, asp); act(s, p, o.actor, age, say) }
         // ---- how much of the painting we see
         val pic = places[s.place] ?: return; pic.used = frames; val pa = pic.w / pic.h.toFloat(); val wide = s.kind == "wide"
-        val base = when (s.kind) { "close" -> 1.5f; "medium", "insert" -> 1.28f; "ots" -> 1.36f; else -> 1.08f }
+        val base = when (s.kind) { "close" -> 1.5f; "medium", "insert" -> 1.28f; "ots" -> 1.36f; else -> 1.08f } * max(1f, 1.1f * asp / pa) // on a tablet held sideways, the painted place must still fill the picture
         val z0 = b0.zoomA + (b0.zoomB - b0.zoomA) * q; val zoom = base * (1 + (z0 - 1) * (if (s.soft) .5f else 1f))
         val hx = .006f * (sin(clock * .83f) + .6f * sin(clock * 1.9f + 1)); val hy = .0042f * sin(clock * 1.13f + 2)
         var pan = b0.panA + (b0.panB - b0.panA) * q
