@@ -180,6 +180,10 @@ fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}, onRe
         SecondaryButton("Save a backup of your progress", Modifier.fillMaxWidth()) { onBackup() }
         SecondaryButton("Bring back a saved progress", Modifier.fillMaxWidth()) { onRestore() }
         SecondaryButton("Credits and licences", Modifier.fillMaxWidth()) { go(Screen.Credits) }
+        if (app.steady.BuildConfig.GAME_ONLY) { // Google Play asks for this link in the app too
+            val uri = androidx.compose.ui.platform.LocalUriHandler.current
+            SecondaryButton("Privacy policy", Modifier.fillMaxWidth()) { runCatching { uri.openUri("https://claude.ai/artifact/1SaZ1qWBYgRcciny6oNC9P") } }
+        }
         Box(Modifier.height(16.dp))
     }
 }

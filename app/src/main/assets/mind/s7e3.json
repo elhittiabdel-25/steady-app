@@ -194,8 +194,8 @@
    "debrief": {
     "bias": "yes_damn",
     "title": "Future you isn't less busy",
-    "body": "We say yes to things in the distant future that we'd never accept for tomorrow, because we imagine we'll have more free time then. We won't: future weeks fill up just like this one. When the date arrives, we think \"yes... damn!\".",
-    "research": "Zauberman and Lynch (2005) found that people expect to have more spare time in the future than now, much more than they expect to have more money, so they overcommit their time for later. They called it the \"yes... damn!\" effect: agreeing to future time costs, then regretting it when they arrive.",
+    "body": "We say yes to things in the distant future that we'd never accept for tomorrow, because we imagine we'll have more free time then. We won't: future weeks fill up just like this one. When the date arrives, we think \"why did I say yes?\".",
+    "research": "Zauberman and Lynch (2005) found that people expect to have more spare time in the future than now, much more than they expect to have more money, so they overcommit their time for later. The pattern: agreeing to future time costs, then regretting it when they arrive.",
     "better": "Before agreeing to something weeks away, ask: \"Would I say yes if it were this Saturday?\" If not, say no now, kindly, or offer a smaller part."
    },
    "next": "birthday",
@@ -3075,7 +3075,7 @@
     "We forget about them"
    ],
    "answer": 0,
-   "why": "Zauberman and Lynch (2005): the \"yes... damn!\" effect."
+   "why": "Zauberman and Lynch (2005): people expect to have more spare time later."
   },
   {
    "q": "When you decline an invitation, the inviter is usually...",
