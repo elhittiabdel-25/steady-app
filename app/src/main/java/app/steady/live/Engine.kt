@@ -159,7 +159,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
     }
 
     internal fun prog(v: String, f: String, vararg set: Pair<String, Int>): Prog {
-        val on = set.toMap(); val names = listOf("MAT" to 1, "TEX" to 0, "WRI" to 0, "BONES" to 0, "ROOM" to 0, "FAR" to 0).joinToString("") { (k, d) -> "#define $k ${on[k] ?: d}\n" } + "#define FINE ${if (fine && on["ROOM"] != 1) 1 else 0}\n" // the room is out of focus anyway
+        val on = set.toMap(); val names = listOf("MAT" to 1, "TEX" to 0, "WRI" to 0, "BONES" to 0, "ROOM" to 0, "FAR" to 0, "MOUTH" to 0).joinToString("") { (k, d) -> "#define $k ${on[k] ?: d}\n" } + "#define FINE ${if (fine && on["ROOM"] != 1) 1 else 0}\n" // the room is out of focus anyway
         return progs.getOrPut(v + f + names) {
             val id = G.glCreateProgram()
             for ((kind, name) in listOf(G.GL_VERTEX_SHADER to v, G.GL_FRAGMENT_SHADER to f)) {
@@ -180,7 +180,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
     internal fun drawOf(d: JSONObject, skinned: Boolean, isRoom: Boolean): Draw {
         val mat = d.getInt("mat"); val t = d.getInt("tex"); val wr = d.getInt("wri"); val hairy = if (mat == 2) 2 else 1; val sk = if (skinned) 1 else 0
         return Draw(d.getString("g") == "M", d.getInt("first"), d.getInt("n"), mat, t, wr, d.getBoolean("cast"), d.getBoolean("ow"), d.optBoolean("med"), d.getJSONArray("uvs").floats(), d.optJSONArray("wuv")?.floats(),
-            prog("body.vert", "body.frag", "MAT" to mat, "TEX" to (if (t >= 0 && mat != 5) 1 else 0), "WRI" to (if (wr >= 0) 1 else 0), "BONES" to sk, "ROOM" to (if (isRoom) 1 else 0)),
+            prog("body.vert", "body.frag", "MAT" to mat, "TEX" to (if (t >= 0 && mat != 5) 1 else 0), "WRI" to (if (wr >= 0) 1 else 0), "BONES" to sk, "ROOM" to (if (isRoom) 1 else 0), "MOUTH" to (if (skinned && mat == 1 && !d.getBoolean("cast") && !d.getBoolean("ow")) 1 else 0)),
             prog("hull.vert", "hull.frag", "MAT" to hairy, "BONES" to sk), prog("depth.vert", "depth.frag", "MAT" to hairy, "BONES" to sk), d.optJSONArray("far")?.ints())
     }
 

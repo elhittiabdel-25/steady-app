@@ -25,6 +25,9 @@ void main(){
 #endif
   P=vec3(dot(r0,h),dot(r1,h),dot(r2,h)); N=normalize(vec3(dot(r0.xyz,n.xyz),dot(r1.xyz,n.xyz),dot(r2.xyz,n.xyz)));
   U=uv*uvs.xy+uvs.zw; UW=U*wuv.xy+wuv.zw; C=c.rgb; A=vec4(a.xy,a.z*.25,a.w); S=(SM*vec4(P+N*.025,1.)).xyz*.5+.5;
+#if MOUTH && TEX
+  A.x*=smoothstep(-.20,.30,n.z);   // the inner side of the teeth
+#endif
   HP=vec2(dot(rest,vec3(.49206,.82009,.28704)),dot(rest,vec3(-.86268,.47448,.17254))); gl_Position=VP*vec4(P,1.);
 }
 //@body.frag
@@ -83,6 +86,8 @@ void main(){
   col*=mix(Ac,vec3(1.),smoothstep(0.,1.,ao));
 #if MAT==0
   col=mix(vec3(.085,.022,.03),col,smoothstep(.02,.10,ao)); float open=smoothstep(.02,.16,ao);
+#elif MOUTH
+  float open=smoothstep(.02,.55,ao); col=mix(vec3(.085,.022,.03),col,open);   // teeth far back in the mouth are in the dark, whatever the light in the room
 #else
   const float open=1.;
 #endif

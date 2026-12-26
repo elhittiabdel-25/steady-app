@@ -39,7 +39,7 @@ WHO=dict(
 REF="صباح الخير. أعمل هنا منذ ثلاث سنوات، وأحب هذه المدينة كثيرًا. الجو جميل اليوم، وأظن أننا سننتهي من العمل مبكرًا. ماذا عنك؟ هل كل شيء بخير؟"
 REFS=dict(examiner="Buenos días. Trabajo aquí desde hace tres años, y me gusta mucho esta ciudad. Hoy hace buen tiempo, y creo que terminaremos pronto. ¿Y usted? ¿Todo bien?")
 #            how it is said                                                     louder(dB)
-MOOD=dict(neutral=('natural, conversational',0),happy=('cheerful, smiling',.5),thinking=('quiet, thinking to himself',-1.5),angry=('angry, raised voice',2.),worried=('worried, tense',-.5),smug=('self-satisfied, amused',0),sad=('sad, soft, slow',-2.5),surprised=('surprised',1.),low=('low, quiet, hurt',-3.),annoyed=('annoyed, sharp',.5))
+MOOD=dict(neutral=('natural, conversational, lively pace',0),happy=('cheerful, smiling',.5),thinking=('quiet, thinking to himself',-1.5),angry=('angry, raised voice, fast',2.),worried=('worried, tense',-.5),smug=('self-satisfied, amused',0),sad=('sad, soft, slow',-2.5),surprised=('surprised',1.),low=('low, quiet, hurt',-3.),annoyed=('annoyed, sharp',.5))
 EMOJI={'😂':'laughing','😄':'smiling, happy','😅':'a little embarrassed, smiling','💪':'encouraging, energetic','😏':'teasing','🤐':'playful'}
 MARKS=re.compile('[\u064B-\u0652\u0670\u0640]')
 def norm(t):
@@ -109,6 +109,31 @@ _r=np.random.default_rng(5); _t=np.arange(int(.20*SR))/SR; ROOM=_r.normal(size=l
 def finish(x,gain):
     from scipy import signal as sg
     x=sg.sosfilt(sg.butter(2,70,'hp',fs=SR,output='sos'),np.asarray(x,float)); a=lambda y:np.sqrt(np.mean(y[np.abs(y)>np.abs(y).max()*.03]**2)+1e-12); x=comp(x/a(x)*.11); x=x/a(x)*.205*10**(gain*.5/20); x=x+.07*sg.fftconvolve(x,ROOM)[:len(x)]; k=.80; m=np.abs(x)>k; x[m]=np.sign(x[m])*(k+(1-k)*np.tanh((np.abs(x[m])-k)/(1-k))); return np.r_[np.zeros(int(.02*SR)),x,np.zeros(int(.05*SR))].astype('float32')
+# ---- pace: the recordings come out slow; people who talk to each other are quicker
+RATE=dict(neutral=12.5,happy=13.,angry=13.,annoyed=13.,surprised=12.5,worried=12.5,smug=12.,thinking=11.,sad=10.5,low=10.8); CALM=dict(mum=.92,roux=.9,witness=.9,alaoui=.95,khadija=.96)
+def still(x,least=.12):
+    """the silences inside a line: [from, to] in seconds"""
+    h=int(.01*SR); n=len(x)//h; e=np.sqrt((x[:n*h].reshape(n,h)**2).mean(1)+1e-12); on=e>e.max()*.03; o=[]; i=0
+    while i<n:
+        j=i
+        while j<n and on[j]==on[i]: j+=1
+        if not on[i] and i>0 and j<n and (j-i)*.01>least: o.append((i*.01,j*.01))
+        i=j
+    return o
+def tempo(x,k):
+    """k times as fast, the same voice"""
+    for f in (f'rubberband=tempo={k:.4f}:pitchq=quality:formant=preserved',f'atempo={k:.4f}'):
+        r=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af',f,'-f','f32le','-ar',str(SR),'-'],input=np.asarray(x,'<f4').tobytes(),capture_output=True)
+        if r.returncode==0 and len(r.stdout)>1000: return np.frombuffer(r.stdout,'<f4').copy()
+    return x
+def lively(x,letters_,mood,who,pause=None):
+    """brings a line to the pace of a conversation (at most a quarter faster) and shortens long pauses"""
+    g=still(x); talk=len(x)/SR-.12-sum(b-a for a,b in g); r=letters_/max(talk,.1); k=float(np.clip(RATE[mood]*CALM.get(who,1.)/r,1.,1.25))
+    if k>1.02: x=tempo(x,k)
+    most=pause or (.62 if mood in('sad','low','thinking') else .42); c=int(.015*SR)
+    for a,b in reversed(still(x,most)):
+        i=int((a+most/2)*SR); j=int((b-most/2)*SR); u=np.linspace(0,1,c); x=np.r_[x[:i-c],x[i-c:i]*(1-u)+x[j-c:j]*u,x[j:]]
+    return x.astype('float32'),k,r
 _al={}
 def letters(x,text,lang):
     """when each letter is heard: [letter, second]. A recogniser that writes letter by letter is led along the known text (CTC)."""
@@ -156,12 +181,12 @@ def lines(part,parts,limit=5.3*3600):
         if w not in E: E[w]=voice(*sf.read(ref,dtype='float32'))
         b=speak(l,ref,E[w])
         if b is None: continue
-        sc,x,c,h,q,v,a,sec=b; y=finish(x,MOOD[l['mood']][1]*l['k']); f=os.path.join(OUT,l['key']+'.ogg')
+        sc,x,c,h,q,v,a,sec=b; x,quick,rate=lively(x,len(norm(l['say'])),l['mood'],w,.7 if l['text'].count('...')+l['text'].count('…')>0 else None); y=finish(x,MOOD[l['mood']][1]*l['k']); f=os.path.join(OUT,l['key']+'.ogg')
         subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-c:a','libopus','-b:a','30k','-application','audio','-frame_duration','60','-vbr','on',f],input=y.astype('<f4').tobytes(),check=True)
         try: ph=letters(y,l['say'],lang_of(l))
         except Exception as e: print('!! letters',repr(e)[:200]); ph=[]
-        J[l['key']]=dict(who=w,text=l['text'],say=l['say'],mood=l['mood'],sec=round(len(y)/SR,3),err=c,heard=h,q=round(q,2),voice=round(v,2),tries=a+1,ph=ph); json.dump(J,open(os.path.join(OUT,f'info_{part}.json'),'w'),ensure_ascii=False)
-        print(f"{i+1}/{len(todo)} {l['key']} err {c} after {a+1} | {l['say'][:60]}",flush=True)
+        J[l['key']]=dict(who=w,text=l['text'],say=l['say'],mood=l['mood'],sec=round(len(y)/SR,3),err=c,heard=h,q=round(q,2),voice=round(v,2),tries=a+1,rate=round(rate,1),quick=round(quick,2),ph=ph); json.dump(J,open(os.path.join(OUT,f'info_{part}.json'),'w'),ensure_ascii=False)
+        print(f"{i+1}/{len(todo)} {l['key']} err {c} after {a+1}, {rate:.1f} letters/s x{quick:.2f} | {l['say'][:60]}",flush=True)
 # ---- single pieces: Hamza's call (each has its place in the film, so the length matters) and the video about the game
 CALL=[('you','neutral, a little careful','أهلًا يا حمزة.',.925),('hamza','cold, tense, holding back anger','أمي أخبرتني بكل شيء.',1.525),('hamza','angry, raised voice','أنت تقرّر عنها،',1.525),('hamza','furious, shouting','ولست هنا أبدًا!',1.85),('hamza','furious, shouting','من تظن نفسك؟',1.6),
  ('you','angry, raised voice, fast','أين كنت أنت حين احتاجت إلى المساعدة؟',1.95),('you','furious, shouting, fast','أنت تتّصل مرتين في السنة!',1.6),('hamza','hurt, disbelieving','مرتين في السنة؟',1.1),('hamza','bitter, quiet, ironic','يا سلام.',.7),('hamza','quiet, hurt','حسنًا.',.8),('hamza','cold, final','انتهى الكلام.',1.),
