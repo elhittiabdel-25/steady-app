@@ -1,0 +1,44 @@
+Apache 2.0: apache.org/licenses/LICENSE-2.0
+Blanket (github.com/rafaelmardojai/blanket): الطيور من kvgarlic، رخصة CC0؛ المدينة من gezortenplotz، رخصة CC BY؛ المقهى من stephan، ملكية عامة؛ الجدول من gluckose، رخصة CC0؛ الأمواج من Luftrum، رخصة C
+CC BY 3.0: creativecommons.org/licenses/by/3.0
+CC BY 4.0: creativecommons.org/licenses/by/4.0
+CC0 1.0: creativecommons.org/publicdomain/zero/1.0
+EN
+IBM Plex Sans Arabic، حقوق النشر لشركة IBM، رخصة SIL Open Font License 1.1.
+Moodist (github.com/remvze/moodist): رخصتا CC0 وPixabay.
+OpenRAIL-M: huggingface.co/Supertone/supertonic-3
+Pixabay: pixabay.com/service/license-summary
+SIL Open Font License 1.1: openfontlicense.org
+x0.85
+x0.95
+x1.1
+x1.25
+الآلات الموسيقية: VSCO 2 Community Edition من Versilian Studios، رخصة CC0.
+الأبواب والأطباق والأقمشة والورق والمفاتيح: مجموعات برخصة CC0 من free-sfx-library. أصوات الهاتف: Android Open Source Project، رخصة Apache 2.0.
+الأجسام والوجوه والأيدي: MakeHuman (makehumancommunity.org)، رخصة CC0. أما الملابس والشعر والإضاءة والحركة فصُنعت لهذه اللعبة.
+العربية: VoxCPM2 من OpenBMB، رخصة Apache 2.0. الإنجليزية: Kokoro من hexgrad، رخصة Apache 2.0. أصوات الناس في الخلفية: Supertonic 3 من Supertone، رخصة OpenRAIL-M.
+قُصّت ونُظّفت ومُزجت لهذه اللعبة، من موقع freesound.org:
+من freepd.com، ملكية عامة: Nostalgic Piano, Winter, Lovely Piano Song, Slice of Life, Painting Room, Romantic Inspiration, Night Vigil, Hidden Truth, The Story, After the End, City Sunshine.
+وشكرًا أيضًا لمن قدّموا أصواتهم هديةً للجميع (CC0): 3bagbrew، AlaskaRobotics، aneolus، cidchili، clif_creates، cognito perceptu، Danieka، donut-kiss، Eneasz، issalcake، JarredGibb، justingregoire، loi
+“20100423.hungry.cats.05” by dobroide, freesound.org/s/95698, CC BY 4.0
+“BIRDS” by Julien Nicolas, freesound.org/s/243459, CC BY 4.0
+“Child Laughing (wav file)” by OBXJohn, freesound.org/s/242932, CC BY 4.0
+“Diesel_start_idle2” by phenoxy, freesound.org/s/195451, CC BY 4.0
+“Female_laugh_04” by fmaudio, freesound.org/s/152997, CC BY 4.0
+“Fill Cup of Tea (Stereo Mic)” by Erbsland-Music, freesound.org/s/186693, CC BY 4.0
+“Man breathing” by jason130178, freesound.org/s/210000, CC BY 4.0
+“Moped Motor” by JustinBW, freesound.org/s/78651, CC BY 4.0
+“Shop Door Knocks Original” by fogma, freesound.org/s/26188, CC BY 3.0
+“Train departs from the station” by toam, freesound.org/s/198600, CC BY 3.0
+“WATER POURING MULTIPLE” by deankonidaris, freesound.org/s/102414, CC BY 3.0
+“babycrying2” by morgantj, freesound.org/s/59579, CC BY 4.0
+“breath” by UncleSigmund, freesound.org/s/30709, CC BY 4.0
+“claxon” by han1, freesound.org/s/19026, CC BY 4.0
+“door_thick_creak_medium-perspective_INT” by matucha, freesound.org/s/181458, CC BY 4.0
+“ds-001-teacup-pouring-steering” by datSilencer, freesound.org/s/187504, CC BY 3.0
+“female_short_laugh_02” by fmaudio, freesound.org/s/152912, CC BY 4.0
+“laugh” by klankbeeld, freesound.org/s/126113, CC BY 4.0
+“small group laugh 2” by tim.kahn, freesound.org/s/30039, CC BY 4.0
+“small group laugh 6” by tim.kahn, freesound.org/s/30043, CC BY 4.0
+“voice of birds recorded in the forest” by moloch777, freesound.org/s/242491, CC BY 4.0
+“wedding cars” by ERH, freesound.org/s/28808, CC BY 4.0
