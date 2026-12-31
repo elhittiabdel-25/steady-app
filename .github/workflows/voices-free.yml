@@ -1,0 +1,52 @@
+name: Free voices
+
+# Records the characters' lines with Kokoro (open source, no account, no credits) and leaves the clips on the branches voice-part-0 to 5.
+# Already recorded lines  are skipped.
+on:
+  workflow_dispatch:
+    inputs:
+      who:
+        description: "characters to record again, for example hamza,you (empty: only new lines)"
+        default: ""
+
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    env:
+      VOICE_DIR: /home/runner/voice
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The voices and the listeners
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q kokoro-onnx onnx sherpa-onnx==1.12.40 speechmos librosa soundfile kaldi-native-fbank num2words "spacy==3.8.*" addict regex scipy
+          pip install -q --no-deps misaki https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          mkdir -p $VOICE_DIR/model $VOICE_DIR/asr && cd $VOICE_DIR/model
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -fsSL --retry 4 -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+          cd ../asr
+          for f in sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17 sherpa-onnx-whisper-base.en; do curl -fsSL --retry 4 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$f.tar.bz2 | tar xj; done
+          cd $GITHUB_WORKSPACE && python tools/voice/split.py
+      - name: Record
+        env:
+          WHO: ${{ inputs.who }}
+          LINES: tools/game/en_lines.json
+        run: |
+          python tools/voice/record.py /tmp/rec ${{ matrix.part }} 6 2>/dev/null
+          VOI=/tmp/rec RECORDED=/tmp/rec/info_${{ matrix.part }}.json CLIPS=/tmp python tools/live/lips.py && cp /tmp/lips_0.pkl /tmp/rec/lips_${{ matrix.part }}.pkl
+      - name: Hand over
+        if: always()
+        run: |
+          cd /tmp/rec && git init -q . && git add -A && git -c user.name=voices -c user.email=voices@users.noreply.github.com commit -qm "Part ${{ matrix.part }}"
+          for i in 1 2 3 4; do git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:refs/heads/voice-part-${{ matrix.part }} && break; sleep $((i*7)); done

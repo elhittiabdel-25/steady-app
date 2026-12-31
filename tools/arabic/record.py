@@ -35,6 +35,8 @@ WHO=dict(
  sophie=('f',f'A woman of about fifty with a low, elegant, unhurried, commanding voice, a director, {MSA}'),
  khadija=('f',f'A woman in her sixties with a loud, expressive, affectionate voice, an aunt, {MSA}'),
  examiner=('f','A woman in her forties with a clear, kind teacher voice, speaking Castilian Spanish'),
+ youw=('f',f'A woman in her early thirties with a warm, medium-low, slightly husky voice, calm and close, {MSA}'),
+ yasmine=('f',f'A woman of about thirty with a bright, lively, playful voice, a funny friend who teases, {MSA}'),
  narrator=('f',f'A woman in her thirties with a warm, low, captivating narrator voice, confident and clear, {MSA}'))
 REF="صباح الخير. أعمل هنا منذ ثلاث سنوات، وأحب هذه المدينة كثيرًا. الجو جميل اليوم، وأظن أننا سننتهي من العمل مبكرًا. ماذا عنك؟ هل كل شيء بخير؟"
 REFS=dict(examiner="Buenos días. Trabajo aquí desde hace tres años, y me gusta mucho esta ciudad. Hoy hace buen tiempo, y creo que terminaremos pronto. ¿Y usted? ¿Todo bien?")
@@ -183,7 +185,7 @@ def letters(x,text,lang):
     sec=len(x)/SR/T; return [[c,round(first[2*n+1]*sec,3)] for n,c in enumerate(ch) if 2*n+1 in first]
 def speak(l,ref,emb,most=4):
     """one line, said until everything is right (at most four times); keeps the best"""
-    lang=lang_of(l); st=style(l); n=len(norm(l['say'])); s0=int(l['key'][:7],16)+1013*int(os.environ.get('PASS') or 0); best=None
+    lang=lang_of(l); st=style(l).replace('himself','herself' if WHO[l['who']][0]=='f' else 'himself'); n=len(norm(l['say'])); s0=int(l['key'][:7],16)+1013*int(os.environ.get('PASS') or 0); best=None
     for a in range(most):
         t=time.time()
         try: x=trim(say(f"({st}){l['say']}" if a<3 else l['say'],s0+a*7919,reference_wav_path=ref))
@@ -196,7 +198,7 @@ def speak(l,ref,emb,most=4):
         if c<=max((.03,.045,.06,.06)[a],1.01/n) and q>2.8 and v>(.38 if sec<1.4 else .46 if sec<2.4 else .55) and pace==0 and not bad: break   # a short word says little about whose voice it is
     return best
 def lines(part,parts,limit=5.3*3600):
-    import soundfile as sf; t0=time.time(); L=json.load(open(os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
+    import soundfile as sf; t0=time.time(); L=json.load(open(os.environ.get('LINES') or os.path.join(H,'lines.json'))); have=set(json.load(open(os.path.join(H,'have.json')))) if os.path.exists(os.path.join(H,'have.json')) else set(); only=[w for w in os.environ.get('WHO','').split(',') if w]; J={}; E={}
     todo=[l for l in L if int(l['key'][:8],16)%parts==part and l['key'] not in have and (not only or l['who'] in only)]; todo.sort(key=lambda l:l['who']); print(len(todo),'lines here',flush=True)
     for i,l in enumerate(todo):
         if time.time()-t0>limit: print('out of time at',i); break

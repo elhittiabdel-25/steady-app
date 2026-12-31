@@ -62,7 +62,7 @@ jobs:
           curl -sSL --retry 5 -o spk.onnx https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx; ls -la spk.onnx
           for f in tools/arabic/voices/*.flac; do ffmpeg -loglevel error -y -i $f -ar 48000 ${f%.flac}.wav; done
       - run: python tools/arabic/record.py lines ${{ matrix.part }} ${{ github.event.inputs.of }}
-        env: { WHO: "${{ github.event.inputs.only }}", PASS: "${{ github.event.inputs.again }}" }
+        env: { LINES: "tools/game/ar_lines.json", WHO: "${{ github.event.inputs.only }}", PASS: "${{ github.event.inputs.again }}" }
       - name: Keep what was recorded
         if: always()
         run: |
