@@ -30,7 +30,7 @@ void main(){
 #endif
   HP=vec2(dot(rest,vec3(.49206,.82009,.28704)),dot(rest,vec3(-.86268,.47448,.17254))); gl_Position=VP*vec4(P,1.);
   // the end of a hijab lies on the robe, also when the robe moves with the arms: a little closer to the eye than it is
-  if(pull.x>0.){ float k=pull.x*(1.-smoothstep(pull.y-.7,pull.y,p.y)); vec4 g=VP*vec4(P+normalize(eye-P)*k,1.); gl_Position.z=g.z/g.w*gl_Position.w; S=(SM*vec4(P+N*.025+L*k,1.)).xyz*.5+.5; }
+  if(pull.x>0.){ float k=pull.x*(1.-smoothstep(pull.y-.7,pull.y,p.y))*(1.+2.2*smoothstep(.1,-.4,n.z)); vec4 g=VP*vec4(P+normalize(eye-P)*k,1.); gl_Position.z=g.z/g.w*gl_Position.w; S=(SM*vec4(P+N*.025+L*k,1.)).xyz*.5+.5; }
 }
 //@body.frag
 precision highp float; precision highp sampler2DShadow;
@@ -138,7 +138,7 @@ void main(){
   vec3 P=vec3(dot(r0,h),dot(r1,h),dot(r2,h)),N=vec3(dot(r0.xyz,m),dot(r1.xyz,m),dot(r2.xyz,m));
   float d=length(eye-P); vec4 g=VP*vec4(P,1.),g2=VP*vec4(P+N*.01,1.); vec2 s=(g2.xy/g2.w-g.xy/g.w)*vp; float l=length(s); vec2 dir=l>1e-6?s/l:vec2(0.); float k=clamp(l/(.01*px/d)*1.6,0.,1.);
   g.xy+=dir*k*c.a*4.*hk*2./vp*g.w; g.z+=.0004*g.w;
-  if(pull.x>0.){ vec4 q=VP*vec4(P+normalize(eye-P)*pull.x*(1.-smoothstep(pull.y-.7,pull.y,p.y)),1.); g.z=(q.z/q.w+.0004)*g.w; }
+  if(pull.x>0.){ vec4 q=VP*vec4(P+normalize(eye-P)*pull.x*(1.-smoothstep(pull.y-.7,pull.y,p.y))*(1.+2.2*smoothstep(.1,-.4,n.z)),1.); g.z=(q.z/q.w+.0004)*g.w; }
   gl_Position=g;
 }
 //@hull.frag
