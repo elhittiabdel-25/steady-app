@@ -12,7 +12,7 @@ jobs:
         with: { distribution: temurin, java-version: "17" }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.14.3" }
-      - run: gradle :app:bundleRelease -Pgame --no-daemon -q
+      - run: gradle :app:bundleRelease :app:assembleRelease -Pgame --no-daemon -q
       - name: Check it, and what a phone would download
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
@@ -34,4 +34,6 @@ jobs:
           java -jar bundletool.jar get-size total --apks a.apks | tee size.txt
       - name: Publish the bundle
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh release create "bundle-${{ github.run_number }}" app.aab manifest.txt size.txt validate.txt --prerelease --title "Bundle ${{ github.run_number }}" --notes "Not signed for release."
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk try.apk; cp "$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)lib/apksigner.jar" .
+          gh release create "bundle-${{ github.run_number }}" app.aab try.apk apksigner.jar manifest.txt size.txt validate.txt --prerelease --title "Bundle ${{ github.run_number }}" --notes "Not signed for release."
