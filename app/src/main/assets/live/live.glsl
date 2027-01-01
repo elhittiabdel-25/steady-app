@@ -4,7 +4,7 @@ layout(location=0) in vec3 p; layout(location=1) in vec4 n; layout(location=2) i
 layout(location=5) in uvec4 bi; layout(location=6) in vec4 bw;
 #endif
 layout(location=7) in vec3 rest;
-uniform mat4 VP,SM; uniform vec4 uvs,wuv; uniform vec2 lag;
+uniform mat4 VP,SM; uniform vec4 uvs,wuv; uniform vec2 lag,pull; uniform vec3 eye,L;
 out vec3 P; out vec3 N; out vec2 U; out vec2 UW; out vec3 C; out vec4 A; out vec3 S; out vec2 HP;
 #if BONES
 layout(std140) uniform Bones{ vec4 B[240]; };
@@ -29,6 +29,8 @@ void main(){
   A.x*=smoothstep(-.20,.30,n.z);   // the inner side of the teeth
 #endif
   HP=vec2(dot(rest,vec3(.49206,.82009,.28704)),dot(rest,vec3(-.86268,.47448,.17254))); gl_Position=VP*vec4(P,1.);
+  // the end of a hijab lies on the robe, also when the robe moves with the arms: a little closer to the eye than it is
+  if(pull.x>0.){ float k=pull.x*(1.-smoothstep(pull.y-.7,pull.y,p.y)); vec4 g=VP*vec4(P+normalize(eye-P)*k,1.); gl_Position.z=g.z/g.w*gl_Position.w; S=(SM*vec4(P+N*.025+L*k,1.)).xyz*.5+.5; }
 }
 //@body.frag
 precision highp float; precision highp sampler2DShadow;
@@ -57,7 +59,7 @@ void main(){
   b=texture(tex,U).rgb;
 #endif
 #if MAT!=3
-  b=mix(b*tint.rgb,tint.rgb*dot(b,vec3(.30,.59,.11)),tint.a);   // the colours the player chose
+  b=mix(b*(tint.a>1.5?vec3(1.):tint.rgb),tint.rgb*dot(b,vec3(.30,.59,.11)),tint.a>1.5?step(max(b.r,.01)*1.35,b.b):tint.a);   // the colours the player chose; above 1.5: only what is blue (collar, cuffs, hems)
 #endif
 #if WRI
   if(UW.x>0.&&UW.x<1.&&UW.y>0.&&UW.y<1.) b=mix(b,b*vec3(.30,.20,.20),clamp(dot(textureLod(wri,UW,max(log2(max(length(dFdx(UW)),length(dFdy(UW)))*1024.),0.)),W),0.,1.));
@@ -121,7 +123,7 @@ layout(location=5) in uvec4 bi; layout(location=6) in vec4 bw; layout(std140) un
 #else
 layout(location=5) in vec4 hn; uniform vec4 M[3];
 #endif
-uniform mat4 VP; uniform vec3 eye; uniform float px,hk; uniform vec2 vp,lag;
+uniform mat4 VP; uniform vec3 eye; uniform float px,hk; uniform vec2 vp,lag,pull;
 void main(){
   vec4 h=vec4(p,1.);
 #if MAT==2
@@ -135,7 +137,9 @@ void main(){
 #endif
   vec3 P=vec3(dot(r0,h),dot(r1,h),dot(r2,h)),N=vec3(dot(r0.xyz,m),dot(r1.xyz,m),dot(r2.xyz,m));
   float d=length(eye-P); vec4 g=VP*vec4(P,1.),g2=VP*vec4(P+N*.01,1.); vec2 s=(g2.xy/g2.w-g.xy/g.w)*vp; float l=length(s); vec2 dir=l>1e-6?s/l:vec2(0.); float k=clamp(l/(.01*px/d)*1.6,0.,1.);
-  g.xy+=dir*k*c.a*4.*hk*2./vp*g.w; g.z+=.0004*g.w; gl_Position=g;
+  g.xy+=dir*k*c.a*4.*hk*2./vp*g.w; g.z+=.0004*g.w;
+  if(pull.x>0.){ vec4 q=VP*vec4(P+normalize(eye-P)*pull.x*(1.-smoothstep(pull.y-.7,pull.y,p.y)),1.); g.z=(q.z/q.w+.0004)*g.w; }
+  gl_Position=g;
 }
 //@hull.frag
 precision mediump float; out vec4 o; void main(){ o=vec4(.045,.035,.045,1.); }

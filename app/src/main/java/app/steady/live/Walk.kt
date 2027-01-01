@@ -34,7 +34,7 @@ class Walk(val who: String, private val floor: FloatArray, @Volatile var u: Floa
         if (abs(sx) + abs(sy) > .05f) goal = null
         else if (g != null) {
             val dx = (g[0] - u) / (unit * depth); val dy = (g[1] - y) / (feet - horizon) * 52f; val d = sqrt(dx * dx + dy * dy); val n = if (d < 6f) .55f else 1f
-            if (d < 1.2f || stuck > .5f) { goal = null; stuck = 0f } else { sx = dx / d * n; sy = dy / d * n }
+            if (d < (if (others.values.any { abs(it[0] - g[0]) + abs(it[1] - g[1]) < .01f }) ROOM + .3f else 1.2f) || stuck > .5f) { goal = null; stuck = 0f } else { sx = dx / d * n; sy = dy / d * n }
         }
         val m = min(1f, sqrt(sx * sx + sy * sy)); going += ((if (m > .05f) .35f + .65f * m else 0f) - going) * (1 - exp(-dt * 9))
         if (m > .05f) {
@@ -42,6 +42,7 @@ class Walk(val who: String, private val floor: FloatArray, @Volatile var u: Floa
             u = (u + sx * v * unit * depth).coerceIn(.03f, .97f); if (y < back(u) - .012f && y < y0 + .001f && back(u) > back(u0)) { u = u0 }
             // further away, the same step is a smaller one in the picture
             y = (y + sy * v / 52f * depth * depth * (feet - horizon) * 1.35f).coerceIn(back(u), front)
+            for (o in others.values) { val dx = (u - o[0]) / (unit * depth); val dz = (y - o[1]) / (feet - horizon) * 52f / (depth * depth); val d = sqrt(dx * dx + dz * dz); if (d < ROOM) { u = o[0] + (if (d < .01f) ROOM else dx / d * ROOM) * unit * depth; y = (o[1] + (if (d < .01f) 0f else dz / d * ROOM) / 52f * depth * depth * (feet - horizon)).coerceIn(back(u), front) } }   // nobody walks through anybody
             stuck = if (abs(u - u0) + abs(y - y0) < 1e-5f) stuck + dt else 0f
             val a = atan2(sx, sy * 1.1f); var d = a - turn; while (d > PI) d -= 2 * PI.toFloat(); while (d < -PI) d += 2 * PI.toFloat(); turn += d * (1 - exp(-dt * 9))
             gait += v * m * 2 * PI.toFloat() / 13.5f
@@ -49,5 +50,5 @@ class Walk(val who: String, private val floor: FloatArray, @Volatile var u: Floa
         val aim = (u - wide / 2 + sin(turn) * wide * .10f * going).coerceIn(0f, 1 - wide); left = if (!begun) aim else left + (aim - left) * (1 - exp(-dt * 3.2f)); begun = true
     }
     private fun sin(a: Float) = kotlin.math.sin(a)
-    private companion object { const val SPEED = 11.5f }
+    private companion object { const val SPEED = 11.5f; const val ROOM = 6.2f }
 }

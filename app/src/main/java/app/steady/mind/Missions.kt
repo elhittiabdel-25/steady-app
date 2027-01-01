@@ -102,7 +102,7 @@ internal fun WalkMoment(m: MindStore, speaker: Speaker, mission: Mission, walk: 
         if (talk && s.who != null && speaker.has(s.who, s.text)) speaker.play(listOf(880_000 + i), 0, { s.name }, { _ -> listOf(Speaker.Part("words", s.text, s.who)) }, locked = false)
     }
     LaunchedEffect(mission) { while (true) withFrameNanos { beat = it
-        near = if (open >= 0 || done != null) -1 else mission.spots.indices.minByOrNull { abs(mission.spots[it].u - walk.u) + abs(mission.spots[it].y - walk.y) * .8f }?.takeIf { abs(mission.spots[it].u - walk.u) < .085f && abs(mission.spots[it].y - walk.y) < .10f } ?: -1 } }
+        near = if (open >= 0 || done != null) -1 else mission.spots.indices.minByOrNull { abs(mission.spots[it].u - walk.u) + abs(mission.spots[it].y - walk.y) * .8f }?.takeIf { abs(mission.spots[it].u - walk.u) < (if (mission.spots[it].who != null) .115f else .085f) && abs(mission.spots[it].y - walk.y) < .10f } ?: -1 } }
     // against the clock, unless you play without it
     LaunchedEffect(begun, done, ready) {
         if (!begun || !ready || done != null || mission.seconds == 0 || app.steady.data.Hero.pace == 0) return@LaunchedEffect

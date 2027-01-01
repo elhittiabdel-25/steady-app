@@ -14,7 +14,7 @@ object Hero {
     /** a colour to choose. [r],[g],[b]: skin and hair are multiplied with it, clothes take it */
     class Tone(val name: String, val r: Float, val g: Float, val b: Float) { val swatch get() = androidx.compose.ui.graphics.Color(r.coerceAtMost(1f), g.coerceAtMost(1f), b.coerceAtMost(1f)) }
     val skins = listOf(Tone("Fair", 1.16f, 1.20f, 1.24f), Tone("Light brown", 1f, 1f, 1f), Tone("Tan", .84f, .79f, .74f), Tone("Brown", .64f, .57f, .51f), Tone("Dark brown", .45f, .38f, .34f))
-    val hairs = listOf(Tone("Black", 1f, 1f, 1f), Tone("Dark brown", 1.9f, 1.45f, 1.05f), Tone("Brown", 3.0f, 2.15f, 1.35f), Tone("Grey", 4.6f, 5.4f, 5.0f))
+    val hairs = listOf(Tone("Black", 1f, 1f, 1f), Tone("Dark brown", 1.9f, 1.45f, 1.05f), Tone("Brown", 3.0f, 2.15f, 1.35f), Tone("Grey", 3.7f, 5.1f, 5.0f))
     val scarves = listOf(Tone("Sand", .74f, .66f, .60f), Tone("White", .90f, .89f, .86f), Tone("Black", .13f, .13f, .15f), Tone("Navy", .16f, .22f, .38f), Tone("Rose", .80f, .54f, .55f), Tone("Olive", .44f, .47f, .31f), Tone("Burgundy", .42f, .13f, .18f))
     val clothes = listOf(Tone("Navy", .19f, .26f, .40f), Tone("Black", .13f, .13f, .15f), Tone("Green", .17f, .36f, .29f), Tone("Burgundy", .42f, .14f, .19f), Tone("Sand", .72f, .62f, .48f), Tone("Grey", .46f, .49f, .53f), Tone("Sky", .42f, .60f, .76f))
     /** what you want to get better at: the season that begins with it */
@@ -63,6 +63,7 @@ object Hero {
         return when {
             mat == 0 -> t(skins[skin], 0f)
             mat == 2 -> t(hairs[hair], 0f)
+            mat == 1 && tex < 0 -> if (cloth == 0) one else t(clothes[cloth], 2f, 1 / .24f)
             mat == 1 && woman && (tex == 4 || tex == 5) -> if (cloth == 0) one else t(clothes[cloth], 1f, 1 / .252f)
             mat == 1 && woman && tex == 6 -> if (scarf == 0) one else t(scarves[scarf], 1f, 1 / .668f)
             mat == 1 && !woman && tex == 5 -> if (cloth == 0) one else t(clothes[cloth], 1f, 1 / .258f)

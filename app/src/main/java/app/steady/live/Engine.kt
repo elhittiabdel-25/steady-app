@@ -34,7 +34,7 @@ internal class Prog(val id: Int) {
     fun m4(n: String, v: FloatArray) = G.glUniformMatrix4fv(loc(n), 1, true, v, 0)
 }
 
-internal class Draw(val moving: Boolean, val first: Int, val n: Int, val mat: Int, val tex: Int, val wri: Int, val casts: Boolean, val inked: Boolean, val farOnly: Boolean, val uvs: FloatArray, val wuv: FloatArray?, val body: Prog, val hull: Prog, val depth: Prog, /** the lighter shape: from where, how many */ val far: IntArray?)
+internal class Draw(val moving: Boolean, val first: Int, val n: Int, val mat: Int, val tex: Int, val wri: Int, val casts: Boolean, val inked: Boolean, val farOnly: Boolean, val uvs: FloatArray, val wuv: FloatArray?, val body: Prog, val hull: Prog, val depth: Prog, /** the lighter shape: from where, how many */ val far: IntArray?, /** how much closer to the eye it is drawn */ val pull: Float = 0f)
 
 /** Everything a program needs to know about the light and the camera. */
 internal class Light {
@@ -65,6 +65,8 @@ internal class Model(p: Pack, skinned: Boolean, val draws: List<Draw>, val tex: 
     val lamp = p.head.optJSONArray("lamp")?.floats()
     /** which bone hangs on which */
     val up = p.head.optJSONArray("parents")?.ints() ?: IntArray(0)
+    /** how high the chin is: what hangs below it may be drawn in front of the clothes (see pull) */
+    val chin = p.head.optJSONObject("body")?.optJSONArray("chin")?.optDouble(0)?.toFloat() ?: 5.5f
     /** other colours than the painted ones, one for each draw */
     var tints: List<FloatArray>? = null
     /** where this person's bones are in each clip */
@@ -183,7 +185,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
         val mat = d.getInt("mat"); val t = d.getInt("tex"); val wr = d.getInt("wri"); val hairy = if (mat == 2) 2 else 1; val sk = if (skinned) 1 else 0
         return Draw(d.getString("g") == "M", d.getInt("first"), d.getInt("n"), mat, t, wr, d.getBoolean("cast"), d.getBoolean("ow"), d.optBoolean("med"), d.getJSONArray("uvs").floats(), d.optJSONArray("wuv")?.floats(),
             prog("body.vert", "body.frag", "MAT" to mat, "TEX" to (if (t >= 0 && mat != 5) 1 else 0), "WRI" to (if (wr >= 0) 1 else 0), "BONES" to sk, "ROOM" to (if (isRoom) 1 else 0), "MOUTH" to (if (skinned && mat == 1 && !d.getBoolean("cast") && !d.getBoolean("ow")) 1 else 0)),
-            prog("hull.vert", "hull.frag", "MAT" to hairy, "BONES" to sk), prog("depth.vert", "depth.frag", "MAT" to hairy, "BONES" to sk), d.optJSONArray("far")?.ints())
+            prog("hull.vert", "hull.frag", "MAT" to hairy, "BONES" to sk), prog("depth.vert", "depth.frag", "MAT" to hairy, "BONES" to sk), d.optJSONArray("far")?.ints(), d.optDouble("pull", 0.0).toFloat())
     }
 
     internal fun model(p: Pack, skinned: Boolean, draws: List<Draw>, tex: IntArray): Model {
@@ -267,6 +269,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
             val p = when (pass) { BODY -> d.body; HULL -> d.hull; else -> d.depth }
             if (p.id != last) { G.glUseProgram(p.id); last = p.id }
             if (p.stamp != l.stamp) give(p, l)
+            if (pass != DEPTH) p.f2("pull", d.pull, m.chin)
             if (pass == BODY) {
                 p.f4("uvs", d.uvs); if (d.mat < 3) p.f4("tint", m.tints?.get(n) ?: PLAIN)
                 if (d.tex >= 0) { G.glActiveTexture(G.GL_TEXTURE1); G.glBindTexture(G.GL_TEXTURE_2D, m.tex[d.tex]) }

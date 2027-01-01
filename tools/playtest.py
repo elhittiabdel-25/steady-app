@@ -8,7 +8,7 @@ KEEP = re.compile(r"AndroidRuntime|Steady(Auto|Live|Voice|Film|Arabic)|ANR in|WA
 KEPT = []; CRASHES = []
 mode = sys.argv[1] if len(sys.argv) > 1 else "all"
 if mode.startswith("game-"): PKG = "app.steady.game"; mode = mode.removeprefix("game-")  # the version for Google Play; before "ar-": game-ar-tour
-LANG = "ar" if mode.startswith("ar-") else "en"; mode = mode.removeprefix("ar-")  # ar-tour: the same tour, in Arabic
+LANG = "ar" if mode.startswith("ar-") else "en"; mode = mode.removeprefix("ar-"); WOMAN = mode.startswith("w-"); mode = mode.removeprefix("w-")  # w-: played as a woman; ar-tour: the same tour, in Arabic
 def crashes():
     """every crash or freeze of our own app since the last look, with where it happened"""
     ev = [l for l in adb("logcat", "-d", "-b", "events").stdout.decode(errors="replace").splitlines() if re.search(r"am_(crash|anr)", l) and PKG in l]
@@ -19,7 +19,7 @@ def clear():
     KEPT.extend(l for l in adb("logcat", "-d", "-b", "main,system,events,crash").stdout.decode(errors="replace").splitlines() if KEEP.search(l)); adb("logcat", "-c")
 def start(ep, at=None, auto=False, slow=False, told=False):
     sh(f"am force-stop {PKG}")
-    sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG} --es ep {ep}" + (f" --es at {at}" if at else "") + (" --ez auto true" if auto else "") + (" --ez slow true" if slow else "") + (" --ez told true" if told else ""))
+    sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG} --es ep {ep}" + ((" --es hero w,2,4,2,g,1" if WOMAN else " --es hero m,1,0,0,-,2") if PKG.endswith("game") else "") + (f" --es at {at}" if at else "") + (" --ez auto true" if auto else "") + (" --ez slow true" if slow else "") + (" --ez told true" if told else ""))
 def ready(limit=120):
     """waits until the first picture of the film is on the screen"""
     t0 = time.time()
@@ -30,7 +30,7 @@ def ready(limit=120):
 def shot(name):
     d = adb("exec-out", "screencap", "-p").stdout
     open(f"{OUT}/{name}.png", "wb").write(d)
-A = "app/src/main/assets/" + ("ar/" if LANG == "ar" else "")
+A = "app/src/main/assets/" + ("ar/" if LANG == "ar" else "")  # where the texts are
 eps = {json.load(open(f))["id"]: json.load(open(f)) for f in sorted(glob.glob(A + "mind/*.json"))}
 WORDS = json.load(open(A + "words.json")) if LANG == "ar" else {}
 sh("wm size 720x1600"); sh("wm density 280")  # the same layout as on a real phone, with half the dots to draw
@@ -96,6 +96,12 @@ if mode == "tour":
         s = random.choice(sc); k = random.randrange(len(s["film"]["open"])); r = random.choice(sc); o = random.randrange(len(r["film"]["outcomes"]))
         at = [f"{s['id']}/open{k}"] + ([f"{sc[0]['id']}/open{ti}"] if e["number"] % 2 else [f"{r['id']}/out0/{o}"]) + ([f"{sc[-1]['id']}/end1"] if e["number"] == 3 else [])
         for a in at: clear(); start(e["id"], a); ready(); time.sleep(4); shot(f"{e['id']}_" + a.replace("/", "_"))
+if mode == "walks":
+    # the walks through the places: each one walked by itself, a picture every now and then
+    start("s1e1"); time.sleep(25)
+    for k in json.load(open("app/src/main/assets/missions.json")):
+        ep, sc = k.split("/"); clear(); start(ep, f"{sc}/walk0"); ready(); time.sleep(4); shot(f"{ep}_{sc}_0"); clear(); start(ep, f"{sc}/walk0", auto=True, slow=True); ready()
+        for n in range(1, 5): time.sleep(2.2); shot(f"{ep}_{sc}_{n}")
 if mode == "film":
     start("s1e1"); time.sleep(25)  # the first launch is slow
     for at in ["estimate/open0", "estimate/open1", "estimate/open2", "estimate/open3", "estimate/open4", "estimate/open5", "estimate/open7", "estimate/talk", "estimate/pre0", "estimate/choice",
@@ -114,6 +120,8 @@ def swipe(times=1):
 if mode == "screens":
     # the pages around the story: the first launch, then every page once a few episodes have been played
     sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("00_welcome")
+    sh("input tap 360 1390"); time.sleep(9); shot("00_hero_0"); sh("input swipe 360 1300 360 850 500"); time.sleep(1); shot("00_hero_1"); sh("input swipe 360 1300 360 700 500"); time.sleep(1); shot("00_hero_2")
+    start("hero"); time.sleep(10); shot("00_hero_3")
     start("s1e1", auto=True); t0 = time.time()
     while time.time() - t0 < 900:
         time.sleep(10); l = adb("logcat", "-d", "-s", "SteadyAuto:I", "AndroidRuntime:E").stdout.decode(errors="replace")
