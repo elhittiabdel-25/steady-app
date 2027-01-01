@@ -1,0 +1,1109 @@
+01-01 04:17:20.787   338   338 I boot_progress_start: 9140
+01-01 04:17:23.404   520   520 I boot_progress_system_run: 11756
+01-01 04:17:35.533   520   551 I am_proc_start: [0,825,10168,com.android.systemui,service,{com.android.systemui/com.android.systemui.wallpapers.ImageWallpaper}]
+01-01 04:17:35.541   520   551 I am_proc_start: [0,827,10174,com.google.android.permissioncontroller,service,{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.service.PermissionControllerServiceImpl}]
+01-01 04:17:35.888   520   551 I am_proc_start: [0,954,1037,WebViewLoader-x86_64,,]
+01-01 04:17:35.978   520   551 I am_proc_start: [0,976,1073,com.android.networkstack.process,service,{com.google.android.networkstack/com.android.server.NetworkStackService}]
+01-01 04:17:36.002   520   975 I am_proc_died: [0,954,WebViewLoader-x86_64,-700,0]
+01-01 04:17:36.003   520   975 I am_low_memory: 3
+01-01 04:17:36.128   520   551 I am_proc_start: [0,1019,1002,com.google.android.bluetooth,service,{com.google.android.bluetooth/com.android.bluetooth.btservice.AdapterService}]
+01-01 04:17:36.173   520   551 I am_proc_start: [0,1020,1068,com.android.se,added application,com.android.se]
+01-01 04:17:36.179   520   551 I am_proc_start: [0,1043,1001,com.android.phone,added application,com.android.phone]
+01-01 04:17:36.182   520   551 I am_proc_start: [0,1044,1000,com.android.settings,top-activity,{com.android.settings/com.android.settings.FallbackHome}]
+01-01 04:17:36.256   520   551 I am_proc_start: [0,1078,10169,com.google.android.apps.nexuslauncher,service,{com.google.android.apps.nexuslauncher/com.android.quickstep.TouchInteractionService}]
+01-01 04:17:36.351   520   551 I am_proc_start: [0,1104,1002,com.android.bluetooth,content provider,{com.android.bluetooth/com.google.android.bluetooth.BluetoothLegacyMigration}]
+01-01 04:17:37.027   520   551 I am_proc_start: [0,1291,10188,com.google.android.cellbroadcastreceiver,broadcast,{com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}]
+01-01 04:17:37.109   520   551 I am_proc_start: [0,1337,10092,com.android.cellbroadcastreceiver,content provider,{com.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.LegacyCellBroadcastContentProvider}]
+01-01 04:17:37.726   520   551 I am_proc_start: [0,1432,10131,com.google.android.gms.persistent,broadcast,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService$PersistentTrustedReceiver}]
+01-01 04:17:38.487   520   551 I am_proc_start: [0,1460,10131,com.google.android.gms,service,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}]
+01-01 04:17:38.899   520   551 I am_proc_start: [0,1520,10144,com.google.android.inputmethod.latin,service,{com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}]
+01-01 04:17:38.968   520   551 I am_proc_start: [0,1524,10179,com.google.android.ext.services,on-hold,]
+01-01 04:17:38.997   520   551 I am_proc_start: [0,1550,10119,com.google.android.apps.wellbeing,on-hold,]
+01-01 04:17:39.412   520   551 I am_proc_start: [0,1599,10187,com.google.android.providers.media.module,service,{com.google.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}]
+01-01 04:17:39.430   520   551 I am_proc_start: [0,1613,10132,com.google.android.googlequicksearchbox:interactor,service,{com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService}]
+01-01 04:17:39.503   520   551 I am_proc_start: [0,1632,10126,com.google.android.as,service,{com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService}]
+01-01 04:17:39.613   520   551 I am_proc_start: [0,1646,1000,com.android.emulator.multidisplay,added application,com.android.emulator.multidisplay]
+01-01 04:17:39.691   520   551 I am_proc_start: [0,1673,10166,com.android.carrierconfig,service,{com.android.carrierconfig/com.android.carrierconfig.DefaultCarrierConfigService}]
+01-01 04:17:39.784   520   551 I am_proc_start: [0,1688,10099,com.android.managedprovisioning,broadcast,{com.android.managedprovisioning/com.android.managedprovisioning.ota.PreBootListener}]
+01-01 04:17:39.817   520   551 I am_proc_start: [0,1716,10158,com.google.android.googlesdksetup,top-activity,{com.google.android.googlesdksetup/com.google.android.googlesdksetup.DefaultActivity}]
+01-01 04:17:39.839   520   551 I am_proc_start: [0,1726,10154,com.google.android.apps.youtube.music,service,{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.mediabrowser.MusicBrowserService}]
+01-01 04:17:39.866   520   551 I am_proc_start: [0,1737,10132,com.google.android.googlequicksearchbox:search,service,{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.mediabrowser.PodcastsMediaBrowserService}]
+01-01 04:17:39.909   520   551 I am_proc_start: [0,1753,10140,com.google.android.youtube,service,{com.google.android.youtube/com.google.android.apps.youtube.app.extensions.mediabrowser.impl.MainAppMediaBrowserService}]
+01-01 04:17:39.950   520   551 I am_proc_start: [0,1764,10103,com.android.printspooler,service,{com.android.printspooler/com.android.printspooler.model.PrintSpoolerService}]
+01-01 04:17:40.022   520   551 I am_proc_start: [0,1780,1000,com.android.keychain,service,{com.android.keychain/com.android.keychain.KeyChainService}]
+01-01 04:17:40.027   520   551 I am_proc_start: [0,1794,10131,com.google.process.gapps,content provider,{com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}]
+01-01 04:17:40.071   520   551 I am_proc_start: [0,1811,10084,android.process.acore,content provider,{com.android.providers.contacts/com.android.providers.contacts.ContactsProvider2}]
+01-01 04:17:40.086   520   551 I am_proc_start: [0,1815,10131,com.google.process.gservices,content provider,{com.google.android.gsf/com.google.android.gsf.gservices.GservicesProvider}]
+01-01 04:17:40.235   520   551 I am_proc_start: [0,1876,10124,com.google.android.partnersetup,broadcast,{com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}]
+01-01 04:17:40.685   520   551 I am_proc_start: [0,1995,10186,com.google.android.devicelockcontroller,broadcast,{com.google.android.devicelockcontroller/com.android.devicelockcontroller.receivers.LockedBootCompletedReceiver}]
+01-01 04:17:41.201   520   551 I am_proc_start: [0,2065,10117,com.android.imsserviceentitlement,broadcast,{com.android.imsserviceentitlement/com.android.imsserviceentitlement.ImsEntitlementReceiver}]
+01-01 04:17:41.299   520   551 I am_proc_start: [0,2082,10087,android.process.media,content provider,{com.android.providers.media/com.android.providers.media.LegacyMediaProvider}]
+01-01 04:17:41.622   520   551 I am_proc_start: [0,2154,10122,com.google.android.as.oss,service,{com.google.android.as.oss/com.google.android.apps.miphone.astrea.grpc.AstreaGrpcService}]
+01-01 04:17:41.822   520   551 I am_proc_start: [0,2218,10155,com.google.android.contacts,content provider,{com.google.android.contacts/com.google.android.apps.contacts.othercontacts.OtherContactsProvider}]
+01-01 04:17:42.461   520   551 I am_proc_start: [0,2329,10089,com.android.providers.calendar,broadcast,{com.android.providers.calendar/com.android.providers.calendar.CalendarUpgradeReceiver}]
+01-01 04:17:43.541   520   551 I am_proc_start: [0,2537,1000,com.android.localtransport,service,{com.android.localtransport/com.android.localtransport.LocalTransportService}]
+01-01 04:17:43.551   520   551 I am_proc_start: [0,2540,10161,com.google.android.apps.wallpaper,content provider,{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}]
+01-01 04:17:43.933   520   551 I am_proc_start: [0,2592,10085,com.android.externalstorage,broadcast,{com.android.externalstorage/com.android.externalstorage.MountReceiver}]
+01-01 04:17:44.167   520   551 I am_proc_start: [0,2634,10142,com.google.android.gm,content provider,{com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}]
+01-01 04:17:45.639   520   551 I am_proc_start: [0,2818,10133,com.google.android.webview:webview_service,service,{com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}]
+01-01 04:17:45.685   520   551 I am_proc_start: [0,2840,10151,com.android.chrome,service,{com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}]
+01-01 04:17:45.718   520   551 I am_proc_start: [0,2846,10128,com.google.android.dialer,broadcast,{com.google.android.dialer/com.android.dialer.theme.base.ThemeSettingReceiver}]
+01-01 04:17:47.445   520  2901 I am_anr  : [0,1078,com.google.android.apps.nexuslauncher,885767749,Input dispatching timed out (Application does not have a focused window)]
+01-01 04:17:48.301   520   551 I am_proc_start: [0,3011,10131,com.google.android.gms.unstable,service,{com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}]
+01-01 04:17:48.476   520   551 I am_proc_start: [0,3031,10147,com.google.android.tts,service,{com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}]
+01-01 04:17:48.867   520   551 I am_proc_start: [0,3069,10107,com.android.carrierdefaultapp,broadcast,{com.android.carrierdefaultapp/com.android.carrierdefaultapp.CarrierDefaultBroadcastReceiver}]
+01-01 04:17:51.648   520   551 I am_proc_start: [0,3295,10098,com.google.android.documentsui,broadcast,{com.google.android.documentsui/com.android.documentsui.PreBootReceiver}]
+01-01 04:17:54.015   520   551 I am_proc_start: [0,3452,10116,com.android.traceur,broadcast,{com.android.traceur/com.android.traceur.Receiver}]
+01-01 04:17:55.611   520   551 I am_proc_start: [0,3542,10125,com.google.android.onetimeinitializer,broadcast,{com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}]
+01-01 04:17:57.592   520   574 I am_kill : [0,1078,com.google.android.apps.nexuslauncher,0,change com.google.android.apps.nexuslauncher]
+01-01 04:17:58.213   520   551 I am_proc_start: [0,3687,10189,com.google.android.rkpdapp,service,{com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}]
+01-01 04:17:58.934   520   551 I am_proc_start: [0,3719,10169,com.google.android.apps.nexuslauncher,top-activity,{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}]
+01-01 04:17:59.964   520   551 I am_proc_start: [0,3767,10143,com.android.camera2,broadcast,{com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}]
+01-01 04:18:00.107   520   551 I am_proc_start: [0,3795,1000,com.android.dynsystem,broadcast,{com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}]
+01-01 04:18:00.321   520   551 I am_proc_start: [0,3832,1000,com.android.dynsystem:dynsystem,service,{com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}]
+01-01 04:18:00.541   520   551 I am_proc_start: [0,3858,10091,com.android.intentresolver,broadcast,{com.android.intentresolver/com.android.intentresolver.ChooserActivityReEnabler}]
+01-01 04:18:02.718   520   574 I am_kill : [0,3858,com.android.intentresolver,0,change com.android.intentresolver]
+01-01 04:18:03.379   520   551 I am_proc_start: [0,3905,1027,com.android.nfc,broadcast,{com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}]
+01-01 04:18:04.933   520   551 I am_proc_start: [0,3946,2000,com.android.shell,broadcast,{com.android.shell/com.android.shell.HeapDumpReceiver}]
+01-01 04:18:05.271   520   574 I am_kill : [0,3905,com.android.nfc,0,change com.android.nfc]
+01-01 04:18:06.433   520   551 I am_proc_start: [0,3973,10130,com.google.android.configupdater,broadcast,{com.google.android.configupdater/com.google.android.configupdater.MainReceiver}]
+01-01 04:18:07.934   520   574 I am_kill : [0,2634,com.google.android.gm,0,change com.google.android.gm]
+01-01 04:18:08.172   520   551 I am_proc_start: [0,4023,10142,com.google.android.gm,service,{com.google.android.gm/com.android.email.job.BootCompletedJob$BootCompletedJobService}]
+01-01 04:18:08.785   520   551 I am_proc_start: [0,4059,10123,com.google.android.projection.gearhead:shared,broadcast,{com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}]
+01-01 04:18:13.768   520  1110 I am_crash: [825,0,com.android.systemui,550026765,java.lang.NullPointerException,Attempt to read from field 'android.content.pm.ServiceInfo android.content.pm.ResolveInfo.serviceInfo' on a null object reference in method 'void com.android.systemui.recents.OverviewProxyService$2.onReceive(android.content.Context, android.content.Intent)',go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948,44,0]
+01-01 04:18:14.166   520   551 I am_proc_start: [0,4197,10094,com.google.android.packageinstaller,broadcast,{com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}]
+01-01 04:18:15.142   520   534 I am_proc_died: [0,825,com.android.systemui,-800,0]
+01-01 04:18:15.762   520   551 I am_proc_start: [0,4233,10168,com.android.systemui,restart,com.android.systemui]
+01-01 04:18:15.930   520   551 I am_proc_start: [0,4249,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}]
+01-01 04:18:16.652   520   574 I am_kill : [0,4249,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+01-01 04:18:16.672   520   551 I am_proc_start: [0,4320,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryWidgetBootBroadcastReceiver}]
+01-01 04:18:16.696   520   574 I am_kill : [0,4320,com.google.android.settings.intelligence,-10000,change com.google.android.settings.intelligence]
+01-01 04:18:16.716   520   551 I am_proc_start: [0,4323,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}]
+01-01 04:18:47.814   520   534 I am_kill : [0,1550,com.google.android.apps.wellbeing,0,Sync transaction while in frozen state]
+01-01 04:18:47.923   520   551 I am_proc_start: [0,4780,10165,com.android.emergency,content provider,{com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}]
+01-01 04:18:47.993   520  2432 I am_proc_died: [0,1550,com.google.android.apps.wellbeing,0,5]
+01-01 04:18:48.040   520   551 I am_proc_start: [0,4793,10129,com.google.android.apps.messaging,content provider,{com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}]
+01-01 04:18:48.065   520   551 I am_proc_start: [0,4799,10131,com.google.android.gms.ui,content provider,{com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}]
+01-01 04:18:48.528   520   551 I am_proc_start: [0,4808,10182,com.google.android.healthconnect.controller,content provider,{com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}]
+01-01 04:18:48.550   520   551 I am_proc_start: [0,4831,10138,com.google.android.marvin.talkback,content provider,{com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}]
+01-01 04:18:48.698   520   551 I am_proc_start: [0,4834,10119,com.google.android.apps.wellbeing,restart,com.google.android.apps.wellbeing]
+01-01 04:17:20.787   338   338 I boot_progress_start: 9140
+01-01 04:17:23.404   520   520 I boot_progress_system_run: 11756
+01-01 04:17:35.533   520   551 I am_proc_start: [0,825,10168,com.android.systemui,service,{com.android.systemui/com.android.systemui.wallpapers.ImageWallpaper}]
+01-01 04:17:35.541   520   551 I am_proc_start: [0,827,10174,com.google.android.permissioncontroller,service,{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.service.PermissionControllerServiceImpl}]
+01-01 04:17:35.888   520   551 I am_proc_start: [0,954,1037,WebViewLoader-x86_64,,]
+01-01 04:17:35.978   520   551 I am_proc_start: [0,976,1073,com.android.networkstack.process,service,{com.google.android.networkstack/com.android.server.NetworkStackService}]
+01-01 04:17:36.002   520   975 I am_proc_died: [0,954,WebViewLoader-x86_64,-700,0]
+01-01 04:17:36.003   520   975 I am_low_memory: 3
+01-01 04:17:36.128   520   551 I am_proc_start: [0,1019,1002,com.google.android.bluetooth,service,{com.google.android.bluetooth/com.android.bluetooth.btservice.AdapterService}]
+01-01 04:17:36.173   520   551 I am_proc_start: [0,1020,1068,com.android.se,added application,com.android.se]
+01-01 04:17:36.179   520   551 I am_proc_start: [0,1043,1001,com.android.phone,added application,com.android.phone]
+01-01 04:17:36.182   520   551 I am_proc_start: [0,1044,1000,com.android.settings,top-activity,{com.android.settings/com.android.settings.FallbackHome}]
+01-01 04:17:36.256   520   551 I am_proc_start: [0,1078,10169,com.google.android.apps.nexuslauncher,service,{com.google.android.apps.nexuslauncher/com.android.quickstep.TouchInteractionService}]
+01-01 04:17:36.351   520   551 I am_proc_start: [0,1104,1002,com.android.bluetooth,content provider,{com.android.bluetooth/com.google.android.bluetooth.BluetoothLegacyMigration}]
+01-01 04:17:37.027   520   551 I am_proc_start: [0,1291,10188,com.google.android.cellbroadcastreceiver,broadcast,{com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}]
+01-01 04:17:37.109   520   551 I am_proc_start: [0,1337,10092,com.android.cellbroadcastreceiver,content provider,{com.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.LegacyCellBroadcastContentProvider}]
+01-01 04:17:37.726   520   551 I am_proc_start: [0,1432,10131,com.google.android.gms.persistent,broadcast,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService$PersistentTrustedReceiver}]
+01-01 04:17:38.487   520   551 I am_proc_start: [0,1460,10131,com.google.android.gms,service,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}]
+01-01 04:17:38.899   520   551 I am_proc_start: [0,1520,10144,com.google.android.inputmethod.latin,service,{com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}]
+01-01 04:17:38.968   520   551 I am_proc_start: [0,1524,10179,com.google.android.ext.services,on-hold,]
+01-01 04:17:38.997   520   551 I am_proc_start: [0,1550,10119,com.google.android.apps.wellbeing,on-hold,]
+01-01 04:17:39.412   520   551 I am_proc_start: [0,1599,10187,com.google.android.providers.media.module,service,{com.google.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}]
+01-01 04:17:39.430   520   551 I am_proc_start: [0,1613,10132,com.google.android.googlequicksearchbox:interactor,service,{com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService}]
+01-01 04:17:39.503   520   551 I am_proc_start: [0,1632,10126,com.google.android.as,service,{com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService}]
+01-01 04:17:39.613   520   551 I am_proc_start: [0,1646,1000,com.android.emulator.multidisplay,added application,com.android.emulator.multidisplay]
+01-01 04:17:39.691   520   551 I am_proc_start: [0,1673,10166,com.android.carrierconfig,service,{com.android.carrierconfig/com.android.carrierconfig.DefaultCarrierConfigService}]
+01-01 04:17:39.784   520   551 I am_proc_start: [0,1688,10099,com.android.managedprovisioning,broadcast,{com.android.managedprovisioning/com.android.managedprovisioning.ota.PreBootListener}]
+01-01 04:17:39.817   520   551 I am_proc_start: [0,1716,10158,com.google.android.googlesdksetup,top-activity,{com.google.android.googlesdksetup/com.google.android.googlesdksetup.DefaultActivity}]
+01-01 04:17:39.839   520   551 I am_proc_start: [0,1726,10154,com.google.android.apps.youtube.music,service,{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.mediabrowser.MusicBrowserService}]
+01-01 04:17:39.866   520   551 I am_proc_start: [0,1737,10132,com.google.android.googlequicksearchbox:search,service,{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.mediabrowser.PodcastsMediaBrowserService}]
+01-01 04:17:39.909   520   551 I am_proc_start: [0,1753,10140,com.google.android.youtube,service,{com.google.android.youtube/com.google.android.apps.youtube.app.extensions.mediabrowser.impl.MainAppMediaBrowserService}]
+01-01 04:17:39.950   520   551 I am_proc_start: [0,1764,10103,com.android.printspooler,service,{com.android.printspooler/com.android.printspooler.model.PrintSpoolerService}]
+01-01 04:17:40.022   520   551 I am_proc_start: [0,1780,1000,com.android.keychain,service,{com.android.keychain/com.android.keychain.KeyChainService}]
+01-01 04:17:40.027   520   551 I am_proc_start: [0,1794,10131,com.google.process.gapps,content provider,{com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}]
+01-01 04:17:40.071   520   551 I am_proc_start: [0,1811,10084,android.process.acore,content provider,{com.android.providers.contacts/com.android.providers.contacts.ContactsProvider2}]
+01-01 04:17:40.086   520   551 I am_proc_start: [0,1815,10131,com.google.process.gservices,content provider,{com.google.android.gsf/com.google.android.gsf.gservices.GservicesProvider}]
+01-01 04:17:40.235   520   551 I am_proc_start: [0,1876,10124,com.google.android.partnersetup,broadcast,{com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}]
+01-01 04:17:40.685   520   551 I am_proc_start: [0,1995,10186,com.google.android.devicelockcontroller,broadcast,{com.google.android.devicelockcontroller/com.android.devicelockcontroller.receivers.LockedBootCompletedReceiver}]
+01-01 04:17:41.201   520   551 I am_proc_start: [0,2065,10117,com.android.imsserviceentitlement,broadcast,{com.android.imsserviceentitlement/com.android.imsserviceentitlement.ImsEntitlementReceiver}]
+01-01 04:17:41.299   520   551 I am_proc_start: [0,2082,10087,android.process.media,content provider,{com.android.providers.media/com.android.providers.media.LegacyMediaProvider}]
+01-01 04:17:41.622   520   551 I am_proc_start: [0,2154,10122,com.google.android.as.oss,service,{com.google.android.as.oss/com.google.android.apps.miphone.astrea.grpc.AstreaGrpcService}]
+01-01 04:17:41.822   520   551 I am_proc_start: [0,2218,10155,com.google.android.contacts,content provider,{com.google.android.contacts/com.google.android.apps.contacts.othercontacts.OtherContactsProvider}]
+01-01 04:17:42.461   520   551 I am_proc_start: [0,2329,10089,com.android.providers.calendar,broadcast,{com.android.providers.calendar/com.android.providers.calendar.CalendarUpgradeReceiver}]
+01-01 04:17:43.541   520   551 I am_proc_start: [0,2537,1000,com.android.localtransport,service,{com.android.localtransport/com.android.localtransport.LocalTransportService}]
+01-01 04:17:43.551   520   551 I am_proc_start: [0,2540,10161,com.google.android.apps.wallpaper,content provider,{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}]
+01-01 04:17:43.933   520   551 I am_proc_start: [0,2592,10085,com.android.externalstorage,broadcast,{com.android.externalstorage/com.android.externalstorage.MountReceiver}]
+01-01 04:17:44.167   520   551 I am_proc_start: [0,2634,10142,com.google.android.gm,content provider,{com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}]
+01-01 04:17:45.639   520   551 I am_proc_start: [0,2818,10133,com.google.android.webview:webview_service,service,{com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}]
+01-01 04:17:45.685   520   551 I am_proc_start: [0,2840,10151,com.android.chrome,service,{com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}]
+01-01 04:17:45.718   520   551 I am_proc_start: [0,2846,10128,com.google.android.dialer,broadcast,{com.google.android.dialer/com.android.dialer.theme.base.ThemeSettingReceiver}]
+01-01 04:17:47.445   520  2901 I am_anr  : [0,1078,com.google.android.apps.nexuslauncher,885767749,Input dispatching timed out (Application does not have a focused window)]
+01-01 04:17:48.301   520   551 I am_proc_start: [0,3011,10131,com.google.android.gms.unstable,service,{com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}]
+01-01 04:17:48.476   520   551 I am_proc_start: [0,3031,10147,com.google.android.tts,service,{com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}]
+01-01 04:17:48.867   520   551 I am_proc_start: [0,3069,10107,com.android.carrierdefaultapp,broadcast,{com.android.carrierdefaultapp/com.android.carrierdefaultapp.CarrierDefaultBroadcastReceiver}]
+01-01 04:17:51.648   520   551 I am_proc_start: [0,3295,10098,com.google.android.documentsui,broadcast,{com.google.android.documentsui/com.android.documentsui.PreBootReceiver}]
+01-01 04:17:54.015   520   551 I am_proc_start: [0,3452,10116,com.android.traceur,broadcast,{com.android.traceur/com.android.traceur.Receiver}]
+01-01 04:17:55.611   520   551 I am_proc_start: [0,3542,10125,com.google.android.onetimeinitializer,broadcast,{com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}]
+01-01 04:17:57.592   520   574 I am_kill : [0,1078,com.google.android.apps.nexuslauncher,0,change com.google.android.apps.nexuslauncher]
+01-01 04:17:58.213   520   551 I am_proc_start: [0,3687,10189,com.google.android.rkpdapp,service,{com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}]
+01-01 04:17:58.934   520   551 I am_proc_start: [0,3719,10169,com.google.android.apps.nexuslauncher,top-activity,{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}]
+01-01 04:17:59.964   520   551 I am_proc_start: [0,3767,10143,com.android.camera2,broadcast,{com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}]
+01-01 04:18:00.107   520   551 I am_proc_start: [0,3795,1000,com.android.dynsystem,broadcast,{com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}]
+01-01 04:18:00.321   520   551 I am_proc_start: [0,3832,1000,com.android.dynsystem:dynsystem,service,{com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}]
+01-01 04:18:00.541   520   551 I am_proc_start: [0,3858,10091,com.android.intentresolver,broadcast,{com.android.intentresolver/com.android.intentresolver.ChooserActivityReEnabler}]
+01-01 04:18:02.718   520   574 I am_kill : [0,3858,com.android.intentresolver,0,change com.android.intentresolver]
+01-01 04:18:03.379   520   551 I am_proc_start: [0,3905,1027,com.android.nfc,broadcast,{com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}]
+01-01 04:18:04.933   520   551 I am_proc_start: [0,3946,2000,com.android.shell,broadcast,{com.android.shell/com.android.shell.HeapDumpReceiver}]
+01-01 04:18:05.271   520   574 I am_kill : [0,3905,com.android.nfc,0,change com.android.nfc]
+01-01 04:18:06.433   520   551 I am_proc_start: [0,3973,10130,com.google.android.configupdater,broadcast,{com.google.android.configupdater/com.google.android.configupdater.MainReceiver}]
+01-01 04:18:07.934   520   574 I am_kill : [0,2634,com.google.android.gm,0,change com.google.android.gm]
+01-01 04:18:08.172   520   551 I am_proc_start: [0,4023,10142,com.google.android.gm,service,{com.google.android.gm/com.android.email.job.BootCompletedJob$BootCompletedJobService}]
+01-01 04:18:08.785   520   551 I am_proc_start: [0,4059,10123,com.google.android.projection.gearhead:shared,broadcast,{com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}]
+01-01 04:18:13.768   520  1110 I am_crash: [825,0,com.android.systemui,550026765,java.lang.NullPointerException,Attempt to read from field 'android.content.pm.ServiceInfo android.content.pm.ResolveInfo.serviceInfo' on a null object reference in method 'void com.android.systemui.recents.OverviewProxyService$2.onReceive(android.content.Context, android.content.Intent)',go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948,44,0]
+01-01 04:18:14.166   520   551 I am_proc_start: [0,4197,10094,com.google.android.packageinstaller,broadcast,{com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}]
+01-01 04:18:15.142   520   534 I am_proc_died: [0,825,com.android.systemui,-800,0]
+01-01 04:18:15.762   520   551 I am_proc_start: [0,4233,10168,com.android.systemui,restart,com.android.systemui]
+01-01 04:18:15.930   520   551 I am_proc_start: [0,4249,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}]
+01-01 04:18:16.652   520   574 I am_kill : [0,4249,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+01-01 04:18:16.672   520   551 I am_proc_start: [0,4320,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryWidgetBootBroadcastReceiver}]
+01-01 04:18:16.696   520   574 I am_kill : [0,4320,com.google.android.settings.intelligence,-10000,change com.google.android.settings.intelligence]
+01-01 04:18:16.716   520   551 I am_proc_start: [0,4323,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}]
+01-01 04:18:47.814   520   534 I am_kill : [0,1550,com.google.android.apps.wellbeing,0,Sync transaction while in frozen state]
+01-01 04:18:47.923   520   551 I am_proc_start: [0,4780,10165,com.android.emergency,content provider,{com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}]
+01-01 04:18:47.993   520  2432 I am_proc_died: [0,1550,com.google.android.apps.wellbeing,0,5]
+01-01 04:18:48.040   520   551 I am_proc_start: [0,4793,10129,com.google.android.apps.messaging,content provider,{com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}]
+01-01 04:18:48.065   520   551 I am_proc_start: [0,4799,10131,com.google.android.gms.ui,content provider,{com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}]
+01-01 04:18:48.528   520   551 I am_proc_start: [0,4808,10182,com.google.android.healthconnect.controller,content provider,{com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}]
+01-01 04:18:48.550   520   551 I am_proc_start: [0,4831,10138,com.google.android.marvin.talkback,content provider,{com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}]
+01-01 04:18:48.698   520   551 I am_proc_start: [0,4834,10119,com.google.android.apps.wellbeing,restart,com.google.android.apps.wellbeing]
+01-01 04:18:58.506   520   551 I am_proc_start: [0,4999,10192,app.steady.game,next-top-activity,{app.steady.game/app.steady.MainActivity}]
+01-01 04:18:59.818   520   551 I am_proc_start: [0,5030,10132,com.google.android.googlequicksearchbox,broadcast,{com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}]
+01-01 04:19:01.815  4999  5079 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSetStopped < HardwareRenderer.setStopped < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce < Looper.loop
+01-01 04:19:03.061  4999  5079 W SteadyAuto: interface busy for 600 ms: Object.wait < Object.wait < Object.wait < GLSurfaceView$GLThread.onWindowResize < GLSurfaceView.surfaceChanged < SurfaceView.updateSurface < SurfaceView.setFrame < View.layout < AndroidViewHolder.onLayout < View.layout < ViewGroup.layout < AndroidViewHolder_androidKt.layoutAccordingTo < AndroidViewHolder_androidKt.access$layoutAccordingTo < AndroidViewHolder$layoutNode$1$5$measure$2.invoke < AndroidViewHolder$layoutNode$1$5$measure$2.invoke < LookaheadCapablePlaceable$layout$1.placeChildren
+01-01 04:19:03.110   156  4181 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+01-01 04:19:03.330   520  2426 D CoreBackPreview: Window{df82283 u0 Splash Screen app.steady.game EXITING}: Setting back callback null
+01-01 04:19:03.671  4999  5079 W SteadyAuto: interface busy for 1200 ms: Object.wait < Object.wait < Object.wait < GLSurfaceView$GLThread.onWindowResize < GLSurfaceView.surfaceChanged < SurfaceView.updateSurface < SurfaceView.setFrame < View.layout < AndroidViewHolder.onLayout < View.layout < ViewGroup.layout < AndroidViewHolder_androidKt.layoutAccordingTo < AndroidViewHolder_androidKt.access$layoutAccordingTo < AndroidViewHolder$layoutNode$1$5$measure$2.invoke < AndroidViewHolder$layoutNode$1$5$measure$2.invoke < LookaheadCapablePlaceable$layout$1.placeChildren
+01-01 04:19:04.734  4999  5108 I SteadyFilm: first picture 720x1600 Android Emulator OpenGL ES Translator (Google SwiftShader) gl 0
+01-01 04:19:10.026  4999  5108 I SteadyFilm: waiting for [@you, @ines, glasses]
+01-01 04:19:19.239   156  5282 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+01-01 04:19:24.677   520   551 I am_proc_start: [0,5421,10129,com.google.android.apps.messaging:rcs,service,{com.google.android.apps.messaging/com.google.android.ims.service.JibeService}]
+01-01 04:19:31.989   156  5386 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+01-01 04:19:36.320   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:36.320   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:36.332   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.ext.services, com.google.android.providers.media.module, android]
+01-01 04:19:36.332   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:36.333   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.ext.services, com.google.android.providers.media.module, android, com.android.systemui}
+01-01 04:19:36.337   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:36.340   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:36.532   520   520 W system_server: Long monitor contention with owner android.bg (549) at boolean com.android.server.PackageWatchdog.saveToFile()(PackageWatchdog.java:1101) waiters=0 in void com.android.server.PackageWatchdog.onSyncRequestNotified() for 191ms
+01-01 04:19:36.532   520   520 I dvm_lock_sample: [system_server,0,main,191,PackageWatchdog.java,807,void com.android.server.PackageWatchdog.onSyncRequestNotified(),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),38]
+01-01 04:19:36.532   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.ext.services, com.google.android.providers.media.module, android, com.android.systemui}
+01-01 04:19:36.533   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:36.533   520  2184 I PackageWatchdog: Updated health check state for package com.google.android.ext.services: INACTIVE -> PASSED
+01-01 04:19:36.533   520  2184 I PackageWatchdog: Updated health check state for package com.google.android.providers.media.module: INACTIVE -> PASSED
+01-01 04:19:36.533   520  2184 I PackageWatchdog: Updated health check state for package android: INACTIVE -> PASSED
+01-01 04:19:36.533   520  2184 I PackageWatchdog: Updated health check state for package com.android.systemui: INACTIVE -> PASSED
+01-01 04:19:36.533   520  2184 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:36.534   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:36.534   520  2433 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:37.015   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:40.931   520   551 I am_proc_start: [0,5601,10133,com.google.android.webview,broadcast,{com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}]
+01-01 04:19:43.322  4999  4999 I SteadyVoice: ines 2440 ms: سؤال سريع، قبل الاجتماع الصباحي.
+01-01 04:19:46.724   520   574 I am_kill : [0,4323,com.google.android.settings.intelligence,600,change com.google.android.settings.intelligence]
+01-01 04:19:46.910   520   551 I am_proc_start: [0,5652,10118,com.google.android.settings.intelligence,service,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.PruneDatabaseJobService}]
+01-01 04:19:48.087  4999  4999 I SteadyVoice: ines 3990 ms: مخطّط الافتتاح الجديد. مع التصاريح. كم يحتاج من الوقت؟
+01-01 04:19:50.288   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:50.288   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:19:50.288   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:50.288   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:50.288   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:50.298   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:50.305   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:50.305   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:50.308   520   899 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:51.171   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:51.171   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.as, com.google.android.as.oss]
+01-01 04:19:51.171   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:51.171   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:51.171   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:51.171   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.as, com.google.android.as.oss}
+01-01 04:19:51.246   520   520 I dvm_lock_sample: [system_server,0,main,64,PackageWatchdog.java,711,void com.android.server.PackageWatchdog.syncRequests(),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),12]
+01-01 04:19:51.247   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:51.251   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.as, com.google.android.as.oss}
+01-01 04:19:51.252   520  1110 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:51.252   520  1110 I PackageWatchdog: Updated health check state for package com.google.android.as: INACTIVE -> PASSED
+01-01 04:19:51.252   520  1110 I PackageWatchdog: Updated health check state for package com.google.android.as.oss: INACTIVE -> PASSED
+01-01 04:19:51.252   520  1110 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:51.252   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:51.253   520  1819 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:51.258   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:52.783   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:52.783   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.networkstack]
+01-01 04:19:52.783   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:52.783   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:52.783   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:52.924   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.networkstack}
+01-01 04:19:52.947   520   520 W Looper  : Slow dispatch took 163ms main h=android.os.Handler c=com.android.server.PackageWatchdog$$ExternalSyntheticLambda2@912e1ac m=0
+01-01 04:19:52.947   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:52.973   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.networkstack}
+01-01 04:19:52.980   520  1110 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:52.980   520  1110 I PackageWatchdog: Updated health check state for package com.google.android.networkstack: INACTIVE -> ACTIVE
+01-01 04:19:52.981   520  1110 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:53.187   520  1521 I PackageWatchdog: Health check passed for package: com.google.android.networkstack
+01-01 04:19:53.187   520  1521 I PackageWatchdog: Updated health check state for package com.google.android.networkstack: ACTIVE -> PASSED
+01-01 04:19:53.195   520  1521 I PackageWatchdog: Syncing state, reason: health check passed for com.google.android.networkstack
+01-01 04:19:53.195   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:53.196   520  2330 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:53.279   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:54.464   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:54.564   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:54.569   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:54.569   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:54.570   520  2330 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:54.584   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+01-01 04:19:54.589   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:54.590   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.permissioncontroller}
+01-01 04:19:54.592   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:54.592   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.permissioncontroller}
+01-01 04:19:54.593   520  1819 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:54.593   520  1819 I PackageWatchdog: Updated health check state for package com.google.android.permissioncontroller: INACTIVE -> PASSED
+01-01 04:19:54.593   520  1819 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:54.593   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:54.599   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:54.600   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:54.600   520  1819 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:54.784   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:56.136   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:56.139   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:19:56.139   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:56.139   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:56.139   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:56.212   520   520 I dvm_lock_sample: [system_server,0,main,59,PackageWatchdog.java,711,void com.android.server.PackageWatchdog.syncRequests(),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),11]
+01-01 04:19:56.212   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:56.218   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:56.218   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:56.219   520  2431 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:58.600   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:58.600   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:19:58.600   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:58.600   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:58.600   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:58.627   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:58.654   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:58.656   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:58.660   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:59.373   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:19:59.374   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.phone]
+01-01 04:19:59.374   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:19:59.374   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:19:59.374   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:59.378   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.android.phone}
+01-01 04:19:59.402   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:59.402   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.android.phone}
+01-01 04:19:59.413   520  2434 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:59.413   520  2434 I PackageWatchdog: Updated health check state for package com.android.phone: INACTIVE -> PASSED
+01-01 04:19:59.413   520  2434 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:59.413   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:19:59.416   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:59.418   520  1742 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:19:59.425   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:19:59.425   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:19:59.426   520  2407 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:03.232   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:03.233   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui]
+01-01 04:20:03.233   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:03.233   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:03.234   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.apps.nexuslauncher, com.android.settings}
+01-01 04:20:03.248   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:03.281   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.apps.nexuslauncher, com.android.settings}
+01-01 04:20:03.281   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:03.281   520  2427 I PackageWatchdog: Updated health check state for package com.google.android.apps.nexuslauncher: INACTIVE -> PASSED
+01-01 04:20:03.281   520  2427 I PackageWatchdog: Updated health check state for package com.android.settings: INACTIVE -> PASSED
+01-01 04:20:03.281   520  2427 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:03.282   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:03.286   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:03.290   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:03.290   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:03.290   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:08.787  4999  5108 I SteadyFilm: waiting for [@karim]
+01-01 04:20:09.258   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:09.258   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:09.258   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:09.258   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:09.258   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:09.284   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:09.304   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:09.304   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:09.306   520   888 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:11.223   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:11.223   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher]
+01-01 04:20:11.223   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:11.223   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:11.223   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:11.225   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:11.240   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:11.240   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:11.241   520  2433 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:11.716   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:11.717   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:11.717   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:11.717   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:11.717   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:11.720   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:11.721   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:11.770   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:11.770   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:11.771   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:11.858   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:11.858   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:11.858   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:11.858   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:11.858   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:11.861   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:11.885   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:11.943   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:12.039   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.379   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.379   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 04:20:13.379   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.379   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:13.379   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.380   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.385   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.385   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.387   520  2433 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.500   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.500   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.501   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.android.systemui]
+01-01 04:20:13.502   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.503   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.512   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.513   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.513   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.514   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.527   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:13.527   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.527   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.532   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.534   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.534   520  2428 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.626   132   132 I lowmemorykiller: lmkd data connection established
+01-01 04:20:13.641   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.673   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.684   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.685   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.686   520  2433 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.690   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:13.696   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.698   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.700   132   132 I lowmemorykiller: Using psi monitors for memory pressure detection
+01-01 04:20:13.700   132   132 I lowmemorykiller: Properties reinitilized
+01-01 04:20:13.700  5878  5878 I lowmemorykiller: lmkd updated properties successfully
+01-01 04:20:13.700   132   132 I lowmemorykiller: lmkd data connection dropped
+01-01 04:20:13.700   132   132 I lowmemorykiller: closing lmkd data connection
+01-01 04:20:13.710   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.720   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.721   520  2433 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.818   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.841   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.851   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.852   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.853   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.855   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.settings]
+01-01 04:20:13.872   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.872   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.878   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.878   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.879   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.894   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:13.911   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.912   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.927   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.927   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.928   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.932   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:13.932   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.932   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.937   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.937   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.937   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.945   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:13.946   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.957   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.957   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.958   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.961   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+01-01 04:20:13.967   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:13.967   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.972   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:13.972   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:13.973   520  2427 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:13.993   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:14.467   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:14.469   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:14.469   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:14.469   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:14.469   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:14.481   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:14.486   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:14.486   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:14.487   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:14.719   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:14.719   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.bluetooth]
+01-01 04:20:14.719   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:14.719   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:14.719   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:14.767   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.bluetooth}
+01-01 04:20:14.776   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:14.777   520   520 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.bluetooth}
+01-01 04:20:14.777   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:14.777   520  2184 I PackageWatchdog: Updated health check state for package com.google.android.bluetooth: INACTIVE -> PASSED
+01-01 04:20:14.777   520  2184 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:14.778   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:14.781   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:14.781   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:14.781   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:14.833   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:15.002   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:15.003   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.011   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.012   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.017   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.019   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.apps.nexuslauncher, com.android.systemui]
+01-01 04:20:15.019   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:15.020   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.032   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.033   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.033   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.049   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:15.050   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.059   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.060   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.061   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.072   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:15.076   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:15.130   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.133   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.133   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.134   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.141   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:15.174   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:15.179   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:20:15.179   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:15.179   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:15.179   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:15.528   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.541   520   520 W Looper  : Slow dispatch took 359ms main h=android.os.Handler c=com.android.server.PackageWatchdog$$ExternalSyntheticLambda2@912e1ac m=0
+01-01 04:20:15.543   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.544   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.545   520  2184 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.672   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:15.672   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+01-01 04:20:15.675   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.680   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.681   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.682   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.682   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:15.688   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.704   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.704   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.705   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:15.708   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:15.866   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:15.867   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.android.settings]
+01-01 04:20:15.867   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:15.867   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:15.867   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:15.877   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.883   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:15.883   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:15.888   520   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:17.066   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:20:17.066   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.as, com.google.android.as.oss]
+01-01 04:20:17.066   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:20:17.066   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:20:17.066   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:20:17.073   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:17.097   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:20:17.097   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:20:17.102   520  2428 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:20:20.639  4999  5108 I SteadyFilm: 9 pictures a second, 100% late, sharpness 0.85, 720x1600
+01-01 04:20:21.334  4999  5079 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:21.949  4999  5079 W SteadyAuto: interface busy for 1200 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:22.556  4999  5079 W SteadyAuto: interface busy for 1800 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:23.167  4999  5079 W SteadyAuto: interface busy for 2400 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:23.768  4999  5079 W SteadyAuto: interface busy for 3000 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:24.372  4999  5079 W SteadyAuto: interface busy for 3600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:24.724  4999  4999 I SteadyVoice: you 7176 ms: يومان. أرسمه، أحصل على التصاريح، ثم أراجعه. في رأسي يسير كل 
+01-01 04:20:34.162  4999  5079 W SteadyAuto: interface busy for 600 ms: MediaPlayer._prepare < MediaPlayer.prepare < Ambience.play < FilmKt$FilmPlayer$5$1.invokeSuspend < BaseContinuationImpl.resumeWith < DispatchedTask.run < AndroidUiDispatcher.performTrampolineDispatch < AndroidUiDispatcher.access$performTrampolineDispatch < AndroidUiDispatcher$dispatchCallback$1.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce < Looper.loop < ActivityThread.main < Method.invoke < RuntimeInit$MethodAndArgsCaller.run
+01-01 04:20:38.021   520  2434 I ActivityManager: Process com.google.android.gms (pid 1460) has died: fg  BFGS
+01-01 04:20:38.022   520  2434 I am_proc_died: [0,1460,com.google.android.gms,0,5]
+01-01 04:20:38.055   520  2427 I ActivityManager: Process com.google.android.gms.persistent (pid 1432) has died: fg  BFGS
+01-01 04:20:38.055   520  2427 I am_proc_died: [0,1432,com.google.android.gms.persistent,0,5]
+01-01 04:20:38.147   520   551 I am_proc_start: [0,6040,10131,com.google.android.gms.persistent,service,{com.google.android.gms/com.google.android.gms.chimera.PersistentDirectBootAwareApiService}]
+01-01 04:20:39.132   520   551 I am_proc_start: [0,6081,10131,com.google.android.gms,service,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}]
+01-01 04:20:39.155   520  2436 I ActivityManager: Process com.google.process.gapps (pid 1794) has died: cch+55 CEM 
+01-01 04:20:39.155   520  2436 I am_proc_died: [0,1794,com.google.process.gapps,955,19]
+01-01 04:20:39.209   520   551 I am_proc_start: [0,6085,10131,com.google.process.gapps,content provider,{com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}]
+01-01 04:20:42.769   520  2432 I ActivityManager: Process com.google.android.gms.ui (pid 4799) has died: fg  SVC 
+01-01 04:20:42.771   520  2432 I am_proc_died: [0,4799,com.google.android.gms.ui,0,10]
+01-01 04:20:44.145   520   551 I am_proc_start: [0,6266,10131,com.google.android.gms.ui,service,{com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}]
+01-01 04:20:49.388  4999  5079 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:49.989  4999  5079 W SteadyAuto: interface busy for 1200 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:50.590  4999  5079 W SteadyAuto: interface busy for 1800 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:20:51.192  4999  5079 W SteadyAuto: interface busy for 2400 ms: AssetManager.nativeOpenAssetFd < AssetManager.openFd < Speaker.speakSeq < Speaker.speakCurrent < Speaker.play < FilmKt$FilmPlayer$3$1.invokeSuspend < BaseContinuationImpl.resumeWith < DispatchedTask.run < AndroidUiDispatcher.performTrampolineDispatch < AndroidUiDispatcher.access$performTrampolineDispatch < AndroidUiDispatcher$dispatchCallback$1.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce < Looper.loop < ActivityThread.main
+01-01 04:20:51.542  4999  4999 I SteadyVoice: ines 5396 ms: كمال يريد تقديرك خلال خمس دقائق. كم أخذ منك المخطّط السابق؟ 
+01-01 04:20:55.897  4999  4999 I SteadyVoice: you 2615 ms: بصراحة؟ خمسة أيام. أطول مما خطّطت.
+01-01 04:20:59.610  4999  5108 I SteadyFilm: 6 pictures a second, 98% late, sharpness 0.70000005, 612x1360
+01-01 04:20:59.982  4999  4999 I SteadyVoice: ines 3754 ms: وأنا كذلك، في كل مرة. يريحني أن أعرف أني لست وحدي.
+01-01 04:21:05.428  4999  5079 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:21:06.029  4999  5079 W SteadyAuto: interface busy for 1200 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:21:07.852  4999  5079 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:21:16.202  4999  4999 I SteadyVoice: ines 1760 ms: حسنًا. سأنتظرك إذن.
+01-01 04:21:19.612  4999  5079 W SteadyAuto: interface busy for 600 ms: MediaPlayer._prepare < MediaPlayer.prepare < Ambience.play < FilmKt$FilmPlayer$5$1.invokeSuspend < BaseContinuationImpl.resumeWith < DispatchedTask.run < AndroidUiDispatcher.performTrampolineDispatch < AndroidUiDispatcher.access$performTrampolineDispatch < AndroidUiDispatcher$dispatchCallback$1.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce < Looper.loop < ActivityThread.main < Method.invoke < RuntimeInit$MethodAndArgsCaller.run
+01-01 04:21:35.105  4999  5108 I SteadyFilm: 9 pictures a second, 100% late, sharpness 0.5500001, 612x1360
+01-01 04:21:35.335  4999  4999 I SteadyVoice: you 1046 ms: أربعة أيام.
+01-01 04:17:20.787   338   338 I boot_progress_start: 9140
+01-01 04:17:23.404   520   520 I boot_progress_system_run: 11756
+01-01 04:17:35.533   520   551 I am_proc_start: [0,825,10168,com.android.systemui,service,{com.android.systemui/com.android.systemui.wallpapers.ImageWallpaper}]
+01-01 04:17:35.541   520   551 I am_proc_start: [0,827,10174,com.google.android.permissioncontroller,service,{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.service.PermissionControllerServiceImpl}]
+01-01 04:17:35.888   520   551 I am_proc_start: [0,954,1037,WebViewLoader-x86_64,,]
+01-01 04:17:35.978   520   551 I am_proc_start: [0,976,1073,com.android.networkstack.process,service,{com.google.android.networkstack/com.android.server.NetworkStackService}]
+01-01 04:17:36.002   520   975 I am_proc_died: [0,954,WebViewLoader-x86_64,-700,0]
+01-01 04:17:36.003   520   975 I am_low_memory: 3
+01-01 04:17:36.128   520   551 I am_proc_start: [0,1019,1002,com.google.android.bluetooth,service,{com.google.android.bluetooth/com.android.bluetooth.btservice.AdapterService}]
+01-01 04:17:36.173   520   551 I am_proc_start: [0,1020,1068,com.android.se,added application,com.android.se]
+01-01 04:17:36.179   520   551 I am_proc_start: [0,1043,1001,com.android.phone,added application,com.android.phone]
+01-01 04:17:36.182   520   551 I am_proc_start: [0,1044,1000,com.android.settings,top-activity,{com.android.settings/com.android.settings.FallbackHome}]
+01-01 04:17:36.256   520   551 I am_proc_start: [0,1078,10169,com.google.android.apps.nexuslauncher,service,{com.google.android.apps.nexuslauncher/com.android.quickstep.TouchInteractionService}]
+01-01 04:17:36.351   520   551 I am_proc_start: [0,1104,1002,com.android.bluetooth,content provider,{com.android.bluetooth/com.google.android.bluetooth.BluetoothLegacyMigration}]
+01-01 04:17:37.027   520   551 I am_proc_start: [0,1291,10188,com.google.android.cellbroadcastreceiver,broadcast,{com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}]
+01-01 04:17:37.109   520   551 I am_proc_start: [0,1337,10092,com.android.cellbroadcastreceiver,content provider,{com.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.LegacyCellBroadcastContentProvider}]
+01-01 04:17:37.726   520   551 I am_proc_start: [0,1432,10131,com.google.android.gms.persistent,broadcast,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService$PersistentTrustedReceiver}]
+01-01 04:17:38.487   520   551 I am_proc_start: [0,1460,10131,com.google.android.gms,service,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}]
+01-01 04:17:38.899   520   551 I am_proc_start: [0,1520,10144,com.google.android.inputmethod.latin,service,{com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}]
+01-01 04:17:38.968   520   551 I am_proc_start: [0,1524,10179,com.google.android.ext.services,on-hold,]
+01-01 04:17:38.997   520   551 I am_proc_start: [0,1550,10119,com.google.android.apps.wellbeing,on-hold,]
+01-01 04:17:39.412   520   551 I am_proc_start: [0,1599,10187,com.google.android.providers.media.module,service,{com.google.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}]
+01-01 04:17:39.430   520   551 I am_proc_start: [0,1613,10132,com.google.android.googlequicksearchbox:interactor,service,{com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService}]
+01-01 04:17:39.503   520   551 I am_proc_start: [0,1632,10126,com.google.android.as,service,{com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService}]
+01-01 04:17:39.613   520   551 I am_proc_start: [0,1646,1000,com.android.emulator.multidisplay,added application,com.android.emulator.multidisplay]
+01-01 04:17:39.691   520   551 I am_proc_start: [0,1673,10166,com.android.carrierconfig,service,{com.android.carrierconfig/com.android.carrierconfig.DefaultCarrierConfigService}]
+01-01 04:17:39.784   520   551 I am_proc_start: [0,1688,10099,com.android.managedprovisioning,broadcast,{com.android.managedprovisioning/com.android.managedprovisioning.ota.PreBootListener}]
+01-01 04:17:39.817   520   551 I am_proc_start: [0,1716,10158,com.google.android.googlesdksetup,top-activity,{com.google.android.googlesdksetup/com.google.android.googlesdksetup.DefaultActivity}]
+01-01 04:17:39.839   520   551 I am_proc_start: [0,1726,10154,com.google.android.apps.youtube.music,service,{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.mediabrowser.MusicBrowserService}]
+01-01 04:17:39.866   520   551 I am_proc_start: [0,1737,10132,com.google.android.googlequicksearchbox:search,service,{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.mediabrowser.PodcastsMediaBrowserService}]
+01-01 04:17:39.909   520   551 I am_proc_start: [0,1753,10140,com.google.android.youtube,service,{com.google.android.youtube/com.google.android.apps.youtube.app.extensions.mediabrowser.impl.MainAppMediaBrowserService}]
+01-01 04:17:39.950   520   551 I am_proc_start: [0,1764,10103,com.android.printspooler,service,{com.android.printspooler/com.android.printspooler.model.PrintSpoolerService}]
+01-01 04:17:40.022   520   551 I am_proc_start: [0,1780,1000,com.android.keychain,service,{com.android.keychain/com.android.keychain.KeyChainService}]
+01-01 04:17:40.027   520   551 I am_proc_start: [0,1794,10131,com.google.process.gapps,content provider,{com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}]
+01-01 04:17:40.071   520   551 I am_proc_start: [0,1811,10084,android.process.acore,content provider,{com.android.providers.contacts/com.android.providers.contacts.ContactsProvider2}]
+01-01 04:17:40.086   520   551 I am_proc_start: [0,1815,10131,com.google.process.gservices,content provider,{com.google.android.gsf/com.google.android.gsf.gservices.GservicesProvider}]
+01-01 04:17:40.235   520   551 I am_proc_start: [0,1876,10124,com.google.android.partnersetup,broadcast,{com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}]
+01-01 04:17:40.685   520   551 I am_proc_start: [0,1995,10186,com.google.android.devicelockcontroller,broadcast,{com.google.android.devicelockcontroller/com.android.devicelockcontroller.receivers.LockedBootCompletedReceiver}]
+01-01 04:17:41.201   520   551 I am_proc_start: [0,2065,10117,com.android.imsserviceentitlement,broadcast,{com.android.imsserviceentitlement/com.android.imsserviceentitlement.ImsEntitlementReceiver}]
+01-01 04:17:41.299   520   551 I am_proc_start: [0,2082,10087,android.process.media,content provider,{com.android.providers.media/com.android.providers.media.LegacyMediaProvider}]
+01-01 04:17:41.622   520   551 I am_proc_start: [0,2154,10122,com.google.android.as.oss,service,{com.google.android.as.oss/com.google.android.apps.miphone.astrea.grpc.AstreaGrpcService}]
+01-01 04:17:41.822   520   551 I am_proc_start: [0,2218,10155,com.google.android.contacts,content provider,{com.google.android.contacts/com.google.android.apps.contacts.othercontacts.OtherContactsProvider}]
+01-01 04:17:42.461   520   551 I am_proc_start: [0,2329,10089,com.android.providers.calendar,broadcast,{com.android.providers.calendar/com.android.providers.calendar.CalendarUpgradeReceiver}]
+01-01 04:17:43.541   520   551 I am_proc_start: [0,2537,1000,com.android.localtransport,service,{com.android.localtransport/com.android.localtransport.LocalTransportService}]
+01-01 04:17:43.551   520   551 I am_proc_start: [0,2540,10161,com.google.android.apps.wallpaper,content provider,{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}]
+01-01 04:17:43.933   520   551 I am_proc_start: [0,2592,10085,com.android.externalstorage,broadcast,{com.android.externalstorage/com.android.externalstorage.MountReceiver}]
+01-01 04:17:44.167   520   551 I am_proc_start: [0,2634,10142,com.google.android.gm,content provider,{com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}]
+01-01 04:17:45.639   520   551 I am_proc_start: [0,2818,10133,com.google.android.webview:webview_service,service,{com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}]
+01-01 04:17:45.685   520   551 I am_proc_start: [0,2840,10151,com.android.chrome,service,{com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}]
+01-01 04:17:45.718   520   551 I am_proc_start: [0,2846,10128,com.google.android.dialer,broadcast,{com.google.android.dialer/com.android.dialer.theme.base.ThemeSettingReceiver}]
+01-01 04:17:47.445   520  2901 I am_anr  : [0,1078,com.google.android.apps.nexuslauncher,885767749,Input dispatching timed out (Application does not have a focused window)]
+01-01 04:17:48.301   520   551 I am_proc_start: [0,3011,10131,com.google.android.gms.unstable,service,{com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}]
+01-01 04:17:48.476   520   551 I am_proc_start: [0,3031,10147,com.google.android.tts,service,{com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}]
+01-01 04:17:48.867   520   551 I am_proc_start: [0,3069,10107,com.android.carrierdefaultapp,broadcast,{com.android.carrierdefaultapp/com.android.carrierdefaultapp.CarrierDefaultBroadcastReceiver}]
+01-01 04:17:51.648   520   551 I am_proc_start: [0,3295,10098,com.google.android.documentsui,broadcast,{com.google.android.documentsui/com.android.documentsui.PreBootReceiver}]
+01-01 04:17:54.015   520   551 I am_proc_start: [0,3452,10116,com.android.traceur,broadcast,{com.android.traceur/com.android.traceur.Receiver}]
+01-01 04:17:55.611   520   551 I am_proc_start: [0,3542,10125,com.google.android.onetimeinitializer,broadcast,{com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}]
+01-01 04:17:57.592   520   574 I am_kill : [0,1078,com.google.android.apps.nexuslauncher,0,change com.google.android.apps.nexuslauncher]
+01-01 04:17:58.213   520   551 I am_proc_start: [0,3687,10189,com.google.android.rkpdapp,service,{com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}]
+01-01 04:17:58.934   520   551 I am_proc_start: [0,3719,10169,com.google.android.apps.nexuslauncher,top-activity,{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}]
+01-01 04:17:59.964   520   551 I am_proc_start: [0,3767,10143,com.android.camera2,broadcast,{com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}]
+01-01 04:18:00.107   520   551 I am_proc_start: [0,3795,1000,com.android.dynsystem,broadcast,{com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}]
+01-01 04:18:00.321   520   551 I am_proc_start: [0,3832,1000,com.android.dynsystem:dynsystem,service,{com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}]
+01-01 04:18:00.541   520   551 I am_proc_start: [0,3858,10091,com.android.intentresolver,broadcast,{com.android.intentresolver/com.android.intentresolver.ChooserActivityReEnabler}]
+01-01 04:18:02.718   520   574 I am_kill : [0,3858,com.android.intentresolver,0,change com.android.intentresolver]
+01-01 04:18:03.379   520   551 I am_proc_start: [0,3905,1027,com.android.nfc,broadcast,{com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}]
+01-01 04:18:04.933   520   551 I am_proc_start: [0,3946,2000,com.android.shell,broadcast,{com.android.shell/com.android.shell.HeapDumpReceiver}]
+01-01 04:18:05.271   520   574 I am_kill : [0,3905,com.android.nfc,0,change com.android.nfc]
+01-01 04:18:06.433   520   551 I am_proc_start: [0,3973,10130,com.google.android.configupdater,broadcast,{com.google.android.configupdater/com.google.android.configupdater.MainReceiver}]
+01-01 04:18:07.934   520   574 I am_kill : [0,2634,com.google.android.gm,0,change com.google.android.gm]
+01-01 04:18:08.172   520   551 I am_proc_start: [0,4023,10142,com.google.android.gm,service,{com.google.android.gm/com.android.email.job.BootCompletedJob$BootCompletedJobService}]
+01-01 04:18:08.785   520   551 I am_proc_start: [0,4059,10123,com.google.android.projection.gearhead:shared,broadcast,{com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}]
+01-01 04:18:13.768   520  1110 I am_crash: [825,0,com.android.systemui,550026765,java.lang.NullPointerException,Attempt to read from field 'android.content.pm.ServiceInfo android.content.pm.ResolveInfo.serviceInfo' on a null object reference in method 'void com.android.systemui.recents.OverviewProxyService$2.onReceive(android.content.Context, android.content.Intent)',go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948,44,0]
+01-01 04:18:14.166   520   551 I am_proc_start: [0,4197,10094,com.google.android.packageinstaller,broadcast,{com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}]
+01-01 04:18:15.142   520   534 I am_proc_died: [0,825,com.android.systemui,-800,0]
+01-01 04:18:15.762   520   551 I am_proc_start: [0,4233,10168,com.android.systemui,restart,com.android.systemui]
+01-01 04:18:15.930   520   551 I am_proc_start: [0,4249,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}]
+01-01 04:18:16.652   520   574 I am_kill : [0,4249,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+01-01 04:18:16.672   520   551 I am_proc_start: [0,4320,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryWidgetBootBroadcastReceiver}]
+01-01 04:18:16.696   520   574 I am_kill : [0,4320,com.google.android.settings.intelligence,-10000,change com.google.android.settings.intelligence]
+01-01 04:18:16.716   520   551 I am_proc_start: [0,4323,10118,com.google.android.settings.intelligence,broadcast,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}]
+01-01 04:18:47.814   520   534 I am_kill : [0,1550,com.google.android.apps.wellbeing,0,Sync transaction while in frozen state]
+01-01 04:18:47.923   520   551 I am_proc_start: [0,4780,10165,com.android.emergency,content provider,{com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}]
+01-01 04:18:47.993   520  2432 I am_proc_died: [0,1550,com.google.android.apps.wellbeing,0,5]
+01-01 04:18:48.040   520   551 I am_proc_start: [0,4793,10129,com.google.android.apps.messaging,content provider,{com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}]
+01-01 04:18:48.065   520   551 I am_proc_start: [0,4799,10131,com.google.android.gms.ui,content provider,{com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}]
+01-01 04:18:48.528   520   551 I am_proc_start: [0,4808,10182,com.google.android.healthconnect.controller,content provider,{com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}]
+01-01 04:18:48.550   520   551 I am_proc_start: [0,4831,10138,com.google.android.marvin.talkback,content provider,{com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}]
+01-01 04:18:48.698   520   551 I am_proc_start: [0,4834,10119,com.google.android.apps.wellbeing,restart,com.google.android.apps.wellbeing]
+01-01 04:18:58.506   520   551 I am_proc_start: [0,4999,10192,app.steady.game,next-top-activity,{app.steady.game/app.steady.MainActivity}]
+01-01 04:18:59.818   520   551 I am_proc_start: [0,5030,10132,com.google.android.googlequicksearchbox,broadcast,{com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}]
+01-01 04:19:24.677   520   551 I am_proc_start: [0,5421,10129,com.google.android.apps.messaging:rcs,service,{com.google.android.apps.messaging/com.google.android.ims.service.JibeService}]
+01-01 04:19:36.532   520   520 I dvm_lock_sample: [system_server,0,main,191,PackageWatchdog.java,807,void com.android.server.PackageWatchdog.onSyncRequestNotified(),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),38]
+01-01 04:19:40.931   520   551 I am_proc_start: [0,5601,10133,com.google.android.webview,broadcast,{com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}]
+01-01 04:19:46.724   520   574 I am_kill : [0,4323,com.google.android.settings.intelligence,600,change com.google.android.settings.intelligence]
+01-01 04:19:46.910   520   551 I am_proc_start: [0,5652,10118,com.google.android.settings.intelligence,service,{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.PruneDatabaseJobService}]
+01-01 04:19:51.246   520   520 I dvm_lock_sample: [system_server,0,main,64,PackageWatchdog.java,711,void com.android.server.PackageWatchdog.syncRequests(),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),12]
+01-01 04:19:56.212   520   520 I dvm_lock_sample: [system_server,0,main,59,PackageWatchdog.java,711,void com.android.server.PackageWatchdog.syncRequests(),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),11]
+01-01 04:20:38.022   520  2434 I am_proc_died: [0,1460,com.google.android.gms,0,5]
+01-01 04:20:38.055   520  2427 I am_proc_died: [0,1432,com.google.android.gms.persistent,0,5]
+01-01 04:20:38.147   520   551 I am_proc_start: [0,6040,10131,com.google.android.gms.persistent,service,{com.google.android.gms/com.google.android.gms.chimera.PersistentDirectBootAwareApiService}]
+01-01 04:20:39.132   520   551 I am_proc_start: [0,6081,10131,com.google.android.gms,service,{com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}]
+01-01 04:20:39.155   520  2436 I am_proc_died: [0,1794,com.google.process.gapps,955,19]
+01-01 04:20:39.209   520   551 I am_proc_start: [0,6085,10131,com.google.process.gapps,content provider,{com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}]
+01-01 04:20:42.771   520  2432 I am_proc_died: [0,4799,com.google.android.gms.ui,0,10]
+01-01 04:20:44.145   520   551 I am_proc_start: [0,6266,10131,com.google.android.gms.ui,service,{com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}]
+01-01 04:21:37.166   520  2426 I am_kill : [0,4999,app.steady.game,0,stop app.steady.game due to from pid 6570]
+01-01 04:21:37.166   520  2426 W ActivityTaskManager: Force removing ActivityRecord{73f47fc u0 app.steady.game/app.steady.MainActivity t12 f}}: app died, no saved state
+01-01 04:21:37.167   520  2426 I wm_finish_activity: [0,121587708,12,app.steady.game/app.steady.MainActivity,proc died without state saved]
+01-01 04:21:37.291   520   541 W WindowManager: Failed to deliver inset control state change to w=Window{501a3c8 u0 app.steady.game/app.steady.MainActivity EXITING}
+01-01 04:21:37.542   520   551 I am_proc_start: [0,6589,10192,app.steady.game,next-top-activity,{app.steady.game/app.steady.MainActivity}]
+01-01 04:21:37.591   520   541 W WindowManager: Failed to deliver inset control state change to w=Window{501a3c8 u0 app.steady.game/app.steady.MainActivity EXITING}
+01-01 04:21:38.027   520   534 W WindowManager: Exception thrown during dispatchAppVisibility Window{501a3c8 u0 app.steady.game/app.steady.MainActivity EXITING}
+01-01 04:21:38.035   520   534 I wm_task_removed: [12,12,0,removeChild, last child = ActivityRecord{73f47fc u0 app.steady.game/app.steady.MainActivity t-1 f} isExiting} in Task{6c89e85 #12 type=standard A=10192:app.steady.game}]
+01-01 04:21:39.902  6589  6589 W SteadyAuto: no noise at_street1
+01-01 04:21:39.902  6589  6589 W SteadyAuto: java.io.FileNotFoundException: sound/fx/at_street1.ogg
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.content.res.AssetManager.nativeOpenAssetFd(Native Method)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.content.res.AssetManager.openFd(AssetManager.java:928)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at app.steady.mind.Foley.prepare(Sfx.kt:54)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at app.steady.mind.FilmKt.FilmPlayer$lambda$69$0(Film.kt:283)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at app.steady.mind.FilmKt.$r8$lambda$VC518T5ZIzMH-lJirAGckpkFHFw(Unknown Source:0)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at app.steady.mind.FilmKt$$ExternalSyntheticLambda3.invoke(D8$$SyntheticClass:0)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.DisposableEffectImpl.onRemembered(Effects.kt:83)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.CompositionImpl$RememberEventDispatcher.dispatchRememberObservers(Composition.kt:1364)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:992)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1013)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.Recomposer.composeInitial$runtime_release(Recomposer.kt:1150)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:649)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:635)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:133)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:124)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.AndroidComposeView.setOnViewTreeOwnersAvailable(AndroidComposeView.android.kt:1625)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:124)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:180)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.jvm.kt:320)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.jvm.kt:198)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:131)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:124)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:1706)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.View.dispatchAttachedToWindow(View.java:21980)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3490)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3497)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3497)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3497)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3497)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3014)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.Choreographer.doCallbacks(Choreographer.java:952)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.Choreographer.doFrame(Choreographer.java:882)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.os.Handler.handleCallback(Handler.java:958)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.os.Looper.loopOnce(Looper.java:205)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.os.Looper.loop(Looper.java:294)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+01-01 04:21:39.902  6589  6589 W SteadyAuto: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+01-01 04:21:40.226  6589  6627 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSetStopped < HardwareRenderer.setStopped < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce < Looper.loop < ActivityThread.main
+01-01 04:21:41.249  6589  6627 W SteadyAuto: interface busy for 600 ms: Object.wait < Object.wait < Object.wait < GLSurfaceView$GLThread.onWindowResize < GLSurfaceView.surfaceChanged < SurfaceView.updateSurface < SurfaceView.setFrame < View.layout < AndroidViewHolder.onLayout < View.layout < ViewGroup.layout < AndroidViewHolder_androidKt.layoutAccordingTo < AndroidViewHolder_androidKt.access$layoutAccordingTo < AndroidViewHolder$layoutNode$1$5$measure$2.invoke < AndroidViewHolder$layoutNode$1$5$measure$2.invoke < LookaheadCapablePlaceable$layout$1.placeChildren
+01-01 04:21:41.536   520   888 D CoreBackPreview: Window{d91fc3b u0 Splash Screen app.steady.game EXITING}: Setting back callback null
+01-01 04:21:42.263  6589  6654 I SteadyFilm: first picture 504x1120 Android Emulator OpenGL ES Translator (Google SwiftShader) gl 0
+01-01 04:21:47.563  6589  6654 I SteadyFilm: waiting for [@you, phone, glasses]
+01-01 04:22:02.849  6589  6589 I SteadyVoice: hamza 1321 ms: أمي أخبرتني بكل شيء.
+01-01 04:22:17.062  6589  6589 I SteadyVoice: hamza 2450 ms: أنت تقرّرين عنها، ولست هنا أبدًا!
+01-01 04:22:20.595  6589  6654 I SteadyFilm: 9 pictures a second, 97% late, sharpness 0.5500001, 504x1120
+01-01 04:22:20.845  6589  6589 I SteadyVoice: hamza 1025 ms: من تظنين نفسك؟
+01-01 04:22:23.424  1737  2577 W A       : Task Watchdog was queued for 82355ms before starting on executor TimerThread
+01-01 04:22:23.479   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:23.479   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.ext.services, com.google.android.providers.media.module, android]
+01-01 04:22:23.479   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:23.479   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:23.479   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:23.482   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.494   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:23.497   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.508   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:23.510   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:23.510   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:23.510   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:23.510   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:23.510   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:23.526   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:23.526   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:23.526   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:23.526   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:23.526   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:23.573   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.581   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.582   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:23.582   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.587   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:23.624   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:23.624   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:23.624   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:23.624   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:23.624   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:23.655   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.665   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:23.666   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.667   520  2426 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:23.987   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:23.987   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:23.988   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:23.988   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:23.988   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:23.989   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.993   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:23.995   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:23.996   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.005   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.041   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.041   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.042   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.044   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.048   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.062   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.116   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.116   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.117   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.262   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.262   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+01-01 04:22:24.262   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.262   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.262   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.274   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.285   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.285   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.285   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.326   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.326   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+01-01 04:22:24.326   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.326   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.326   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.329   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.332   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.332   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.333   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.364   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.364   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.364   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.364   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.364   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.365   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.367   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.367   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.368   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.408   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.408   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.408   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.408   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.408   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.410   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.413   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.413   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.413   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.644   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.644   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui]
+01-01 04:22:24.644   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.644   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.644   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.647   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.649   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.649   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.649   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.670   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.670   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.670   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.670   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.670   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.692   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.696   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.697   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.698   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.746   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.746   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.746   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.746   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.746   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.751   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.756   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.756   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.756   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.775   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.775   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.776   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.776   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.776   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.776   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.780   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.780   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:24.781   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:24.783   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:24.969   520   615 I RescueParty: Starting to observe: [android], updated namespace: lmkd_native
+01-01 04:22:24.969   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:24.969   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:24.969   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:24.969   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:24.969   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:24.987   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.000   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.001   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.007   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:25.021   132   132 I lowmemorykiller: lmkd data connection established
+01-01 04:22:25.052   132   132 I lowmemorykiller: Using psi monitors for memory pressure detection
+01-01 04:22:25.052   132   132 I lowmemorykiller: Properties reinitilized
+01-01 04:22:25.052  6887  6887 I lowmemorykiller: lmkd updated properties successfully
+01-01 04:22:25.052   132   132 I lowmemorykiller: lmkd data connection dropped
+01-01 04:22:25.052   132   132 I lowmemorykiller: closing lmkd data connection
+01-01 04:22:25.082   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:25.083   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.085   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.087   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.088   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:25.090   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:25.090   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:25.090   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.095   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.096   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.096   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:25.097   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:25.395   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:25.395   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.settings]
+01-01 04:22:25.395   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:25.395   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:25.395   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:25.410   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.430   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.434   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.435   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:25.847   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:25.847   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.as, com.google.android.as.oss]
+01-01 04:22:25.847   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:25.847   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:25.848   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.848   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:25.860   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.860   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.861   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.863   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:25.906   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:25.912   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+01-01 04:22:25.913   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.916   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.916   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.917   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:25.918   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:25.918   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:25.918   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.931   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:25.951   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:25.952   520   889 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.047   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.047   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.phone]
+01-01 04:22:26.051   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.056   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.056   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.057   520   889 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.059   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.059   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.059   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.062   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.066   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.067   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.081   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.081   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.083   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.083   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.089   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.089   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.090   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.090   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.092   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.131   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.131   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher]
+01-01 04:22:26.131   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.132   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.134   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.135   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.181   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.311   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.324   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.324   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.324   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.324   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.324   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.325   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.325   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.348   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.349   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.349   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.352   520   889 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.352   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.352   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.354   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.354   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.354   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.358   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.358   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.359   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.360   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.382   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.382   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 04:22:26.382   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.382   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.384   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.390   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.390   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.391   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.400   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.401   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.android.systemui]
+01-01 04:22:26.405   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.405   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.406   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.408   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.408   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.408   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.409   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.425   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.426   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.429   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.429   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.429   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.430   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.430   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.430   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.431   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.431   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.432   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.432   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.456   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.456   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.456   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.456   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.456   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.457   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.461   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.461   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.461   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.461   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.642   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.642   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.settings]
+01-01 04:22:26.642   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.642   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.642   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.657   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.659   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.659   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.659   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.675   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.675   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.680   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+01-01 04:22:26.680   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.680   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.680   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.681   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.687   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.692   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.753   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.753   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.bluetooth]
+01-01 04:22:26.754   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.754   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.754   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.755   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.763   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.763   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.763   520   810 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.767   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.767   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.apps.nexuslauncher, com.android.systemui]
+01-01 04:22:26.767   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.767   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.767   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.776   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.779   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.779   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.779   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.779   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.779   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.779   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.782   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.929   520   975 W system_server: Long monitor contention with owner android.bg (549) at boolean com.android.server.PackageWatchdog.saveToFile()(PackageWatchdog.java:1101) waiters=0 in void com.android.server.PackageWatchdog.onSupportedPackages(java.util.List) for 145ms
+01-01 04:22:26.929   520   975 I dvm_lock_sample: [system_server,0,binder:520_A,145,PackageWatchdog.java,776,void com.android.server.PackageWatchdog.onSupportedPackages(java.util.List),-,1101,boolean com.android.server.PackageWatchdog.saveToFile(),29]
+01-01 04:22:26.929   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.948   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.949   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.949   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.949   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.949   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.949   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:26.956   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.957   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:26.958   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:26.959   520   975 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:26.995   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:26.995   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:26.995   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:26.995   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:26.995   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:27.000   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.005   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:27.015   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.016   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:27.024   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:27.024   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+01-01 04:22:27.024   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:27.024   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:27.024   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:27.032   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.046   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:27.047   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.047   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:27.062   520   549 I PackageWatchdog: Syncing state, reason: observing new packages
+01-01 04:22:27.063   520   549 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-01 04:22:27.063   520   549 I PackageWatchdog: Syncing state, reason: updated observers
+01-01 04:22:27.063   520   549 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-01 04:22:27.063   520   549 I PackageWatchdog: Saving observer state to file
+01-01 04:22:27.063   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.066   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.066   520   520 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-01 04:22:27.067   520   520 I PackageWatchdog: Syncing health check requests for packages: {}
+01-01 04:22:27.067   520  1521 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 04:22:41.595  6589  6627 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:22:42.196  6589  6627 W SteadyAuto: interface busy for 1200 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:22:42.998  6589  6589 I SteadyVoice: hamza 1262 ms: هل تسمعينني أصلًا؟
+01-01 04:22:43.329  6589  6627 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:22:44.143  6589  6589 I SteadyVoice: you 1162 ms: نعم. أكمل.
+01-01 04:22:46.744  6589  6589 I SteadyVoice: hamza 1070 ms: إذن أجيبيني!
+01-01 04:22:49.264  6589  6627 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:22:49.865  6589  6627 W SteadyAuto: interface busy for 1200 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:22:59.960  6589  6654 I SteadyFilm: 4 pictures a second, 100% late, sharpness 0.55, 504x1120
+01-01 04:23:16.848  6589  6627 W SteadyAuto: interface busy for 600 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:23:17.450  6589  6627 W SteadyAuto: interface busy for 1200 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:23:18.051  6589  6627 W SteadyAuto: interface busy for 1800 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:23:18.652  6589  6627 W SteadyAuto: interface busy for 2400 ms: HardwareRenderer.nSyncAndDrawFrame < HardwareRenderer.syncAndDrawFrame < ThreadedRenderer.draw < ViewRootImpl.draw < ViewRootImpl.performDraw < ViewRootImpl.performTraversals < ViewRootImpl.doTraversal < ViewRootImpl$TraversalRunnable.run < Choreographer$CallbackRecord.run < Choreographer$CallbackRecord.run < Choreographer.doCallbacks < Choreographer.doFrame < Choreographer$FrameDisplayEventReceiver.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce
+01-01 04:23:19.258  6589  6627 W SteadyAuto: interface busy for 3000 ms: MediaPlayer._setVolume < MediaPlayer.playerSetVolume < PlayerBase.updatePlayerVolume < PlayerBase.baseSetVolume < MediaPlayer.setVolume < Ambience$leave$2.run < Handler.handleCallback < Handler.dispatchMessage < Looper.loopOnce < Looper.loop < ActivityThread.main < Method.invoke < RuntimeInit$MethodAndArgsCaller.run < ZygoteInit.main
+01-01 04:23:22.803  6589  6589 I SteadyVoice: yassine 6257 ms: يا أختي، يجب أن تُخرجي ما في صدرك. تعالي الليلة إلى الملاكمة
+01-01 04:23:33.701  6589  6654 I SteadyFilm: 9 pictures a second, 94% late, sharpness 0.55, 396x880
+01-01 04:23:50.006  6589  6589 I SteadyVoice: yassine 2582 ms: إذن ما الذي قاله وآلمك إلى هذا الحد؟
+01-01 04:23:53.231  6589  6589 I SteadyVoice: you 1500 ms: كل شيء. لا يُطاق.
+01-01 04:23:56.008  6589  6589 I SteadyVoice: yassine 1294 ms: هه. أشقّاء.
+01-01 04:23:58.457  6589  6654 I SteadyFilm: 6 pictures a second, 100% late, sharpness 0.55, 396x880
