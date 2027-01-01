@@ -1,0 +1,24 @@
+{
+"c859ead66c444f06": {
+"who": "marc",
+"text": "Of course. Well, it starts at a hundred and sixty thousand.",
+"mood": "smug",
+"sec": 3.56,
+"mouth": "4ec775dddc5dc0",
+"err": 0.45,
+"q": 3.62,
+"heard": "Of course, well it starts at 160,000.",
+"tries": 2
+},
+"ebd15a52fdf6e370": {
+"who": "khadija",
+"text": "This place? I've been coming here for twenty years!",
+"mood": "neutral",
+"sec": 3.33,
+"mouth": "71d1cd9d0ee80",
+"err": 0.11,
+"q": 3.71,
+"heard": "This place I've been coming here for 20 years.",
+"tries": 1
+}
+}
