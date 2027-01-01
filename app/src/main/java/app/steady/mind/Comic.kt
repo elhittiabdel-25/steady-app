@@ -93,6 +93,17 @@ val LOOKS = mapOf(
     "sophie" to CharLook(Color(0xFFE8C3A4), Color(0xFFB59A6E), "bob", Color(0xFF1F2A44), collar = Color(0xFFF1F1F1)),
 )
 
+/** in the public game every woman wears a hijab, also in the drawings */
+private fun lookOf(who: String): CharLook {
+    val l = LOOKS[who] ?: LOOKS.getValue("you"); if (!app.steady.data.Hero.on) return l
+    val h = app.steady.data.Hero; fun c(t: app.steady.data.Hero.Tone) = Color(t.r.coerceIn(0f, 1f), t.g.coerceIn(0f, 1f), t.b.coerceIn(0f, 1f))
+    return when {
+        who == "you" -> { val s = h.skins[h.skin]; val k = Color((l.skin.red * s.r).coerceAtMost(1f), (l.skin.green * s.g).coerceAtMost(1f), (l.skin.blue * s.b).coerceAtMost(1f)); if (h.woman) CharLook(k, c(h.scarves[h.scarf]), "scarf", c(h.clothes[h.cloth]), glasses = h.glasses) else l.copy(skin = k, top = c(h.clothes[h.cloth]), glasses = h.glasses) }
+        who in People.women && l.style != "scarf" -> l.copy(style = "scarf", hair = if (who == "yassine") Color(0xFF7A9E8E) else l.top.copy(red = l.top.red * .6f + .3f, green = l.top.green * .6f + .3f, blue = l.top.blue * .6f + .3f), beard = false, cap = null)
+        else -> l
+    }
+}
+
 private val EaseOut = CubicBezierEasing(0.2f, 0.8f, 0.2f, 1f)
 private fun easeOutBack(x: Float): Float { val c1 = 1.70158f; val c3 = c1 + 1; val y = x - 1; return 1 + c3 * y * y * y + c1 * y * y }
 private fun prog(v: Float, start: Float, len: Float) = ((v - start) / len).coerceIn(0f, 1f)
@@ -369,7 +380,7 @@ private fun DrawScope.bubble(tm: TextMeasurer, said: String, head: Offset, top: 
 // ---------------------------------------------------------------- characters
 
 private fun DrawScope.character(who: String, x: Float, face: String, look: Float, blink: Boolean, breathe: Float, talk: Float = -1f): Offset {
-    val L = LOOKS[who] ?: LOOKS.getValue("you")
+    val L = lookOf(who)
     val hy = H * 0.52f + breathe * 0.5f
     val rx = 24f
     val ry = 29f

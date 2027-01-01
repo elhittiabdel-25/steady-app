@@ -43,6 +43,6 @@ object Painted {
     fun blink(who: String, face: String) = overlay("${faceOf(who, face)}_blink")
     fun talk(who: String, face: String) = overlay("${faceOf(who, face)}_talk")
 
-    private fun faceOf(who: String, face: String) = if ("${who}_$face" in chars) "${who}_$face" else "${who}_neutral"
+    private fun faceOf(person: String, face: String): String { val who = app.steady.data.Hero.body(person); return if ("${who}_$face" in chars) "${who}_$face" else "${who}_neutral" }
     fun sprite(who: String, face: String): ImageBitmap? = faceOf(who, face).let { if (it in chars) load("art/chars/$it.webp") else null }
 }

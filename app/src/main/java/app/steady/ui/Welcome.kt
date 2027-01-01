@@ -42,7 +42,7 @@ fun Welcome(onLanguage: (Boolean) -> Unit, onStart: () -> Unit) {
                 Chip("English ", !Lang.ar) { if (Lang.ar) onLanguage(false) }
             }
             Spacer(Modifier.weight(1f))
-            Text("Steady ", color = Color.White, fontSize = 46.sp, fontWeight = FontWeight.Bold)
+            Text(if (app.steady.BuildConfig.GAME_ONLY) "Qararat " else "Steady ", color = Color.White, fontSize = 46.sp, fontWeight = FontWeight.Bold)
             Text("A story you play. Behind every decision, the science of how minds really work.", color = Pal.text, fontSize = 19.sp, lineHeight = 28.sp)
             Spacer(Modifier.height(2.dp))
             for (l in listOf("45 episodes that remember what you choose", "After every decision: what was going on in your head, and the study behind it", "Works offline. Nothing you do leaves your phone.")) Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {

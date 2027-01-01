@@ -34,7 +34,7 @@ void main(){
 precision highp float; precision highp sampler2DShadow;
 in vec3 P; in vec3 N; in vec2 U; in vec2 UW; in vec3 C; in vec4 A; in vec3 S; in vec2 HP; out vec4 o;
 uniform vec3 eye,L,Lc,Sc,Rd,Rc,Pp,Pc,Ac,Pn; uniform float thr,soft,hatchK,texel;
-uniform sampler2DShadow sm; uniform sampler2D tex,wri,noi; uniform vec4 W; uniform vec3 ec[2]; uniform mat3 er[2]; uniform vec3 iris; uniform float pup; uniform vec2 lids; uniform vec4 grade;
+uniform sampler2DShadow sm; uniform sampler2D tex,wri,noi; uniform vec4 W; uniform vec3 ec[2]; uniform mat3 er[2]; uniform vec3 iris; uniform float pup; uniform vec2 lids; uniform vec4 grade; uniform vec4 tint;
 // soft noise from a small picture of random dots
 float ns(vec2 p){ vec2 i=floor(p),f=p-i; f=f*f*(3.-2.*f); return texture(noi,(i+f+.5)/256.).r; }
 float shadow(){
@@ -55,6 +55,9 @@ void main(){
   vec3 n=normalize(N),v=normalize(eye-P),b=C; float spec=A.y,ao=A.x; if(!gl_FrontFacing) n=-n;
 #if TEX
   b=texture(tex,U).rgb;
+#endif
+#if MAT!=3
+  b=mix(b*tint.rgb,tint.rgb*dot(b,vec3(.30,.59,.11)),tint.a);   // the colours the player chose
 #endif
 #if WRI
   if(UW.x>0.&&UW.x<1.&&UW.y>0.&&UW.y<1.) b=mix(b,b*vec3(.30,.20,.20),clamp(dot(textureLod(wri,UW,max(log2(max(length(dFdx(UW)),length(dFdy(UW)))*1024.),0.)),W),0.,1.));

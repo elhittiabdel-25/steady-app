@@ -204,6 +204,8 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
     private val chinK = FloatArray(2)
 
     private var baseX = 0f; private var baseZ = 0f; private var baseTurn = 0f; private var sunk = 0f
+    /** walking: how much of it (0 stands still), and where in the step */
+    var going = 0f; var gait = 0f
     /** where this person stands on the set, and how they are turned */
     fun stand(x: Float, z: Float, turn: Float = 0f, lower: Float = 0f) { baseX = x; baseZ = z; baseTurn = turn; sunk = lower }
 
@@ -303,12 +305,18 @@ class Actor(val who: String, val body: Body, val grip: Grip?) {
         for (s in 0..1) { val sg = if (s == 0) 1f else -1f; val up = c[Ch.SHL + s] + .035f * max(0f, br) + if (phone && grip!!.side == s) .10f * ear else 0f; V.yxz(0f, 0f, sg * up * .9f, m); p.set(Body.CLAV + s, m); V.yxz(0f, 0f, sg * up * .35f, m); p.set(Body.SHOULDER + s, m) }
         // one leg carries the weight, the other one rests
         val free = if (weight > 0) 1 else 0; V.yxz(-.10f * abs(weight), if (free == 0) .16f else -.16f, -tilt, m); p.set(Body.LEG1 + free, m); V.yxz(.17f * abs(weight), 0f, 0f, m); p.set(Body.LEG2 + free, m); V.yxz(0f, if (free == 0) -.06f else .06f, -tilt, m); p.set(Body.LEG1 + 1 - free, m)
+        if (going > .01f) for (s in 0..1) {
+            // the leg swings from the hip, bends on its way forward, and the foot rolls off the floor
+            val a = gait + s * PI.toFloat(); val sw = sin(a); val lift = max(0f, kotlin.math.cos(a)); val g = going; val r = 1 - g; val rest = if (s == free) 1f else 0f
+            val hip = -.40f * sw * g - .16f * lift * g - .10f * rest * r * abs(weight); val knee = (.10f + .78f * lift * lift) * g + .17f * rest * r * abs(weight)
+            V.yxz(hip, 0f, 0f, m); p.set(Body.LEG1 + s, m); V.yxz(knee, 0f, 0f, m); p.set(Body.LEG2 + s, m); V.yxz((-hip - knee) * .75f * g, 0f, 0f, m); p.set(FOOT + s, m)
+        }
         p.trunk(); p.lower(soles() + sunk); val body3 = Body.SPINE1 * 9; val w = FloatArray(3); val f = FloatArray(3); val q = FloatArray(3); val pole = FloatArray(3)
         for (s in 0..1) {
             if (phone && grip!!.side == s) { phoneArm(ear, f, q); continue }
             val a = h[s]; val so = if (s == 0) 1f else -1f; val i = Body.UPPER1 + s; val sh = body.parent[i]; val from = FloatArray(3)
             V.turn(p.turn, sh * 9, body.off[i * 3], body.off[i * 3 + 1], body.off[i * 3 + 2], from); for (k in 0..2) from[k] += p.at[sh * 3 + k]
-            V.turn(p.turn, body3, so * a[0], a[1] + .03f * br - .42f * c[Ch.BOB] * (if (a[1] > -3.4f) 1f else .15f), a[2], w); for (k in 0..2) w[k] += from[k]
+            V.turn(p.turn, body3, so * a[0], a[1] + .03f * br - .42f * c[Ch.BOB] * (if (a[1] > -3.4f) 1f else .15f), a[2] + (if (going > .01f) 1.25f * sin(gait + s * PI.toFloat() + PI.toFloat()) * going else 0f) , w); for (k in 0..2) w[k] += from[k]
             V.turn(p.turn, body3, so * a[3], a[4], a[5], f); V.turn(p.turn, body3, so * a[6], a[7], a[8], q); p.handTurn(s, f, q, m); clear(s, w, m)
             // with a hand at the chin the elbow is in front of the ribs, not behind them
             val z = chinK[s]; V.turn(p.turn, body3, so * (.75f - .20f * z), -.85f - .15f * z, -.75f + 1.10f * z, pole); p.reach(s, w, pole, m)

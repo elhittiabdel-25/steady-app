@@ -157,7 +157,7 @@ object Episodes {
 /** One decision you made: which episode and scene, which option, and whether you resisted the bias. */
 data class Pick(val ep: String, val scene: String, val option: Int, val tag: String, val bias: String, val biasTitle: String)
 
-class MindStore(ctx: Context, val episodes: List<Episode>) {
+class MindStore(private val ctx: Context, val episodes: List<Episode>) {
     private val p = ctx.getSharedPreferences("mind", Context.MODE_PRIVATE)
 
     /** Bumped on every change, so screens recompose. */
@@ -232,6 +232,13 @@ class MindStore(ctx: Context, val episodes: List<Episode>) {
         val g = obj("games").optJSONObject(e.id) ?: return 0f
         return e.scenes.count { it.game?.base?.stat == key && g.optInt(it.id, 0) == 1 } * 0.5f
     }
+    /** the walks of the public game, by "episode/scene" */
+    val missions: Map<String, Mission> by lazy { Missions.load(ctx) }
+    fun mission(e: Episode, scene: Int): Mission? = if (missions.isEmpty()) null else e.scenes.getOrNull(scene)?.let { missions["${e.id}/${it.id}"] }
+    /** how a walk ended: 1 everything found, 0 not everything, -1 not walked */
+    fun walked(e: Episode, scene: String): Int = obj("walks").optInt("${e.id}/$scene", -1)
+    fun saveWalk(e: Episode, scene: String, all: Boolean) { val w = obj("walks"); w.put("${e.id}/$scene", if (all) 1 else 0); putObj("walks", w); bump() }
+    fun walksDone(): Int = obj("walks").let { w -> w.keys().asSequence().count { w.optInt(it) == 1 } }
     fun gamesWon(): Int = obj("games").let { g -> g.keys().asSequence().sumOf { ep -> g.getJSONObject(ep).let { o -> o.keys().asSequence().count { o.optInt(it) == 1 } } } }
     fun echoesLived(): Int = allPicks().count { p -> episode(p.ep)?.scenes?.firstOrNull { it.id == p.scene }?.echo == true }
     fun earnedUsed(): Int = allPicks().count { p -> episode(p.ep)?.scenes?.firstOrNull { it.id == p.scene }?.options?.getOrNull(p.option)?.needs?.isNotEmpty() == true }
@@ -298,6 +305,7 @@ class MindStore(ctx: Context, val episodes: List<Episode>) {
         orderKey = ""
         val sc = obj("scene"); sc.put(e.id, 0); putObj("scene", sc)
         val gm = obj("games"); gm.remove(e.id); putObj("games", gm)
+        val wk = obj("walks"); e.scenes.forEach { wk.remove("${e.id}/${it.id}") }; putObj("walks", wk)
         val fl = obj("flags")
         e.scenes.flatMap { s -> s.options.flatMap { it.set.keys } + s.talk.flatMap { b -> b.replies.flatMap { it.set.keys } } }.forEach { fl.remove(it) }
         putObj("flags", fl)
@@ -446,8 +454,10 @@ class MindStore(ctx: Context, val episodes: List<Episode>) {
     var hard by mutableStateOf(p.getBoolean("hard", false))
         private set
     fun switchHard(on: Boolean) { hard = on; p.edit().putBoolean("hard", on).apply() }
+    private val quick get() = if (app.steady.data.Hero.on) app.steady.data.Hero.pace == 2 else hard
     fun timerFor(s: MScene): Timer? = when {
-        !hard -> s.timer
+        app.steady.data.Hero.on && app.steady.data.Hero.pace == 0 -> null
+        !quick -> s.timer
         s.timer != null -> s.timer.copy(seconds = maxOf(5, s.timer.seconds * 2 / 3))
         else -> Timer(15, s.options.indexOfFirst { it.tag == "fell" }.coerceAtLeast(0), "Too slow. The bias chose for you.")
     }

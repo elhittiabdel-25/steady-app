@@ -100,7 +100,7 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
     val s = e.scenes[sceneIdx]
     val f = s.film ?: return
     // where we are: open -> talk -> game -> pre -> choice -> out -> note -> debrief, then the next scene; end -> credits after the last
-    var seg by remember { mutableStateOf(jump?.get(1)?.trimEnd { it.isDigit() } ?: if (sceneIdx == m.firstScene(e) && m.previous(e) != null) "prev" else "open") }
+    var seg by remember { mutableStateOf(jump?.get(1)?.trimEnd { it.isDigit() } ?: if (sceneIdx == m.firstScene(e) && m.previous(e) != null) "prev" else if (m.mission(e, sceneIdx) != null && m.walked(e, e.scenes[sceneIdx].id) < 0) "walk" else "open") }
     var i by remember { mutableIntStateOf(jump?.get(1)?.takeLastWhile { it.isDigit() }?.toIntOrNull() ?: 0) }
     var talkI by remember { mutableIntStateOf(0) }
     var replied by remember { mutableIntStateOf(-1) }
@@ -135,6 +135,7 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
         "choice" -> f.pre.lastOrNull() ?: plain("close", "you", "thinking")
         "note", "debrief" -> f.outcomes.getOrNull(picked)?.lastOrNull { shotOk(it, flags) } ?: plain("close", "you", "thinking")
         "game" -> plain("medium", "you", "thinking")
+        "walk" -> plain("medium", "you", "neutral").copy(bg = m.mission(e, sceneIdx)?.place ?: f.bg)
         "credits" -> e.filmEnding.last()
         else -> list.getOrNull(i) ?: f.open.first()
     }
@@ -143,7 +144,7 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
     val stageKey = when (seg) { "choice" -> listOf(sceneIdx, "pre", i, talkI, replied, mine).hashCode(); "note", "debrief" -> listOf(sceneIdx, "out", i, talkI, replied, mine).hashCode(); else -> at }
 
     // ---- words
-    val words: String = shot.part?.let { e.ending.getOrNull(it)?.text?.pick(flags) } ?: if (shot.text.isEmpty() || seg == "note" || seg == "debrief" || seg == "game") "" else shot.text.pick(flags)
+    val words: String = shot.part?.let { e.ending.getOrNull(it)?.text?.pick(flags) } ?: if (shot.text.isEmpty() || seg == "note" || seg == "debrief" || seg == "game" || seg == "walk") "" else shot.text.pick(flags)
     /** what the actors follow: the same words in English when they were translated */
     val acted = if (shot.part != null || words.isEmpty()) words else shot.text.getOrNull(shot.text.pickIndex(flags))?.acted ?: words
     val pid = 800_000 + (at and 0xFFFF)
@@ -166,7 +167,10 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
     }
     /** the shot before, and how often the same face came in a row */
     val before = remember { arrayOfNulls<Shot>(1) }; val again = remember { intArrayOf(0) }
+    val mission = if (seg == "walk") m.mission(e, sceneIdx) else null
+    val walk = remember(mission) { mission?.let { Missions.walk(it) } }
     LaunchedEffect(stageKey) {
+        if (mission != null && walk != null) { before[0] = null; film.keep(Missions.people(mission).toSet()); film.want(Missions.people(mission)); film.show(stageKey, Missions.setup(mission, walk, stageKey), "fade", false); return@LaunchedEffect }
         again[0] = if (before[0]?.let { it.shot == shot.shot && it.bg == shot.bg && it.chars.firstOrNull()?.who == shot.chars.firstOrNull()?.who } == true) again[0] + 1 else 0; before[0] = shot
         val say = shot.who?.takeIf { !shot.thought && words.isNotEmpty() }?.let { w -> film.book?.get(speaker.keyOf(w, words)) ?: Speech.ofText(words, .3f + Lang.long(words) / 15f) }
         film.show(stageKey, Director.setup(shot, f, "${e.id}/${s.id}/" + (if (seg in setOf("out", "note", "debrief")) "out$picked$i" else if (seg == "choice") "pre$i" else "$seg$i"), acted, say, maxOf(shot.secs ?: 0f, if (words.isEmpty()) 1.8f else 1.3f + Lang.long(words) / 14.5f), stageKey, screen, again[0]), shot.tr, (narrate || actors) && recorded)
@@ -175,7 +179,7 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
         film.keep(soon.toSet()); film.want(soon)
     }
     film.paused = paused
-    film.low = if (seg == "choice" || seg == "talk" && replied < 0 && mine < 0) .16f else if (words.isEmpty()) .5f else .34f
+    film.low = if (seg == "walk") .82f else if (seg == "choice" || seg == "talk" && replied < 0 && mine < 0) .16f else if (words.isEmpty()) .5f else .34f
     film.dark = when (seg) { "game", "debrief", "credits", "prev" -> .80f; else -> 0f }
 
     fun parts(): List<Speaker.Part> = if (!narrate) { if (actors && recorded) listOf(Speaker.Part("words", words, voiceOf)) else emptyList() } else buildList {
@@ -203,12 +207,13 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
     fun goScene() {
         val nx = m.nextScene(e, sceneIdx)
         i = 0; talkI = 0; replied = -1; mine = -1; played = null; timedOut = false
-        if (nx == null) { m.finish(e); seg = "end" } else { sceneIdx = nx; m.advance(e, nx); picked = -1; seg = "open" }
+        if (nx == null) { m.finish(e); seg = "end" } else { sceneIdx = nx; m.advance(e, nx); picked = -1; seg = if (m.mission(e, nx) != null) "walk" else "open" }
     }
     fun next() {
         speaker.stop()
         when (seg) {
-            "prev" -> { i = 0; seg = "open" }
+            "prev" -> { i = 0; seg = if (m.mission(e, sceneIdx) != null) "walk" else "open" }
+            "walk" -> { i = 0; seg = "open" }
             "open" -> if (i < list.lastIndex) i++ else { i = 0; talkI = 0; replied = -1; seg = if (s.talk.isNotEmpty()) "talk" else if (s.game != null) "game" else "pre" }
             "talk" -> if (mine >= 0) mine = -1 else if (replied >= 0) { if (talkI < s.talk.lastIndex) { talkI++; replied = -1 } else { seg = if (s.game != null) "game" else "pre"; i = 0 } }
             "game" -> { seg = "pre"; i = 0 }
@@ -308,6 +313,7 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
             seg == "talk" && replied < 0 -> answer(beat!!.replies.indices.random())
             seg == "game" && played == null -> { val w = listOf(true, false).random(); m.saveGame(e, s.id, w); played = w }
             seg == "choice" -> choose(s.options.indices.filter { m.open(s.options[it]) }.random())
+            seg == "walk" -> Unit
             else -> next()
         }
     }
@@ -342,11 +348,13 @@ fun FilmPlayer(m: MindStore, speaker: Speaker, e: Episode, back: () -> Unit) {
         shot.because?.takeIf { live && seg == "open" }?.let { key(stageKey) { Earlier(m, it) } }
         if (seg == "talk" && replied >= 0 && mine < 0) beat?.replies?.getOrNull(replied)?.let { r -> CornerNote(r.text, trustLine(r.trust), r.trust.values.sum() >= 0) }
 
+        if (mission != null && walk != null) key(stageKey) { WalkMoment(m, speaker, mission, walk, live, narrate || actors) { all -> speaker.stop(); m.saveWalk(e, s.id, all); if (seg == "walk") next() } }
         when (seg) {
             "choice" -> Column(
                 Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 18.dp).padding(bottom = 24.dp).heightIn(max = 520.dp).verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(9.dp),
             ) {
+                m.mission(e, sceneIdx)?.let { q -> m.walked(e, s.id).takeIf { it >= 0 }?.let { r -> Text("◆ " + (if (r == 1) q.win else q.lose), color = if (r == 1) Pal.teal else Pal.text2, fontSize = 13.sp, lineHeight = 18.sp, style = shade) } }
                 m.gameResult(e.id, s.id).takeIf { it >= 0 }?.let { r -> s.game?.base?.let { g -> Text("◆ " + if (r == 1) g.win else g.lose, color = if (r == 1) Pal.teal else Pal.text2, fontSize = 13.sp, lineHeight = 18.sp, style = shade) } }
                 Text(s.prompt, color = Color.White, fontSize = 21.sp, lineHeight = 27.sp, fontWeight = FontWeight.SemiBold, style = shade, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(bottom = 4.dp))
                 if (timer != null) Box(Modifier.fillMaxWidth().height(5.dp).clip(RoundedCornerShape(3.dp)).background(Color(0x44FFFFFF)), contentAlignment = Alignment.Center) {

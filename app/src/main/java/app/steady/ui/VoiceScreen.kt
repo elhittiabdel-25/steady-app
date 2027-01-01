@@ -117,7 +117,7 @@ fun VoiceScreen(speaker: Speaker, mind: MindStore, back: () -> Unit) {
                         )
                     }
                 }
-                Panel {
+                if (!app.steady.BuildConfig.GAME_ONLY) Panel {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text("Hard mode", color = Pal.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)

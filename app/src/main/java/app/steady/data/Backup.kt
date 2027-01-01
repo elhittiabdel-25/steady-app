@@ -10,7 +10,7 @@ import org.json.JSONObject
  * Nothing leaves the phone unless you move the file yourself.
  */
 object Backup {
-    private val STORES = listOf("steady", "mind")
+    private val STORES = listOf("steady", "mind", "hero")
 
     fun write(ctx: Context, uri: Uri): Boolean = runCatching {
         val root = JSONObject().put("app", "steady").put("format", 1)

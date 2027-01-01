@@ -36,6 +36,7 @@ object Achievements {
         add(Achievement("quiz", "Sharp memory", "Get a perfect score on 3 quizzes.") { it.quizBestCount() >= 3 })
         add(Achievement("game1", "Hands on", "Win your first playable moment.") { it.gamesWon() >= 1 })
         add(Achievement("game25", "Sharp eyes, steady hands", "Win 25 playable moments.") { it.gamesWon() >= 25 })
+        if (m.missions.isNotEmpty()) { add(Achievement("walk1", "On your feet", "Find everything in a place you walk through.") { it.walksDone() >= 1 }); add(Achievement("walk12", "Every corner", "Find everything in all the places you walk through.") { it.walksDone() >= m.missions.size }) }
         add(Achievement("echo1", "It came back", "Live through a scene caused by something you did earlier.") { it.echoesLived() >= 1 })
         add(Achievement("echo10", "Everything counts", "Live through 10 of those scenes.") { it.echoesLived() >= 10 })
         add(Achievement("earned", "You earned this", "Take an option that was only open because of who you've been.") { it.earnedUsed() >= 1 })

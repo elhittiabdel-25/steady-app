@@ -65,6 +65,8 @@ internal class Model(p: Pack, skinned: Boolean, val draws: List<Draw>, val tex: 
     val lamp = p.head.optJSONArray("lamp")?.floats()
     /** which bone hangs on which */
     val up = p.head.optJSONArray("parents")?.ints() ?: IntArray(0)
+    /** other colours than the painted ones, one for each draw */
+    var tints: List<FloatArray>? = null
     /** where this person's bones are in each clip */
     val where = HashMap<Clip, IntArray>()
 }
@@ -260,13 +262,13 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
 
     internal fun draw(m: Model, pass: Int, l: Light, near: Boolean, set: Int, lit: Boolean = true) {
         var now = -1; var last = -1
-        for (d in m.draws) {
+        for ((n, d) in m.draws.withIndex()) {
             if (d.farOnly && near || pass == HULL && !d.inked || pass == DEPTH && !d.casts || !lit && d.mat == 4) continue
             val p = when (pass) { BODY -> d.body; HULL -> d.hull; else -> d.depth }
             if (p.id != last) { G.glUseProgram(p.id); last = p.id }
             if (p.stamp != l.stamp) give(p, l)
             if (pass == BODY) {
-                p.f4("uvs", d.uvs)
+                p.f4("uvs", d.uvs); if (d.mat < 3) p.f4("tint", m.tints?.get(n) ?: PLAIN)
                 if (d.tex >= 0) { G.glActiveTexture(G.GL_TEXTURE1); G.glBindTexture(G.GL_TEXTURE_2D, m.tex[d.tex]) }
                 if (d.wri >= 0) { G.glActiveTexture(G.GL_TEXTURE2); G.glBindTexture(G.GL_TEXTURE_2D, m.tex[d.wri]); d.wuv?.let { p.f4("wuv", it) } }
             }
@@ -287,6 +289,7 @@ open class Engine(internal val open: (String) -> InputStream, internal val unpac
         const val BODY = 0; const val HULL = 1; const val DEPTH = 2; const val BONES = 80
         /** thickness of the ink on a screen 1080 dots wide, compared to the film version */
         const val LINE = 1.6f
+        val PLAIN = floatArrayOf(1f, 1f, 1f, 0f)
         val OFF = intArrayOf(G.GL_COLOR_ATTACHMENT0, G.GL_DEPTH_ATTACHMENT)
         val WARM = floatArrayOf(.95f, .70f, .42f); val BLUE = floatArrayOf(.45f, .62f, 1f)
 

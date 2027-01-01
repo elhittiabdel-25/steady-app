@@ -1,6 +1,7 @@
 package app.steady.live
 
 import android.opengl.GLES30 as G
+import app.steady.data.Hero
 import java.io.InputStream
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -22,6 +23,8 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     private class Picture(val tex: Int, val w: Int, val h: Int) { var used = 0 }
     private val people = HashMap<String, Person>(); private val places = HashMap<String, Picture>()
     private var phone: Model? = null
+    /** the hero's glasses, when the player wants them */
+    private var specs: Model? = null; private val lens2 = Light()
     private val back = arrayOfNulls<Back>(2); private var near: Back? = null
     private var keep = IntArray(2); private var keeps = false
     private val floor = Light(); private val prop = Light()
@@ -41,7 +44,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
 
     /** From the beginning, also after the phone has thrown our pictures away. */
     fun begin() {
-        people.clear(); places.clear(); phone = null; back.fill(null); near = null; keep = IntArray(2); keeps = false; awake = false; wanted.clear(); asked.clear(); packs.clear(); dots.clear(); jobs.clear(); synchronized(arrived) { arrived.clear() }; room = java.util.concurrent.Semaphore(1)
+        people.clear(); places.clear(); phone = null; specs = null; back.fill(null); near = null; keep = IntArray(2); keeps = false; awake = false; wanted.clear(); asked.clear(); packs.clear(); dots.clear(); jobs.clear(); synchronized(arrived) { arrived.clear() }; room = java.util.concurrent.Semaphore(1)
         jobs += { wake(); true }
         for (k in listOf("copy", "paint", "blur", "blurnear", "kept", "finish")) jobs += { prog("full.vert", "$k.frag"); true }
         jobs += { prog("full.vert", "blur.frag", "FAR" to 1); prog("dot.vert", "dot.frag"); prog("floor.vert", "floor.frag"); true }
@@ -67,9 +70,10 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     }
     /** The episode is over: let go of everything that waits. */
     fun leave() { over = true; wanted.clear(); packs.clear(); dots.clear() }
-    fun has(k: String) = if (k == "phone") phone != null else if (k[0] == '@') people.containsKey(k.drop(1)) else places.containsKey(k)
-    fun ready(s: Setup) = awake && s.people.all { it in people } && (s.kind == "title" || s.place in places) && (s.cast.none { it.phone } || phone != null)
-    fun needs(s: Setup) = s.people.map { "@$it" } + (if (s.kind == "title") emptyList() else listOf(s.place)) + (if (s.cast.any { it.phone }) listOf("phone") else emptyList())
+    fun has(k: String) = if (k == "phone") phone != null else if (k == "glasses") specs != null else if (k[0] == '@') people.containsKey(k.drop(1)) else places.containsKey(k)
+    fun ready(s: Setup) = awake && s.people.all { it in people } && (s.kind == "title" || s.place in places) && (s.cast.none { it.phone } || phone != null) && (!glassy(s) || specs != null)
+    private fun glassy(s: Setup) = Hero.on && Hero.glasses && "you" in s.people
+    fun needs(s: Setup) = s.people.map { "@$it" } + (if (s.kind == "title") emptyList() else listOf(s.place)) + (if (s.cast.any { it.phone }) listOf("phone") else emptyList()) + (if (glassy(s)) listOf("glasses") else emptyList())
 
     /** Reads what is wanted, one after the other. For a thread of its own; returns when it is interrupted. */
     fun fetch() {
@@ -84,7 +88,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
     }
     private fun read(k: String) {
         for (n in 1..5) try {
-            if (k == "phone" || k[0] == '@') packs[k] = Pack(open((if (k == "phone") k else "cast/" + k.drop(1)) + ".bin"), unpack)
+            if (k == "phone" || k == "glasses" || k[0] == '@') packs[k] = Pack(open((if (k == "phone") k else if (k == "glasses") (if (Hero.woman) "glassesw" else k) else "cast/" + Hero.body(k.drop(1))) + ".bin"), unpack)
             else unpack(art("$k.webp").use { it.readBytes() }).let { p ->
                 val d = ByteBuffer.allocateDirect(p.w * p.h * 4).order(ByteOrder.LITTLE_ENDIAN); val row = IntArray(p.w * 32); var y = 0
                 while (y < p.h) { val m = min(32, p.h - y); p.rows(y, m, row); for (i in 0 until p.w * m) { val q = row[i]; row[i] = (q and -0xff0100) or (q shr 16 and 255) or (q and 255 shl 16) }; d.position(y * p.w * 4); d.asIntBuffer().put(row, 0, p.w * m); y += m }
@@ -102,7 +106,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         if (jobs.isEmpty()) synchronized(arrived) { arrived.removeFirstOrNull() }?.let { k ->
             if (has(k)) { dots.remove(k); packs.remove(k); room.release(); return@let }   // asked for twice at the same moment
             dots.remove(k)?.let { (a, b, d) -> jobs += { places[k] = Picture(painting(a, b, d), a, b).also { it.used = frames }; room.release(); true }; return@let }
-            packs[k]?.let { p -> for (j in bring(k != "phone", false, { p }) { m -> if (k == "phone") phone = m else people[k.drop(1)] = Person(m, Actor(k.drop(1), Body(p), p.head.optJSONObject("grip")?.let(::Grip))).also { it.used = frames }; packs.remove(k); room.release() }) jobs += j }
+            packs[k]?.let { p -> for (j in bring(k[0] == '@', false, { p }) { m -> if (k == "phone") phone = m else if (k == "glasses") specs = m else colours(k.drop(1), m).let { people[k.drop(1)] = Person(m, Actor(k.drop(1), Body(p), p.head.optJSONObject("grip")?.let(::Grip))).also { it.used = frames } }; packs.remove(k); room.release() }) jobs += j }
         }
         jobs.firstOrNull()?.let { if (it()) jobs.removeFirst() }
     }
@@ -151,7 +155,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
      * [mix] 0..1: how much of the remembered picture still lies over it, and [move] how: 1 dissolve, 2 swept away.
      */
     fun frame(age: Float, camAge: Float, say: Float, look: Finish, move: Int = 0, mix: Float = 0f, screen: Int = 0) {
-        val n = s ?: return; frames++
+        val n = s ?: return; frames++; dress()
         if (move == 3) { kept(screen, 1f - mix, 0f, look); return }
         draw(n, age, camAge, say, look, screen, if (move == 2) mix * 2.4f else 0f)
         if (keeps && move == 1) kept(screen, mix, 0f, null) else if (keeps && move == 2) kept(screen, 1f, 1f - mix, null)
@@ -190,6 +194,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         val b0 = from ?: s
         val asp = w / h.toFloat(); val gr = Sets.grade(s.grade); val pl = Sets.place(s.place); val dt = (age - lastT).coerceIn(0f, .1f); lastT = age; val set = frames % 3
         val q = 1 - exp(-camAge / 5.5f); val cast = s.cast.filter { it.who in people }; val clock = look.clock
+        s.walk?.let { walk(it, s, asp, pl, dt) }
         // ---- acting
         for (p in cast) { val o = people.getValue(p.who); o.used = frames; stand(p, o.actor, s, asp); act(s, p, o.actor, age, say) }
         // ---- how much of the painting we see
@@ -199,14 +204,14 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         val hx = .006f * (sin(clock * .83f) + .6f * sin(clock * 1.9f + 1)); val hy = .0042f * sin(clock * 1.13f + 2)
         var pan = b0.panA + (b0.panB - b0.panA) * q
         val fu = asp / (pa * zoom); val fv = 1 / zoom
-        if (wide && cast.isNotEmpty()) { val spot = pl.spots[(b0.seed ushr 3) % pl.spots.size]; val drift = (b0.panB - b0.panA).coerceIn(-.10f, .10f) * .5f * (q - .5f); pan = ((spot - fu / 2) / (1 - fu)).coerceIn(.01f, .99f); crop[0] = pan * (1 - fu) + drift * fu } else crop[0] = pan * (1 - fu)
-        crop[0] = crop[0] - hx * fu; crop[1] = (1 - fv) / 2 + hy * fv; crop[2] = fu; crop[3] = fv
+        if (s.walk != null) crop[0] = s.walk.left else if (wide && cast.isNotEmpty()) { val spot = pl.spots[(b0.seed ushr 3) % pl.spots.size]; val drift = (b0.panB - b0.panA).coerceIn(-.10f, .10f) * .5f * (q - .5f); pan = ((spot - fu / 2) / (1 - fu)).coerceIn(.01f, .99f); crop[0] = pan * (1 - fu) + drift * fu } else crop[0] = pan * (1 - fu)
+        crop[0] = crop[0] - (if (s.walk != null) 0f else hx * fu); crop[1] = (1 - fv) / 2 + (if (s.walk != null) 0f else hy * fv); crop[2] = fu; crop[3] = fv
         // ---- the camera
         val main = cast.firstOrNull()?.let { people[it.who] }; val c = b0.cam; val vp = floor.vp; var tv = 0f; var ex = 0f; var ey = 0f; var ez = 40f; var dist = 40f
         if (wide && cast.isNotEmpty()) {
             // people stand on the painted floor: the painter's horizon is ours, and the crop of the picture moves them along
-            val mid = base * (1 + ((b0.zoomA + b0.zoomB) / 2 - 1)); val fum = asp / (pa * mid); val fvm = 1 / mid; val u0 = (pl.spots[(b0.seed ushr 3) % pl.spots.size] - fum / 2).coerceIn(.01f * (1 - fum), .99f * (1 - fum)); val v0 = (1 - fvm) / 2
-            val tall = tall(cast.size) / 17.6f; val yh = (pl.horizon - v0) / fvm; ey = (pl.feet - yh) / tall; dist = DEEP; ez = dist; tv = 1 / (2 * tall * dist)
+            val mid = base * (1 + ((b0.zoomA + b0.zoomB) / 2 - 1)); val fum = asp / (pa * mid); val fvm = 1 / mid; val u0 = if (s.walk != null) crop[0] else (pl.spots[(b0.seed ushr 3) % pl.spots.size] - fum / 2).coerceIn(.01f * (1 - fum), .99f * (1 - fum)); val v0 = (1 - fvm) / 2
+            val tall = (if (s.walk != null) TALL else tall(cast.size)) / 17.6f; val yh = (pl.horizon - v0) / fvm; ey = (pl.feet - yh) / tall; dist = DEEP; ez = dist; tv = 1 / (2 * tall * dist)
             lensOf(tv, asp, 1 - 2 * yh); look(view, 0f, ey, ez, 0f, ey, 0f, 0f); times(proj, view, tmp)
             val kx = fum / fu; val ky = fvm / fv; val bx = kx + 2 * (u0 - crop[0]) / fu - 1; val by = 1 - 2 * (v0 - crop[1]) / fv - ky
             for (k in 0..3) { tmp[k] = tmp[k] * kx + bx * tmp[12 + k]; tmp[4 + k] = tmp[4 + k] * ky + by * tmp[12 + k] }
@@ -233,11 +238,11 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         // ---- light, shadows
         val key = floor; light(key, pl, gr, s.kind); key.eye[0] = ex; key.eye[1] = ey; key.eye[2] = ez; key.px = h / (2 * max(tv, .05f)); key.line = LINE * w / 1080f * if (wide) .62f else 1f
         if (main != null && s.kind != "empty") {
-            if (wide) sun(key.sm, key.l, 0f, 8f, 0f, 14f) else sun(key.sm, key.l, main.actor.chest[0], main.actor.chest[1] + 1.6f, main.actor.chest[2], if (s.kind == "close") 4.2f else 5.8f)
+            if (s.walk != null) sun(key.sm, key.l, main.actor.chest[0], 8f, main.actor.chest[2], 16f) else if (wide) sun(key.sm, key.l, 0f, 8f, 0f, 14f) else sun(key.sm, key.l, main.actor.chest[0], main.actor.chest[1] + 1.6f, main.actor.chest[2], if (s.kind == "close") 4.2f else 5.8f)
             for (p in cast) { val o = people.getValue(p.who); share(key, o.light); own(o.light, o); bones(o.model, o.actor.pose.out, o.actor.body.bones.size); o.set = set; express(o.model, set, o.actor.face) }
             G.glEnable(G.GL_DEPTH_TEST); G.glDepthMask(true); G.glDisable(G.GL_BLEND); G.glDisable(G.GL_CULL_FACE); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, 0)
             G.glEnable(G.GL_POLYGON_OFFSET_FILL); G.glPolygonOffset(1.5f, 2f); G.glBindFramebuffer(G.GL_FRAMEBUFFER, shadow[0]); G.glViewport(0, 0, shadowSize, shadowSize); G.glClear(G.GL_DEPTH_BUFFER_BIT)
-            for (p in cast) { val o = people.getValue(p.who); wear(o.model); draw(o.model, DEPTH, o.light, !wide, set) }
+            for (p in cast) { val o = people.getValue(p.who); wear(o.model); draw(o.model, DEPTH, o.light, !wide, set); specs(p.who, o, DEPTH, !wide) }
             cast.firstOrNull { it.phone }?.let { p -> phoneLight(people.getValue(p.who)); phone?.let { draw(it, DEPTH, prop, true, 0) } }
             G.glDisable(G.GL_POLYGON_OFFSET_FILL)
         }
@@ -256,9 +261,9 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
             G.glActiveTexture(G.GL_TEXTURE3); G.glBindTexture(G.GL_TEXTURE_2D, noise); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, shadow[1])
             if (wide) ground(cast, key, gr)
             G.glEnable(G.GL_DEPTH_TEST)
-            for (p in cast) { val o = people.getValue(p.who); wear(o.model); draw(o.model, BODY, o.light, !wide, set) }
+            for (p in cast) { val o = people.getValue(p.who); wear(o.model); draw(o.model, BODY, o.light, !wide, set); specs(p.who, o, BODY, !wide) }
             val held = cast.firstOrNull { it.phone }; if (held != null) phone?.let { draw(it, BODY, prop, true, 0, people.getValue(held.who).actor.reads > .3f) }
-            G.glEnable(G.GL_CULL_FACE); G.glCullFace(G.GL_FRONT); for (p in cast) { val o = people.getValue(p.who); wear(o.model); draw(o.model, HULL, o.light, !wide, set) }; if (held != null) phone?.let { draw(it, HULL, prop, true, 0) }
+            G.glEnable(G.GL_CULL_FACE); G.glCullFace(G.GL_FRONT); for (p in cast) { val o = people.getValue(p.who); wear(o.model); draw(o.model, HULL, o.light, !wide, set); specs(p.who, o, HULL, !wide) }; if (held != null) phone?.let { draw(it, HULL, prop, true, 0) }
             G.glDisable(G.GL_CULL_FACE); G.glDisable(G.GL_DEPTH_TEST)
         }
         G.glEnable(G.GL_BLEND); G.glBindVertexArray(none[0])
@@ -266,16 +271,33 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         lens(s, gr, look, clock, asp)
     }
 
+    /** the walker moves, the camera follows, and everybody gets their place in the frame */
+    private fun walk(k: Walk, s: Setup, asp: Float, pl: Place, dt: Float) {
+        val pic = places[s.place] ?: return; val pa = pic.w / pic.h.toFloat(); val zoom = 1.08f * max(1f, 1.1f * asp / pa); k.wide = asp / (pa * zoom); k.high = 1 / zoom; k.top = (1 - k.high) / 2; k.horizon = pl.horizon; k.feet = pl.feet
+        k.step(dt, TALL / 17.6f * k.high / pa)
+        for (p in s.cast) { val (u, y) = k.at(p.who); val d = ((y - pl.horizon) / (pl.feet - pl.horizon)).coerceAtLeast(.2f); p.x = (u - k.left) / k.wide; p.z = DEEP * (1 - 1 / d); people[p.who]?.actor?.let { a -> a.going = if (p.who == k.who) k.going else 0f; a.gait = k.gait } }
+    }
+
     private fun tall(n: Int) = if (n >= 3) .47f else .60f
 
     /** where somebody stands: across the frame in wide shots, else in the middle of the set */
     private fun stand(p: Part, a: Actor, s: Setup, asp: Float) {
         if (s.kind != "wide") { a.stand(0f, 0f); return }
-        val k = tall(s.cast.size) / 17.6f; a.stand((p.x - .5f) * asp / k * (1 - p.z / DEEP), p.z)
+        val k = (if (s.walk != null) TALL else tall(s.cast.size)) / 17.6f; a.stand((p.x - .5f) * asp / k * (1 - p.z / DEEP), p.z, s.walk?.turnOf(p.who) ?: 0f)
     }
     /** flat picture, moved lens: the horizon stays where the painter put it */
     private fun lensOf(tv: Float, asp: Float, ndc: Float) { val n = 1f; val f = 300f; proj.fill(0f); proj[0] = 1 / (tv * asp); proj[5] = 1 / tv; proj[6] = -ndc; proj[10] = -(f + n) / (f - n); proj[11] = -2 * f * n / (f - n); proj[14] = -1f }
 
+    /** the player's own colours */
+    private fun colours(who: String, m: Model) { if (Hero.on && who == "you") m.tints = m.draws.map { Hero.tint(it.mat, it.tex) } }
+    private var dressed = -1
+    private fun dress() { if (Hero.on && Hero.version != dressed) { dressed = Hero.version; people["you"]?.let { colours("you", it.model) } } }
+    private fun specs(who: String, o: Person, pass: Int, near: Boolean) {
+        val m = specs ?: return; if (who != "you" || !Hero.glasses) return
+        val l = lens2; share(o.light, l); val p = o.actor.pose; val b = o.actor.body; val h = Body.HEAD; val t = h * 9
+        for (r in 0..2) { for (k in 0..2) l.m[r * 4 + k] = p.turn[t + r * 3 + k]; l.m[r * 4 + 3] = p.at[h * 3 + r] - (p.turn[t + r * 3] * b.head[h * 3] + p.turn[t + r * 3 + 1] * b.head[h * 3 + 1] + p.turn[t + r * 3 + 2] * b.head[h * 3 + 2]) }
+        draw(m, pass, l, near, 0)
+    }
     private fun share(a: Light, b: Light) { copy(a, b); b.stamp = ++stamp; a.grade.copyInto(b.grade) }
     private fun phoneLight(o: Person) { share(floor, prop); for (r in 0..2) { for (k in 0..2) prop.m[r * 4 + k] = o.actor.phoneTurn[r * 3 + k]; prop.m[r * 4 + 3] = o.actor.phoneAt[r] } }
 
@@ -300,7 +322,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         val b = near!!; val a = o.actor; share(key, o.light); own(o.light, o); val l = o.light; for (k in 0..2) { l.lc[k] *= .62f; l.sc[k] *= .52f; l.rc[k] *= 1.1f }; l.w = b.w.toFloat(); l.h = b.h.toFloat(); l.hatch = 0f
         bones(o.model, a.pose.out, a.body.bones.size); express(o.model, set, a.face)
         G.glEnable(G.GL_DEPTH_TEST); G.glDepthMask(true); G.glDisable(G.GL_BLEND); G.glBindFramebuffer(G.GL_FRAMEBUFFER, b.multi); G.glViewport(0, 0, b.w, b.h); G.glClearColor(0f, 0f, 0f, 0f); G.glClear(G.GL_COLOR_BUFFER_BIT or G.GL_DEPTH_BUFFER_BIT)
-        G.glActiveTexture(G.GL_TEXTURE3); G.glBindTexture(G.GL_TEXTURE_2D, noise); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, shadow[1]); wear(o.model); draw(o.model, BODY, l, false, set)
+        G.glActiveTexture(G.GL_TEXTURE3); G.glBindTexture(G.GL_TEXTURE_2D, noise); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, shadow[1]); wear(o.model); draw(o.model, BODY, l, false, set); specs(s.over!!.who, o, BODY, false)
         G.glBindFramebuffer(G.GL_READ_FRAMEBUFFER, b.multi); G.glBindFramebuffer(G.GL_DRAW_FRAMEBUFFER, b.a[0]); G.glBlitFramebuffer(0, 0, b.w, b.h, 0, 0, b.w, b.h, G.GL_COLOR_BUFFER_BIT, G.GL_NEAREST); G.glInvalidateFramebuffer(G.GL_READ_FRAMEBUFFER, 2, OFF, 0)
         G.glDisable(G.GL_DEPTH_TEST); G.glBindVertexArray(none[0]); G.glBindFramebuffer(G.GL_FRAMEBUFFER, b.b[0]); G.glActiveTexture(G.GL_TEXTURE1); G.glBindTexture(G.GL_TEXTURE_2D, b.a[1]); val p = prog("full.vert", "blurnear.frag"); G.glUseProgram(p.id); p.i("tex", 1); p.f("z", 0f); val rad = 15f / 1080f; p.f2("r", rad, rad * asp); G.glDrawArrays(G.GL_TRIANGLES, 0, 3)
     }
@@ -323,7 +345,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         for ((i, p) in cast.withIndex()) {
             val o = people.getValue(p.who); o.used = frames; o.actor.stand(0f, 0f); act(s, p, o.actor, age, -1f); val l = o.light; val cold = i % 2 == 0; light(l, if (cold) COLD else HOT, Sets.grade("day"), "close"); own(l, o); bones(o.model, o.actor.pose.out, o.actor.body.bones.size); express(o.model, set, o.actor.face)
             sun(l.sm, l.l, o.actor.eyes[0], o.actor.eyes[1], o.actor.eyes[2], 2.6f); val gx = i % 3; val gy = i / 3; for (k in 0..7) l.sm[k] /= 3f; l.sm[3] += (gx - 1) * 2f / 3; l.sm[7] += (gy - 1) * 2f / 3
-            G.glScissor(gx * cell + 2, gy * cell + 2, cell - 4, cell - 4); wear(o.model); draw(o.model, DEPTH, l, true, set)
+            G.glScissor(gx * cell + 2, gy * cell + 2, cell - 4, cell - 4); wear(o.model); draw(o.model, DEPTH, l, true, set); specs(p.who, o, DEPTH, true)
         }
         G.glDisable(G.GL_POLYGON_OFFSET_FILL); G.glDisable(G.GL_SCISSOR_TEST); G.glBindFramebuffer(G.GL_FRAMEBUFFER, screen); G.glViewport(0, 0, w, h); G.glClearColor(.027f, .035f, .05f, 1f); G.glClear(G.GL_COLOR_BUFFER_BIT or G.GL_DEPTH_BUFFER_BIT); G.glEnable(G.GL_SCISSOR_TEST)
         for ((i, p) in cast.withIndex()) {
@@ -332,7 +354,7 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
             G.glViewport(0, y, w, band); G.glScissor(0, y + gap, w, band - 2 * gap); if (cold) G.glClearColor(.106f, .184f, .29f, 1f) else G.glClearColor(.353f, .165f, .078f, 1f); G.glClear(G.GL_COLOR_BUFFER_BIT)
             val d = 9f; val th = 1.02f / d; val tv = th / asp; val e = o.actor.eyes; val sg = if (cold) 1f else -1f; val sx = sg * (1.1f * (1 - open) + .03f - .012f * age) * 2
             perspective(proj, 2 * kotlin.math.atan(tv), asp); look(view, e[0] + sg * 1.1f, e[1] + .1f, e[2] + d, e[0], e[1], e[2], 0f); times(proj, view, l.vp); for (k in 0..3) l.vp[k] -= sx * l.vp[12 + k]; l.eye[0] = e[0] + sg * 1.1f; l.eye[1] = e[1] + .1f; l.eye[2] = e[2] + d; l.px = band / (2 * tv); l.w = w.toFloat(); l.h = band.toFloat(); l.line = LINE * w / 1080f * 1.15f; l.stamp = ++stamp
-            G.glEnable(G.GL_DEPTH_TEST); G.glActiveTexture(G.GL_TEXTURE3); G.glBindTexture(G.GL_TEXTURE_2D, noise); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, shadow[1]); wear(o.model); draw(o.model, BODY, l, true, set); G.glEnable(G.GL_CULL_FACE); G.glCullFace(G.GL_FRONT); draw(o.model, HULL, l, true, set); G.glDisable(G.GL_CULL_FACE); G.glDisable(G.GL_DEPTH_TEST)
+            G.glEnable(G.GL_DEPTH_TEST); G.glActiveTexture(G.GL_TEXTURE3); G.glBindTexture(G.GL_TEXTURE_2D, noise); G.glActiveTexture(G.GL_TEXTURE0); G.glBindTexture(G.GL_TEXTURE_2D, shadow[1]); wear(o.model); draw(o.model, BODY, l, true, set); specs(p.who, o, BODY, true); wear(o.model); G.glEnable(G.GL_CULL_FACE); G.glCullFace(G.GL_FRONT); draw(o.model, HULL, l, true, set); specs(p.who, o, HULL, true); G.glDisable(G.GL_CULL_FACE); G.glDisable(G.GL_DEPTH_TEST)
         }
         G.glDisable(G.GL_SCISSOR_TEST); G.glViewport(0, 0, w, h); G.glBindVertexArray(none[0]); lens(s, Sets.grade("day"), Finish(1f, look.fade, look.clock), look.clock, w / h.toFloat())
     }
@@ -341,6 +363,8 @@ class FilmStage(open: (String) -> InputStream, private val art: (String) -> Inpu
         const val PEOPLE = 6; const val PLACES = 3
         /** how far the camera is from people seen from head to foot */
         const val DEEP = 52f
+        /** how much of the picture somebody who walks about fills, at the front of the floor */
+        const val TALL = .53f
         val ZERO = FloatArray(4); val ALL = floatArrayOf(0f, 0f, 1f, 0f, 1f, 1f, 0f, 1f)
         val COLD = Place(.5f, floatArrayOf(.5f), .9f, -.8f, .42f, floatArrayOf(.82f, .92f, 1.08f), floatArrayOf(.26f, .33f, .48f), floatArrayOf(.45f, .66f, 1.1f))
         val HOT = Place(.5f, floatArrayOf(.5f), .9f, .8f, .42f, floatArrayOf(1.08f, .86f, .66f), floatArrayOf(.42f, .27f, .22f), floatArrayOf(1.1f, .66f, .34f))

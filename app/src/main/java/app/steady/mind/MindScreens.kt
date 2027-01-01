@@ -98,7 +98,13 @@ fun MindHome(m: MindStore, go: (Screen) -> Unit, onBackup: () -> Unit = {}, onRe
         if (!Lang.ar && !app.steady.BuildConfig.GAME_ONLY) Text("Mind", style = Heading, fontSize = 28.sp)
         Text("Play through real situations, see where your choices lead, and learn the psychology behind them. Your choices are remembered across the whole story.", style = Body)
 
-        Panel(border = Pal.amber, onClick = { go(Screen.MindLive) }) {
+        val hero = app.steady.data.Hero
+        if (hero.on) {
+            val fit = hero.goals.getOrNull(hero.goal)?.seasons.orEmpty().flatMap { s -> seasons[s].orEmpty() }.firstOrNull { !m.isDone(it.id) }
+            app.steady.ui.HeroCard(fit?.let { "Fits what you want: season ${it.season}, episode ${it.number}" }, { fit?.let { go(Screen.MindPlay(it.id)) } }) { go(Screen.Hero) }
+        }
+        // this scene was acted for the man
+        if (!hero.woman) Panel(border = Pal.amber, onClick = { go(Screen.MindLive) }) {
             Eyebrow("Short scene", Pal.amberSoft)
             Text("The call", color = Pal.text, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
             Text("Hamza calls, and reacts to what you answer. Two minutes, best with headphones. Your story doesn't change.", color = Pal.text2, fontSize = 14.sp, lineHeight = 20.sp)
@@ -693,7 +699,7 @@ internal fun StatChanges(m: MindStore, o: Option) {
                     Text(if (d > 0) "▲" else "▼", color = col, fontSize = 11.sp)
                     Text(defs.firstOrNull { it.key == key }?.name ?: key, color = Pal.text2, fontSize = 13.sp)
                     Text(
-                        if (money) (if (Lang.ar) Lang.money(v) + " " + Lang.moneyUnit(v) else "€" + String.format(Locale.ENGLISH, "%.1f", v) + "k") else String.format(Locale.ENGLISH, "%.1f", v).removeSuffix(".0") + " / 10",
+                        if (money) (if (Lang.inDirhams) Lang.money(v) + " " + Lang.moneyUnit(v) else "€" + String.format(Locale.ENGLISH, "%.1f", v) + "k") else String.format(Locale.ENGLISH, "%.1f", v).removeSuffix(".0") + " / 10",
                         color = col, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
                     )
                 }
@@ -887,7 +893,7 @@ internal fun Ending(m: MindStore, e: Episode, speaker: Speaker, pid: Int) {
                 Text(st.name, color = Pal.text2, fontSize = 14.sp, modifier = Modifier.weight(1f))
                 Text(
                     if (Lang.ar) (if (money) "${Lang.money(value)} ${Lang.moneyUnit(value)}" else "${fmt(value)} / 10") + (if (delta != 0f) "  (${if (money) Lang.money(delta, true) else (if (delta > 0) "+" else "") + fmt(delta)} في هذه الحلقة)" else "")
-                    else (if (money) "€${fmt(value)}k" else "${fmt(value)} / 10") + (if (delta != 0f) "  (${if (delta > 0) "+" else ""}${fmt(delta)} this episode)" else ""),
+                    else (if (money && Lang.inDirhams) "${Lang.money(value)} ${Lang.moneyUnit(value)}" else if (money) "€${fmt(value)}k" else "${fmt(value)} / 10") + (if (delta != 0f) "  (${if (money && Lang.inDirhams) Lang.money(delta, true) else (if (delta > 0) "+" else "") + fmt(delta)} this episode)" else ""),
                     color = if (delta >= 0f) Pal.teal else Color(0xFFE88A7A), fontSize = 14.sp, fontWeight = FontWeight.SemiBold,
                 )
             }

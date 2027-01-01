@@ -51,7 +51,7 @@ object Sets {
  * Someone in the picture: what they do, where they are ([x]: across the frame, [z]: towards the camera), and whether they hold a phone.
  * For the one whose shoulder we look over, [x] is the side of the frame (-1, 1) and [z] how far from the lens they are.
  */
-class Part(val who: String, val keys: List<Key>, val x: Float = .5f, val z: Float = 0f, val phone: Boolean = false, val weight: Float = 0f)
+class Part(val who: String, val keys: List<Key>, var x: Float = .5f, var z: Float = 0f, val phone: Boolean = false, val weight: Float = 0f)
 
 /** The camera of a closer shot, from its first to its last moment: angles, distance, lens, and where the eyes are in the frame. */
 class Cam(val az: FloatArray, val el: FloatArray, val d: FloatArray, val fov: Float, val ex: Float, val ey: Float)
@@ -64,6 +64,7 @@ class Setup(
     /** who is speaking or thinking aloud, and how long the shot is expected to last */
     val speaker: String?, val speech: Speech?, val length: Float, val seed: Int,
     /** the camera goes on from the shot before */ val hold: Boolean, /** how much the camera shakes, and when */ val shake: Float = 0f,
+    /** somebody walks about, led by the player's thumb */ val walk: Walk? = null,
 ) {
     val soft get() = kind == "close" || kind == "medium" || kind == "ots" || kind == "insert"
     val people get() = cast.map { it.who } + listOfNotNull(over?.who)

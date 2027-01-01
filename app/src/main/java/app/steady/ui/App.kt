@@ -83,6 +83,7 @@ sealed interface Screen {
     data object MindPeople : Screen
     data class MindReplay(val ep: String) : Screen
     data object MindLive : Screen
+    data object Hero : Screen
 }
 
 private val tabs = listOf(Screen.Today, Screen.Cards, Screen.Progress, Screen.MindHome)
@@ -92,7 +93,7 @@ private val onlyGame get() = Lang.ar || app.steady.BuildConfig.GAME_ONLY
 private val MindStore.space get() = if (onlyGame) "mind" else mode
 
 @Composable
-fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onReminders: (Boolean) -> Unit, onBackup: () -> Unit = {}, onRestore: () -> Unit = {}, onLanguage: (Boolean) -> Unit = {}, open: String? = null) {
+fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onReminders: (Boolean) -> Unit, onBackup: () -> Unit = {}, onRestore: () -> Unit = {}, onLanguage: (Boolean) -> Unit = {}, onHero: () -> Unit = {}, open: String? = null) {
     val direction = if (Lang.ar) LayoutDirection.Rtl else LayoutDirection.Ltr
     SteadyTheme { CompositionLocalProvider(LocalLayoutDirection provides direction) {
         Box(Modifier.fillMaxSize().background(Pal.ink)) {
@@ -100,6 +101,7 @@ fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onR
                 Welcome(onLanguage) { store.finishWelcome() }
                 return@Box
             }
+            if (app.steady.data.Hero.on && !app.steady.data.Hero.made && open == null) { HeroScreen(true, {}) { again -> if (again) onHero() }; return@Box }
             // the four numbers are only asked for when you first open the daily practice
             if (!store.onboarded && open == null && mind.space == "steady") {
                 Onboarding(store) { onReminders(store.remindersOn) }
@@ -147,6 +149,7 @@ fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onR
                         Screen.MindPeople -> MindPeople(mind, ::back)
                         is Screen.MindReplay -> MindReplay(mind, current.ep, ::back)
                         Screen.MindLive -> LiveScene(mind, ::back)
+                        Screen.Hero -> HeroScreen(false, ::back) { again -> if (again) onHero() else back() }
                     }
                 }
                 val imeOpen = WindowInsets.ime.getBottom(LocalDensity.current) > 0
@@ -161,6 +164,7 @@ fun SteadyApp(lib: Library, store: Store, speaker: Speaker, mind: MindStore, onR
 /** Test runs only: the screen a name stands for, like "quiz:s1e1"; anything else is an episode. */
 private fun opened(name: String): Screen = when (name.substringBefore(':')) {
     "live" -> Screen.MindLive
+    "hero" -> Screen.Hero
     "mind" -> Screen.MindHome
     "card" -> Screen.MindCard(name.substringAfter(':').toInt())
     "quiz" -> Screen.MindQuiz(name.substringAfter(':'))
@@ -177,7 +181,7 @@ private fun opened(name: String): Screen = when (name.substringBefore(':')) {
 /** Switch between the two spaces: Steady (daily practice) and Mind (episodes). */
 @Composable
 private fun ModeSwitch(mode: String, onLanguage: () -> Unit, onChange: (String) -> Unit) = Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 12.dp, top = 8.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-    if (onlyGame) Text("Steady ", style = Heading, fontSize = 28.sp, modifier = Modifier.weight(1f)) else Row(
+    if (onlyGame) Text(if (app.steady.BuildConfig.GAME_ONLY) "Qararat " else "Steady ", style = Heading, fontSize = 28.sp, modifier = Modifier.weight(1f)) else Row(
         Modifier.weight(1f).clip(RoundedCornerShape(50)).background(Pal.panel).padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {

@@ -33,6 +33,7 @@ object Lang {
 
     /** Before anything is read or shown. */
     fun start(ctx: Context) {
+        Hero.start(ctx)
         val want = (prefs(ctx).getString("lang", null) ?: phone) == "ar"
         Locale.setDefault(Locale.US) // numbers are written 0123456789 on every phone
         if (want && words.isEmpty()) runCatching {
@@ -41,18 +42,33 @@ object Lang {
             open = m.entries.filter { '*' in it.key }.sortedByDescending { it.key.length }.map { (k, v) -> Regex(k.split('*').joinToString("(.+)") { Regex.escape(it) }, RegexOption.DOT_MATCHES_ALL) to v }
         }
         ar = want && words.isNotEmpty(); known.clear()
+        // the public game: its own English (other names, dirhams), and what is said differently to a woman
+        if (Hero.on) {
+            fun add(f: String, to: HashMap<String, String>) = runCatching { val o = JSONObject(ctx.assets.open(f).bufferedReader().use { it.readText() }); for (k in o.keys()) to[k] = o.getString(k) }
+            val m = HashMap<String, String>(); if (!ar) add("en.json", m) else add("ar/words.json", m); if (Hero.woman) add(if (ar) "w/ar/words.json" else "w/en.json", m)
+            if (ar) { words = m; loud = m.entries.associate { it.key.uppercase() to it.value } } else english = m + m.entries.associate { it.key.uppercase() to it.value.uppercase() }
+        }
     }
+    private var english: Map<String, String> = emptyMap()
+    private val euros = Regex("€\\s?(\\d[\\d,.]*\\d|\\d)(k?)")
+    /** the public story is told in dirhams, also where the drawing says euros */
+    private fun dirhams(s: String) = if ('€' !in s || !ar && !Hero.on) s else euros.replace(s) { m -> val x = (m.groupValues[1].replace(",", "").toDoubleOrNull() ?: return@replace m.value) * 4 * (if (m.groupValues[2] == "k") 1000 else 1); String.format(Locale.ENGLISH, "%,.0f", x) + (if (ar) " درهم" else " dirhams") }
 
     /** The file of a text or a recording in the language of the app. */
-    fun file(ctx: Context, name: String): String = if (ar && runCatching { ctx.assets.open("ar/$name").close(); true }.getOrDefault(false)) "ar/$name" else name
+    fun file(ctx: Context, name: String): String {
+        fun there(f: String) = runCatching { ctx.assets.open(f).close(); true }.getOrDefault(false)
+        if (Hero.woman) (if (ar) "w/ar/$name" else "w/$name").let { if (there(it)) return it }
+        return if (ar && there("ar/$name")) "ar/$name" else name
+    }
 
     /** A text of the interface in the language of the app. */
     fun t(s: String): String {
-        if (!ar || s.isEmpty()) return s
+        if (!ar) return if (!Hero.on || s.isEmpty()) s else Hero.named(dirhams(english[s] ?: number.replace(s, "#").let { k -> if (k == s) null else english[k]?.let { v -> fill(v, number.findAll(s).map { it.value }.toList()) } } ?: s))
+        if (s.isEmpty()) return s
         known[s]?.let { return it }
         val r = look(s, 0) ?: s.also { if (latin.containsMatchIn(s)) android.util.Log.i("SteadyArabic", "no Arabic for: ${s.take(200).replace('\n', '|')}") }
         if (known.size > 4000) known.clear()
-        known[s] = r; return r
+        val q = Hero.named(dirhams(r)); known[s] = q; return q
     }
 
     private fun look(s: String, deep: Int): String? {
@@ -86,9 +102,10 @@ object Lang {
     /** Money of the story, in thousands of euros: in Arabic the story is told in dirhams. */
     fun money(k: Float, sign: Boolean = false): String {
         fun f(x: Float) = (if (sign && x > 0) "+" else "") + (if (x == Math.rint(x.toDouble()).toFloat()) x.toInt().toString() else String.format(Locale.ENGLISH, "%.1f", x))
-        return if (!ar) f(k) else f(Math.round(k * 40) / 10f)
+        return if (!inDirhams) f(k) else f(Math.round(k * 40) / 10f)
     }
-    fun moneyUnit(k: Float): String { val x = k * 4; return if (x == x.toInt().toFloat() && Math.abs(x.toInt()) in 3..10) "آلاف درهم" else "ألف درهم" }
+    val inDirhams get() = ar || Hero.on
+    fun moneyUnit(k: Float): String { if (!ar) return "thousand dirhams"; val x = k * 4; return if (x == x.toInt().toFloat() && Math.abs(x.toInt()) in 3..10) "آلاف درهم" else "ألف درهم" }
 
     /** How long a text is to read, in letters: Arabic says the same with about a fifth fewer. */
     fun long(s: String): Float = if (ar) s.length * 1.25f else s.length.toFloat()

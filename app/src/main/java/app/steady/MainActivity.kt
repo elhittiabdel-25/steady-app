@@ -48,6 +48,8 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         intent.getStringExtra("lang")?.let { if (applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0) app.steady.data.Lang.choose(this, it == "ar") }
+        // test runs only: a man or a woman, and glasses
+        if (BuildConfig.GAME_ONLY && applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0 && savedInstanceState == null) intent.getStringExtra("hero")?.let { h -> val p = h.split(","); app.steady.data.Hero.change(this, woman = p[0] == "w", skin = p.getOrNull(1)?.toIntOrNull() ?: 1, scarf = p.getOrNull(2)?.toIntOrNull() ?: 0, hair = p.getOrNull(2)?.toIntOrNull()?.coerceAtMost(3) ?: 0, cloth = p.getOrNull(3)?.toIntOrNull() ?: 0, glasses = p.getOrNull(4) == "g", goal = p.getOrNull(5)?.toIntOrNull() ?: -1, made = true) }
         app.steady.data.Lang.start(this)
         app.steady.mind.Painted.init(this)
         // the app is always dark, so the clock and battery icons must be light
@@ -77,7 +79,7 @@ class MainActivity : ComponentActivity() {
                 saveBackup.launch("steady-backup-" + java.time.LocalDate.now() + ".json")
             }, onRestore = {
                 loadBackup.launch(arrayOf("application/json", "application/octet-stream", "*/*"))
-            }, onLanguage = { arabic -> speaker.stop(); app.steady.data.Lang.choose(this, arabic); recreate() }, open = open)
+            }, onLanguage = { arabic -> speaker.stop(); app.steady.data.Lang.choose(this, arabic); recreate() }, onHero = { speaker.stop(); recreate() }, open = open)
         }
     }
 

@@ -14,7 +14,8 @@ object People {
     )
 
     /** for the languages where the verb follows whether it is a man or a woman */
-    val women = setOf("salma", "mum", "nadia", "ines", "lina", "lea", "sophie", "khadija", "roux", "durand", "bennani", "examiner")
+    val women get() = if (app.steady.data.Hero.woman) females + "yassine" else females
+    private val females = setOf("salma", "mum", "nadia", "ines", "lina", "lea", "sophie", "khadija", "roux", "durand", "bennani", "examiner")
     fun name(who: String) = all.firstOrNull { it.who == who }?.name ?: mapOf("theo" to "Théo", "ines" to "Inès", "lea" to "Léa", "vendor" to "The vendor")[who] ?: who.replaceFirstChar { it.uppercase() }
 
     /** A word for how things stand. */

@@ -12,6 +12,7 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import app.steady.data.Hero
 import app.steady.data.Lang
 import app.steady.data.t
 import java.util.Locale
@@ -95,7 +96,7 @@ class Speaker(ctx: Context) {
         Role("ines", "Inès, marketing", "f", 1.12f, "Quick one before the stand-up: how long will it take?"),
         Role("karim", "Karim, developer", "m", 1.0f, "Good call waiting for the full results."),
         Role("marc", "Marc, DataNova", "m", 0.96f, "For the full data licence, our price is forty thousand euros a year."),
-        Role("yassine", "Yassine, your friend", "m", 1.08f, "Trust me, bro, it's a great deal."),
+        Role("yassine", "Yassine, your friend", if (Hero.woman) "f" else "m", 1.08f, "Trust me, bro, it's a great deal."),
         Role("salma", "Salma, your sister", "f", 1.04f, "Did you see the news? Let's drive instead."),
         Role("mum", "Mum", "f", 0.94f, "So, my children, what shall we do this week?"),
         Role("bruno", "Bruno, car dealer", "m", 1.0f, "Only today, my friend. Only today."),
@@ -230,7 +231,7 @@ class Speaker(ctx: Context) {
     /** the lips of the line that is being said */
     private var saying: String? = null
 
-    fun keyOf(who: String, text: String) = java.security.MessageDigest.getInstance("SHA-1").digest("$who\n$text".toByteArray()).joinToString("") { "%02x".format(it) }.take(16)
+    fun keyOf(who: String, text: String) = java.security.MessageDigest.getInstance("SHA-1").digest("${Hero.body(who)}\n$text".toByteArray()).joinToString("") { "%02x".format(it) }.take(16)
     private fun clipFor(who: String?, text: String): String? {
         if (!recorded || who == null) return null
         val k = keyOf(who, text)
