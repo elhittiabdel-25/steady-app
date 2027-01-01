@@ -117,6 +117,21 @@ if mode == "film":
         if n > 8 and n % 2: sh(f"input tap {w // 2} {int(h * .93)}")
 def swipe(times=1):
     for _ in range(times): sh("input swipe 360 1250 360 350 500"); time.sleep(1.2)
+if mode == "begin":
+    # a new player, with real touches all the way: welcome, choose the hero, begin, then change the hero, and open the first episode
+    sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("0_welcome")
+    X = (lambda x: 720 - x) if LANG == "ar" else (lambda x: x)
+    def tap(x, y, wait=2): sh(f"input tap {x} {y}"); time.sleep(wait)
+    def name(n):
+        sh("input swipe 360 1300 360 850 500"); time.sleep(2); tap(360, 1135, 4); shot(f"{n}_typing"); sh("input text Nora"); time.sleep(3); shot(f"{n}_named"); sh("input keyevent 4"); time.sleep(3)
+    tap(360, 1390); ready(); time.sleep(6)
+    if WOMAN: tap(X(530), 820, 15)
+    tap(X(240), 972); tap(X(240), 1255, 6); shot("1_chosen"); name("2"); shot("3_before"); tap(360, 1502, 30); shot("4_after_begin")
+    swipe(); shot("5_home"); sh("input swipe 360 350 360 1250 500"); time.sleep(2)
+    n = next((e for e in re.findall(r"<node[^>]*>", (sh("uiautomator dump /sdcard/u.xml"), sh("cat /sdcard/u.xml"))[1]) if ("تغيير" if LANG == "ar" else "Change") in e), None); print("the card:", n and n[:300])
+    if n:
+        x = list(map(int, re.findall(r"\d+", n[n.index("bounds="):])))[:4]; tap((x[0] + x[2]) // 2, (x[1] + x[3]) // 2, 15); shot("6_change")
+        tap(X(190) if WOMAN else X(530), 820, 15); shot("7_other"); tap(360, 1502, 30); shot("8_after_save"); swipe(); shot("9_home")
 if mode == "screens":
     # the pages around the story: the first launch, then every page once a few episodes have been played
     sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("00_welcome")
@@ -185,7 +200,7 @@ for n in range(0, len(files), N):
         x, y = (j % 5) * cw, (j // 5) * ch
         d.text((x + 6, y + 5), nm, fill="white"); sheet.paste(im, (x, y + 22))
     sheet.save(f"{OUT}/sheet_{n // N:02d}.jpg", quality=80)
-if mode in ("shots", "screens", "walks"):   # some of them in full size
+if mode in ("shots", "screens", "walks", "begin"):   # some of them in full size
     os.makedirs(f"{OUT}/full", exist_ok=True)
     for f in files:
         try: Image.open(f).convert("RGB").save(f"{OUT}/full/{os.path.basename(f)[:-4]}.jpg", quality=86)

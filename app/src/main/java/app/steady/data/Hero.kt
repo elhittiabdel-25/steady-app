@@ -33,7 +33,8 @@ object Hero {
     @Volatile var pace = 1; private set
     @Volatile var goal = -1; private set
     @Volatile var name = ""; private set
-    @Volatile var made = false; private set
+    /** chosen for the first time: the app watches this to leave the first screen */
+    var made by androidx.compose.runtime.mutableStateOf(false); private set
     /** the name when you gave none */
     val called: String get() = name.ifBlank { if (woman) (if (Lang.ar) "سميرة" else "Samira") else (if (Lang.ar) "سمير" else "Samir") }
 
@@ -44,6 +45,7 @@ object Hero {
         glasses = p.getBoolean("glasses", false); pace = p.getInt("pace", 1).coerceIn(0, 2); goal = p.getInt("goal", -1); name = p.getString("name", "") ?: ""; made = p.getBoolean("made", false)
     }
     fun change(c: Context, woman: Boolean = this.woman, skin: Int = this.skin, hair: Int = this.hair, scarf: Int = this.scarf, cloth: Int = this.cloth, glasses: Boolean = this.glasses, pace: Int = this.pace, goal: Int = this.goal, name: String = this.name, made: Boolean = this.made) {
+        if (this.name != name.take(20)) Lang.forget()
         this.woman = woman; this.skin = skin; this.hair = hair; this.scarf = scarf; this.cloth = cloth; this.glasses = glasses; this.pace = pace; this.goal = goal; this.name = name.take(20); this.made = made
         prefs(c).edit().putBoolean("woman", woman).putInt("skin", skin).putInt("hair", hair).putInt("scarf", scarf).putInt("cloth", cloth).putBoolean("glasses", glasses).putInt("pace", pace).putInt("goal", goal).putString("name", this.name).putBoolean("made", made).apply()
         version++

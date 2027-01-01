@@ -18,6 +18,8 @@ object Lang {
     /** texts with something inserted: "Voice for *" */
     private var open: List<Pair<Regex, String>> = emptyList()
     private val known = ConcurrentHashMap<String, String>()
+    /** the hero has another name: the texts are made again */
+    fun forget() = known.clear()
     private val number = Regex("\\d+(?:[.,:]\\d+)*")
     private val latin = Regex("[A-Za-z]")
     private val arabic = Regex("[\\u0621-\\u064A]")
