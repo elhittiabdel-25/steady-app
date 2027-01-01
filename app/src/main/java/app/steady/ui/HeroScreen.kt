@@ -64,8 +64,8 @@ fun HeroScreen(first: Boolean, back: () -> Unit, onDone: (Boolean) -> Unit) {
             if (Hero.woman) Tones("Hijab", Hero.scarves, Hero.scarf) { Hero.change(ctx, scarf = it) } else Tones("Hair", Hero.hairs, Hero.hair, base = Color(0xFF241E22)) { Hero.change(ctx, hair = it) }
             Tones("Clothes", Hero.clothes, Hero.cloth) { Hero.change(ctx, cloth = it) }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) { Label("Glasses"); Chip("No", !Hero.glasses) { Hero.change(ctx, glasses = false) }; Chip("Yes", Hero.glasses) { Hero.change(ctx, glasses = true) } }
-            Label("Your name")
-            OutlinedTextField(name, { name = it.take(20) }, Modifier.fillMaxWidth(), singleLine = true, placeholder = { Text(if (Hero.woman) "Samira" else "Samir", color = Pal.quiet) }, colors = fieldColors())
+            Label("Your name"); val hint = if (Hero.woman) "Samira" else "Samir"
+            OutlinedTextField(name, { name = it.take(20) }, Modifier.fillMaxWidth(), singleLine = true, placeholder = { Text(hint, color = Pal.quiet) }, colors = fieldColors())
             Text("Only written, never spoken. It stays on this phone.", color = Pal.quiet, fontSize = 12.sp)
             Label("What do you want to get better at?")
             Hero.goals.forEachIndexed { i, g ->

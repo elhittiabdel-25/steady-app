@@ -122,16 +122,22 @@ if mode == "begin":
     sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("0_welcome")
     X = (lambda x: 720 - x) if LANG == "ar" else (lambda x: x)
     def tap(x, y, wait=2): sh(f"input tap {x} {y}"); time.sleep(wait)
+    def spot(word):
+        """the middle of the first thing on the screen that has this word"""
+        for _ in range(4):
+            sh("uiautomator dump /sdcard/u.xml"); n = next((e for e in re.findall(r"<node[^>]*>", sh("cat /sdcard/u.xml")) if word in e), None)
+            if n: x = list(map(int, re.findall(r"\d+", n[n.index("bounds="):])))[:4]; print(word, x); return (x[0] + x[2]) // 2, (x[1] + x[3]) // 2
+            time.sleep(3)
+        print("not on the screen:", word); return None
     def name(n):
-        sh("input swipe 360 1300 360 850 500"); time.sleep(2); tap(360, 1135, 4); shot(f"{n}_typing"); sh("input text Nora"); time.sleep(3); shot(f"{n}_named"); sh("input keyevent 4"); time.sleep(3)
+        sh("input swipe 360 1300 360 850 500"); time.sleep(2); b = spot("EditText"); tap(*b, 4); shot(f"{n}_typing"); sh("input text Nora"); time.sleep(3); shot(f"{n}_named"); sh("input keyevent 4"); time.sleep(3)
     tap(360, 1390); ready(); time.sleep(6)
     if WOMAN: tap(X(530), 820, 15)
     tap(X(240), 972); tap(X(240), 1255, 6); shot("1_chosen"); name("2"); shot("3_before"); tap(360, 1502, 30); shot("4_after_begin")
     swipe(); shot("5_home"); sh("input swipe 360 350 360 1250 500"); time.sleep(2)
-    n = next((e for e in re.findall(r"<node[^>]*>", (sh("uiautomator dump /sdcard/u.xml"), sh("cat /sdcard/u.xml"))[1]) if ("تغيير" if LANG == "ar" else "Change") in e), None); print("the card:", n and n[:300])
-    if n:
-        x = list(map(int, re.findall(r"\d+", n[n.index("bounds="):])))[:4]; tap((x[0] + x[2]) // 2, (x[1] + x[3]) // 2, 15); shot("6_change")
-        tap(X(190) if WOMAN else X(530), 820, 15); shot("7_other"); tap(360, 1502, 30); shot("8_after_save"); swipe(); shot("9_home")
+    b = spot("تغيير" if LANG == "ar" else "Change")
+    if b:
+        tap(*b, 15); shot("6_change"); tap(X(190) if WOMAN else X(530), 820, 15); shot("7_other"); tap(360, 1502, 30); shot("8_after_save"); swipe(); shot("9_home")
 if mode == "screens":
     # the pages around the story: the first launch, then every page once a few episodes have been played
     sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("00_welcome")
