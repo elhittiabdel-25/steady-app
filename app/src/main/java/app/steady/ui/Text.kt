@@ -42,7 +42,7 @@ fun Text(
 ) {
     val ar = Lang.ar
     androidx.compose.material3.Text(
-        text = if (ar) local(text) else text, modifier = modifier, color = color, fontSize = fontSize, fontStyle = if (ar) FontStyle.Normal else fontStyle, fontWeight = fontWeight,
+        text = if (ar) local(text) else if (app.steady.data.Hero.on) Lang.t(text) else text, modifier = modifier, color = color, fontSize = fontSize, fontStyle = if (ar) FontStyle.Normal else fontStyle, fontWeight = fontWeight,
         fontFamily = if (ar) ArabicFont else fontFamily, letterSpacing = if (ar) 0.sp else letterSpacing, textDecoration = textDecoration, textAlign = textAlign, lineHeight = if (ar && lineHeight.isSp) lineHeight * 1.1f else lineHeight,
         overflow = overflow, softWrap = softWrap, maxLines = maxLines, minLines = minLines, onTextLayout = onTextLayout, style = style.local(),
     )

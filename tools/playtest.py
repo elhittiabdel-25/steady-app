@@ -185,7 +185,7 @@ for n in range(0, len(files), N):
         x, y = (j % 5) * cw, (j // 5) * ch
         d.text((x + 6, y + 5), nm, fill="white"); sheet.paste(im, (x, y + 22))
     sheet.save(f"{OUT}/sheet_{n // N:02d}.jpg", quality=80)
-if mode in ("shots", "screens"):   # some of them in full size
+if mode in ("shots", "screens", "walks"):   # some of them in full size
     os.makedirs(f"{OUT}/full", exist_ok=True)
     for f in files:
         try: Image.open(f).convert("RGB").save(f"{OUT}/full/{os.path.basename(f)[:-4]}.jpg", quality=86)

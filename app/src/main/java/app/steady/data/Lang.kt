@@ -63,7 +63,7 @@ object Lang {
 
     /** A text of the interface in the language of the app. */
     fun t(s: String): String {
-        if (!ar) return if (!Hero.on || s.isEmpty()) s else Hero.named(dirhams(english[s] ?: number.replace(s, "#").let { k -> if (k == s) null else english[k]?.let { v -> fill(v, number.findAll(s).map { it.value }.toList()) } } ?: s))
+        if (!ar) { if (!Hero.on || s.isEmpty()) return s; known[s]?.let { return it }; if (known.size > 4000) known.clear(); return (Hero.named(dirhams(english[s] ?: number.replace(s, "#").let { k -> if (k == s) null else english[k]?.let { v -> fill(v, number.findAll(s).map { it.value }.toList()) } } ?: s))).also { known[s] = it } }
         if (s.isEmpty()) return s
         known[s]?.let { return it }
         val r = look(s, 0) ?: s.also { if (latin.containsMatchIn(s)) android.util.Log.i("SteadyArabic", "no Arabic for: ${s.take(200).replace('\n', '|')}") }
