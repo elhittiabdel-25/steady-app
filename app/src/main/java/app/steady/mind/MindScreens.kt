@@ -975,7 +975,7 @@ fun MindCardScreen(m: MindStore, speaker: Speaker, id: Int, back: () -> Unit) {
         TopBar("Idea", back) {
             Box(
                 Modifier.clip(RoundedCornerShape(50)).background(if (speaker.speaking) Pal.amberDim else Pal.panel)
-                    .padding(horizontal = 0.dp),
+                    .padding(horizontal = if (app.steady.data.Hero.on) 14.dp else 0.dp),
             ) {
                 LinkText(if (speaker.speaking) "Stop" else "Listen") {
                     if (speaker.speaking) speaker.stop()

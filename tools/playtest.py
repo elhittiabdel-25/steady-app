@@ -100,7 +100,7 @@ if mode == "walks":
     # the walks through the places: each one walked by itself, a picture every now and then
     start("s1e1"); time.sleep(25)
     for k in json.load(open("app/src/main/assets/missions.json")):
-        ep, sc = k.split("/"); clear(); start(ep, f"{sc}/walk0"); ready(); time.sleep(4); shot(f"{ep}_{sc}_0"); clear(); start(ep, f"{sc}/walk0", auto=True, slow=True); ready()
+        ep, sc = k.split("/"); clear(); start(ep, f"{sc}/walk0"); ready(); time.sleep(8); shot(f"{ep}_{sc}_0"); clear(); start(ep, f"{sc}/walk0", auto=True, slow=True); ready()
         for n in range(1, 5): time.sleep(2.2); shot(f"{ep}_{sc}_{n}")
 if mode == "film":
     start("s1e1"); time.sleep(25)  # the first launch is slow
@@ -120,8 +120,8 @@ def swipe(times=1):
 if mode == "screens":
     # the pages around the story: the first launch, then every page once a few episodes have been played
     sh(f"pm clear {PKG}"); sh(f"am start -W -n {PKG}/app.steady.MainActivity --es lang {LANG}"); time.sleep(40); shot("00_welcome")
-    sh("input tap 360 1390"); time.sleep(9); shot("00_hero_0"); sh("input swipe 360 1300 360 850 500"); time.sleep(1); shot("00_hero_1"); sh("input swipe 360 1300 360 700 500"); time.sleep(1); shot("00_hero_2")
-    start("hero"); time.sleep(10); shot("00_hero_3")
+    sh("input tap 360 1390"); ready(); time.sleep(9); shot("00_hero_0"); sh("input swipe 360 1300 360 850 500"); time.sleep(1); shot("00_hero_1"); sh("input swipe 360 1300 360 700 500"); time.sleep(1); shot("00_hero_2")
+    sh("logcat -c"); start("hero"); ready(); time.sleep(9); shot("00_hero_3")
     start("s1e1", auto=True); t0 = time.time()
     while time.time() - t0 < 900:
         time.sleep(10); l = adb("logcat", "-d", "-s", "SteadyAuto:I", "AndroidRuntime:E").stdout.decode(errors="replace")

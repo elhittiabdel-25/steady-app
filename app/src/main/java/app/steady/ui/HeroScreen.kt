@@ -1,5 +1,6 @@
 package app.steady.ui
 
+import androidx.compose.ui.draw.alpha
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -111,7 +112,12 @@ private fun Preview(version: Int) {
         val o = androidx.lifecycle.LifecycleEventObserver { _, e -> if (e == androidx.lifecycle.Lifecycle.Event.ON_PAUSE) film.onPause(); if (e == androidx.lifecycle.Lifecycle.Event.ON_RESUME) film.onResume() }
         lifecycle.lifecycle.addObserver(o); onDispose { lifecycle.lifecycle.removeObserver(o); film.close() }
     }
+    var there by remember { mutableStateOf(false) }; film.onCut = { there = true }
     AndroidView({ film }, Modifier.fillMaxSize())
+    // the place, until the first picture of it is drawn
+    val veil by androidx.compose.animation.core.animateFloatAsState(if (there) 0f else 1f, androidx.compose.animation.core.tween(700, 350), label = "veil")
+    val still = remember { app.steady.mind.Painted.large("terrace") }
+    if (veil > 0f && still != null) androidx.compose.foundation.Image(still, null, Modifier.fillMaxSize().alpha(veil), contentScale = androidx.compose.ui.layout.ContentScale.Crop)
 }
 
 /** On the home page of the game: who you are, and which season fits what you want to get better at. */
