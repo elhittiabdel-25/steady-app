@@ -1,0 +1,24 @@
+{
+"024a7eb34abb36a8": {
+"who": "lina",
+"text": "I've talked to four people. After five I'm allowed to go home.",
+"mood": "neutral",
+"sec": 3.71,
+"mouth": "6ecc9835dddb70",
+"err": 0.0,
+"q": 3.7,
+"heard": "",
+"tries": 1
+},
+"8de585e94a3e387a": {
+"who": "yasmine",
+"text": "It was in my hand a minute ago, I swear!",
+"mood": "worried",
+"sec": 2.19,
+"mouth": "eeeeeeee0",
+"err": 0.0,
+"q": 3.57,
+"heard": "",
+"tries": 1
+}
+}
