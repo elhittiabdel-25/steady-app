@@ -1,0 +1,35 @@
+{
+"292bacbb17465ae5": {
+"who": "roux",
+"text": "Oh, most people here are very careful. It's always the same two.",
+"mood": "neutral",
+"sec": 3.84,
+"mouth": "ee1774c41ddddc0",
+"err": 0.08,
+"q": 3.83,
+"heard": "",
+"tries": 3
+},
+"7058943d1ed65173": {
+"who": "salma",
+"text": "Come and look at this one! It's perfect!",
+"mood": "neutral",
+"sec": 2.13,
+"mouth": "773bb9040",
+"err": 0.0,
+"q": 3.48,
+"heard": "",
+"tries": 1
+},
+"ac96fb0137b0bf69": {
+"who": "nadia",
+"text": "There you are! I was hoping you'd come.",
+"mood": "neutral",
+"sec": 2.26,
+"mouth": "ee31d9dd0",
+"err": 0.0,
+"q": 3.56,
+"heard": "",
+"tries": 1
+}
+}
