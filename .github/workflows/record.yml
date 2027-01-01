@@ -10,6 +10,7 @@ on:
       of: { description: "lines: how many parts there are", default: "20" }
       only: { description: "lines: only these people (you,hamza)", default: "" }
       again: { description: "lines: 1, 2… for a second, third attempt at what was not good enough", default: "0" }
+      to: { description: "lines: the branches' name", default: "ar-voices" }
       piece: { description: "pieces: which (JSON list)", default: '["call","promo"]' }
 permissions: { contents: write }
 jobs:
@@ -67,7 +68,7 @@ jobs:
         if: always()
         run: |
           git config user.name steady; git config user.email steady@users.noreply.github.com; mkdir -p /tmp/o; cp out/* /tmp/o/
-          git checkout --orphan ar-voices-${{ matrix.part }}; git rm -rfq . ; git clean -fdxq; cp /tmp/o/* .; git add -A; git commit -qm "lines, part ${{ matrix.part }}"; git push -qf origin ar-voices-${{ matrix.part }}
+          git checkout --orphan ${{ github.event.inputs.to || 'ar-voices' }}-${{ matrix.part }}; git rm -rfq . ; git clean -fdxq; cp /tmp/o/* .; git add -A; git commit -qm "lines, part ${{ matrix.part }}"; git push -qf origin ${{ github.event.inputs.to || 'ar-voices' }}-${{ matrix.part }}
   pieces:
     if: github.event.inputs.what == 'pieces'
     runs-on: ubuntu-latest
