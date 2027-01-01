@@ -1,0 +1,35 @@
+{
+"83ad48ba7a5cbb70": {
+"who": "you",
+"text": "We've seen similar licences at sixty to eighty thousand.",
+"mood": "neutral",
+"sec": 4.81,
+"mouth": "73a7777718571ba7500",
+"err": 0.44,
+"q": 3.61,
+"heard": "We've seen similar licenses at 60 to 80,000.",
+"tries": 4
+},
+"c80e1ab9ace6454a": {
+"who": "hamza",
+"text": "You haven't seen me. I'm hiding from Aunt Khadija.",
+"mood": "neutral",
+"sec": 3.04,
+"mouth": "74ec06e8ce60",
+"err": 0.0,
+"q": 3.62,
+"heard": "",
+"tries": 2
+},
+"f596e01908476f16": {
+"who": "karim",
+"text": "You found the good biscuits? Tell nobody.",
+"mood": "neutral",
+"sec": 2.67,
+"mouth": "677735ddd80",
+"err": 0.0,
+"q": 3.61,
+"heard": "",
+"tries": 1
+}
+}
